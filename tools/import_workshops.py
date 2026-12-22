@@ -183,10 +183,47 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
     (sub / "workshops.yaml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def write_list(index):
+    rows = "\n".join(f'<tr><td><a href="{w}/">{html.escape(s)}</a></td><td>{html.escape(n)}</td><td>{y}</td><td>{k}</td></tr>'
+                     for s, n, w, y, k in index)
+    (REPO / "docs" / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Who wrote with whom at the workshops held with several computer vision conferences.">
+<title>Computer Vision Workshops: Authors Atlases</title>
+<style>
+:root {{ color-scheme: light dark; }}
+body {{ font: 16px/1.5 system-ui, sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; }}
+table {{ border-collapse: collapse; width: 100%; }}
+th, td {{ text-align: left; vertical-align: top; padding: 6px 10px 6px 0; border-bottom: 1px solid #8884; }}
+td:first-child {{ font-weight: 600; }}
+</style>
+</head>
+<body>
+<h1>Computer Vision Workshops: Authors Atlases</h1>
+<p>These {len(index)} workshops were held together with several computer vision conferences (CVPR, ICCV, ECCV and others).
+Each has its own organizers and programme committee, so each has a map of its own: every circle is a person, and a line
+joins two people who wrote a paper together. Click a workshop to open its map.</p>
+<p>Here now: the papers of the workshops held with CVPR (2003-2026). All conferences on one map:
+<a href="https://zebozebo702.github.io/Atlas_Science/">Atlas of Science Conferences</a>.</p>
+<table>
+<thead><tr><th>Workshop</th><th>Full name</th><th>Years</th><th>Papers</th></tr></thead>
+<tbody>
+{rows}
+</tbody>
+</table>
+</body>
+</html>
+""", encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True, help="name of this repository in ATLAS-science")
     ap.add_argument("--dblp", action="append", required=True)
+    ap.add_argument("--page", default=str(REPO / "docs" / "index.html"), help="the page of any atlas, for new workshops")
     args = ap.parse_args()
     recs = {}
     for path in args.dblp:
@@ -243,7 +280,7 @@ def main():
         page = REPO / "docs" / wid / "index.html"
         if not page.exists():                  # the page is the same for every atlas
             page.parent.mkdir(parents=True, exist_ok=True)
-            page.write_text((REPO / "docs" / "index.html").read_text(encoding="utf-8"), encoding="utf-8")
+            page.write_text(pathlib.Path(args.page).read_text(encoding="utf-8"), encoding="utf-8")
         write_meta(sub, wid, short, name, about, eds, args.repo, hosts)
         write_people(sub, pid_of)
         index.append((short, name, wid, spans({e["year"] for e in eds}), sum(len(x) for x in held[wid].values())))
@@ -253,6 +290,8 @@ def main():
         "# The workshops\n\nEvery workshop has a folder here with its data and a page of its own. "
         "Made by tools/import_workshops.py.\n\n| Workshop | Full name | Years | Papers |\n|---|---|---|---|\n"
         + "\n".join(rows) + "\n", encoding="utf-8")
+    if not (REPO / "data" / "atlas.yaml").exists():      # a repository of workshops only: its start page is the list
+        write_list(sorted(index, key=lambda r: r[0].lower()))
     print(f"{len(index)} workshops, {total} papers")
 
 
