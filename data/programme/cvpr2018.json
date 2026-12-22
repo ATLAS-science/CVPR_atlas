@@ -1,0 +1,1974 @@
+{
+ "year": 2018,
+ "source": "https://cvpr2018.thecvf.com/files/CVPR_2018_Pocket_Guide_Main_Conference_Final_merged.pdf",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Object Recognition & Scene Understanding I (Session 1-1A)",
+   "chairs": [
+    "Ali Farhadi {Ali Farhadi Dblpdhxficg}",
+    "Tamara Berg {Tamara Berg Dblpchaxbejj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Embodied Question Answering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning by Asking Questions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analyzing Humans in Images I (Session 1-1B)",
+   "chairs": [
+    "Fernando de la Torre {Fernando De la Torre Dblpdxfernandodelatorre}",
+    "Ira Kemelmacher {Ira Kemelmacher-Shlizerman Dblpkxirakemelmacher}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding Tiny Faces in the Wild With Generative Adversarial Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Face Age Progression: A Pyramid Architecture of GANs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PairedCycleGAN: Asymmetric Style Transfer for Applying and Removing Makeup",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GANerated Hands for Real-Time 3D Hand Tracking From Monocular RGB",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Pose Specific Representations by Predicting Different Views",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weakly and Semi Supervised Human Body Part Parsing via Pose-Guided Knowledge Transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Person Transfer GAN to Bridge Domain Gap for Person Re-Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-Modal Deep Variational Hand Pose Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Disentangled Person Image Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Super-FAN: Integrated Facial Landmark Localization and Super-Resolution of Real-World Low Resolution Faces in Arbitrary Poses With GANs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multistage Adversarial Losses for Pose-Based Human Image Synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "3D Vision I (Session 1-1C)",
+   "chairs": [
+    "Tomas Pajdla {Tomás Pajdla Dblppxtomaspajdla}",
+    "Torsten Sattler {Torsten Sattler Dblpfbxjafe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rotation Averaging and Strong Duality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid Camera Pose Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Certifiably Globally Optimal Solution to the Non-Minimal Relative Pose Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Single View Stereo Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fight Ill-Posedness With Ill-Posedness: Single-Shot Variational Depth Super-Resolution From Shading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Depth Completion of a Single RGB-D Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-View Harmonized Bilinear Network for 3D Object Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PPFNet: Global Context Aware Local Features for Robust 3D Point Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FoldingNet: Point Cloud Auto-Encoder via Deep Grid Deformation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Papier-Mâché Approach to Learning 3D Surface Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LEGO: Learning Edge With Geometry All at Once by Watching Videos",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning for Computer Vision I (Session 1-2A)",
+   "chairs": [
+    "Sanja Fidler {Sanja Fidler Dblpaixggah}",
+    "Simon Lucey {Simon Lucey Dblpabxdfec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Context Contrasted Feature and Gated Multi-Scale Aggregation for Scene Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Layer Aggregation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convolutional Neural Networks With Alternately Updated Clique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Block-Wise Neural Network Architecture Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "xUnit: Learning a Spatial Activation Function for Efficient Image Restoration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Crafting a Toolchain for Image Restoration by Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deformation Aware Image Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributable Consistent Multi-Object Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Residual Dense Network for Image Super-Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Attentive Generative Adversarial Network for Raindrop Removal From a Single Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FSRNet: End-to-End Learning Face Super-Resolution With Facial Priors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Burst Denoising With Kernel Prediction Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Sparse Dirichlet-Net for Hyperspectral Image Super-Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Scene Deblurring Using Spatially Variant Recurrent Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "3D Vision II (Session 1-2B)",
+   "chairs": [
+    "Derek Hoiem {Derek Hoiem Dblpaixgjei}",
+    "Mathieu Aubry {Mathieu Aubry Dblpfhxbaagh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SPLATNet: Sparse Lattice Networks for Point Cloud Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Surface Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Supervised Multi-Level Face Model Learning for Monocular Reconstruction at Over 250 Hz",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CodeSLAM - Learning a Compact, Optimisable Representation for Dense Visual SLAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SGPN: Similarity Group Proposal Network for 3D Point Cloud Instance Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PlaneNet: Piece-Wise Planar Reconstruction From a Single RGB Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Parametric Continuous Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FeaStNet: Feature-Steered Graph Convolutions for 3D Shape Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Image Collection Pop-Up: 3D Reconstruction and Clustering of Rigid and Non-Rigid Categories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geometry-Aware Learning of Maps for Camera Localization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recurrent Slice Networks for 3D Segmentation of Point Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Depth-Based 3D Hand Pose Estimation: From Current Achievements to Future Goals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SobolevFusion: 3D Reconstruction of Scenes Undergoing Free Non-Rigid Motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AdaDepth: Unsupervised Content Congruent Adaptation for Depth Estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning for Computer Vision II (Session 1-2C)",
+   "chairs": [
+    "Minsu Cho {Minsu Cho Dblpjdxehec}",
+    "Barath Hariharan {Bharath Hariharan Dblpafxiebc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning to Find Good Correspondences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OATM: Occlusion Aware Template Matching by Consensus Set Maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Learning of Graph Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Discovery of Object Landmarks as Structural Representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lean Multiclass Crowdsourcing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partial Transfer Learning With Selective Adversarial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Supervised Feature Learning by Learning to Spot Artifacts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LDMNet: Low Dimensional Manifold Regularized Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CondenseNet: An Efficient DenseNet Using Learned Group Convolutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Deep Descriptors With Scale-Aware Triplet Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decoupled Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Adversarial Metric Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Object Recognition & Scene Understanding II (Session 2-1A)",
+   "chairs": [
+    "Michael Maire {Michael Maire Dblphdxbeji}",
+    "Subhransu Maji {Subhransu Maji Dblpjcxgfji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3D-RCNN: Instance-Level 3D Object Reconstruction via Render-and-Compare",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Furious: Real Time End-to-End 3D Detection, Tracking and Motion Forecasting With a Single Convolutional Net",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Analysis of Scale Invariance in Object Detection - SNIP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relation Networks for Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-Shot Sketch-Image Hashing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VizWiz Grand Challenge: Answering Visual Questions From Blind People",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Divide and Grow: Capturing Huge Diversity in Crowd Images With Incrementally Growing CNN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structured Set Matching Networks for One-Shot Part Labeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Supervised Learning of Geometrically Stable Features Through Probabilistic Introspection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Link and Code: Fast Indexing With Graphs and Compact Regression Codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Textbook Question Answering Under Instructor Guidance With Memory Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Deep Generative Adversarial Hashing Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DenseASPP for Semantic Segmentation in Street Scenes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning for Computer Vision III (Session 2-1B)",
+   "chairs": [
+    "Alex Schwing {Alexander G. Schwing Dblphjxjhhf}",
+    "Judy Hoffman {Judy Hoffman Dblpefxbaddg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Optimization for Rank-Based Loss Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wasserstein Introspective Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taskonomy: Disentangling Task Transfer Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximum Classifier Discrepancy for Unsupervised Domain Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Feature Learning via Non-Parametric Instance Discrimination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Task Adversarial Network for Disentangled Feature Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning From Synthetic Data: Addressing Domain Shift for Semantic Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Empirical Study of the Topology and Geometry of Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting Domain Adaptation by Discovering Latent Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shape From Shading Through Shape Evolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weakly Supervised Instance Segmentation Using Class Peak Response",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collaborative and Adversarial Network for Unsupervised Domain Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Environment Upgrade Reinforcement Learning for Non-Differentiable Multi-Stage Pipelines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Teaching Categories to Human Learners With Visual Explanations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "3D Vision III (Session 2-1C)",
+   "chairs": [
+    "Yaser Sheikh {Yaser Sheikh Dblphbxdfbg}",
+    "Yasutaka Furukawa {Yasutaka Furukawa Dblpdhxbhca}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Density Adaptive Point Set Registration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Left-Right Comparative Recurrent Model for Stereo Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Im2Pano3D: Extrapolating 360° Structure and Semantics Beyond the Field of View",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polarimetric Dense Monocular SLAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unifying Contrast Maximization Framework for Event Cameras, With Applications to Motion, Depth, and Optical Flow Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Facial Geometry Using Compositional VAEs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tangent Convolutions for Dense Prediction in 3D",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RayNet: Learning Volumetric 3D Reconstruction With Ray Potentials",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural 3D Mesh Renderer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structured Attention Guided Convolutional Neural Fields for Monocular Depth Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic 3D Indoor Scene Modeling From Single Panorama",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extreme 3D Face Reconstruction: Seeing Through Occlusions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Grobner Bases: Basis Selection for Minimal Solvers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lions and Tigers and Bears: Capturing Non-Rigid, 3D, Articulated Shape From Images",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Video Analytics (Session 2-2A)",
+   "chairs": [
+    "Karteek Alahari {Karteek Alahari Dblpaxkarteekalahari}",
+    "Carl Vondrick {Carl Vondrick Dblpcgxigba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Im2Flow: Motion Hallucination From Static Images for Action Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding \"It\": Weakly-Supervised Reference-Aware Visual Grounding in Instructional Videos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Actor and Action Video Segmentation From a Sentence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Egocentric Activity Recognition on a Budget",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CNN in MRF: Video Object Segmentation via Inference in a CNN-Based Higher-Order Spatio-Temporal MRF",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Action Sets: Weakly Supervised Action Segmentation Without Ordering Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Latency Video Semantic Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fine-Grained Video Captioning for Sports Narrative",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-End Learning of Motion Representation for Video Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compressed Video Action Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Features for Multi-Target Multi-Camera Tracking and Re-Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AVA: A Video Dataset of Spatio-Temporally Localized Atomic Visual Actions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Who's Better? Who's Best? Pairwise Deep Ranking for Skill Determination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MX-LSTM: Mixing Tracklets and Vislets to Jointly Forecast Trajectories and Head Poses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Object Recognition & Scene Understanding III (Session 2-2B)",
+   "chairs": [
+    "Abhinav Shrivastava {Abhinav Shrivastava Dblpgfxbafhc}",
+    "Iasonas Kokkinos {Iasonas Kokkinos Dblpcbxejcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bottom-Up and Top-Down Attention for Image Captioning and Visual Question Answering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Fusion of Visual and Language Representations by Dense Symmetric Co-Attention for Visual Question Answering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlipDial: A Generative Model for Two-Way Visual Dialogue",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Are You Talking to Me? Reasoned Visual Dialog Generation Through Adversarial Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visual Question Generation as Dual Task of Visual Question Answering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Textual Grounding: Linking Words to Image Concepts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Focal Visual-Text Attention for Visual Question Answering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SeGAN: Segmenting and Generating the Invisible",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cascade R-CNN: Delving Into High Quality Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Semantic Concepts and Order for Image and Sentence Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Functional Map of the World",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MegDet: A Large Mini-Batch Object Detector",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Globally Optimized Object Detector via Policy Gradient",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Photographic Text-to-Image Synthesis With a Hierarchically-Nested Adversarial Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Photography (Session 2-2C)",
+   "chairs": [
+    "Ayan Chakrabarti {Ayan Chakrabarti Dblpgixfhfi}",
+    "Aswin Sankaranarayanan {Aswin Sankaranarayanan Dblpcjfxifbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Illuminant Spectra-Based Source Separation Using Flash Photography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trapping Light for Time of Flight",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Perception-Distortion Tradeoff",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Label Denoising Adversarial Network (LDAN) for Inverse Lighting of Faces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Structured Light à La Carte",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking Multiple Objects Outside the Line of Sight Using Speckle Imaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inferring Light Fields From Shadows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modifying Non-Local Variations Across Multiple Views",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Video Content Alignment and Compensation for Rain Removal in a CNN Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SfSNet: Learning Shape, Reflectance and Illuminance of Faces 'in the Wild'",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Photo Enhancer: Unpaired Learning for Image Enhancement From Photographs With GANs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LIME: Live Intrinsic Material Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Detect Features in Texture Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Extract a Video Sequence From a Single Motion-Blurred Image",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lose the Views: Limited Angle CT Reconstruction via Implicit Sinogram Completion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Common Framework for Interactive Texture Transfer",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Object Recognition & Scene Understanding IV (Session 3-1A)",
+   "chairs": [
+    "Georgia Gkioxari {Georgia Gkioxari Dblpbdfxeijf}",
+    "Adriana Kovashka {Adriana Kovashka Dblpfbxigfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Squeeze-and-Excitation Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting Salient Object Detection: Simultaneous Detection, Ranking, and Subitizing of Multiple Salient Objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Context Encoding for Semantic Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Creating Capsule Wardrobes From Fashion Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Webly Supervised Learning Meets Zero-Shot Learning: A Hybrid Approach for Fine-Grained Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Look, Imagine and Match: Improving Textual-Visual Cross-Modal Retrieval With Generative Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bidirectional Attentive Fusion With Context Gating for Dense Video Captioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "InLoc: Indoor Visual Localization With Dense Matching and View Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards High Performance Video Object Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Baby Talk",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Few-Shot Image Recognition by Predicting Parameters From Activations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Iterative Visual Reasoning Beyond Convolutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visual Question Reasoning on General Dependency Tree",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CVM-Net: Cross-View Matching Network for Image-Based Ground-to-Aerial Geo-Localization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting Dilated Convolution: A Simple Approach for Weakly- and Semi-Supervised Semantic Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Shot Learning From Imaginary Data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analyzing Humans (Session 3-1B)",
+   "chairs": [
+    "Greg Rogez {Grégory Rogez Dblpejxeeai}",
+    "Hamed Pirsiavash {Hamed Pirsiavash Dblpahxgdea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DoubleFusion: Real-Time Capture of Human Performances With Inner Body Shapes From a Single Depth Sensor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DensePose: Dense Human Pose Estimation in the Wild",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ordinal Depth Supervision for 3D Human Pose Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consensus Maximization for Semantic Region Correspondences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Hough Transform Based 3D Reconstruction From Circular Light Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Alive Caricature From 2D to 3D",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonlinear 3D Face Morphable Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Through-Wall Human Pose Estimation Using Radio Signals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Makes a Video a Video: Analyzing Temporal Information in Video Understanding Models and Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Video Object Segmentation by Reference-Guided Mask Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NeuralNetwork-Viterbi: A Framework for Weakly Supervised Video Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Actor and Observer: Joint Modeling of First and Third-Person Videos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HSA-RNN: Hierarchical Structure-Adaptive RNN for Video Summarization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Accurate Online Video Object Segmentation via Tracking Parts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Now You Shake Me: Towards Automatic 4D Cinema",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Viewpoint-Aware Video Summarization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications (Session 3-1C)",
+   "chairs": [
+    "Devi Parikh {Devi Parikh Dblpgexcbcb}",
+    "Kristen Grauman {Kristen Grauman Dblpfhxeffd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Photometric Stereo in Participating Media Considering Shape-Dependent Forward Scatter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direction-Aware Spatial Context Features for Shadow Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Learning of Latent Features for Zero-Shot Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Adapt Structured Output Space for Semantic Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Task Learning Using Uncertainty to Weigh Losses for Scene Geometry and Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Jointly Localizing and Describing Events for Dense Video Captioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Going From Image to Video Saliency: Augmenting Image Salience With Dynamic Attentional Push",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "M3: Multimodal Memory Modelling for Video Captioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emotional Attention: A Study of Image Sentiment and Visual Attention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low Power, High Throughput, Fully Event-Based Stereo System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VITON: An Image-Based Virtual Try-On Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Oriented Scene Text Detection via Corner Localization and Region Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Content GAN for Few-Shot Font Style Transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Audio to Body Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weakly Supervised Coupled Networks for Visual Sentiment Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Future Person Localization in First-Person Videos",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analyzing Humans in Images II (Session 3-2A)",
+   "chairs": [
+    "Alexandre Alahi {Alexandre Alahi Dblpeixdeff}",
+    "Juan Carlos Niebles {Juan Carlos Niebles Dblpcgxgeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Total Capture: A 3D Deformation Model for Tracking Faces, Hands, and Bodies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Augmented Skeleton Space Transfer for Depth-Based Hand Pose Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing Images of Humans in Unseen Poses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SSNet: Scale Selection Network for Online 3D Action Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting and Recognizing Human-Object Interactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Learning and Segmentation of Complex Activities From Video",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Training for 3D Morphable Model Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Video Based Reconstruction of 3D People Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pose-Guided Photorealistic Face Rotation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mesoscopic Facial Geometry Inference Using Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hand PointNet: 3D Hand Pose Estimation Using Point Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Seeing Voices and Hearing Faces: Cross-Modal Biometric Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Monocular 3D Human Pose Estimation From Multi-View Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separating Style and Content for Generalized Style Transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TextureGAN: Controlling Deep Image Synthesis With Texture Patches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Connecting Pixels to Privacy and Utility: Automatic Redaction of Private Information in Images",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning for Computer Vision IV (Session 3-2B)",
+   "chairs": [
+    "Olga Russakovsky {Olga Russakovsky Dblpfcxgiid}",
+    "Philipp Krahenbuhl {Philipp Krähenbühl Dblpedxhfjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MapNet: An Allocentric Spatial Memory for Mapping Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate and Diverse Sampling of Sequences Based on a \"Best of Many\" Sample Objective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VirtualHome: Simulating Household Activities via Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generate to Adapt: Aligning Domains Using Generative Adversarial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Agent Diverse Generative Adversarial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A PID Controller Approach for Stochastic Optimization of Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "\"Learning-Compression\" Algorithms for Neural Net Pruning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large-Scale Distance Metric Learning With Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Guide Me: Interacting With Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Art of Singular Vectors and Universal Adversarial Perturbations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deflecting Adversarial Attacks With Pixel Deflection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MovieGraphs: Towards Understanding Human-Centric Situations From Videos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SemStyle: Learning to Generate Stylised Image Captions Using Unaligned Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Benchmarking 6DOF Outdoor Visual Localization in Changing Conditions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IVQA: Inverse Visual Question Answering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Person Image Synthesis in Arbitrary Poses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Object Recognition & Scene Understanding V (Session 3-2C)",
+   "chairs": [
+    "Greg Shakhnarovich {Gregory Shakhnarovich Dblpbhxbjcg}",
+    "Bernard Ghanem {Bernard Ghanem Dblpdhxcfbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Descriptor Networks for 3D Shape Synthesis and Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Kinematic Networks for Unsupervised Motion Retargetting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Group Consistent Similarity Learning via Deep CRF for Person Re-Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Compositional Visual Concepts With Mutual Consistency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NestedNet: Learning Nested Sparse Structures in Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Context Embedding Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Iterative Learning With Open-Set Noisy Labels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Transferable Architectures for Scalable Image Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SBNet: Sparse Blocks Network for Fast Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Language-Based Image Editing With Recurrent Attentive Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Net2Vec: Quantifying and Explaining How Concepts Are Encoded by Filters in Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-End Dense Video Captioning With Masked Transformer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Neural Multi-Sequence Alignment TeCHnique (NeuMATCH)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Path Aggregation Network for Instance Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The INaturalist Species Classification and Detection Dataset",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multimodal Explanations: Justifying Decisions and Pointing to the Evidence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning for Computer Vision V (Session 3-3A)",
+   "chairs": [
+    "Jon Barron {Jonathan T. Barron Dblpdaxjjii}",
+    "Vladlen Koltun {Vladlen Koltun Dblpggxfefi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "StarGAN: Unified Generative Adversarial Networks for Multi-Domain Image-to-Image Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Resolution Image Synthesis and Semantic Manipulation With Conditional GANs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-Parametric Image Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BlockDrop: Dynamic Inference Paths in Residual Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interpretable Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Cross-Media Knowledge Transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interleaved Structured Sparse Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Variational U-Net for Conditional Appearance and Shape Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detach and Adapt: Learning Cross-Domain Disentangled Deep Representation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Deep Structured Active Contours End-to-End",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Learning Under Privileged Information Using Heteroscedastic Dropout",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smooth Neighbors on Teacher Graphs for Semi-Supervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interpret Neural Networks by Identifying Critical Data Routing Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Spatio-Temporal Random Fields for Efficient Video Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Customized Image Narrative Generation via Interactive Visual Question Generation and Answering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Image Motion & Tracking (Session 3-3B)",
+   "chairs": [
+    "Katerina Fragkiadaki {Katerina Fragkiadaki Dblpcbxihia}",
+    "Nathan Jacobs {Nathan Jacobs Dblpicxdbea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PWC-Net: CNNs for Optical Flow Using Pyramid, Warping, and Cost Volume",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting Deep Intrinsic Image Decompositions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Cell Detection and Classification Using a Generative Convolutional Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Spatial-Aware Regressions for Visual Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Performance Visual Tracking With Siamese Region Proposal Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LiteFlowNet: A Lightweight Convolutional Neural Network for Optical Flow Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VITAL: VIsual Tracking via Adversarial Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Super SloMo: High Quality Estimation of Multiple Intermediate Frames for Video Interpolation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-World Repetition Estimation by Div, Grad and Curl",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recurrent Pixel Embedding for Instance Grouping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Unsupervised Saliency Detection: A Multiple Noisy Labeling Perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Intrinsic Image Decomposition From Watching the World",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TieNet: Text-Image Embedding Network for Common Thorax Disease Classification and Reporting in Chest X-Rays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Synthetic X-Ray Images of a Person From the Surface Geometry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gibson Env: Real-World Perception for Embodied Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reinforcement Cutting-Agent Learning for Video Object Segmentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning for Computer Vision VI (Session 3-3C)",
+   "chairs": [
+    "Kaiming He {Kaiming He Dblpdexhgfj}",
+    "Victor Lempitsky {Victor S. Lempitsky Dblpbhxjib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Feature Space Transfer for Data Augmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analytic Expressions for Probabilistic Moments of PL-DNN With Gaussian Input",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detail-Preserving Pooling in Deep Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rethinking Feature Distribution for Loss Functions in Image Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shift: A Zero FLOP, Zero Parameter Alternative to Spatial Convolutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sketch-a-Classifier: Sketch-Based Photo Classifier Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Light Field Intrinsics With a Deep Encoder-Decoder Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Generative ConvNets via Multi-Grid Modeling and Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Manifold Learning in Quotient Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Intelligent Dialogs for Bounding Box Annotation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting Adversarial Attacks With Momentum",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NISP: Pruning Networks Using Neuron Importance Score Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PointGrid: A Deep Network for 3D Shape Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tell Me Where to Look: Guided Attention Inference Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D Semantic Segmentation With Submanifold Sparse Convolutional Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TOM-Net: Learning Transparent Object Matting From a Single Image",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: A Crash Course on Human Vision",
+     "authors": [
+      "Ali Borji {Ali Borji Dblpejxgdbb} [organizer]",
+      "Krista A. Ehinger {Krista A. Ehinger Dblpbdxigfe} [organizer]",
+      "James H. Elder {James H. Elder Dblpcbxcjhh} [organizer]",
+      "Odelia Schwartz {Odelia Schwartz Dblpdbxgiba} [organizer]",
+      "Thomas Serre {Thomas Serre Dblpcaxdfi} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Interpreting and Explaining Deep Models in Computer Vision",
+     "authors": [
+      "Wojciech Samek {Wojciech Samek Dblphjxjhdg} [organizer]",
+      "Grégoire Montavon {Grégoire Montavon Dblpjgxbaefc} [organizer]",
+      "Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computer Vision for Robotics and Driving",
+     "authors": [
+      "Anelia Angelova {Anelia Angelova Dblpegxdagf} [organizer]",
+      "Sanja Fidler {Sanja Fidler Dblpaixggah} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Weakly Supervised Learning for Computer Vision",
+     "authors": [
+      "Rodrigo Benenson {Rodrigo Benenson Dblpijxcabb} [organizer]",
+      "Hakan Bilen {Hakan Bilen Dblpjhxcjjd} [organizer]",
+      "Jasper Uijlings {Jasper Uijlings Dblpdhixehfh} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Multi-View Visual Data Analytics",
+     "authors": [
+      "Zhengming Ding {Zhengming Ding Dblpbccxdfeh} [organizer]",
+      "Ming Shao {Ming Shao Dblpejxfghb} [organizer]",
+      "Yun Fu {Yun Fu Dblpaaxfibfyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Motion Averaging: A Framework for Efficient and Accurate Large-Scale Camera Estimation in 3D Vision",
+     "authors": [
+      "Venu Madhav Govindu {Venu Madhav Govindu Dblpghxjef} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Interpretable Machine Learning for Computer Vision",
+     "authors": [
+      "Bolei Zhou {Bolei Zhou Dblpegxiagg} [organizer]",
+      "Laurens van der Maaten {Laurens van der Maaten Dblpfdxcgfa} [organizer]",
+      "Been Kim {Been Kim Dblphhxidgf} [organizer]",
+      "Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Human Activity Recognition",
+     "authors": [
+      "Michael S. Ryoo {Michael S. Ryoo Dblprxmichaelsryoo} [organizer]",
+      "Greg Mori {Greg Mori Dblpmxgregmori} [organizer]",
+      "Kris Kitani {Kris Kitani Dblpecxbgd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Big Data Summarization: Algorithms and Applications",
+     "authors": [
+      "Ehsan Elhamifar {Ehsan Elhamifar Dblphdxbcdb} [organizer]",
+      "Amit Roy-Chowdhury {Amit K. Roy-Chowdhury Dblpcxamitkroychowdhury} [organizer]",
+      "Amin Karbasi {Amin Karbasi Dblpejxhebb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Optimisation in Multiple View Geometry: The L-Infinity Way",
+     "authors": [
+      "Tat-Jun Chin {Tat-Jun Chin Dblpjfxcadg} [organizer]",
+      "Anders Eriksson {Anders Eriksson Dblpihxebeb} [organizer]",
+      "Fredrik Kahl {Fredrik Kahl Dblpabxhabd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Unsupervised Visual Learning",
+     "authors": [
+      "Pierre Sermanet {Pierre Sermanet Dblpcixgefh} [organizer]",
+      "Carl Vondrick {Carl Vondrick Dblpcgxigba} [organizer]",
+      "Anelia Angelova {Anelia Angelova Dblpegxdagf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Building Deep Learning Applications on Big Data Platforms",
+     "authors": [
+      "Jason Dai {Jason Dai Dblpfaxedgj} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: New From HoloLens: Research Mode",
+     "authors": [
+      "Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys} [organizer]",
+      "Georg Klein {Georg Klein Dblpgbxihf} [organizer]",
+      "Shivkumar Swaminathan [organizer]",
+      "Larry Wall {Larry Wall Dblpjexbgbg} [organizer]",
+      "Sudipta Sinha {Sudipta Sinha Dblpfcxijdi} [organizer]",
+      "Johannes Schönberger {Johannes Schönberger Dblpbjixhadf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Using Intel Deep Learning Deployment Tools for Algorithm Development and Productization",
+     "authors": [
+      "Alexander Bovyrin [organizer]",
+      "Yury Gorbachev {Yury Gorbachev Dblpcfjxaggg} [organizer]",
+      "Vadim Pisarevsky {Vadim Pisarevsky Dblpfbxgeeg} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: UltraFast 3D Sensing, Reconstruction and Understanding of People, Objects and Environments",
+     "authors": [
+      "Sean Fanello {Sean Ryan Fanello Dblpbcdxggfi} [organizer]",
+      "Julien Valentin {Julien Valentin Dblpcbxbbaii} [organizer]",
+      "Jonathan Taylor {Jonathan Taylor Dblpgixghcjyb} [organizer]",
+      "Christoph Rhemann {Christoph Rhemann Dblpabxebah} [organizer]",
+      "Adarsh Kowdle {Adarsh Kowdle Dblpcfxibah} [organizer]",
+      "Jürgen Sturm {Jürgen Sturm Dblphexbgbg} [organizer]",
+      "Christine Kaeser-Chen {Christine Kaeser-Chen Dblpcbbxhgcc} [organizer]",
+      "Pavel Pidlypenskyi {Pavel Pidlypenskyi Dblpcbbxhhff} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Generative Adversarial Networks",
+     "authors": [
+      "Jun-Yan Zhu {Jun-Yan Zhu Dblpbbhxehic} [organizer]",
+      "Taesung Park {Taesung Park Dblpffxefed} [organizer]",
+      "Mihaela Rosca {Mihaela Rosca Dblpbiixfigg} [organizer]",
+      "Phillip Isola {Phillip Isola Dblpdgxjjii} [organizer]",
+      "Ian Goodfellow {Ian Goodfellow Dblpcffxhagh} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Visual Recognition and Beyond",
+     "authors": [
+      "Kaiming He {Kaiming He Dblpdexhgfj} [organizer]",
+      "Ross Girshick {Ross B. Girshick Dblpijxhgfi} [organizer]",
+      "Alex Kirillov {Alexander Kirillov Dblpbhcxbdij} [organizer]",
+      "Georgia Gkioxari {Georgia Gkioxari Dblpbdfxeijf} [organizer]",
+      "Justin Johnson {Justin Johnson Dblpaexddjgyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Software Engineering in Computer Vision Systems",
+     "authors": [
+      "David Doria {David Doria Dblpbbhxibfd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Inverse Reinforcement Learning for Computer Vision",
+     "authors": [
+      "Nick Rhinehart {Nicholas Rhinehart Dblpbfdxcbjd} [organizer]",
+      "Paul Vernaza {Paul Vernaza Dblpahxbjce} [organizer]",
+      "Kris Kitani {Kris Kitani Dblpecxbgd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Differential Geometry for Engineers",
+     "authors": [
+      "Jonathan Manton [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computational Imaging for Self-Driving Vehicles",
+     "authors": [
+      "Jan Kautz {Jan Kautz Dblpeixgcbe} [organizer]",
+      "Ramesh Raskar {Ramesh Raskar Dblprxrameshraskar} [organizer]",
+      "Achuta Kadambi {Achuta Kadambi Dblpbdcxefae} [organizer]",
+      "Guy Satat {Guy Satat Dblpbfcxahcb} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxfibfyb": "00/5815-1",
+  "Dblpabxdfec": "01/3542",
+  "Dblpabxebah": "01/4107",
+  "Dblpabxhabd": "01/7013",
+  "Dblpaexddjgyb": "04/3396-1",
+  "Dblpafxiebc": "05/8412",
+  "Dblpahxbjce": "07/1924",
+  "Dblpahxgdea": "07/6340",
+  "Dblpaixggah": "08/6607",
+  "Dblpaixgjei": "08/6948",
+  "Dblpaxkarteekalahari": "a/KarteekAlahari",
+  "Dblpbbhxehic": "117/4782",
+  "Dblpbbhxibfd": "117/8153",
+  "Dblpbccxdfeh": "122/3547",
+  "Dblpbcdxggfi": "123/6658",
+  "Dblpbdcxefae": "132/4504",
+  "Dblpbdfxeijf": "135/4895",
+  "Dblpbdxigfe": "13/8654",
+  "Dblpbfcxahcb": "152/0721",
+  "Dblpbfdxcbjd": "153/2193",
+  "Dblpbhcxbdij": "172/1389",
+  "Dblpbhxbjcg": "17/1926",
+  "Dblpbhxjib": "17/981",
+  "Dblpbiixfigg": "188/5866",
+  "Dblpbjixhadf": "198/7035",
+  "Dblpcaxdfi": "20/358",
+  "Dblpcbbxhgcc": "211/7622",
+  "Dblpcbbxhhff": "211/7755",
+  "Dblpcbxbbaii": "21/11088",
+  "Dblpcbxcjhh": "21/2977",
+  "Dblpcbxejcc": "21/4922",
+  "Dblpcbxihia": "21/8780",
+  "Dblpcffxhagh": "255/7067",
+  "Dblpcfjxaggg": "259/0666",
+  "Dblpcfxibah": "25/8107",
+  "Dblpcgxgeh": "26/647",
+  "Dblpcgxigba": "26/8610",
+  "Dblpchaxbejj": "270/1499",
+  "Dblpcixgefh": "28/6457",
+  "Dblpcjfxifbc": "295/8512",
+  "Dblpcxamitkroychowdhury": "c/AmitKRoyChowdhury",
+  "Dblpdaxjjii": "30/9988",
+  "Dblpdbxgiba": "31/6810",
+  "Dblpdexhgfj": "34/7659",
+  "Dblpdgxjjii": "36/9988",
+  "Dblpdhixehfh": "378/4757",
+  "Dblpdhxbhca": "37/1720",
+  "Dblpdhxcfbg": "37/2516",
+  "Dblpdhxficg": "37/5826",
+  "Dblpdxfernandodelatorre": "d/FernandoDelaTorre",
+  "Dblpecxbgd": "42/163",
+  "Dblpedxhfjc": "43/7592",
+  "Dblpefxbaddg": "45/10336",
+  "Dblpegxdagf": "46/3065",
+  "Dblpegxiagg": "46/8066",
+  "Dblpeixdeff": "48/3455",
+  "Dblpeixgcbe": "48/6214",
+  "Dblpejxeeai": "49/4408",
+  "Dblpejxfghb": "49/5671",
+  "Dblpejxgdbb": "49/6311",
+  "Dblpejxhebb": "49/7411",
+  "Dblpfaxedgj": "50/4369",
+  "Dblpfbxgeeg": "51/6446",
+  "Dblpfbxigfc": "51/8652",
+  "Dblpfbxjafe": "51/9054",
+  "Dblpfcxgiid": "52/6883",
+  "Dblpfcxijdi": "52/8938",
+  "Dblpfdxcgfa": "53/2650",
+  "Dblpffxefed": "55/4543",
+  "Dblpfhxbaagh": "57/10067",
+  "Dblpfhxeffd": "57/4553",
+  "Dblpgbxihf": "61/875",
+  "Dblpgexcbcb": "64/2121",
+  "Dblpgfxbafhc": "65/10572",
+  "Dblpggxfefi": "66/5458",
+  "Dblpghxjef": "67/945",
+  "Dblpgixfhfi": "68/5758",
+  "Dblpgixghcjyb": "68/6729-1",
+  "Dblphbxdfbg": "71/3516",
+  "Dblphdxbcdb": "73/1231",
+  "Dblphdxbeji": "73/1498",
+  "Dblphexbgbg": "74/1616",
+  "Dblphhxidgf": "77/8365",
+  "Dblphjxjhdg": "79/9736",
+  "Dblphjxjhhf": "79/9775",
+  "Dblpicxdbea": "82/3140",
+  "Dblpihxebeb": "87/4141",
+  "Dblpijxcabb": "89/2011",
+  "Dblpijxhgfi": "89/7658",
+  "Dblpjcxgfji": "92/6598",
+  "Dblpjdxehec": "93/4742",
+  "Dblpjexbgbg": "94/1616",
+  "Dblpjfxcadg": "95/2036",
+  "Dblpjgxbaefc": "96/10452",
+  "Dblpjhxcjjd": "97/2993",
+  "Dblpjjxcicf": "99/2825",
+  "Dblpkxirakemelmacher": "k/IraKemelmacher",
+  "Dblpmxgregmori": "m/GregMori",
+  "Dblpmxkrmuller": "m/KRMuller",
+  "Dblppxmarcpollefeys": "p/MarcPollefeys",
+  "Dblppxtomaspajdla": "p/TomasPajdla",
+  "Dblprxmichaelsryoo": "r/MichaelSRyoo",
+  "Dblprxrameshraskar": "r/RameshRaskar"
+ }
+}

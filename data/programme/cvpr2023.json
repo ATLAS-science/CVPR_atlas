@@ -1,0 +1,524 @@
+{
+ "year": 2023,
+ "source": "https://cvpr.thecvf.com/virtual/2023/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Revisiting Old Ideas With Modern Hardware",
+     "authors": [
+      "Rodney Brooks {Rodney Brooks Dblpbghxgggi}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "History and Future of Artificial Intelligence and Computer Vision",
+     "authors": [
+      "Linda Shapiro {Linda G. Shapiro Dblpsxlindagshapiro}",
+      "Jamie Shotton {Jamie Shotton Dblpehxfhc}",
+      "Chelsea Finn {Chelsea Finn Dblpbdbxbhid}",
+      "Daniel Huttenlocher {Daniel P. Huttenlocher Dblphxdphuttenlocher}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "An AI Odyssey: the Dark Matter of Intelligence",
+     "authors": [
+      "Yejin Choi {Yejin Choi Dblpijxfhjyb}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Vision, Language, and Creativity",
+     "authors": [
+      "Devi Parikh {Devi Parikh Dblpgexcbcb}",
+      "Michal Irani {Michal Irani Dblpaexdbja}",
+      "Aaron Hertzmann {Aaron Hertzmann Dblpjbxdbdc}",
+      "Jason Salavon {Jason Salavon Dblpcdjxifaf}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Modeling Atoms to Address Our Climate Crisis",
+     "authors": [
+      "Larry Zitnick {C. Lawrence Zitnick Dblpbaxgiii}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Scientific Discovery and the Environment",
+     "authors": [
+      "Elizabeth A. Barnes {Elizabeth A. Barnes Dblpcffxhbbj}",
+      "Sara Beery {Sara Beery Dblpbjbxcged}",
+      "Joshua Bloom {Joshua Bloom Dblpdbhxfbdi}",
+      "Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Vision Transformer: More is different",
+     "authors": [
+      "Dacheng Tao {Dacheng Tao Dblpegxddjb} [organizer]",
+      "Qiming Zhang {Qiming Zhang Dblpehxbbecdyb} [organizer]",
+      "Yufei Xu {Yufei Xu Dblpedxheaa} [organizer]",
+      "Jing Zhang [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Advances in Visual Domain Adaptation and Generalization",
+     "authors": [
+      "Ronghang Zhu {Ronghang Zhu Dblpbdhxgfhh} [organizer]",
+      "Xiang Yu {Xiang Yu Dblpbjxcefdyc} [organizer]",
+      "Sheng Li [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: ML Systems for Large Models and Federated Learning",
+     "authors": [
+      "Qirong Ho {Qirong Ho Dblpbdxhfja} [organizer]",
+      "Samuel Horvath {Samuel Horváth Dblpcdexigae} [organizer]",
+      "Hongyi Wang [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Efficient Neural Networks: From Algorithm Design to Practical Mobile Deployment",
+     "authors": [
+      "Jian Ren {Jian Ren Dblpfjxcbiayf} [organizer]",
+      "Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf} [organizer]",
+      "Ju Hu {Ju Hu Dblpbehxcfia} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: A Comprehensive Tour and Recent Advancements toward Real-world Visual Geo-Localization",
+     "authors": [
+      "Rakesh “Teddy” Kumar {Rakesh Kumar Dblpjixedhbyb} [organizer]",
+      "Mubarak Shah {Mubarak Shah Dblpsxmubarakshah} [organizer]",
+      "Han‐Pang Chiu {Han-Pang Chiu Dblpaaxfhff} [organizer]",
+      "Sijie Zhu {Sijie Zhu Dblpcbgxbbjc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent advances in anomaly detection",
+     "authors": [
+      "Guansong Pang {Guansong Pang Dblpahxbbbfa} [organizer]",
+      "Joey Tianyi Zhou {Joey Tianyi Zhou Dblpbcdxfbba} [organizer]",
+      "Radu Tudor Ionescu {Radu Tudor Ionescu Dblpbcaxjaag} [organizer]",
+      "Yu Tian [organizer]",
+      "Kihyuk Sohn {Kihyuk Sohn Dblpfdxbahhb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Trustworthy AI in the Era of Foundation Models",
+     "authors": [
+      "Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj} [organizer]",
+      "Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Denoising Diffusion Models: A Generative Learning Big Bang",
+     "authors": [
+      "Jiaming Song {Jiaming Song Dblpbhdxfbae} [organizer]",
+      "Chenlin Meng {Chenlin Meng Dblpcchxcfbh} [organizer]",
+      "Arash Vahdat {Arash Vahdat Dblpjcxibai} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: All Things ViTs: Understanding and Interpreting Attention in Vision",
+     "authors": [
+      "Hila Chefer {Hila Chefer Dblpcibxhdgc} [organizer]",
+      "Sayak Paul {Sayak Paul Dblpcebxjgag} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Boosting Computer Vision Research with OpenMMLab and OpenDataLab",
+     "authors": [
+      "Kai Chen [organizer]",
+      "Conghui He {Conghui He Dblpbihxfaac} [organizer]",
+      "Yanhong Zeng {Yanhong Zeng Dblpcbfxeadd} [organizer]",
+      "Songyang Zhang {Songyang Zhang Dblpbfcxjcciyb} [organizer]",
+      "Wenwei Zhang {Wenwei Zhang Dblpegxiahg} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Skull Restoration, Facial Reconstruction and Expression",
+     "authors": [
+      "Xin Li [organizer]",
+      "Lan Xu {Lan Xu Dblpebxeieayd} [organizer]",
+      "Yu Ding {Yu Ding Dblphhxgihbyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Large-scale Deep Learning Optimization Techniques",
+     "authors": [
+      "James Demmel {James Demmel Dblpdxjdemmel} [organizer]",
+      "Yang You [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Contactless Healthcare using Cameras and Wireless Sensors",
+     "authors": [
+      "Wenjin Wang {Wenjin Wang Dblpgbxejaiyc} [organizer]",
+      "Xuyu Wang {Xuyu Wang Dblpchxbaiab} [organizer]",
+      "Jun Luo {Jun Luo Dblpecxcfab} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Object localization for free: Going beyond self-supervised learning",
+     "authors": [
+      "Oriane Simeoni {Oriane Siméoni Dblpcagxgajb} [organizer]",
+      "Weidi Xie {Weidi Xie Dblpbjjxbhbi} [organizer]",
+      "Thomas Kipf {Thomas Kipf Dblpbigxicag} [organizer]",
+      "Patrick Pérez {Patrick Pérez Dblphbxbbgh} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Advances in Vision Foundation Models",
+     "authors": [
+      "Linjie Li {Linjie Li Dblpcaaxicfg} [organizer]",
+      "Zhe Gan {Zhe Gan Dblpebxhief} [organizer]",
+      "Chunyuan Li {Chunyuan Li Dblpgexjfja} [organizer]",
+      "Jianwei Yang {Jianwei Yang Dblpgcxbhjb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Large-Scale Visual Localization",
+     "authors": [
+      "Torsten Sattler {Torsten Sattler Dblpfbxjafe} [organizer]",
+      "Yannis Avrithis {Yannis Avrithis Dblpaxysavrithis} [organizer]",
+      "Eric Brachmann {Eric Brachmann Dblpbbhxjgij} [organizer]",
+      "Zuzana Kukelova {Zuzana Kukelova Dblpbhxefid} [organizer]",
+      "Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys} [organizer]",
+      "Sudipta Sinha {Sudipta Sinha Dblpfcxijdi} [organizer]",
+      "Giorgos Tolias {Giorgos Tolias Dblpajxegfc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Knowledge-Driven Vision-Language Encoding",
+     "authors": [
+      "Manling Li {Manling Li Dblpbhixdgca} [organizer]",
+      "Xudong Lin {Xudong Lin Dblpcdxhhcdyd} [organizer]",
+      "Jie Lei [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Polarization-based Computer Vision",
+     "authors": [
+      "Jinwei Ye {Jinwei Ye Dblpbbhxehjd} [organizer]",
+      "Seung-Hwan Baek {Seung-Hwan Baek Dblpbgbxbief} [organizer]",
+      "Achuta Kadambi {Achuta Kadambi Dblpbdcxefae} [organizer]",
+      "Huaijin Chen {Huaijin G. Chen Dblpbjbxegbb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Multi-Objective Optimization for Deep Learning",
+     "authors": [
+      "Vishnu Naresh Boddeti {Vishnu Naresh Boddeti Dblpffxgjii} [organizer]",
+      "Zhichao Lu {Zhichao Lu Dblpbeexbebh} [organizer]",
+      "Qingfu Zhang {Qingfu Zhang Dblpjixbcea} [organizer]",
+      "Kalyanmoy Deb {Kalyanmoy Deb Dblpcbxeiac} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Automatic 3D modeling of indoor structures from panoramic imagery",
+     "authors": [
+      "Giovanni Pintore {Giovanni Pintore Dblpddxeadd} [organizer]",
+      "Marco Agus {Marco Agus Dblpbdxgcbf} [organizer]",
+      "Enrico Gobbetti {Enrico Gobbetti Dblpdbxcfhf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Rolling Shutter Camera: Modeling, Optimization, Learning, and Hardware",
+     "authors": [
+      "Yuchao Dai {Yuchao Dai Dblpgfxhiae} [organizer]",
+      "Yinqiang Zheng {Yinqiang Zheng Dblphjxfagi} [organizer]",
+      "Bin Fan [organizer]",
+      "Zhihang Zhong {Zhihang Zhong Dblpcfjxhagb} [organizer]",
+      "Zhixiang Wang {Zhixiang Wang Dblpbdexdhddyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Prompting in Vision",
+     "authors": [
+      "Kaiyang Zhou {Kaiyang Zhou Dblpcadxdbff} [organizer]",
+      "Ziwei Liu {Ziwei Liu Dblpafxgdaayc} [organizer]",
+      "Phillip Isola {Phillip Isola Dblpdgxjjii} [organizer]",
+      "Hyojin Bahng {Hyojin Bahng Dblpcbixfeha} [organizer]",
+      "Ludwig Schmidt {Ludwig Schmidt Dblpbebxchca} [organizer]",
+      "Sarah Pratt {Sarah Pratt Dblpdgcxafgc} [organizer]",
+      "Denny Zhou {Denny Zhou Dblpbhixdchh} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: All you need to know about self-driving",
+     "authors": [
+      "Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun} [organizer]",
+      "Sergio Casas {Sergio Casas Dblpegxgfdfyc} [organizer]",
+      "Abbas Sadat {Abbas Sadat Dblpgixhhaf} [organizer]",
+      "Sivabalan Manivasagam {Sivabalan Manivasagam Dblpcdgxhbed} [organizer]",
+      "Paul Spriesterbach [organizer]",
+      "Ioan Barsan [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Hyperbolic Deep Learning in Computer Vision",
+     "authors": [
+      "Pascal Mettes {Pascal Mettes Dblpbehxeaai} [organizer]",
+      "Max van Spengler {Max van Spengler Dblpdccxgfga} [organizer]",
+      "Yunhui Guo {Yunhui Guo Dblpbgfxdbaf} [organizer]",
+      "Stella X. Yu {Stella X. Yu Dblpfixfaij} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Deep Learning Theory for Computer Vision",
+     "authors": [
+      "Grigorios Chrysos {Grigorios G. Chrysos Dblphfxgbbhyc} [organizer]",
+      "Fanghui Liu [organizer]",
+      "Volkan Cevher {Volkan Cevher Dblphaxfdab} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Reverse Engineering of Deception (RED): Foundations and Applications",
+     "authors": [
+      "Sijia Liu {Sijia Liu Dblpbcixgjhcyb} [organizer]",
+      "Xiaoming Liu {Xiaoming Liu Dblplxxiaomingliuaaac} [organizer]",
+      "Xue Lin {Xue Lin Dblpjexhcdgyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Few-shot Learning from Meta-Learning, Statistical Understanding to Applications",
+     "authors": [
+      "Yanwei Fu {Yanwei Fu Dblpgdxjagf} [organizer]",
+      "Da Li [organizer]",
+      "Yu-Xiong Wang {Yu-Xiong Wang Dblpdfxbahaa} [organizer]",
+      "Timothy Hospedales {Timothy M. Hospedales Dblpdcxdfef} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Optics for Better AI: Capturing and Synthesizing Realistic Data for Low-light Enhancement",
+     "authors": [
+      "Yinqiang Zheng {Yinqiang Zheng Dblphjxfagi} [organizer]",
+      "Yunhao Zou {Yunhao Zou Dblpchixgbcb} [organizer]",
+      "Haiyang Jiang {Haiyang Jiang Dblpicxfcggyc} [organizer]",
+      "Ying Fu {Ying Fu Dblpijxbccjyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Physics-based rendering and its applications in computational photography and imaging",
+     "authors": [
+      "Ioannis Gkioulekas {Ioannis Gkioulekas Dblpdgxiief} [organizer]",
+      "Adithya Pediredla {Adithya Pediredla Dblpbcaxhbff} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Exploring Synthetic data as an Enterprise Capability for Training and Validating CV Systems",
+     "authors": [
+      "Nathan Kundtz [organizer]",
+      "Matt Robinson {Matt Robinson Dblpghxijji} [organizer]",
+      "Dan Hedges [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Hands-on Egocentric Research with Project Aria from Meta",
+     "authors": [
+      "Edward Miller {Edward Miller Dblpihxggccyb} [organizer]",
+      "Pierre Moulon {Pierre Moulon Dblpbcjxdjfe} [organizer]",
+      "Prince Gupta {Prince Gupta Dblpiexiebg} [organizer]",
+      "Rawal Khirodkar {Rawal Khirodkar Dblpcdaxebai} [organizer]",
+      "Richard Newcombe {Richard Newcombe Dblpdfxfdec} [organizer]",
+      "Sach Lakhavani {Sach Lakhavani Dblpdigxgied} [organizer]",
+      "Zhaoyang Lv {Zhaoyang Lv Dblpbidxgeej} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Full-Stack, GPU-based Acceleration of Deep Learning",
+     "authors": [
+      "Maying Shen {Maying Shen Dblpbjfxcbhi} [organizer]",
+      "Hongxu Yin {Hongxu Yin Dblpbggxdecf} [organizer]",
+      "Jason Clemons {Jason Clemons Dblpfcxbaagd} [organizer]",
+      "Pavlo Molchanov {Pavlo Molchanov Dblpbgfxibgj} [organizer]",
+      "Jose M. Alvarez {José M. Álvarez Dblpfjxghad} [organizer]",
+      "Jan Kautz {Jan Kautz Dblpeixgcbe} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Neural Search in Action",
+     "authors": [
+      "Yusuke Matsui {Yusuke Matsui Dblpfgxbafeayb} [organizer]",
+      "Martin Aumuller [organizer]",
+      "Han Xiao [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxfhff": "00/5755",
+  "Dblpaexdbja": "04/3190",
+  "Dblpafxgdaayc": "05/6300-2",
+  "Dblpahxbbbfa": "07/11150",
+  "Dblpajxegfc": "09/4652",
+  "Dblpaxysavrithis": "a/YSAvrithis",
+  "Dblpbaxgiii": "10/6888",
+  "Dblpbbhxehjd": "117/4793",
+  "Dblpbbhxjgij": "117/9689",
+  "Dblpbcaxhbff": "120/7155",
+  "Dblpbcaxjaag": "120/9006",
+  "Dblpbcdxfbba": "123/5110",
+  "Dblpbcixgjhcyb": "128/6972-1",
+  "Dblpbcjxdjfe": "129/3954",
+  "Dblpbdbxbhid": "131/1783",
+  "Dblpbdcxefae": "132/4504",
+  "Dblpbdexdhddyb": "134/3733-1",
+  "Dblpbdhxgfhh": "137/6577",
+  "Dblpbdxgcbf": "13/6215",
+  "Dblpbdxhfja": "13/7590",
+  "Dblpbebxchca": "141/2720",
+  "Dblpbeexbebh": "144/1417",
+  "Dblpbehxcfia": "147/2580",
+  "Dblpbehxeaai": "147/4008",
+  "Dblpbfaxddbh": "150/3317",
+  "Dblpbfcxjcciyb": "152/9228-1",
+  "Dblpbgbxbief": "161/1845",
+  "Dblpbgfxdbaf": "165/3105",
+  "Dblpbgfxibgj": "165/8169",
+  "Dblpbggxdecf": "166/3425",
+  "Dblpbghxgggi": "167/6668",
+  "Dblpbhdxfbae": "173/5104",
+  "Dblpbhixdchh": "178/3277",
+  "Dblpbhixdgca": "178/3620",
+  "Dblpbhxefid": "17/4583",
+  "Dblpbidxgeej": "183/6449",
+  "Dblpbigxicag": "186/8206",
+  "Dblpbihxfaac": "187/5002",
+  "Dblpbjbxcged": "191/2643",
+  "Dblpbjbxegbb": "191/4611",
+  "Dblpbjfxcbhi": "195/2178",
+  "Dblpbjjxbhbi": "199/1718",
+  "Dblpbjxcefdyc": "19/2453-2",
+  "Dblpcaaxicfg": "200/8256",
+  "Dblpcadxdbff": "203/3155",
+  "Dblpcagxgajb": "206/6091",
+  "Dblpcbfxeadd": "215/4033",
+  "Dblpcbgxbbjc": "216/1192",
+  "Dblpcbixfeha": "218/5470",
+  "Dblpcbxeiac": "21/4802",
+  "Dblpcchxcfbh": "227/2517",
+  "Dblpcdaxebai": "230/4108",
+  "Dblpcdexigae": "234/8604",
+  "Dblpcdgxhbed": "236/7143",
+  "Dblpcdjxifaf": "239/8505",
+  "Dblpcdxhhcdyd": "23/7723-3",
+  "Dblpcebxjgag": "241/9606",
+  "Dblpcffxhbbj": "255/7119",
+  "Dblpcfjxhagb": "259/7061",
+  "Dblpcgxdcjc": "26/3292",
+  "Dblpchixgbcb": "278/6121",
+  "Dblpchxbaiab": "27/10801",
+  "Dblpcibxhdgc": "281/7362",
+  "Dblpdbhxfbdi": "317/5138",
+  "Dblpdbxcfhf": "31/2575",
+  "Dblpdccxgfga": "322/6560",
+  "Dblpdcxdfef": "32/3545",
+  "Dblpddxeadd": "33/4033",
+  "Dblpdfxbahaa": "35/10700",
+  "Dblpdfxfdec": "35/5342",
+  "Dblpdgcxafgc": "362/0562",
+  "Dblpdgxiief": "36/8845",
+  "Dblpdgxjjii": "36/9988",
+  "Dblpdigxgied": "386/6843",
+  "Dblpdjxijgj": "39/8969",
+  "Dblpdxjdemmel": "d/JDemmel",
+  "Dblpeaxgbbf": "40/6115",
+  "Dblpebxeieayd": "41/4840-3",
+  "Dblpebxhief": "41/7845",
+  "Dblpecxcfab": "42/2501",
+  "Dblpedxheaa": "43/7400",
+  "Dblpegxddjb": "46/3391",
+  "Dblpegxgfdfyc": "46/6535-2",
+  "Dblpegxiahg": "46/8076",
+  "Dblpehxbbecdyb": "47/11423-1",
+  "Dblpehxfhc": "47/572",
+  "Dblpeixgcbe": "48/6214",
+  "Dblpfbxjafe": "51/9054",
+  "Dblpfcxbaagd": "52/10063",
+  "Dblpfcxijdi": "52/8938",
+  "Dblpfdxbahhb": "53/10771",
+  "Dblpffxgjii": "55/6988",
+  "Dblpfgxbafeayb": "56/10540-1",
+  "Dblpfixfaij": "58/5089",
+  "Dblpfjxcbiayf": "59/2180-5",
+  "Dblpfjxghad": "59/6703",
+  "Dblpgbxejaiyc": "61/4908-2",
+  "Dblpgcxbhjb": "62/1791",
+  "Dblpgdxjagf": "63/9065",
+  "Dblpgexcbcb": "64/2121",
+  "Dblpgexjfja": "64/9590",
+  "Dblpgfxhiae": "65/7804",
+  "Dblpghxijji": "67/8998",
+  "Dblpgixhhaf": "68/7705",
+  "Dblphaxfdab": "70/5301",
+  "Dblphbxbbgh": "71/1167",
+  "Dblphfxgbbhyc": "75/6117-2",
+  "Dblphhxgihbyb": "77/6871-1",
+  "Dblphjxfagi": "79/5068",
+  "Dblphxdphuttenlocher": "h/DPHuttenlocher",
+  "Dblpicxfcggyc": "82/5266-2",
+  "Dblpiexiebg": "84/8416",
+  "Dblpihxggccyb": "87/6622-1",
+  "Dblpijxbccjyb": "89/1229-1",
+  "Dblpijxfhjyb": "89/579-1",
+  "Dblpjbxdbdc": "91/3132",
+  "Dblpjcxibai": "92/8108",
+  "Dblpjexhcdgyb": "94/7236-1",
+  "Dblpjixbcea": "98/1240",
+  "Dblpjixedhbyb": "98/4371-1",
+  "Dblplxxiaomingliuaaac": "l/XiaomingLiu0002",
+  "Dblppxmarcpollefeys": "p/MarcPollefeys",
+  "Dblpsxlindagshapiro": "s/LindaGShapiro",
+  "Dblpsxmubarakshah": "s/MubarakShah",
+  "Dblpuxraquelurtasun": "u/RaquelUrtasun"
+ }
+}

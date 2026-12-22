@@ -1,0 +1,287 @@
+{
+ "year": 2016,
+ "source": "https://cvpr2017.thecvf.com/program/tutorials (list of the year before)",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: 3D Keypoint Detection and Feature Description",
+     "authors": [
+      "Mohammed Bennamoun {Mohammed Bennamoun Dblpaaxdcbe} [organizer]",
+      "Yulan Guo {Yulan Guo Dblpbchxaehh} [organizer]",
+      "Federico Tombari {Federico Tombari Dblpbgxdfdj} [organizer]",
+      "Ferdous Sohel {Ferdous Ahmed Sohel Dblpihxbhdg} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Understanding the In-Camera Image Processing Pipeline for Computer Vision",
+     "authors": [
+      "Michael S. Brown {Michael S. Brown Dblpacxehdd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Low-Rank and Sparse Modeling for Visual Analytics",
+     "authors": [
+      "Rene Vidal {René Vidal Dblpvxrenevidal} [organizer]",
+      "Ehsan Elhamifar {Ehsan Elhamifar Dblphdxbcdb} [organizer]",
+      "Zhouchen Lin {Zhouchen Lin Dblplxzhouchenlin} [organizer]",
+      "Jiashi Feng {Jiashi Feng Dblpfgxichi} [organizer]",
+      "Sheng Li [organizer]",
+      "Yun Fu {Yun Fu Dblpaaxfibfyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computer Vision for Automotive/ADAS Market: Challenges and Embedded Vision Solutions",
+     "authors": [
+      "Zoran Nikolic {Zoran Nikolic Dblpggxjbee} [organizer]",
+      "Mihir Mody {Mihir N. Mody Dblpbbxbbbhi} [organizer]",
+      "Kedar Chitnis {Kedar Chitnis Dblpbfixfidf} [organizer]",
+      "Pramod Swami {Pramod Swami Dblpbgbxahgh} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computer Vision and Applied Deep Learning with Mathematica",
+     "authors": [
+      "Sebastian Bodenstein [organizer]",
+      "Matthias Odisio {Matthias Odisio Dblpfhxdchg} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Mathematics of Deep Learning",
+     "authors": [
+      "Rene vidal {René Vidal Dblpvxrenevidal} [organizer]",
+      "Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf} [organizer]",
+      "Joan Bruna {Joan Bruna Dblpeexihhg} [organizer]",
+      "Benjamin Haeffele {Benjamin D. Haeffele Dblpbfdxfegh} [organizer]",
+      "Raja Giryes {Raja Giryes Dblpfaxhjji} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: First-person Visual Sensing: Theory, Models, and Application",
+     "authors": [
+      "Hyun Soo Park {Hyun Soo Park Dblpgixedcf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Advances in Geometry and Reflectance Acquisition",
+     "authors": [
+      "Michael Weinmann {Michael Weinmann Dblphjxjjeb} [organizer]",
+      "Fabian Langguth {Fabian Langguth Dblpacxibjd} [organizer]",
+      "Michael Goesele {Michael Goesele Dblpjexbae} [organizer]",
+      "Reinhard Klein {Reinhard Klein Dblpcixeabf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Clinical Imaging of Human Body: for Health, Visualization and Predictive Analytics",
+     "authors": [
+      "Ramesh Raskar {Ramesh Raskar Dblprxrameshraskar} [organizer]",
+      "Pratik Shah {Pratik Shah Dblpidxjdc} [organizer]",
+      "Mrinal Mohit {Mrinal Mohit Dblpbeixhbhc} [organizer]",
+      "Tristan Swedish {Tristan Swedish Dblpbggxbbdc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Fitting surface models to data: Accuracy, Speed, Robustness",
+     "authors": [
+      "Andrew Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon} [organizer]",
+      "Jonathan Taylor {Jonathan Taylor Dblpgixghcjyb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Multimodal Machine Learning",
+     "authors": [
+      "Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj} [organizer]",
+      "Tadas Baltrusaitis {Tadas Baltrusaitis Dblpcdxjgag} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Optimization Algorithms for Subset Selection and Summarization in Large Data Sets",
+     "authors": [
+      "Ehsan Elhamifar {Ehsan Elhamifar Dblphdxbcdb} [organizer]",
+      "Jeff Bilmes [organizer]",
+      "Alex Kulesza {Alex Kulesza Dblpgbxefbc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Diversity meets Deep Networks -- Inference, Ensemble Learning, and Applications",
+     "authors": [
+      "Dhruv Batra {Dhruv Batra Dblpghxgfig} [organizer]",
+      "Alexander Kirillov {Alexander Kirillov Dblpbhcxbdij} [organizer]",
+      "Stefan Lee {Stefan Lee Dblpbfixfiaj} [organizer]",
+      "Carsten Rother {Carsten Rother Dblprxcarstenrother} [organizer]",
+      "Bogdan Savchynskyy {Bogdan Savchynskyy Dblpdcxbeba} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Statistical Methods for Open Set Recognition",
+     "authors": [
+      "Walter J. Scheirer {Walter J. Scheirer Dblpiaxejaa} [organizer]",
+      "Terrance Boult {Terrance E. Boult Dblpaixgefi} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Power Efficient Recognition Systems for Embedded Applications",
+     "authors": [
+      "Michelle Mao {Michelle Mao Dblpdhbxbaja} [organizer]",
+      "Samer Hijazi [organizer]",
+      "Chris Rowen {Chris Rowen Dblprxchrisrowen} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Image Search Techniques",
+     "authors": [
+      "Sungeui Yoon {Sung-Eui Yoon Dblpjgxefhe} [organizer]",
+      "Zhe Lin {Zhe Lin Dblpecxbgiayb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Compact Features for Visual Search",
+     "authors": [
+      "Rongrong Ji {Rongrong Ji Dblpigxfgib} [organizer]",
+      "Wei Liu {Wei Liu Dblpejxdcidyf} [organizer]",
+      "Yue Gao [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Feature Learning for Image Data: from Dictionary Learning to Deep Learning",
+     "authors": [
+      "Reza Borhani {Reza Borhani Dblpbgixceaf} [organizer]",
+      "Jeremy Watt {Jeremy Watt Dblpgjxeeic} [organizer]",
+      "Aggelos K. Katsaggelos {Aggelos K. Katsaggelos Dblpkxaggeloskaggelos} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Image Tag Assignment, Refinement and Retrieval",
+     "authors": [
+      "Xirong Li {Xirong Li Dblpfixfifg} [organizer]",
+      "Tiberio Uricchio {Tiberio Uricchio Dblphexbbfdd} [organizer]",
+      "Lamberto Ballan {Lamberto Ballan Dblpcexbcjh} [organizer]",
+      "Marco Bertini {Marco Bertini Dblphaxbbhdyb} [organizer]",
+      "Cees Snoek {Cees G. M. Snoek Dblpsxceessnoek} [organizer]",
+      "Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: 3D Deep Learning with Marvin",
+     "authors": [
+      "Jianxiong Xiao {Jianxiong Xiao Dblpfhxfcei} [organizer]",
+      "Shuran Song {Shuran Song Dblpbcdxeedd} [organizer]",
+      "Daniel Suo {Daniel Suo Dblpbigxiebj} [organizer]",
+      "Fisher Yu {Fisher Yu Dblpbbhxgdbe} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: State of the Art and Recent Trends in Social Signal Processing",
+     "authors": [
+      "Marco Cristani {Marco Cristani Dblpfixcibb} [organizer]",
+      "Vittorio Murino {Vittorio Murino Dblpgcxghja} [organizer]",
+      "Alessandro Vinciarelli {Alessandro Vinciarelli Dblpajxgaee} [organizer]",
+      "Bruno Lepri {Bruno Lepri Dblpjjxgeij} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Semantic 3D Modeling",
+     "authors": [
+      "Christian Häne {Christian Hane Dblpgdxbaddf} [organizer]",
+      "Lubor Ladický {Lubor Ladicky Dblpeexedfd} [organizer]",
+      "Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxdcbe": "00/3214",
+  "Dblpaaxfibfyb": "00/5815-1",
+  "Dblpacxehdd": "02/4733",
+  "Dblpacxibjd": "02/8193",
+  "Dblpaixgefi": "08/6458",
+  "Dblpajxgaee": "09/6044",
+  "Dblpbbhxgdbe": "117/6314",
+  "Dblpbbxbbbhi": "11/11178",
+  "Dblpbcdxeedd": "123/4433",
+  "Dblpbchxaehh": "127/0477",
+  "Dblpbeixhbhc": "148/7172",
+  "Dblpbfdxfegh": "153/5467",
+  "Dblpbfixfiaj": "158/5809",
+  "Dblpbfixfidf": "158/5835",
+  "Dblpbgbxahgh": "161/0767",
+  "Dblpbggxbbdc": "166/1132",
+  "Dblpbgixceaf": "168/2405",
+  "Dblpbgxdfdj": "16/3539",
+  "Dblpbhcxbdij": "172/1389",
+  "Dblpbigxiebj": "186/8419",
+  "Dblpbxalbertodelbimbo": "b/AlbertoDelBimbo",
+  "Dblpcdxjgag": "23/9606",
+  "Dblpcexbcjh": "24/1297",
+  "Dblpcixeabf": "28/4015",
+  "Dblpdbxhdj": "31/739",
+  "Dblpdcxbeba": "32/1410",
+  "Dblpdhbxbaja": "371/1090",
+  "Dblpecxbgiayb": "42/1680-1",
+  "Dblpeexedfd": "44/4353",
+  "Dblpeexihhg": "44/8776",
+  "Dblpejxdcidyf": "49/3283-5",
+  "Dblpfaxhjji": "50/7998",
+  "Dblpfgxichi": "56/8278",
+  "Dblpfhxdchg": "57/3276",
+  "Dblpfhxfcei": "57/5248",
+  "Dblpfixcibb": "58/2811",
+  "Dblpfixfifg": "58/5856",
+  "Dblpfxandrewwfitzgibbon": "f/AndrewWFitzgibbon",
+  "Dblpgbxefbc": "61/4512",
+  "Dblpgcxghja": "62/6790",
+  "Dblpgdxbaddf": "63/10335",
+  "Dblpggxjbee": "66/9144",
+  "Dblpghxgfig": "67/6586",
+  "Dblpgixedcf": "68/4325",
+  "Dblpgixghcjyb": "68/6729-1",
+  "Dblpgjxeeic": "69/4482",
+  "Dblphaxbbhdyb": "70/1173-1",
+  "Dblphdxbcdb": "73/1231",
+  "Dblphexbbfdd": "74/11533",
+  "Dblphjxjjeb": "79/9941",
+  "Dblpiaxejaa": "80/4900",
+  "Dblpicxfbhf": "82/5175",
+  "Dblpidxjdc": "83/932",
+  "Dblpigxfgib": "86/5681",
+  "Dblpihxbhdg": "87/1736",
+  "Dblpjexbae": "94/104",
+  "Dblpjgxefhe": "96/4574",
+  "Dblpjjxgeij": "99/6489",
+  "Dblpkxaggeloskaggelos": "k/AggelosKAggelos",
+  "Dblplxzhouchenlin": "l/ZhouchenLin",
+  "Dblppxmarcpollefeys": "p/MarcPollefeys",
+  "Dblprxcarstenrother": "r/CarstenRother",
+  "Dblprxchrisrowen": "r/ChrisRowen",
+  "Dblprxrameshraskar": "r/RameshRaskar",
+  "Dblpsxceessnoek": "s/CeesSnoek",
+  "Dblpvxrenevidal": "v/ReneVidal"
+ }
+}
