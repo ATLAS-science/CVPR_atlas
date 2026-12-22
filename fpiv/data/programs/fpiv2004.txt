@@ -1,0 +1,35 @@
+# FPIV 2004, held with CVPR 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Introduction to the First IEEE Workshop on Face Processing in Video | Dmitry O. Gorodnichy {Dmitry O. Gorodnichy Dblphaxcbc}
+Biologically-Inspired Face Detection: Non-Brute-Force-Search Approach | Christian Siagian {Christian Siagian Dblpdfxehec}; Laurent Itti {Laurent Itti Dblpdbxdcfg}
+Tracking a Detected Face with Dynamic Programming | Zhengrong Yao {Zhengrong Yao Dblpgixcjed}; Haibo Li {Haibo Li Dblpcaxdijg}
+Detecting Faces from Color Video by Using Paired Wavelet Features | Szu-Hao Huang {Szu-Hao Huang Dblpahxbejd}; Shang-Hong Lai {Shang-Hong Lai Dblpchxghj}
+Face Tracking by Means of Continuous Detection | Bernhard Fröba {Bernhard Fröba Dblpfjxedjg}; Christian Küblbeck {Christian Küblbeck Dblpgaxcffc}
+Learning with Cascade for Classification of Non-Convex Manifolds | Xiangsheng Huang {Xiangsheng Huang Dblpadxdcaf}; Stan Z. Li {Stan Z. Li Dblplxstanzli}; Yangsheng Wang {Yangsheng Wang Dblpbexeacc}
+Eye Center Localization Using Adaptive Templates | Jürgen Rurainsky {Jürgen Rurainsky Dblpagxchci}; Peter Eisert {Peter Eisert Dblpchxbacj}
+Towards Automatic Retrieval of Blink-Based Lexicon for Persons Suffered from Brain-Stem Injury using Video Cameras | Dmitry O. Gorodnichy {Dmitry O. Gorodnichy Dblphaxcbc}
+Using Eye Region Biometrics to Reveal Affective and Cognitive States | Ric Heishman {Ric Heishman Dblpajxfbif}; Zoran Duric {Zoran Duric Dblpdgxgbaf}; Harry Wechsler {Harry Wechsler Dblpwxharrywechsler}
+A Particle Filter without Dynamics for Robust 3D Face Tracking | Le Lu {Le Lu Dblphixgfheyb}; Xiangtian Dai {Xiangtian Dai Dblpfixgbde}; Gregory D. Hager {Gregory D. Hager Dblpbcxfibe}
+A Real Time Face Tracking And Animation System | Xiaozhou Wei {Xiaozhou Wei Dblpicxegib}; Zhiwei Zhu {Zhiwei Zhu Dblpbjxdjjf}; Lijun Yin {Lijun Yin Dblpyxlijunyin}; Qiang Ji {Qiang Ji Dblpecxdfig}
+Constructing and Fitting Active Appearance Models With Occlusion | Ralph Gross {Ralph Gross Dblpadxche}; Iain A. Matthews {Iain A. Matthews Dblpfixibd}; Simon Baker {Simon Baker Dblpifxcfdj}
+Real Time 3D Face Pose Tracking From an Uncalibrated Camera | Zhiwei Zhu {Zhiwei Zhu Dblpbjxdjjf}; Qiang Ji {Qiang Ji Dblpecxdfig}
+Is A Magnetic Sensor Capable of Evaluating A Vision-Based Face Tracking System? | Zhengrong Yao {Zhengrong Yao Dblpgixcjed}; Haibo Li {Haibo Li Dblpcaxdijg}
+Delaunay Triangulation based 3D Human Face Modeling from Uncalibrated Images | Reza Hassanpour {Reza Hassanpour Dblpdaxggij}; Volkan Atalay {Volkan Atalay Dblpacxdigh}
+Direct Image Matching by Dynamic Warping | Hansheng Lei {Hansheng Lei Dblpddxhi}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+Mobile Face Capture for Virtual Face Videos | Chandan K. Reddy {Chandan K. Reddy Dblpecxbdeb}; George C. Stockman {George C. Stockman Dblpdexbeci}; Jannick P. Rolland {Jannick P. Rolland Dblpebxefe}; Frank A. Biocca {Frank A. Biocca Dblpbxfbiocca}
+From Stills to Video: Face Recognition Using a Probabilistic Approach | Yongbin Zhang {Yongbin Zhang Dblpbgxcajb}; Aleix M. Martinez {Aleix M. Martinez Dblpmxaleixmmartinez}
+Using Associative Memory Principles to Enhance Perceptual Ability of Vision Systems | Dmitry O. Gorodnichy {Dmitry O. Gorodnichy Dblphaxcbc}; Oleg P. Gorodnichy {Oleg P. Gorodnichy Dblpbhjxagji}
+Dynamics of Facial Expression Extracted Automatically from Video | Gwen Littlewort {Gwen Littlewort Dblpabxgjaj}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}; Ian R. Fasel {Ian R. Fasel Dblpbjxcegd}; Joshua M. Susskind {Joshua M. Susskind Dblpbdcxhhjh}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Manifold Based Analysis of Facial Expression | Changbo Hu {Changbo Hu Dblpfaxfgaa}; Ya Chang {Ya Chang Dblpggxjai}; Rogério Schmidt Feris {Rogério Schmidt Feris Dblpfxrogerioschmidtferis}; Matthew Turk {Matthew Turk Dblpgbxddib}
+Evaluation of Face Resolution for Expression Analysis | Ying-li Tian {Ying-li Tian Dblpfexicfa}
+Tracking Head Yaw by Interpolation of Template Responses | Mario Romero {Mario Romero Dblphixeege}; Aaron F. Bobick {Aaron F. Bobick Dblpbxaaronfbobick}
+Exploring Face Space | Terence Sim {Terence Sim Dblphixdjc}; Sheng Zhang {Sheng Zhang Dblpgjxgbdhyh}
+Component-Based Face Recognition with 3D Morphable Models | B. Weyrauch {B. Weyrauch Dblpbhjxaghd}; Bernd Heisele {Bernd Heisele Dblpcbxbggh}; Jennifer Huang {Jennifer Huang Dblpjexbjia}; Volker Blanz {Volker Blanz Dblpbxvolkerblanz}
+Development of a Face Recognition System on an Image Processing LSI Chip | Tatsuo Kozakaya {Tatsuo Kozakaya Dblpiaxfdii}; Hiroaki Nakai {Hiroaki Nakai Dblpfhxfbhg}
+Boosting Local Feature Based Classifiers for Face Recognition | Lei Zhang {Lei Zhang Dblpjhxihae}; Stan Z. Li {Stan Z. Li Dblplxstanzli}; Zhi Yi Qu {Zhi Yi Qu Dblpbhjxagjb}; Xiangsheng Huang {Xiangsheng Huang Dblpadxdcaf}
+Face Recognition from Face Motion Manifolds using Robust Kernel Resistor-Average Distance | Ognjen Arandjelovic {Ognjen Arandjelovic Dblpjixfhbi}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+The Symbiotic Relationship of Parts and Monolithic Face Representations in Verification | Simon Lucey {Simon Lucey Dblpabxdfec}
+Automatic Databases for Unsupervised Face Recognition | Dengpan Mou {Dengpan Mou Dblpbjxbbbhd}; Rainer Schweer {Rainer Schweer Dblpbhjxagje}; Albrecht Rothermel {Albrecht Rothermel Dblpjcxbibb}
+Cross-Modality Automatic Face Model Training from Large Video Databases | Xiaodan Song {Xiaodan Song Dblpjdxdgii}; Ching-Yung Lin {Ching-Yung Lin Dblpgcxbchd}; Ming-Ting Sun {Ming-Ting Sun Dblpicxbeeh}

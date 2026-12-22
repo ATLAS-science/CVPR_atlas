@@ -1,0 +1,18 @@
+# PBVS 2011, held with CVPR 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Passive infrared technique for buried object detection and classification | Nguyen Trung Thành {Nguyen Trung Thành Dblphdxjejf}; Dinh Nho Hao {Dinh Nho Hao Dblpahxbaieh}; Hichem Sahli {Hichem Sahli Dblpddxeejd}
+Coupled label and intensity MRF models for IR target detection | T. Parag {T. Parag Dblpbhcxccgd}
+A nonparametric Bayesian approach for enhanced pedestrian detection and foreground segmentation | Tarek Elguebaly {Tarek Elguebaly Dblpagxiahd}; Nizar Bouguila {Nizar Bouguila Dblpedxccae}
+Diffusion features for target specific recognition with synthetic aperture sonar raw signals and acoustic color | Jason C. Isaacs {Jason C. Isaacs Dblpjixbigc}; James Derek Tucker {James Derek Tucker Dblpdgxicac}
+Joint target tracking and recognition using view and identity manifolds | Vijay Venkataraman {Vijay Venkataraman Dblpdjxddbc}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfeyb}; Liangjiang Yu {Liangjiang Yu Dblpeexigbc}; Xin Zhang {Xin Zhang Dblphgxbfieybd}; Weiguang Liu {Weiguang Liu Dblpicxbahhe}; Joseph P. Havlicek {Joseph P. Havlicek Dblphxjosephphavlicek}
+Automated detection in complex objects using a tracking algorithm in multiple X-ray views | Domingo Mery {Domingo Mery Dblpddxgaea}
+Simultaneous identification and tracking of moving targets | Ahmed Shalaby {Ahmed Shalaby Dblpecxbagjh}; Asem M. Ali {Asem M. Ali Dblpfgxfgbb}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+Where is the rat? Tracking in low contrast thermographic images | Guillaume-Alexandre Bilodeau {Guillaume-Alexandre Bilodeau Dblpjaxcafe}; Ramla Ghali {Ramla Ghali Dblpfgxieha}; Sébastien Desgent {Sébastien Desgent Dblpbfhxacde}; Pierre Langlois {Pierre Langlois Dblpjdxgfdb}; Rana Farah {Rana Farah Dblpahxjieh}; Pier-Luc St-Onge {Pier-Luc St-Onge Dblpjfxcjcf}; Sandra Duss {Sandra Duss Dblpbfhxacfd}; Lionel Carmant {Lionel Carmant Dblpiexfcaa}
+Local self-similarity as a dense stereo correspondence measure for themal-visible video registration | Atousa Torabi {Atousa Torabi Dblpaixedaf}; Guillaume-Alexandre Bilodeau {Guillaume-Alexandre Bilodeau Dblpjaxcafe}
+Silhouette-based features for visible-infrared registration | Guillaume-Alexandre Bilodeau {Guillaume-Alexandre Bilodeau Dblpjaxcafe}; Pier-Luc St-Onge {Pier-Luc St-Onge Dblpjfxcjcf}; R. Garnier {R. Garnier Dblpbhcxccci}
+Strip Histogram Grid for efficient LIDAR segmentation from urban environments | Thommen Korah {Thommen Korah Dblpijxbgie}; Swarup Medasani {Swarup Medasani Dblpicxfdia}; Yuri Owechko {Yuri Owechko Dblpgdxchjc}
+Extracting spatially and spectrally coherent regions from multispectral images | Farhana Bandukwala {Farhana Bandukwala Dblpbhcxccfb}
+Learning a Gaussian basis for spectra representation aimed at reflectance classification | Antonio Robles-Kelly {Antonio Robles-Kelly Dblpahxdhje}
+A method for object localization in a multiview multimodal camera system | László Havasi {László Havasi Dblpaexehgh}; Zoltán Szlávik {Zoltán Szlávik Dblpiexjgd}

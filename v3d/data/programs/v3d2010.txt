@@ -1,0 +1,15 @@
+# 3D Information from Video 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fusing image data with location and orientation sensor data streams for consumer video applications | Yoram Gat {Yoram Gat Dblpfjxciii}; Igor Kozintsev {Igor Kozintsev Dblpkxigorkozintsev}; Oscar Nestares {Oscar Nestares Dblpfbxehjh}
+Structure and motion from road-driving stereo sequences | Hoang Trinh {Hoang Trinh Dblpgixddda}; David A. McAllester {David A. McAllester Dblpmxdavidamcallester}
+3D structure estimation from monocular video clips | Arturo Donate {Arturo Donate Dblpgjxgggj}; Xiuwen Liu {Xiuwen Liu Dblpijxdahhyb}
+Action recognition in spatiotemporal volume | Yu Zhong {Yu Zhong Dblpiexejgc}; Mark Stevens {Mark Stevens Dblphcxfjaa}
+Fast probabilisitic estimation of egomotion from image intensities | Jamil Draréni {Jamil Draréni Dblpdfxhjd}; Nicolas Martin {Nicolas Martin Dblpbixbiej}; Sébastien Roy {Sébastien Roy Dblpedxbggbyb}
+Unscented transformation for depth from motion-blur in videos | Chandramouli Paramanand {Chandramouli Paramanand Dblpidxgagf}; A. N. Rajagopalan {A. N. Rajagopalan Dblphdxdehd}
+A swarm intelligence based searching strategy for articulated 3D human body tracking | Xiaoqin Zhang {Xiaoqin Zhang Dblpzxxiaoqinzhangyc}; Weiming Hu {Weiming Hu Dblpebxgiceye}; Xiangyang Wang {Xiangyang Wang Dblpfexgfjg}; Yu Kong {Yu Kong Dblpffxdgda}; Nianhua Xie {Nianhua Xie Dblpdcxchea}; Hanzi Wang {Hanzi Wang Dblpdixcihg}; Haibin Ling {Haibin Ling Dblpjdxdeii}; Stephen J. Maybank {Stephen J. Maybank Dblpmxstephenjmaybank}
+3-D scene representation with layered non-uniform global sampling | Huei-Yung Lin {Huei-Yung Lin Dblpjaxecca}; Yu-Hua Xiao {Yu-Hua Xiao Dblpbaxiief}
+A spatio-temporal clustering method using real-time motion analysis on event-based 3D vision | Stephan Schraml {Stephan Schraml Dblpbaxhdi}; Ahmed Nabil Belbachir {Ahmed Nabil Belbachir Dblpjfxgfhf}
+Shot boundary detection in videos using robust three-dimensional tracking | Arturo Donate {Arturo Donate Dblpgjxgggj}; Xiuwen Liu {Xiuwen Liu Dblpijxdahhyb}
+Error model for scene reconstruction from motion and stereo | Songfan Yang {Songfan Yang Dblpjexjgaf}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}; Anastasios I. Mourikis {Anastasios I. Mourikis Dblpaexfihc}

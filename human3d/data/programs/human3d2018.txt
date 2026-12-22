@@ -1,0 +1,8 @@
+# Human Pose, Motion, Activities and Shape in 3D 2018, held with CVPR 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W17 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Monocular RGB Hand Pose Inference From Unsupervised Refinable Nets | Endri Dibra {Endri Dibra Dblpbfjxbcce}; Silvan Melchior {Silvan Melchior Dblpcdaxbjib}; Ali Balkis {Ali Balkis Dblpcdaxcaeh}; Thomas Wolf {Thomas Wolf Dblpeexeecdyba}; Cengiz Öztireli {Cengiz Öztireli Dblphaxgcbi}; Markus H. Gross {Markus H. Gross Dblpgxmarkushgross}
+Unsupervised Features for Facial Expression Intensity Estimation Over Time | Maren Awiszus {Maren Awiszus Dblpccaxchgc}; Stella Grasshof {Stella Grasshof Dblpbeaxbhif}; Felix Kuhnke {Felix Kuhnke Dblpcadxdbaf}; Jörn Ostermann {Jörn Ostermann Dblpoxjornostermann}
+Deep Learning Whole Body Point Cloud Scans From a Single Depth Map | Nolan Lunscher {Nolan Lunscher Dblpcbdxebad}; John S. Zelek {John S. Zelek Dblpibxhaab}
+HandyNet: A One-Stop Solution to Detect, Segment, Localize & Analyze Driver Hands | Akshay Rangesh {Akshay Rangesh Dblpbhjxdibb}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}

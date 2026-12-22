@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Application of Structured Illumination in Nano-Scale Vision,J. Ryu; Berthold K. P. Horn; Michael S. Mermelstein; S. Hong; D. M. Freeman,,,cvnano2003.txt
+1,2003,paper,Noise Adaptive Channel Smoothing of Low-Dose Images,Hanno Scharr; Michael Felsberg; Per-Erik Forssén,,,cvnano2003.txt
+1,2003,paper,A branch-and-bound technique for nano-structure image segmentation,Yoram Gat,,,cvnano2003.txt
+1,2003,paper,Computer Vision Algorithms for Quantifying the Growth and Behavior of Neurons Cultured on Nanofabricated Surfaces,Muhammad-Amri Abdul-Karim; Khalid A. Al-Kofahi; Badrinath Roysam; Natalie M. Dowell-Mesfin; Rifat J. Hussain; William Shain; James N. Turner,,,cvnano2003.txt

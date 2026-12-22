@@ -1,0 +1,7 @@
+# NeXD 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/NeXD (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+XD-MAP: Cross-Modal Domain Adaptation via Semantic Parametric Maps for Scalable Training Data Generation | Frank Bieder {Frank Bieder Dblpcgfxfjji}; Hendrik Königshof {Hendrik Königshof Dblpbiexcgjh}; Haohao Hu {Haohao Hu Dblpcbfxfche}; Fabian Immel {Fabian Immel Dblpdadxfdbh}; Yinzhe Shen {Yinzhe Shen Dblpdcfxaeid}; Jan-Hendrik Pauls {Jan-Hendrik Pauls Dblpcdbxfcig}; Christoph Stiller {Christoph Stiller Dblpidxbiad}
+Data Warmup: Complexity-Aware Curricula for Efficient Diffusion Training | Jinhong Lin {Jinhong Lin Dblpdajxgjjj}; Pan Wang {Pan Wang Dblpdgxdbie}; Zitong Zhan {Zitong Zhan Dblpdbfxijbf}; Lin Zhang {Lin Zhang Dblpdhxbgcj}; Pedro Morgado {Pedro Morgado Dblpbjjxbhedyb}
+Iterative Definition Refinement for Zero-Shot Classification via LLM-Based Semantic Prototype Optimization | Naeem Rehmat {Naeem Rehmat Dblpchexebai}; Muhammad Saad Saeed {Muhammad Saad Saeed Dblpcgdxjhge}; Ijaz Ul Haq {Ijaz Ul Haq Dblpcdfxcbia}; Khalid Malik {Khalid Malik Dblpebexijia}
+CADLoop: An Equivariant-Aware Skill-Grounded Loop for CAD Data Curation | Haozhe Zhang; Miaomiao Chen {Miaomiao Chen Dblpccjxhddj}; Kaichen Liu {Kaichen Liu Dblpebexidej}

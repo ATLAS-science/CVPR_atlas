@@ -1,0 +1,26 @@
+# Biometrics 2012, held with CVPR 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Data insufficiency in sketch versus photo face recognition | Jonghyun Choi {Jonghyun Choi Dblpcbxbbbad}; Abhishek Sharma {Abhishek Sharma Dblpfcxejbhyb}; David W. Jacobs {David W. Jacobs Dblpjxdavidwjacobs}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Preliminary studies on the Good, the Bad, and the Ugly face recognition challenge problem | Yui Man Lui {Yui Man Lui Dblphfxhj}; David S. Bolme {David S. Bolme Dblpgbxbhe}; P. Jonathon Phillips {P. Jonathon Phillips Dblpigxbfga}; J. Ross Beveridge {J. Ross Beveridge Dblpjhxbajb}; Bruce A. Draper {Bruce A. Draper Dblphixfehi}
+A passive stereo system for 3D human face reconstruction and recognition at a distance | Mostafa Abdelrahman {Mostafa Abdelrahman Dblpcgxihdi}; Asem M. Ali {Asem M. Ali Dblpfgxfgbb}; Shireen Y. Elhabian {Shireen Y. Elhabian Dblpcexcjbc}; Ham M. Rara {Ham M. Rara Dblpeaxhfja}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+Restoring occluded regions using FW-PCA for face recognition | Tomoki Hosoi {Tomoki Hosoi Dblpedxjgag}; Sei Nagashima {Sei Nagashima Dblpfixebec}; Koji Kobayashi {Koji Kobayashi Dblpgaxbgje}; Koichi Ito {Koichi Ito Dblpdbxceedyb}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+Face detection at a distance using saliency maps | Ahmed El-Barkouky {Ahmed El-Barkouky Dblpbbxbaggh}; Ham M. Rara {Ham M. Rara Dblpeaxhfja}; Aly A. Farag {Aly A. Farag Dblpffxgeba}; Phil Womble {Phil Womble Dblpbbhxibfg}
+Face verification using sparse representations | Huimin Guo {Huimin Guo Dblpifxihhj}; Ruiping Wang {Ruiping Wang Dblpgaxbfcjyb}; Jonghyun Choi {Jonghyun Choi Dblpcbxbbbad}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Analysis of template aging in iris biometrics | Samuel P. Fenker {Samuel P. Fenker Dblpijxbaahc}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+Effects of dominance and laterality on iris recognition | Amanda Sgroi {Amanda Sgroi Dblpgaxbbdeb}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}; Patrick J. Flynn {Patrick J. Flynn Dblpefxcddi}
+Iris recognition using quaternionic sparse orientation code (QSOC) | Ajay Kumar {Ajay Kumar Dblpifxeghayb}; Tak-Shing Chan {Tak-Shing Chan Dblphgxhggj}
+Biometric match score fusion using RVM: A case study in multi-unit iris recognition | Hunny Mehrotra {Hunny Mehrotra Dblpchxbije}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Richa Singh {Richa Singh Dblphfxdfbc}; Banshidhar Majhi {Banshidhar Majhi Dblpajxbfga}
+Fingerprint indexing based on local arrangements of minutiae neighborhoods | Akhil Vij {Akhil Vij Dblpbbhxicbi}; Anoop M. Namboodiri {Anoop M. Namboodiri Dblpbgxbed}
+Cascaded filtering for fingerprint identification using random projections | Atif Iqbal {Atif Iqbal Dblpgjxhcae}; Anoop M. Namboodiri {Anoop M. Namboodiri Dblpbgxbed}
+Ground truth and evaluation for latent fingerprint matching | Anna Mikaelyan {Anna Mikaelyan Dblpbbhxicce}; Josef Bigün {Josef Bigün Dblpigxbfai}
+"Has this person been encountered before?": Modeling an anonymous identification system | Brian DeCann {Brian DeCann Dblpbixbeie}; Arun Ross {Arun Ross Dblprxarunross}
+PRIVV: Private remote iris-authentication with Vaulted Verification | Michael J. Wilber {Michael J. Wilber Dblpegxbbbad}; Walter J. Scheirer {Walter J. Scheirer Dblpiaxejaa}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Vulnerabilities in binary face template | Yi Cheng Feng {Yi Cheng Feng Dblpeixgbfi}; Pong Chi Yuen {Pong C. Yuen Dblpyxpongchiyuen}
+Utilization of matching score vector similarity measures in biometric systems | Xi Cheng {Xi Cheng Dblpibxgedi}; Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+Keystroke dynamics for user authentication | Yu Zhong {Yu Zhong Dblpiexejgcyb}; Yunbin Deng {Yunbin Deng Dblpdexbeab}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}
+Analysis of user-specific score characteristics for spoof biometric attacks | Ajita Rattani {Ajita Rattani Dblpecxdidc}; Norman Poh {Norman Poh Dblpcaxfedf}; Arun Ross {Arun Ross Dblprxarunross}
+Soft biometric trait classification from real-world face videos conditioned on head pose estimation | Meltem Demirkus {Meltem Demirkus Dblpjixdcfd}; Doina Precup {Doina Precup Dblppxdoinaprecup}; James J. Clark {James J. Clark Dblpgaxeecf}; Tal Arbel {Tal Arbel Dblpcaxbdbf}
+Lip-motion events analysis and lip segmentation using optical flow | Stefan M. Karlsson {Stefan M. Karlsson Dblpdcxiggc}; Josef Bigün {Josef Bigün Dblpigxbfai}
+Features and fusion for expression recognition - A comparative analysis | Usman Tariq {Usman Tariq Dblpiexcagj}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}

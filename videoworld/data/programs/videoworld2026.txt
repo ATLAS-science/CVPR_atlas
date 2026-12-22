@@ -1,0 +1,5 @@
+# Video World Models 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/VideoWorldModel (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Causal Physics Steering in Video World Models via Concept Activation Vectors | Nahid Alam {Nahid Alam Dblpdeixhbad}
+CoDA: Cosmos-driven DCT-Adaptive Sparse Attention for Efficient Robotic Trajectory Generation | Yuseong Cheon; Sungho Kim

@@ -1,0 +1,15 @@
+# ACVA 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+REVEAL intermediate report | Eben Gay {Eben Gay Dblpbhcxcjei}; David B. Cooper {David B. Cooper Dblpdhxbaif}; Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}; Gabriel Taubin {Gabriel Taubin Dblpabxeaai}; Daniel Cabrini {Daniel Cabrini Dblpbhcxdabi}; Suman Karumuri {Suman Karumuri Dblpgcxhfeh}; Will Doutre {Will Doutre Dblpbhcxdbbc}; Shubao Liu {Shubao Liu Dblpfgxbbea}; Katharina Galor {Katharina Galor Dblpbhxjdii}; Donald Sanders {Donald Sanders Dblpbhcxdejf}; Andrew R. Willis {Andrew R. Willis Dblphcxecec}
+Virtual reconstruction of archaeological vessels using expert priors & surface markings | Fernand S. Cohen {Fernand S. Cohen Dblphfxfcfc}; Ezgi Taslidere {Ezgi Taslidere Dblpbbxegeg}; Zexi Liu {Zexi Liu Dblpggxhgdc}; Glen Muschio {Glen Muschio Dblpbgexacbd}
+Robust one-shot 3D scanning using loopy belief propagation | Ali O. Ulusoy {Ali O. Ulusoy Dblpbbixgghb}; Fatih Calakli {Fatih Calakli Dblpjdxbafbj}; Gabriel Taubin {Gabriel Taubin Dblpabxeaai}
+Teleimmersive 3D collaborative environment for cyberarchaeology | Gregorij Kurillo {Gregorij Kurillo Dblpfjxeahj}; Maurizio Forte {Maurizio Forte Dblpgbxcijj}; Ruzena Bajcsy {Ruzena Bajcsy Dblpbxruzenabajcsy}
+A complete, automatic procedure for pottery documentation and analysis | Avshalom Karasik {Avshalom Karasik Dblpbhcxcjbb}
+An integrated image and sketching environment for archaeological sites | Xuejin Chen {Xuejin Chen Dblpbhxedhi}; Yann Morvan {Yann Morvan Dblpegxfjcd}; Yu He {Yu He Dblpbgxdebi}; Julie Dorsey {Julie Dorsey Dblpdxjuliedorsey}; Holly E. Rushmeier {Holly E. Rushmeier Dblpbdxgfhb}
+Estimating Gothic facade architecture from imagery | Andrew R. Willis {Andrew R. Willis Dblphcxecec}; Yunfeng Sui {Yunfeng Sui Dblpcixjafe}; Katharina Galor {Katharina Galor Dblpbhxjdii}; Donald Sanders {Donald Sanders Dblpbhcxdejf}
+Classification of archaeological ceramic fragments using texture and color descriptors | Patrick Smith {Patrick Smith Dblpgexbabcd}; Dmitriy Bespalov {Dmitriy Bespalov Dblpdfxcafi}; Ali Shokoufandeh {Ali Shokoufandeh Dblpicxfhga}; Patrice Jeppson {Patrice Jeppson Dblpbhcxdeaj}
+Virtual reconstruction of archaeological vessels using convex hulls of surface markings | Fernand S. Cohen {Fernand S. Cohen Dblphfxfcfc}; Zhongchuan Zhang {Zhongchuan Zhang Dblpbdcxccdj}; Patrice Jeppson {Patrice Jeppson Dblpbhcxdeaj}
+HINDSITE: A user-interactive framework for fragment assembly | Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}; H. Can Aras {H. Can Aras Dblpbhcxdagc}
+Photometric stereo using graph cut and M-estimation for a virtual tumulus in the presence of highlights and shadows | Daisuke Miyazaki {Daisuke Miyazaki Dblpgfxfjca}; Katsushi Ikeuchi {Katsushi Ikeuchi Dblpeexehhb}

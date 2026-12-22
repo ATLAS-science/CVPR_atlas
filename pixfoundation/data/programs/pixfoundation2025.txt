@@ -1,0 +1,8 @@
+# PixFoundation 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/PixFoundation (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Hierarchical Semantic Segmentation with Autoregressive Language Modeling | Josh Myers-Dean {Josh Myers-Dean Dblpchbxhchh}; Brian L. Price {Brian L. Price Dblpdixfdjh}; Yifei Fan {Yifei Fan Dblpcbdxhijh}; Danna Gurari {Danna Gurari Dblpbbixjgjj}
+Prompt-Guided Attention Head Selection for Focus-Oriented Image Retrieval | Yuji Nozawa {Yuji Nozawa Dblpdhhxabih}; Yu-Chieh Lin {Yu-Chieh Lin Dblphbxdgfeyc}; Kazumoto Nakamura {Kazumoto Nakamura Dblpdijxidai}; Youyang Ng {Youyang Ng Dblpcadxcjbh}
+ITACLIP: Boosting Training-Free Semantic Segmentation with Image, Text, and Architectural Enhancements | M. Arda Aydin {M. Arda Aydin Dblpbgfxdjjj}; Efe Mert Çirpar {Efe Mert Çirpar Dblpdffxjejj}; Elvin Abdinli {Elvin Abdinli Dblpdffxcgha}; Gozde Unal {Gozde Unal Dblphixdgaa}; Yusuf Hüseyin Sahin {Yusuf Hüseyin Sahin Dblpcacxgiej}
+Show or Tell? A Benchmark To Evaluate Visual and Textual Prompts in Semantic Segmentation | Gabriele Rosi {Gabriele Rosi Dblpdhbxeidf}; Fabio Cermelli {Fabio Cermelli Dblpbjixebha}

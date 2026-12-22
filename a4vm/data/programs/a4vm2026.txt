@@ -1,0 +1,12 @@
+# A4VM 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/A4VM (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+SciTextures: Collecting and Connecting Visual Patterns, Models, and Code Across Science and Art | Sagi Eppel {Sagi Eppel Dblpbeexhfji}; Alona Strugatski {Alona Strugatski Dblpbbhxdfie}
+StoryNodes: Human-AI Co-Creation for Multimodal Media Generation Using an Agentic Node-Based Interface | Alexander Htet Kyaw {Alexander Htet Kyaw Dblpdiixbbfc}; Lenin Ravindranath Sivalingam {Lenin Ravindranath Sivalingam Dblpccxeefd}
+MAP-VD: Cross Match-Guided Video Diffusion for AM Anomaly Detection | Sosmita Paul {Sosmita Paul Dblpeefxehgd}; Krishna Roy {Krishna Roy Dblpebcxfhch}
+Test-time Conditional Text-to-Image Synthesis Using Diffusion Models | Tripti Shukla {Tripti Shukla Dblpdbgxfajg}; Srikrishna Karanam {Srikrishna Karanam Dblpbgbxgbba}; Balaji Vasan Srinivasan {Balaji Vasan Srinivasan Dblpdbxebic}
+From Task-Specific Models to Agentic Systems: Progress and Challenges of Agents in Image Restoration | Weixiong Sun {Weixiong Sun Dblpedexjhgg}; Xiang Yin; Chao Dong
+Can Nano Banana 2 Replace Traditional Image Restoration Models? An Evaluation of Its Performance on Image Restoration Tasks | Weixiong Sun {Weixiong Sun Dblpedexjhgg}; Xiang Yin {Xiang Yin Dblpbixbacc}; Chao Dong {Chao Dong Dblpbgxbchi}
+Banana100: Breaking NR-IQA Metrics by 100 Iterative Image Replications with Nano Banana Pro | Kenan Tang {Kenan Tang Dblpdbexfhjb}; Praveen Arunshankar {Praveen Arunshankar Dblpedexiaac}; Andong Hua {Andong Hua Dblpdgexabab}; Anthony Yang {Anthony Yang Dblpceexcebh}; Yao Qin {Yao Qin Dblpggxbaecayb}
+TeDiO: Temporal Diagonal Optimization for Training-Free Coherent Video Diffusion | Nurislam Tursynbek {Nurislam Tursynbek Dblpcahxjjfd}; Zhiqiang Lao {Zhiqiang Lao Dblpjbxhcb}; Heather Yu {Heather Yu Dblpfixbifi}; Gedas Bertasius {Gedas Bertasius Dblpbffxjhid}; Marc Niethammer {Marc Niethammer Dblpiixddae}
+Consensus Matrix: A Role-Specialized Multi-Agent Framework for Structured Collaborative Decision-Making in Agentic Visual Media Workflows | Bingli Zhang {Bingli Zhang Dblpecxbbede}; Xinyu Wang; Hsiang Kao; Guozhong Zhang {Guozhong Zhang Dblpegxcgcb}; Chenkai Gao; Yifan Wang; Zhengda Da; Zhen Tian; Ning Lyu {Ning Lyu Dblpcbcxhffe}; Kaijie Chen {Kaijie Chen Dblpbexhhcj}

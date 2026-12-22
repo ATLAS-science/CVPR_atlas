@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Advances in phonetics-based sub-unit modeling for transcription alignment and sign language recognition,Vassilis Pitsikalis; Stavros Theodorakis; Christian Vogler; Petros Maragos,,,gesture2011.txt
+1,2011,paper,Recognizing expressions from face and body gesture by temporal normalized motion and appearance features,Shizhi Chen; Yingli Tian; Qingshan Liu; Dimitris N. Metaxas,,,gesture2011.txt
+1,2011,paper,"Segmentation-robust representations, matching, and modeling for sign language",Sudeep Sarkar; Barbara L. Loeding; Ruiduo Yang; Sunita Nayak; Ayush Parashar,,,gesture2011.txt
+2,2012,paper,ChaLearn gesture challenge: Design and first results,Isabelle Guyon; Vassilis Athitsos; Pat Jangyodsuk; Ben Hamner; Hugo Jair Escalante,,,gesture2012.txt
+2,2012,paper,One shot learning gesture recognition from RGBD images,Di Wu; Fan Zhu; Ling Shao,,,gesture2012.txt
+2,2012,paper,A least squares regression framework on manifolds and its application to gesture recognition,Yui Man Lui,,,gesture2012.txt
+2,2012,paper,Magic Mirror: A virtual handbag shopping system,Lu Wang; Ryan Villamil; Supun Samarasekera; Rakesh Kumar,,,gesture2012.txt
+2,2012,paper,Gaze estimation from multimodal Kinect data,Kenneth Alberto Funes Mora; Jean-Marc Odobez,,,gesture2012.txt
+2,2012,paper,Randomized decision forests for static and dynamic hand shape classification,Cem Keskin; Furkan Kiraç; Yunus Emre Kara; Lale Akarun,,,gesture2012.txt
+2,2012,paper,Real-time gesture recognition using bio inspired 3D vision sensor,Bernhard Kohn; Ahmed Nabil Belbachir; Aneta Nowakowska,,,gesture2012.txt
+2,2012,paper,"A temporal Bayesian model for classifying, detecting and localizing activities in video sequences",Manavender R. Malgireddy; Ifeoma Nwogu; Venu Govindaraju,,,gesture2012.txt
+2,2012,paper,Exploring human visual system: Study to aid the development of automatic facial expression recognition framework,Rizwan Ahmed Khan; Alexandre Meyer; Hubert Konik; Saïda Bouakaz,,,gesture2012.txt
+2,2012,paper,Enhanced continuous sign language recognition using PCA and neural network features,Yannick L. Gweth; Christian Plahl; Hermann Ney,,,gesture2012.txt

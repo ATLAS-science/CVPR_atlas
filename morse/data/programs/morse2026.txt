@@ -1,0 +1,12 @@
+# MORSE 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/MORSE (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Effective-Dimension Control of b in Dirichlet b-VAE for Blind Hyperspectral Unmixing | Delphine Doutsas {Delphine Doutsas Dblpeaaxdfai}; Bruno Figliuzzi {Bruno Figliuzzi Dblpbihxhigb}
+Asynchronous Remote Sensing Time-Series Fusion for Cloud Removal and Anytime Reconstruction | Forouzan Fallah {Forouzan Fallah Dblpdbexfdbd}; Chia-Yu Hsu {Chia-Yu Hsu Dblpjbxhcjgyb}; Wenwen Li {Wenwen Li Dblpcdxbffhyc}; Anna Liljedahl {Anna Liljedahl Dblpbhjxdeci}; Yezhou Yang {Yezhou Yang Dblphixheff}
+DINO Soars: DINOv3 for Open-Vocabulary Semantic Segmentation of Remote Sensing Imagery | Ryan Faulkenberry {Ryan Faulkenberry Dblpdhdxghha}; Saurabh Prasad {Saurabh Prasad Dblpgaxijfj}
+GeoMeld: Toward Semantically Grounded Foundation Models for Remote Sensing | Maram Hasan {Maram Hasan Dblpcggxfdcg}; Md Aminur Hossain {Md Aminur Hossain Dblpedexiaah}; Savitra Roy {Savitra Roy Dblpedfxagdh}; Souparna Bhowmik {Souparna Bhowmik Dblpedfxadjb}; Ayush V. Patel {Ayush V. Patel Dblpedexiiad}; Mainak Singha {Mainak Singha Dblpdeaxgich}; Subhasis Chaudhuri {Subhasis Chaudhuri Dblpcxsubhasischaudhuri}; Muhammad Haris Khan {Muhammad Haris Khan Dblpbffxdahgya}; Biplab Banerjee {Biplab Banerjee Dblpihxjfhb}
+VP-GIS: Zero-Shot Spatiotemporal Land Cover Change Detection via Physical-Guided Visual Prompting | Muhamad Iqbal Januadi Putra; Atika Gustini; Muhammad Chaidir Haris; Edy Irwansyah {Edy Irwansyah Dblpcbbxaffc}; Raka Admiral Abdurrahman; Supriatna Supriatna {Supriatna Supriatna Dblpdfaxcgdi}; Vincent Alexander
+Open-Vocabulary Change Detection via Synthetic Examples and Grounded Visual Models | Sudipan Saha {Sudipan Saha Dblpbcexciaa}
+Improving Visual Grounding in Remote Sensing Via Cluster-Guided Refinement and Model Ensemble Voting | Panav Shah {Panav Shah Dblpedfxhehh}; Geet Sethi {Geet Sethi Dblpbhhxigac}; Ashutosh Gandhe {Ashutosh Gandhe Dblpedfxifge}
+Geometry-Aware Coresets for Efficient Spatial Reasoning with Foundation Models in Low-Resource Remote Sensing | Tushar Shinde {Tushar Shinde Dblpeagxagdj}
+VegSAM: Vegetation-aware Adapter for Segment Anything Model in Urban Tree Segmentation | Chenxiang Wu {Chenxiang Wu Dblpebhxgcdi}; Chenyu Li {Chenyu Li Dblpfbxcifeyc}; Danfeng Hong {Danfeng Hong Dblpbfdxcffa}

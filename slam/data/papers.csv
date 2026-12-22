@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Factor Graphs for Region-based Whole-scene Classification,Matthew R. Boutell; Jiebo Luo; Christopher M. Brown,,,slam2006.txt
+1,2006,paper,Robust Scene Categorization by Learning Image Statistics in Context,Jan C. van Gemert; Jan-Mark Geusebroek; Cor J. Veenman; Cees G. M. Snoek; Arnold W. M. Smeulders,,,slam2006.txt
+1,2006,paper,ImprovingWeb-based Image Search via Content Based Clustering,Nadav Ben-Haim; Boris Babenko; Serge J. Belongie,,,slam2006.txt
+1,2006,paper,Attribute Grammar-Based Event Recognition and Anomaly Detection,Seong-Wook Joo; Rama Chellappa,,,slam2006.txt
+1,2006,paper,Emblem Detections by Tracking Facial Features,Atul Kanaujia; Yuchi Huang; Dimitris N. Metaxas,,,slam2006.txt
+1,2006,paper,Semantic Event Detection using Conditional Random Fields,Tao Wang; Jianguo Li; Qian Diao; Wei Hu; Yimin Zhang; Carole Dulong,,,slam2006.txt
+1,2006,paper,"Specifying, Interpreting and Detecting High-level, Spatio-Temporal Composite Events in Single and Multi-Camera Systems",Senem Velipasalar; Lisa M. Brown; Arun Hampapur,,,slam2006.txt
+1,2006,paper,Object Boundary Detection in Images using a Semantic Ontology,Anthony Hoogs; Roderic Collins,,,slam2006.txt
+1,2006,paper,Semantic Learning for Audio Applications: A Computer Vision Approach,Rahul Sukthankar; Yan Ke; Derek Hoiem,,,slam2006.txt
+1,2006,paper,Generalized Multiclass AdaBoost and Its Applications to Multimedia Classification,Wei Hao; Jiebo Luo,,,slam2006.txt
+1,2006,paper,Video Annotation by Active Learning and Cluster Tuning,Guo-Jun Qi; Yan Song; Xian-Sheng Hua; Hong-Jiang Zhang; Li-Rong Dai,,,slam2006.txt
+1,2006,paper,Automatic Video Annotation by Mining Speech Transcripts,Atulya Velivelli; Thomas S. Huang,,,slam2006.txt
+1,2006,paper,Audio-Visual Foreground Extraction for Event Characterization,Marco Cristani; Manuele Bicego; Vittorio Murino,,,slam2006.txt
+1,2006,paper,Assessing the Filtering and Browsing Utility of Automatic Semantic Concepts for Multimedia Retrieval,Michael G. Christel; Milind R. Naphade; Apostol Natsev; Jelena Tesic,,,slam2006.txt
+2,2007,paper,Kernel Sharing With Joint Boosting For Multi-Class Concept Detection,Wei Jiang; Shih-Fu Chang; Alexander C. Loui,,,slam2007.txt
+2,2007,paper,Automatic Image Annotation by Ensemble of Visual Descriptors,Emre Akbas; Fatos T. Yarman-Vural,,,slam2007.txt
+2,2007,paper,Home Interior Classification using SIFT Keypoint Histograms,Brian Ayers; Matthew R. Boutell,,,slam2007.txt
+2,2007,paper,Recognizing Groceries in situ Using in vitro Training Data,Michele Merler; Carolina Galleguillos; Serge J. Belongie,,,slam2007.txt
+2,2007,paper,Hierarchical Recognition of Human Activities Interacting with Objects,Michael S. Ryoo; Jake K. Aggarwal,,,slam2007.txt
+2,2007,paper,Accurate Dynamic Sketching of Faces from Video,Zijian Xu; Jiebo Luo,,,slam2007.txt
+2,2007,paper,Scene Segmentation and Categorization Using NCuts,Yanjun Zhao; Tao Wang; Peng Wang; Wei Hu; Yangzhou Du; Yimin Zhang; Guangyou Xu,,,slam2007.txt
+2,2007,paper,Fusing Local Image Descriptors for Large-Scale Image Retrieval,Eva Hörster; Rainer Lienhart,,,slam2007.txt
+2,2007,paper,Diverse Active Ranking for Multimedia Search,Shyamsundar Rajaram; Charlie K. Dagli; Nemanja Petrovic; Thomas S. Huang,,,slam2007.txt
+2,2007,paper,Using Group Prior to Identify People in Consumer Images,Andrew C. Gallagher; Tsuhan Chen,,,slam2007.txt
+2,2007,paper,A Multimodality Framework for Creating Speaker/Non-Speaker Profile Databases for Real-World Video,Jehanzeb Abbas; Charlie K. Dagli; Thomas S. Huang,,,slam2007.txt
+2,2007,paper,Segmental Hidden Markov Models for View-based Sport Video Analysis,Yi Ding; Guoliang Fan,,,slam2007.txt
+2,2007,paper,Salient Object Detection on Large-Scale Video Data,Shile Zhang; Jianping Fan; Hong Lu; Xiangyang Xue,,,slam2007.txt
+3,2008,paper,Robust detection of semantically equivalent visually dissimilar objects,Taeil Goh; Ryan West; Kazunori Okada,,,slam2008.txt
+3,2008,paper,Learning a scene contextual model for tracking and abnormality detection,Benjamin Z. Yao; Liang Wang; Song-Chun Zhu,,,slam2008.txt
+3,2008,paper,A hierarchical framework for movie content analysis: Let computers watch films like humans,Anan Liu; Sheng Tang; Yongdong Zhang; Yan Song; Jintao Li; Zhaoxuan Yang,,,slam2008.txt
+3,2008,paper,A Probabilistic Fusion Approach to human age prediction,Guodong Guo; Yun Fu; Charles R. Dyer; Thomas S. Huang,,,slam2008.txt
+3,2008,paper,Learning the abstract motion semantics of verbs from captioned videos,Stefan Mathe; Afsaneh Fazly; Sven J. Dickinson; Suzanne Stevenson,,,slam2008.txt
+3,2008,paper,Integration of multiple contextual information for image segmentation using a Bayesian Network,Lei Zhang; Qiang Ji,,,slam2008.txt
+3,2008,paper,The randomized approximating graph algorithm for image annotation refinement problem,Yohan Jin; Kibum Jin; Latifur Khan; B. Prabhakaran,,,slam2008.txt
+3,2008,paper,Playing games as a way to improve automatic image annotation,Rui Jesus; Duarte Gonçalves; Arnaldo J. Abrantes; Nuno Correia,,,slam2008.txt
+3,2008,paper,A study of query by semantic example,Nikhil Rasiwasia; Nuno Vasconcelos,,,slam2008.txt
+3,2008,paper,Discovery of social relationships in consumer photo collections using Markov Logic,Parag Singla; Henry A. Kautz; Jiebo Luo; Andrew C. Gallagher,,,slam2008.txt
+4,2009,paper,Human action recognition with extremities as semantic posture representation,Elden Yu; Jake K. Aggarwal,,,slam2009.txt
+4,2009,paper,Incremental on-line semantic indexing for image retrieval in dynamic databases,S. Karthik; Chandrika Pulla; C. V. Jawahar,,,slam2009.txt

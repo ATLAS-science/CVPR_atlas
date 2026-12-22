@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Beyond Motion Patterns: An Empirical Study of Physical Forces for Human Motion Understanding,Anh Dao; Manh Tran; Yufei Zhang; Xiaoming Liu; Zijun Cui,,,physhuman2026.txt
+1,2026,paper,DAMA: Disentangled Body-Anchored Gaussians for Controllable Multi-Layered Avatars,Daniel Eskandar; Berna Kabadayi; Garvita Tiwari; Gerard Pons-Moll,,,physhuman2026.txt
+1,2026,paper,GeomHair: Reconstruction of Hair Strands from Colorless 3D Scans,Rachmadio Noval Lazuardi; Artem Sevastopolsky; Egor Zakharov; Matthias Niessner; Vanessa Sklyarova,,,physhuman2026.txt

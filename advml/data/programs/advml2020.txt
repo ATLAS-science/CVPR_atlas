@@ -1,0 +1,16 @@
+# AdvML 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w47 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Noise is Inside Me! Generating Adversarial Perturbations with Noise Derived from Natural Filters | Akshay Agarwal {Akshay Agarwal Dblpbfcxdghcyb}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Richa Singh {Richa Singh Dblphfxdfbc}; Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}
+Learning Ordered Top-k Adversarial Attacks via Adversarial Distillation | Zekun Zhang {Zekun Zhang Dblpbgfxcbjh}; Tianfu Wu {Tianfu Wu Dblpaixebeiyb}
+Adversarial Fooling Beyond "Flipping the Label" | Konda Reddy Mopuri {Konda Reddy Mopuri Dblpbgcxaaif}; Vaisakh Shaj {Vaisakh Shaj Dblpbjaxdjje}; R. Venkatesh Babu {R. Venkatesh Babu Dblpcaxgcij}
+Improving the affordability of robustness training for DNNs | Sidharth Gupta {Sidharth Gupta Dblpbfexgebd}; Parijat Dube {Parijat Dube Dblphhxchh}; Ashish Verma {Ashish Verma Dblpebxeecyb}
+A Cyclically-Trained Adversarial Network for Invariant Representation Learning | Jiawei Chen {Jiawei Chen Dblpadxbdjayg}; Janusz Konrad {Janusz Konrad Dblpbhxcdib}; Prakash Ishwar {Prakash Ishwar Dblpgbxfgdh}
+Role of Spatial Context in Adversarial Robustness for Object Detection | Aniruddha Saha {Aniruddha Saha Dblpccbxibac}; Akshayvarun Subramanya {Akshayvarun Subramanya Dblpbjaxhcej}; Koninika Patil {Koninika Patil Dblpcejxjdai}; Hamed Pirsiavash {Hamed Pirsiavash Dblpahxgdea}
+Extensions and limitations of randomized smoothing for robustness guarantees | Jamie Hayes {Jamie Hayes Dblpbgixibge}
+Systematic Evaluation of Backdoor Data Poisoning Attacks on Image Classifiers | Loc Truong {Loc Truong Dblpcgdxhbeg}; Chace Jones {Chace Jones Dblpcgdxhbfd}; Brian Hutchinson {Brian Hutchinson Dblpjfxcfch}; Andrew August {Andrew August Dblpcgdxhbba}; Brenda Praggastis {Brenda Praggastis Dblpbiexfeaa}; Robert Jasper {Robert Jasper Dblphhxcjif}; Nicole Nichols {Nicole Nichols Dblpbjfxbbfd}; Aaron Tuor {Aaron Tuor Dblpbjfxibgb}
+Probing for Artifacts: Detecting Imagenet Model Evasions | Jeremiah Rounds {Jeremiah Rounds Dblpcbbxhgfi}; Addie Kingsland {Addie Kingsland Dblpchbxheih}; Michael J. Henry {Michael J. Henry Dblpbcaxedhi}; Kayla R. Duskin {Kayla R. Duskin Dblpcdjxachi}
+Robust Assessment of Real-World Adversarial Examples | Brett A. Jefferson {Brett A. Jefferson Dblpcehxcefd}; Carlos Ortiz Marrero {Carlos Ortiz Marrero Dblpcedxhahb}
+Vulnerability of Person Re-Identification Models to Metric Adversarial Attacks | Quentin Bouniot {Quentin Bouniot Dblpchbxhagj}; Romaric Audigier {Romaric Audigier Dblpacxcgef}; Angélique Loesch {Angélique Loesch Dblpbhdxfjgj}
+Live Trojan Attacks on Deep Neural Networks | Robby Costales {Robby Costales Dblpcgdxhdfb}; Chengzhi Mao {Chengzhi Mao Dblpbijxefcj}; Raphael Norwitz {Raphael Norwitz Dblpbifxfgge}; Bryan Kim {Bryan Kim Dblpcbdxjaia}; Junfeng Yang {Junfeng Yang Dblphbxdhceyc}

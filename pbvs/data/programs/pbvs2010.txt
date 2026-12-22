@@ -1,0 +1,15 @@
+# PBVS 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Extraction of the superficial facial vasculature, vital signs waveforms and rates using thermal imaging | Travis R. Gault {Travis R. Gault Dblpbcgxeceb}; N. Blumenthal {N. Blumenthal Dblpbhcxcjff}; Aly A. Farag {Aly A. Farag Dblpffxgeba}; Thomas L. Starr {Thomas L. Starr Dblpbcxfdhj}
+Wigner distribution based motion tracking of human beings using thermal imaging | Chandrashekhar N. Padole {Chandrashekhar N. Padole Dblpbbixbdgi}; Luís A. Alexandre {Luís A. Alexandre Dblpdgxfgib}
+Feedback scheme for thermal-visible video registration, sensor fusion, and people tracking | Atousa Torabi {Atousa Torabi Dblpaixedaf}; Guillaume Massé {Guillaume Massé Dblpaaxbahjc}; Guillaume-Alexandre Bilodeau {Guillaume-Alexandre Bilodeau Dblpjaxcafe}
+RelCom: Relational combinatorics features for rapid object detection | Vijay Venkataraman {Vijay Venkataraman Dblpdjxddbc}; Fatih Porikli {Fatih Porikli Dblppxfatihmuratporikli}
+Concealed object detection and segmentation over millimetric waves images | Oriol Martínez {Oriol Martínez Dblpbcgxahje}; Luis Ferraz {Luis Ferraz Dblpbdxbdhi}; Xavier Binefa {Xavier Binefa Dblpibxbfgj}; Ignacio Gómez {Ignacio Gómez Dblpbjaxjcbf}; Carlos Dorronsoro {Carlos Dorronsoro Dblpfjxcdgb}
+Active lighting learning for 3D model based vehicle tracking | Tingbo Hou {Tingbo Hou Dblpdfxdjig}; Sen Wang {Sen Wang Dblpgjxgead}; Hong Qin {Hong Qin Dblphjxgchyb}
+Tracking via object reflectance using a hyperspectral video camera | Hien Van Nguyen {Hien Van Nguyen Dblpfjxjffa}; Amit Banerjee {Amit Banerjee Dblpghxbidg}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+Measuring the quality of figure/ground segmentations | Michael Arens {Michael Arens Dblpgjxfdjb}; C. Anderer {C. Anderer Dblpehxfigb}
+Feature matching in underwater environments using sparse linear combinations | Kenton Oliver {Kenton Oliver Dblpfdxecjf}; Weilin Hou {Weilin Hou Dblpjaxjjah}; Song Wang {Song Wang Dblpgcxdbfbyc}
+Passive 3D sensing, and reconstruction using multi-view imaging | Firooz Sadjadi {Firooz Sadjadi Dblpgixbecc}; E. Ribnick {E. Ribnick Dblpbhcxcigf}
+Airborne analysis and assessment of urban traffic scenes from LiDAR data - Theory and experiments | Wei Yao {Wei Yao Dblphcxeagfyi}; Stefan Hinz {Stefan Hinz Dblphdxciab}; Uwe Stilla {Uwe Stilla Dblpsxuwestilla}

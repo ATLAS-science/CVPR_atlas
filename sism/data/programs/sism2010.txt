@@ -1,0 +1,12 @@
+# SISM 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+People trajectory mining with statistical pattern recognition | Simone Calderara {Simone Calderara Dblpbdxecc}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}
+Dense spatio-temporal motion segmentation for tracking multiple self-occluding people | Martin Hofmann {Martin Hofmann Dblphxmartinhofmannbb}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Wrong turn - No dead end: A stochastic pedestrian motion model | Stefano Pellegrini {Stefano Pellegrini Dblpefxigba}; Andreas Ess {Andreas Ess Dblpeexcihd}; Marko Tanaskovic {Marko Tanaskovic Dblpbdfxgdei}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+A socio-technical approach for event detection in security critical infrastructure | Philipp Blauensteiner {Philipp Blauensteiner Dblpjexddfc}; Martin Kampel {Martin Kampel Dblpahxdiag}; Christoph Musik {Christoph Musik Dblpbdaxjcib}; Stefan Vogtenhuber {Stefan Vogtenhuber Dblpbhcxcieh}
+Feature co-occurrence representation based on boosting for object detection | Yuji Yamauchi {Yuji Yamauchi Dblpaixdgih}; Masanari Takagi {Masanari Takagi Dblpbcixhjbd}; Takayoshi Yamashita {Takayoshi Yamashita Dblpgexffba}; Hironobu Fujiyoshi {Hironobu Fujiyoshi Dblphjxcdae}
+Device-tagged feature-based localization and mapping of wide areas with a PTZ camera | Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}; Giuseppe Lisanti {Giuseppe Lisanti Dblpbexigbi}; Iacopo Masi {Iacopo Masi Dblpjjxigbh}; Federico Pernici {Federico Pernici Dblphjxcbbe}
+Real-time classification of pedestrians and cyclists for intelligent counting of non-motorized traffic | Ahmed Nabil Belbachir {Ahmed Nabil Belbachir Dblpjfxgfhf}; Stephan Schraml {Stephan Schraml Dblpbaxhdi}; Norbert Brändle {Norbert Brändle Dblpfcxdbaa}
+Socially intelligent surveillance and monitoring: Analysing social dimensions of physical space | Marco Cristani {Marco Cristani Dblpfixcibb}; Vittorio Murino {Vittorio Murino Dblpgcxghja}; Alessandro Vinciarelli {Alessandro Vinciarelli Dblpajxgaee}

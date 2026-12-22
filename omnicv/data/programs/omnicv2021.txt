@@ -1,0 +1,13 @@
+# OmniCV 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/OmniCV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3D Object Detection From a Single Fisheye Image Without a Single Fisheye Training Image | Elad Plaut {Elad Plaut Dblpcbixgcej}; Erez Ben-Yaacov {Erez Ben-Yaacov Dblpjbxcbib}; Bat El Shlomo {Bat El Shlomo Dblpccgxdech}
+Fast Solvers for Minimal Radial Distortion Relative Pose Problems | Magnus Oskarsson {Magnus Oskarsson Dblpedxcjaf}
+OmniFlow: Human Omnidirectional Optical Flow | Roman Seidel {Roman Seidel Dblpcbixgffc}; Andre Apitzsch {Andre Apitzsch Dblpbdixcgga}; Gangolf Hirtz {Gangolf Hirtz Dblpbdixcida}
+Detecting Low-Rank Regions in Omnidirectional Images | Zoltan Kato {Zoltan Kato Dblpkxzkato}; Gabor Nagy {Gabor Nagy Dblphhxejf}; Martin Humenberger {Martin Humenberger Dblpfdxciha}; Gabriela Csurka {Gabriela Csurka Dblpcxgabrielacsurka}
+Evaluating the Impact of Wide-Angle Lens Distortion on Learning-Based Depth Estimation | Julie Buquet {Julie Buquet Dblpgdxjcdj}; Jinsong Zhang {Jinsong Zhang Dblpfgxhci}; Patrice Roulet {Patrice Roulet Dblpdaaxhjdi}; Simon Thibault {Simon Thibault Dblpgbxcgdb}; Jean-François Lalonde {Jean-François Lalonde Dblpccxffcg}
+Scaled 360 Layouts: Revisiting Non-Central Panoramas | Bruno Berenguel-Baeta {Bruno Berenguel-Baeta Dblpcgdxfdai}; Jesus Bermudez-Cameo {Jesus Bermudez-Cameo Dblpbcjxeadc}; José Jesús Guerrero {Josechu J. Guerrero Dblpbbhxicfh}
+OmniLayout: Room Layout Reconstruction From Indoor Spherical Panoramas | Shivansh Rao {Shivansh Rao Dblpccixiehh}; Vikas Kumar {Vikas Kumar Dblpcbxbfih}; Daniel Kifer {Daniel Kifer Dblpiexbbe}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}; Ankur Mali {Ankur Mali Dblpddbxbahc}
+PanoDR: Spherical Panorama Diminished Reality for Indoor Scenes | Vasileios Gkitsas {Vasileios Gkitsas Dblpcejxcdci}; Vladimiros Sterzentsenko {Vladimiros Sterzentsenko Dblpceaxdeab}; Nikolaos Zioulis {Nikolaos Zioulis Dblpbgjxdedd}; Georgios Albanis {Georgios Albanis Dblpceexeeje}; Dimitrios Zarpalas {Dimitrios Zarpalas Dblpfexcadh}
+Pano3D: A Holistic Benchmark and a Solid Baseline for 360deg Depth Estimation | Georgios Albanis {Georgios Albanis Dblpceexeeje}; Nikolaos Zioulis {Nikolaos Zioulis Dblpbgjxdedd}; Petros Drakoulis {Petros Drakoulis Dblpcdcxabia}; Vasileios Gkitsas {Vasileios Gkitsas Dblpcejxcdci}; Vladimiros Sterzentsenko {Vladimiros Sterzentsenko Dblpceaxdeab}; Federico Alvarez {Federico Alvarez Dblpeexfbdj}; Dimitrios Zarpalas {Dimitrios Zarpalas Dblpfexcadh}; Petros Daras {Petros Daras Dblpdaxhbe}

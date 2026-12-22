@@ -1,0 +1,16 @@
+# TCV 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/TCV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+X-MAN: Explaining Multiple Sources of Anomalies in Video | Stanislaw Szymanowicz {Stanislaw Szymanowicz Dblpcjfxijjb}; James Charles {James Charles Dblpjbxhhaf}; Roberto Cipolla {Roberto Cipolla Dblpcxrobertocipolla}
+Explainable Deep Classification Models for Domain Generalization | Andrea Zunino {Andrea Zunino Dblpbhgxbace}; Sarah Adel Bargal {Sarah Adel Bargal Dblpbggxeici}; Riccardo Volpi {Riccardo Volpi Dblpbjexcehi}; Mehrnoosh Sameki {Mehrnoosh Sameki Dblpbfjxbccf}; Jianming Zhang {Jianming Zhang Dblpbcxdjddyb}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}; Vittorio Murino {Vittorio Murino Dblpgcxghja}; Kate Saenko {Kate Saenko Dblpiixchfe}
+Renofeation: A Simple Transfer Learning Method for Improved Adversarial Robustness | Ting-Wu Chin {Ting-Wu Chin Dblpbjjxigda}; Cha Zhang {Cha Zhang Dblphexghha}; Diana Marculescu {Diana Marculescu Dblpfjxchbf}
+An Adversarial Approach for Explaining the Predictions of Deep Neural Networks | Arash Rahnama {Arash Rahnama Dblpbjcxdbgc}; Andrew Tseng {Andrew Tseng Dblpbeexdejd}
+Estimating (and Fixing) the Effect of Face Obfuscation in Video Recognition | Matteo Tomei {Matteo Tomei Dblpcdaxibei}; Lorenzo Baraldi {Lorenzo Baraldi Dblpbfixfhhf}; Simone Bronzin {Simone Bronzin Dblpcffxfagf}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}
+A Theoretical-Empirical Approach to Estimating Sample Complexity of DNNs | Devansh Bisla {Devansh Bisla Dblpccaxebej}; Apoorva Nandini Saridena {Apoorva Nandini Saridena Dblpcbfxedfi}; Anna Choromanska {Anna Choromanska Dblpffxbbdfc}
+InfoScrub: Towards Attribute Privacy by Targeted Obfuscation | Hui-Po Wang {Hui-Po Wang Dblpcdhxaaej}; Tribhuvanesh Orekondy {Tribhuvanesh Orekondy Dblpbjixaggi}; Mario Fritz {Mario Fritz Dblpahxfhab}
+Sample-Free White-Box Out-of-Distribution Detection for Deep Learning | Jean-Michel Begon {Jean-Michel Begon Dblpbhjxfhjj}; Pierre Geurts {Pierre Geurts Dblpgjxebec}
+MLCapsule: Guarded Offline Deployment of Machine Learning as a Service | Lucjan Hanzlik {Lucjan Hanzlik Dblpbbjxdfib}; Yang Zhang {Yang Zhang Dblpagxghifybg}; Kathrin Grosse {Kathrin Grosse Dblpbcaxbifg}; Ahmed Salem {Ahmed Salem Dblpebxfagyb}; Maximilian Augustin {Maximilian Augustin Dblpcbaxcedc}; Michael Backes {Michael Backes Dblpbxmichaelbackesb}; Mario Fritz {Mario Fritz Dblpahxfhab}
+Towards Fair Federated Learning With Zero-Shot Data Augmentation | Weituo Hao {Weituo Hao Dblpjgxbabhf}; Mostafa El-Khamy {Mostafa El-Khamy Dblpaaxedad}; Jungwon Lee {Jungwon Lee Dblpihxdib}; Jianyi Zhang {Jianyi Zhang Dblpggxhha}; Kevin J. Liang {Kevin J. Liang Dblpcdaxidei}; Changyou Chen {Changyou Chen Dblpgfxciac}; Lawrence Carin {Lawrence Carin Dblpcdxcbgi}
+A Mathematical Analysis of Learning Loss for Active Learning in Regression | Megh Shukla {Megh Shukla Dblpcfbxdbfj}; Shuaib Ahmed {Shuaib Ahmed Dblpbdfxaecj}
+A Watermarking-Based Framework for Protecting Deep Image Classifiers Against Adversarial Attacks | Chen Sun {Chen Sun Dblpabxgahc}; En-Hui Yang {En-Hui Yang Dblpyxenhuiyang}

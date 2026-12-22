@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,"Good, Better, Best: Textual Distractors Generation for Multiple-Choice Visual Question Answering via Reinforcement Learning",Jiaying Lu; Xin Ye; Yi Ren; Yezhou Yang,,,odrum2022.txt
+1,2022,paper,Cross-modal Target Retrieval for Tracking by Natural Language,Yihao Li; Jun Yu; Zhongpeng Cai; Yuwen Pan,,,odrum2022.txt
+1,2022,paper,Deep Normalized Cross-Modal Hashing with Bi-Direction Relation Reasoning,Changchang Sun; Hugo Latapie; Gaowen Liu; Yan Yan,,,odrum2022.txt
+1,2022,paper,Embedding Arithmetic of Multimodal Queries for Image Retrieval,Guillaume Couairon; Matthijs Douze; Matthieu Cord; Holger Schwenk,,,odrum2022.txt
+1,2022,paper,Conditioned and composed image retrieval combining and partially fine-tuning CLIP-based features,Alberto Baldrati; Marco Bertini; Tiberio Uricchio; Alberto Del Bimbo,,,odrum2022.txt
+1,2022,paper,Object Prior Embedded Network for Query-Agnostic Image Retrieval,Yikang Li; Jenhao Hsiao; Chiuman Ho,,,odrum2022.txt
+1,2022,paper,Deep Image Retrieval is not Robust to Label Noise,Stanislav Dereka; Ivan Karpukhin; Sergey Kolesnikov,,,odrum2022.txt
+2,2023,paper,TEVAD: Improved video anomaly detection with captions,Weiling Chen; Keng Teck Ma; Zi Jian Yew; Minhoe Hur; David Aik-Aun Khoo,,,odrum2023.txt
+2,2023,paper,Improving language-supervised object detection with linguistic structure analysis,Arushi Rai; Adriana Kovashka,,,odrum2023.txt
+2,2023,paper,BMRN: Boundary Matching and Refinement Network for Temporal Moment Localization with Natural Language,Muah Seol; Jonghee Kim; Jinyoung Moon,,,odrum2023.txt
+2,2023,paper,Making the V in Text-VQA Matter,Shamanthak Hegde; Soumya Jahagirdar; Shankar Gangisetty,,,odrum2023.txt
+2,2023,paper,Weakly Supervised Visual Question Answer Generation,Charani Alampalle; Shamanthak Hegde; Soumya Jahagirdar; Shankar Gangisetty,,,odrum2023.txt
+2,2023,paper,Visual Semantic Relatedness Dataset for Image Captioning,Ahmed Sabir; Francesc Moreno-Noguer; Lluís Padró,,,odrum2023.txt
+2,2023,paper,CLIP-Guided Vision-Language Pre-training for Question Answering in 3D Scenes,Maria Parelli; Alexandros Delitzas; Nikolas Hars; Georgios Vlassis; Sotiris Anagnostidis; Gregor Bachmann; Thomas Hofmann,,,odrum2023.txt
+2,2023,paper,T2V2T: Text-to-Video-to-Text Fusion for Text-to-Video Retrieval,Jonghee Kim; Youngwan Lee; Jinyoung Moon,,,odrum2023.txt
+2,2023,paper,Curriculum Learning for Data-Efficient Vision-Language Alignment,Tejas Srinivasan; Xiang Ren; Jesse Thomason,,,odrum2023.txt

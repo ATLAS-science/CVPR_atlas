@@ -1,0 +1,17 @@
+# All CLIC workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2018, dates: "June 18-22, 2018", place: "Salt Lake City, UT, USA", web: "https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W50", program: "clic2018.txt", checked: true, host: cvpr}
+- {n: 2, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_CLIC_2019", program: "clic2019.txt", checked: true, host: cvpr}
+- {n: 3, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w7", program: "clic2020.txt", checked: true, host: cvpr}
+- {n: 4, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/CLIC", program: "clic2021.txt", checked: true, host: cvpr}
+- {n: 5, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/CLIC", program: "clic2022.txt", checked: true, host: cvpr}

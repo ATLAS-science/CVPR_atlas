@@ -1,0 +1,8 @@
+# CMSI 2014, held with CVPR 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W14 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Human Interaction Recognition Based on the Co-occurrence of Visual Words | Khadidja Nour el Houda Slimani {Khadidja Nour el Houda Slimani Dblpbfixfhjd}; Yannick Benezeth {Yannick Benezeth Dblpcdxedh}; Feriel Souami {Feriel Souami Dblpfaxfg}
+Detecting Social Groups in Crowded Surveillance Videos Using Visual Attention | Michael J. V. Leach {Michael J. V. Leach Dblpbegxabgf}; Rolf Baxter {Rolf Baxter Dblpjhxidjd}; Neil Martin Robertson {Neil Martin Robertson Dblpcgxhbgj}; Ed P. Sparks {Ed P. Sparks Dblpbegxabjc}
+Color Analysis of Facial Skin: Detection of Emotional State | Geovany A. Ramírez {Geovany A. Ramírez Dblpjbxhgbg}; Olac Fuentes {Olac Fuentes Dblphcxbabf}; Stephen L. Crites {Stephen L. Crites Dblpbfixfieg}; Maria Jimenez {Maria Jimenez Dblpbfixfice}; Juanita Ordonez {Juanita Ordonez Dblpbfixfhjf}
+Towards Automated Understanding of Student-Tutor Interactions Using Visual Deictic Gestures | Suchitra Sathyanarayana {Suchitra Sathyanarayana Dblpfhxdff}; Ravi Kumar Satzoda {Ravi Kumar Satzoda Dblpbdxbjbi}; Amber R. Carini {Amber R. Carini Dblpbcexacdd}; Monique A. Lee {Monique A. Lee Dblpbcexacba}; Linda P. Salamanca {Linda P. Salamanca Dblpgexjgag}; Judy Reilly {Judy Reilly Dblpfjxjgag}; Deborah Forster {Deborah Forster Dblpbcexacfh}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}; Gwen Littlewort {Gwen Littlewort Dblpabxgjaj}

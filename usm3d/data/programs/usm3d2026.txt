@@ -1,0 +1,9 @@
+# USM3D 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/USM3D (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+EditSSC: Toward Editable Semantic Occupancy Scenes with Unconditional Diffusion Models | Fatima Balde {Fatima Balde Dblpedjxfibe}; Raoul de Charette {Raoul de Charette Dblpdaxhhej}; Alexandre Boulch {Alexandre Boulch Dblpehxjdgi}
+DALES 2 : A Renovated Aerial LiDAR Benchmark for 3D Scene Understanding | Moussa Bendjilali; Claire Peyran; Kaaviya Velumani {Kaaviya Velumani Dblpcjcxhcjb}; Antoine Mauri {Antoine Mauri Dblpcfhxjbhd}; Nicola Luminari {Nicola Luminari Dblpcgcxaedb}; Pierre Alliez {Pierre Alliez Dblpjixbjdh}
+GeoPriorPC: Nadir-view to 3D Point Cloud Reconstruction for buildings via Two-Stage Diffusion Priors | Youssef Korny; Sunghwan Yoo {Sunghwan Yoo Dblpaexjhja}; Daniel Panangian {Daniel Panangian Dblpdhfxbbbj}; Ksenia Bittner {Ksenia Bittner Dblpccjxfibf}; Andreas Wichmann {Andreas Wichmann Dblpbgjxaddj}; Gunho Sohn {Gunho Sohn Dblpbexijih}
+City-Mesh3R: Simulation-Ready City-Scale 3D Mesh Reconstruction from Multi-View Images | Sayan Paul {Sayan Paul Dblpbddxdcig}; Sourav Ghosh {Sourav Ghosh Dblpadxbifb}; Siddharth Katageri {Siddharth Katageri Dblpcjjxbiif}; Soumyadip Maity {Soumyadip Maity Dblpcbdxeaee}; Sanjana Sinha {Sanjana Sinha Dblpbiixcafa}; Brojeshwar Bhowmick {Brojeshwar Bhowmick Dblpiixhfcj}
+Text Reconstruction in 3D Scenes: An Empirical Study of Gaussian Splatting vs. Neural Radiance Fields | Agastya Todi; Pasan Gunawardena {Pasan Gunawardena Dblpddgxghib}; Zhengming Yu {Zhengming Yu Dblpdeexdfbf}; Wenping Wang
+GS4City: Hierarchical Semantic Gaussian Splatting via City-Model Priors | Qilin Zhang {Qilin Zhang Dblpjgxbaaca}; Jinyu Zhu {Jinyu Zhu Dblpbibxhebc}; Olaf Wysocki {Olaf Wysocki Dblpdcdxaeag}; Benjamin Busam {Benjamin Busam Dblpbgixfeeg}; Boris Jutzi {Boris Jutzi Dblpfexjaab}

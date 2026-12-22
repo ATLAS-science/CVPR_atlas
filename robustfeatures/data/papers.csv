@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Fast Image Gradients Using Binary Feature Convolutions,Pierre-Luc St-Charles; Guillaume-Alexandre Bilodeau; Robert Bergevin,,,robustfeatures2016.txt
+1,2016,paper,Texture Complexity Based Redundant Regions Ranking for Object Proposal,Wei Ke; Tianliang Zhang; Jie Chen; Fang Wan; Qixiang Ye; Zhenjun Han,,,robustfeatures2016.txt
+1,2016,paper,Deeply Exploit Depth Information for Object Detection,Saihui Hou; Zilei Wang; Feng Wu,,,robustfeatures2016.txt
+1,2016,paper,Efficient Deep Feature Learning and Extraction via StochasticNets,Mohammad Javad Shafiee; Parthipan Siva; Paul W. Fieguth; Alexander Wong,,,robustfeatures2016.txt
+1,2016,paper,Embedding Sequential Information into Spatiotemporal Features for Action Recognition,Yuancheng Ye; Yingli Tian,,,robustfeatures2016.txt
+1,2016,paper,Learning Discriminative Features with Class Encoder,Hailin Shi; Xiangyu Zhu; Zhen Lei; Shengcai Liao; Stan Z. Li,,,robustfeatures2016.txt
+1,2016,paper,Do We Need Binary Features for 3D Reconstruction?,Bin Fan; Qingqun Kong; Wei Sui; Zhiheng Wang; Xinchao Wang; Shiming Xiang; Chunhong Pan; Pascal Fua,,,robustfeatures2016.txt
+1,2016,paper,Deep Features or Not: Temperature and Time Prediction in Outdoor Scenes,Anna Volokitin; Radu Timofte; Luc Van Gool,,,robustfeatures2016.txt
+1,2016,paper,Euclidean and Hamming Embedding for Image Patch Description with Convolutional Networks,Zishun Liu; Zhenxi Li; Juyong Zhang; Ligang Liu,,,robustfeatures2016.txt
+1,2016,paper,Robust 2DPCA and Its Application,Qianqian Wang; Quanxue Gao,,,robustfeatures2016.txt
+1,2016,paper,Background Subtraction Using Local SVD Binary Pattern,Lili Guo; Dan Xu; Zhenping Qiang,,,robustfeatures2016.txt
+1,2016,paper,Generating Discriminative Object Proposals via Submodular Ranking,Yangmuzi Zhang; Zhuolin Jiang; Xi Chen; Larry S. Davis,,,robustfeatures2016.txt
+1,2016,paper,Improving Gradient Histogram Based Descriptors for Pedestrian Detection in Datasets with Large Variations,Prashanth Balasubramanian; Sarthak Pathak; Anurag Mittal,,,robustfeatures2016.txt
+1,2016,paper,Unsupervised Robust Feature-Based Partition Ensembling to Discover Categories,Roberto Javier López-Sastre,,,robustfeatures2016.txt
+1,2016,paper,The Best of BothWorlds: Combining Data-Independent and Data-Driven Approaches for Action Recognition,Zhen-Zhong Lan; Shoou-I Yu; Dezhong Yao; Ming Lin; Bhiksha Raj; Alexander G. Hauptmann,,,robustfeatures2016.txt

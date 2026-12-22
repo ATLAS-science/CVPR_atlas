@@ -1,0 +1,7 @@
+# Compositionality 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w23 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Inferring Temporal Compositions of Actions Using Probabilistic Automata | Rodrigo Santa Cruz {Rodrigo Santa Cruz Dblpbidxgdhd}; Anoop Cherian {Anoop Cherian Dblpeexhhde}; Basura Fernando {Basura Fernando Dblpabxjffi}; Dylan Campbell {Dylan Campbell Dblpbdjxgggd}; Stephen Gould {Stephen Gould Dblpijxbfgj}
+Understanding action recognition in still images | Deeptha Girish {Deeptha Girish Dblpbiaxbdfj}; Vineeta Singh {Vineeta Singh Dblpbfexiiih}; Anca L. Ralescu {Anca L. Ralescu Dblpacxbfea}
+Decomposing Image Generation into Layout Prediction and Conditional Synthesis | Anna Volokitin {Anna Volokitin Dblpbjaxbghh}; Ender Konukoglu {Ender Konukoglu Dblpefxhaeb}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}

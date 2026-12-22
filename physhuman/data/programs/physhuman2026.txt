@@ -1,0 +1,6 @@
+# PhysHuman 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/PhysHuman (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Beyond Motion Patterns: An Empirical Study of Physical Forces for Human Motion Understanding | Anh Dao {Anh Dao Dblpdhfxbjgb}; Manh Tran {Manh Tran Dblpdjfxgfaf}; Yufei Zhang; Xiaoming Liu; Zijun Cui {Zijun Cui Dblpcggxeghf}
+DAMA: Disentangled Body-Anchored Gaussians for Controllable Multi-Layered Avatars | Daniel Eskandar {Daniel Eskandar Dblpedhxjidh}; Berna Kabadayi {Berna Kabadayi Dblpdgbxhahe}; Garvita Tiwari {Garvita Tiwari Dblpbhcxjbgd}; Gerard Pons-Moll {Gerard Pons-Moll Dblpggxigfc}
+GeomHair: Reconstruction of Hair Strands from Colorless 3D Scans | Rachmadio Noval Lazuardi {Rachmadio Noval Lazuardi Dblpcidxjfbh}; Artem Sevastopolsky {Artem Sevastopolsky Dblpbjjxcdfb}; Egor Zakharov {Egor Zakharov Dblpcchxcgji}; Matthias Niessner {Matthias Niessner Dblpiexiccb}; Vanessa Sklyarova {Vanessa Sklyarova Dblpdccxfccf}

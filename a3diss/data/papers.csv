@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,"3D Assisted Face Recognition: A Survey of 3D Imaging, Modelling and Recognition Approachest",Josef Kittler; Adrian Hilton; Miroslav Hamouz; John Illingworth,,,a3diss2005.txt
+1,2005,paper,3D Facial Normalization with Spin Images and Influence of Range Data Calculation over Face Verification,Cristina Conde; Ángel Serrano,,,a3diss2005.txt
+1,2005,paper,Least Squares Fitting Articulated Objects,Christina Grönwall; Pierre Anderson; Fredrik Gustafsson,,,a3diss2005.txt
+1,2005,paper,3D Face Recognition Using Two Views Face Modeling and Labeling,Yi Sun; Lijun Yin,,,a3diss2005.txt
+1,2005,paper,Detection of Anchor Points for 3D Face Veri.cation,Dirk Colbry; George C. Stockman; Anil K. Jain,,,a3diss2005.txt
+1,2005,paper,A New Method for Automatic 3D Face Registration,Venkat R. Ayyagari; Faysal Boughorbel; Andreas F. Koschan; Mongi A. Abidi,,,a3diss2005.txt
+1,2005,paper,Matching Tensors for Pose Invariant Automatic 3D Face Recognition,Ajmal S. Mian; Mohammed Bennamoun; Robyn A. Owens,,,a3diss2005.txt
+1,2005,paper,Ear Biometrics Using 2D and 3D Images,Ping Yan; Kevin W. Bowyer,,,a3diss2005.txt
+1,2005,paper,Shape Model-Based 3D Ear Detection from Side Face Range Images,Hui Chen; Bir Bhanu,,,a3diss2005.txt
+1,2005,paper,Instant Scene Modeler for Crime Scene Reconstruction,Stephen Se; Piotr Jasiobedzki,,,a3diss2005.txt
+1,2005,paper,3D Modeling of Indoor Environments for a Robotic Security Guard,Peter Biber; Sven Fleck; Tom Duckett,,,a3diss2005.txt
+1,2005,paper,3D and Moving Target Extraction from Dynamic Pushbroom Stereo Mosaics,Zhigang Zhu; Hao Tang; Bing Shen; George Wolberg,,,a3diss2005.txt
+1,2005,paper,3D Measurements in Cargo Inspection with a Gamma-Ray Linear Pushbroom Stereo System,Zhigang Zhu; Li Zhao; Jiayan Lei,,,a3diss2005.txt
+1,2005,paper,3D Site Modelling and Verification of Plant Design for Nuclear Security Applications,Vítor Sequeira; Gunnar Boström; Marco Fiocco; David Puig; João G. M. Gonçalves,,,a3diss2005.txt
+1,2005,paper,Single Camera Stereo for Mobile Robot Surveillance,Jonah C. McBride; Magnús Snorrason; Thomas G. Goodsell; Ross S. Eaton; Mark R. Stevens,,,a3diss2005.txt
+1,2005,paper,Synthetic Aperture Focusing using a Shear-Warp Factorization of the Viewing Transform,Vaibhav Vaish; Gaurav Garg; Eino-Ville Talvala; Emilio R. Antúnez; Bennett Wilburn; Mark Horowitz; Marc Levoy,,,a3diss2005.txt

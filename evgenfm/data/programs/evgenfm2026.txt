@@ -1,0 +1,6 @@
+# EvGenFM 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/EvaGenFM (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+DB-3DME: From Dataset to Benchmark for Human-aligned Automatic 3D Mesh Evaluation | Nanshan Jia {Nanshan Jia Dblpdjbxfdad}; Zhenyu Zhao {Zhenyu Zhao Dblpcgxhgjf}; Sui Huang {Sui Huang Dblpecxbjia}; Jingshen Wang {Jingshen Wang Dblpdfexedff}; Zeyu Zheng {Zeyu Zheng Dblpeixhiid}
+ZCFD: A Depth-Aware Global Context and Hallucination Metric for Object Removal | Yoojeong Lee {Yoojeong Lee Dblpebfxeahj}; Kibeom Hong {Kibeom Hong Dblpbhjxgfid}
+FAGER: Factually Grounded Evaluation and Refinement of Text-to-Image Models | Youngsun Lim {Youngsun Lim Dblpdidxbaee}; Cusuh Ham {Cusuh Ham Dblpbicxjdhg}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}; Deepti Ghadiyaram {Deepti Ghadiyaram Dblpbfixjddc}

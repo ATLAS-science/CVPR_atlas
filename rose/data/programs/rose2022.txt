@@ -1,0 +1,9 @@
+# RoSe 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/RoSe (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Tragedy Plus Time: Capturing Unintended Human Activities from Weakly-labeled Videos | Arnav Chakravarthy {Arnav Chakravarthy Dblpdbjxegfi}; Zhiyuan Fang {Zhiyuan Fang Dblpdeixgjfg}; Yezhou Yang {Yezhou Yang Dblphixheff}
+Analysis and Extensions of Adversarial Training for Video Classification | Kaleab Alemayehu Kinfu {Kaleab Alemayehu Kinfu Dblpdbbxedgh}; René Vidal {René Vidal Dblpvxrenevidal}
+CENet: Consolidation-and-Exploration Network for Continuous Domain Adaptation | Chi Zhang {Chi Zhang Dblpjbxbjf}; Yalu Cheng {Yalu Cheng Dblpdbaxfhjg}; Pengxu Wei {Pengxu Wei Dblpbdixeced}; Hongliang He {Hongliang He Dblpbggxbijb}; Jie Chen {Jie Chen Dblpjcxgcijyb}
+Pose-based Contrastive Learning for Domain Agnostic Activity Representations | David Schneider {David Schneider Dblpbgxejyg}; M. Saquib Sarfraz {M. Saquib Sarfraz Dblpbcxbfgb}; Alina Roitberg {Alina Roitberg Dblpbfjxjiih}; Rainer Stiefelhagen {Rainer Stiefelhagen Dblpdbxegjj}
+Continual Active Adaptation to Evolving Distributional Shifts | Amrutha Machireddy {Amrutha Machireddy Dblpcbjxidgd}; Ranganath Krishnan {Ranganath Krishnan Dblpcdaxdghe}; Nilesh A. Ahuja {Nilesh A. Ahuja Dblpggxbbdc}; Omesh Tickoo {Omesh Tickoo Dblpicxcbhd}

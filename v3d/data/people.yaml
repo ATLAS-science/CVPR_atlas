@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:a-n-rajagopalan-dblphdxdehd, dblp: "73/3473"}
+  - {id: name:ahmed-nabil-belbachir-dblpjfxgfhf, dblp: "95/6575"}
+  - {id: name:anastasios-i-mourikis-dblpaexfihc, dblp: "04/5872"}
+  - {id: name:arturo-donate-dblpgjxgggj, dblp: "69/6669"}
+  - {id: name:bir-bhanu-dblpbxbirbhanu, dblp: "b/BirBhanu"}
+  - {id: name:chandramouli-paramanand-dblpidxgagf, dblp: "83/6065"}
+  - {id: name:david-a-mcallester-dblpmxdavidamcallester, dblp: "m/DavidAMcAllester"}
+  - {id: name:haibin-ling-dblpjdxdeii, dblp: "93/3488"}
+  - {id: name:hanzi-wang-dblpdixcihg, dblp: "38/2876"}
+  - {id: name:hoang-trinh-dblpgixddda, dblp: "68/3330"}
+  - {id: name:huei-yung-lin-dblpjaxecca, dblp: "90/4220"}
+  - {id: name:igor-kozintsev-dblpkxigorkozintsev, dblp: "k/IgorKozintsev"}
+  - {id: name:jamil-drareni-dblpdfxhjd, dblp: "35/793"}
+  - {id: name:mark-stevens-dblphcxfjaa, dblp: "72/5900"}
+  - {id: name:nianhua-xie-dblpdcxchea, dblp: "32/2740"}
+  - {id: name:nicolas-martin-dblpbixbiej, dblp: "18/1849"}
+  - {id: name:oscar-nestares-dblpfbxehjh, dblp: "51/4797"}
+  - {id: name:sebastien-roy-dblpedxbggbyb, dblp: "43/1661-1"}
+  - {id: name:songfan-yang-dblpjexjgaf, dblp: "94/9605"}
+  - {id: name:stephan-schraml-dblpbaxhdi, dblp: "10/738"}
+  - {id: name:stephen-j-maybank-dblpmxstephenjmaybank, dblp: "m/StephenJMaybank"}
+  - {id: name:weiming-hu-dblpebxgiceye, dblp: "41/6824-4"}
+  - {id: name:xiangyang-wang-dblpfexgfjg, dblp: "54/6596"}
+  - {id: name:xiaoqin-zhang-dblpzxxiaoqinzhangyc, dblp: "z/XiaoqinZhang-2"}
+  - {id: name:xiuwen-liu-dblpijxdahhyb, dblp: "89/3077-1"}
+  - {id: name:yoram-gat-dblpfjxciii, dblp: "59/2888"}
+  - {id: name:yu-hua-xiao-dblpbaxiief, dblp: "10/8845"}
+  - {id: name:yu-kong-dblpffxdgda, dblp: "55/3630"}
+  - {id: name:yu-zhong-dblpiexejgc, dblp: "84/4962"}

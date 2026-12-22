@@ -1,0 +1,14 @@
+# All O-DRUM workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/ODRUM", program: "odrum2022.txt", checked: true, host: cvpr}
+- {n: 2, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/O-DRUM", program: "odrum2023.txt", checked: true, host: cvpr}

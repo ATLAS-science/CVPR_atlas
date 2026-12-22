@@ -1,0 +1,10 @@
+# 3D Face Processing 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Adaptive color classification for structured light systems | Philipp Fechteler {Philipp Fechteler Dblpgaxghhh}; Peter Eisert {Peter Eisert Dblpchxbacj}
+3D face shape approximation from intensities using Partial Least Squares | Mario Castelán {Mario Castelán Dblpdbxjch}; Johan Van Horebeek {Johan Van Horebeek Dblphexdigi}
+Estimating 3D facial pose in video with just three points | Ginés García-Mateos {Ginés García-Mateos Dblpeixbajf}; Alberto Ruiz {Alberto Ruiz Dblprxalbertoruiz}; Pedro E. López-de-Teruel {Pedro E. López-de-Teruel Dblpdaxbegb}; Antonio L. Rodríguez {Antonio L. Rodríguez Dblphhxffei}; Lorenzo Fernández Maimó {Lorenzo Fernández Maimó Dblpcbgxeiga}
+Face pose estimation and tracking using automatic 3D model construction | Pedro Jiménez {Pedro Jiménez Dblpdbxgcbc}; Jesús Nuevo {Jesús Nuevo Dblpefxfefd}; Luis Miguel Bergasa {Luis Miguel Bergasa Dblpfjxdghf}
+3D facial expression recognition based on automatically selected features | Hao Tang {Hao Tang Dblpahxfhfbyb}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+3D face matching and registration based on hyperbolic Ricci flow | Wei Zeng {Wei Zeng Dblpiaxbjgbyc}; Xiaotian Yin {Xiaotian Yin Dblpjhxdaid}; Yun Zeng {Yun Zeng Dblpadxbibd}; Yu-Kun Lai {Yu-Kun Lai Dblpgaxejdc}; Xianfeng Gu {Xianfeng Gu Dblpgxxianfenggu}; Dimitris Samaras {Dimitris Samaras Dblpsxdimitrissamaras}

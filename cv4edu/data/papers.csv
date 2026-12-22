@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Context Matters: Peer-Aware Student Behavioral Engagement Measurement via VLM Action Parsing and LLM Sequence Classification,Ahmed Abdelkawy; Ahmed Elsayed; Asem Ali; Aly Farag; Thomas Tretter; Michael McIntyre,,,cv4edu2026.txt
+1,2026,paper,Evaluating Web-trained Facial Expression Recognition in Naturalistic Collaborative Learning,Sifatul Anindho; Videep Venkatesha; Nathaniel Blanchard,,,cv4edu2026.txt
+1,2026,paper,VLMath: A Multimodal Vision-Language System for Pedagogically Aligned Math Tutoring,Mahsa Ardakani; Arshia Eslami; Ramtin Zand,,,cv4edu2026.txt
+1,2026,paper,ConfusionBench: An Expert-Validated Benchmark for Confusion Recognition and Localization in Educational Videos,Lu Dong; Xiao Wang; Mark Frank; Srirangaraj Setlur; Venu Govindaraju; Ifeoma Nwogu,,,cv4edu2026.txt
+1,2026,paper,MES-Bench: A Benchmark for Multimodal Elaborative Simplification and Comprehensibility Evaluation in Language Learning,Martyna Gruszka; Risa Shinoda; Taiki Miyanishi; Takumi Hirose; Nakamasa Inoue,,,cv4edu2026.txt
+1,2026,paper,Delta-Gated Incremental Multi-Forward-Pass Modeling for Robust Multimodal Classroom Video Understanding,Chongyu He; Peter Youngs; Scott Acton,,,cv4edu2026.txt
+1,2026,paper,ReSoFed: Reliability-Guided Model Souping for Robust Federated Learning in Heterogeneous Classroom Environments,Muhammad Rafsan Kabir; Md Shopon; Marina L. Gavrilova,,,cv4edu2026.txt
+1,2026,paper,Diagnosis of Human-Object Interaction Detectors for Real-World Educational Applications,Divya Mereddy; Ashwin Tudur Sadashiva; Marcos Quinones-Grueiro; Gautam Biswas,,,cv4edu2026.txt
+1,2026,paper,Speech-Synchronized Whiteboard Generation via VLM-Driven Structured Drawing Representations,Suraj Prasad; Pinak Mahapatra,,,cv4edu2026.txt
+1,2026,paper,CSU101: An Educational Dataset for Introductory Computer Vision,Ethan Seefried; Changsoo Jung; Videep Venkatesha; Trevor Chartier; Caleb Christian; Jack Fitzgerald; Mariah Bradford; Sifatul Anindho; Matthew Sturgeon; Nathaniel Blanchard,,,cv4edu2026.txt
+1,2026,paper,From Emotion Recognition to Mind-Wandering Detection: A Comparative Analysis of Video-Based Emotion Foundation Models,Ekta Sood; Sebastian Ricke; Trisha Mittal; Sidney K DMello,,,cv4edu2026.txt
+1,2026,paper,Do Emotion Recognition Models Generalize to Classrooms? Robustness and Fairness Analysis,Ashwin T S; Srigowri Mayasandra Prasanna; Joyce Horn Fonteles; Gautam Biswas,,,cv4edu2026.txt
+1,2026,paper,Cross-modal Affinity-aligned Multimodal Learning Analytics for Predicting Student Collaboration Satisfaction in Game-Based Learning,Wen-Hsin Tsai; Chia-Ming Lee; Yuk-Ying Tung,,,cv4edu2026.txt
+1,2026,paper,InterventionLens: A Multi-Agent Framework for Detecting ASD Intervention Strategies in Parent-Child Shared Reading,Xiao Wang; Lu Dong; Ifeoma Nwogu; Srirangaraj Setlur; Venu Govindaraju,,,cv4edu2026.txt
+1,2026,paper,AI-Assisted Competency Assessment from Egocentric Video in Simulation-Based Nursing Education,Hanchen David Wang; Yilin Liu; Madison J. Mason; Surya Chand Rayala; Gautam Biswas; Daniel T. Levin; Meiyi Ma,,,cv4edu2026.txt
+1,2026,paper,Scaffolding Human Learning by Shaping Visual Environment,Yuji Zhang; Duo Zhou; Bo Chen; Aditya Chalasani; Noah Schroeder; H Chad Lane; ChengXiang Zhai,,,cv4edu2026.txt
+1,2026,paper,Sequence-Based Identification of First-Person Camera Wearers in Third-Person Views,Ziwei Zhao; Xizi Wang; Yuchen Wang; Feng Cheng; David Crandall,,,cv4edu2026.txt

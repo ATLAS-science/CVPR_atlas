@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Mesh-based global motion compensation for robust mosaicking and detection of moving objects in aerial surveillance,Marco Munderloh; Holger Meuel; Jörn Ostermann,,,wavp2011.txt
+1,2011,paper,Robust control point detection for aerial synthetic aperture radar via a logarithmic quasi-random scale space framework,Alexander Wong,,,wavp2011.txt
+1,2011,paper,Low bit rate ROI based video coding for HDTV aerial surveillance video sequences,Holger Meuel; Marco Munderloh; Jörn Ostermann,,,wavp2011.txt
+1,2011,paper,Efficient structure from motion with weak position and orientation priors,Arnold Irschara; Christof Hoppe; Horst Bischof; Stefan Kluckner,,,wavp2011.txt
+1,2011,paper,Automatic alignment of 3D reconstructions using a Digital Surface Model,Andreas Wendel; Arnold Irschara; Horst Bischof,,,wavp2011.txt
+1,2011,paper,Inferring tracklets for multi-object tracking,Jan Prokaj; M. Duchaineau; Gérard G. Medioni,,,wavp2011.txt
+1,2011,paper,Learning scene categories from high resolution satellite image for aerial video analysis,Anil M. Cheriyadat,,,wavp2011.txt
+1,2011,paper,Recognizing human-vehicle interactions from aerial video without training,Jong Taek Lee; Chia-Chih Chen; Jake K. Aggarwal,,,wavp2011.txt

@@ -1,0 +1,11 @@
+# CDW 2012, held with CVPR 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Changedetection.net: A new change detection benchmark dataset | Nil Goyette {Nil Goyette Dblpbbhxicgi}; Pierre-Marc Jodoin {Pierre-Marc Jodoin Dblpbgxgbij}; Fatih Porikli {Fatih Murat Porikli Dblppxfatihmuratporikli}; Janusz Konrad {Janusz Konrad Dblpbhxcdib}; Prakash Ishwar {Prakash Ishwar Dblpgbxfgdh}
+Evaluation report of integrated background modeling based on spatio-temporal features | Yosuke Nonaka {Yosuke Nonaka Dblpbbhxibii}; Atsushi Shimada {Atsushi Shimada Dblpjgxdhjj}; Hajime Nagahara {Hajime Nagahara Dblphixfied}; Rin-Ichiro Taniguchi {Rin-Ichiro Taniguchi Dblpbexbdad}
+Learning a background model for change detection | Ashutosh Morde {Ashutosh Morde Dblpbjxbdha}; Xiang Ma {Xiang Ma Dblpfcxhaae}; Sadiye Guler {Sadiye Guler Dblpiaxfbad}
+The SOBS algorithm: What are the limits? | Lucia Maddalena {Lucia Maddalena Dblpbhxgfj}; Alfredo Petrosino {Alfredo Petrosino Dblpcaxdbef}
+Improving foreground segmentations with probabilistic superpixel Markov random fields | Alexander Schick {Alexander Schick Dblpjcxhchb}; Martin Bäuml {Martin Bäuml Dblpfaxigjd}; Rainer Stiefelhagen {Rainer Stiefelhagen Dblpdbxegjj}
+Background subtraction: Experiments and improvements for ViBe | Marc Van Droogenbroeck {Marc Van Droogenbroeck Dblpidxehda}; O. Paquot {O. Paquot Dblpbbhxibjc}
+Background segmentation with feedback: The Pixel-Based Adaptive Segmenter | Martin Hofmann {Martin Hofmann Dblphxmartinhofmannbb}; Philipp Tiefenbacher {Philipp Tiefenbacher Dblpbbhxicge}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}

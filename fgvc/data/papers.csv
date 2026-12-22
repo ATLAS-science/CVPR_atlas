@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Towards Learning Image Similarity from General Triplet Labels,Radu Dondera,,,fgvc2024.txt
+1,2024,paper,Coarse or Fine? Recognising Action End States without Labels,Davide Moltisanti; Hakan Bilen; Laura Sevilla-Lara; Frank Keller,,,fgvc2024.txt
+1,2024,paper,Leveraging Large Language Models for Multimodal Search,Oriol Barbany; Michael Huang; Xinliang Zhu; Arnab Dhua,,,fgvc2024.txt
+1,2024,paper,ConceptHash: Interpretable Fine-Grained Hashing via Concept Discovery,Kam Woh Ng; Xiatian Zhu; Yi-Zhe Song; Tao Xiang,,,fgvc2024.txt
+1,2024,paper,Making use of unlabeled data: Comparing strategies for marine animal detection in long-tailed datasets using self-supervised and semi-supervised pre-training,Tarun Sharma; Danelle E. Cline; Duane Edgington,,,fgvc2024.txt
+1,2024,paper,HyperLeaf2024 - A Hyperspectral Imaging Dataset for Classification and Regression of Wheat Leaves,William Michael Laprade; Pawel Tomasz Pieta; Svetlana Kutuzova; Jesper Cairo Westergaard; Mads Nielsen; Svend Christensen; Anders Bjorholm Dahl,,,fgvc2024.txt
+1,2024,paper,Monitoring Social Insect Activity with Minimal Human Supervision,Tarun Sharma; Julian Morgan Wagner; Sara Beery; William B. Dickson; Michael H. Dickinson; Joseph Parker,,,fgvc2024.txt
+2,2025,paper,FungiTastic: A Multi-Modal Dataset and Benchmark for Image Categorization,Lukás Picek; Klára Janousková; Vojtech Cermák; Jiri Matas,,,fgvc2025.txt
+2,2025,paper,Fine-grained Few-Shot Classification with Part Matching,Samuel Black; Richard Souvenir,,,fgvc2025.txt
+2,2025,paper,CYFLOD: Cyclic Filtering and Loss Damping for Alleviating Noisy Labels in Fine-grained Visual Classification,Nauman Ullah Gilal; Khaled A. Al-Thelaya; Fahad Majeed; Zhihe Lu; Sabri Boughorbel; Jens Schneider; Marco Agus,,,fgvc2025.txt
+2,2025,paper,Real-Time Ultra-Fine-Grained Surgical Instrument Classification,Md. Atabuzzaman; Gino DiMatteo; Hani Alomari; Chiawei Tang; Connor Hale; Adam E. Goode; David Ryan King; Chris Thomas,,,fgvc2025.txt
+2,2025,paper,A Visual RAG Pipeline for Few-Shot Fine-Grained Product Classification,Bianca Lamm; Janis Keuper,,,fgvc2025.txt
+2,2025,paper,WildlifeReID-10k: Wildlife re-identification dataset with 10k individual animals,Lukás Adam; Vojtech Cermák; Kostas Papafitsoros; Lukás Picek,,,fgvc2025.txt
+2,2025,paper,Multi-entity Video Transformers for Fine-Grained Video Representation Learning,Matthew Walmer; Rose Catherine Kanjirathinkal; Kai Sheng Tai; Keyur Muzumdar; Tai-Peng Tian; Abhinav Shrivastava,,,fgvc2025.txt
+2,2025,paper,Multi-aspect Knowledge Distillation with Large Language Model,Taegyeong Lee; Jinsik Bang; Soyeong Kwon; Taehwan Kim,,,fgvc2025.txt
+2,2025,paper,Self-Supervised Pretraining for Fine-Grained Plankton Recognition,Joona Kareinen; Tuomas Eerola; Kaisa Kraft; Lasse Lensu; Sanna Suikkanen; Heikki Kälviäinen,,,fgvc2025.txt
+2,2025,paper,Combining Vision-Language Models and Weak Supervision for Nuanced Vision Classification Tasks,Seyed Mohamad Ali Tousi; Jacket Demby's; Ramy Farag; Gbenga Omotara; Guilherme N. DeSouza,,,fgvc2025.txt
+2,2025,paper,Pseudo-labelling meets Label Smoothing for Noisy Partial Label Learning,Darshana Saravanan; Naresh Manwani; Vineet Gandhi,,,fgvc2025.txt
+2,2025,paper,A Fine-grained Artist Identification Method for Authentication and Attribution of Drawings using Hatching Lines,Shahrzad Ziaee; Ahmed Elgammal; Marian Mazzone,,,fgvc2025.txt
+2,2025,paper,Predicting butterfly species presence from satellite imagery using soft contrastive regularisation,Thijs L. van der Plas; Stephen Law; Michael JO Pocock,,,fgvc2025.txt
+3,2026,paper,Agentic Prompt Optimization with Visual Contrastive Reasoning for Fine-Grained Classification,Lucas Goncalves; Robert A Barton; Vidit Bansal; Karim Bouyarmane,,,fgvc2026.txt
+3,2026,paper,Efficient Fine-grained Image Retrieval with Vision Foundation Models for Industrial Objects,Yushi Liu; Christian Graf; Markus Spies; Margret Keuper,,,fgvc2026.txt
+3,2026,paper,Positive-First Most Ambiguous: A Simple Active Learning Criterion for Interactive Retrieval of Rare Categories,Kawtar Zaher; Olivier Buisson; Alexis Joly,,,fgvc2026.txt
+3,2026,paper,Masked Autoencoders with Limited Data: Does It Work? A Fine-Grained Bioacoustics Case Study,Wuao Liu; Mustafa Chasmai; Subhransu Maji; Grant Van Horn,,,fgvc2026.txt

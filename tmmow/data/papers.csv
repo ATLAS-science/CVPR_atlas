@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Benchmarking Multi-modal Semantic Segmentation under Sensor Failures: Missing and Noisy Modality Robustness,Chenfei Liao; Kaiyu Lei; Xu Zheng; Junha Moon; Zhixiong Wang; Yixuan Wang; Danda Pani Paudel; Luc Van Gool; Xuming Hu,,,tmmow2025.txt
+1,2025,paper,A Survey of State of the Art Large Vision Language Models: Benchmark Evaluations and Challenges,Zongxia Li; Xiyang Wu; Hongyang Du; Fuxiao Liu; Huy Nghiem; Guangyao Shi,,,tmmow2025.txt
+1,2025,paper,Attention-Guided Hierarchical Defense for Multimodal Attacks in Vision-Language Models,Long Chen; Yuling Chen; Yun Luo; Hui Dou; Xinyang Zhong,,,tmmow2025.txt
+1,2025,paper,On the Robustness of GUI Grounding Models Against Image Attacks,Haoren Zhao; Tianyi Chen; Zhen Wang,,,tmmow2025.txt
+1,2025,paper,IBD: Alleviating Hallucinations in Large Vision-Language Models via Image-Biased Decoding,Lanyun Zhu; Deyi Ji; Tianrun Chen; Peng Xu; Jieping Ye; Jun Liu,,,tmmow2025.txt
+1,2025,paper,Multimodal Generalized Category Discovery,Yuchang Su; Renping Zhou; Siyu Huang; Xingjian Li; Tianyang Wang; Ziyue Wang; Min Xu,,,tmmow2025.txt
+1,2025,paper,Machine Unlearning in Hyperbolic vs. Euclidean Multimodal Contrastive Learning: Adapting Alignment Calibration to MERU,Àlex Pujol Vidal; Kamal Nasrollahi; Thomas B. Moeslund; Sergio Escalera,,,tmmow2025.txt
+1,2025,paper,Prompt the Missing: Prompt-Based Robust Audio-Visual Classification under Uncertain Modalities,Eunju Park,,,tmmow2025.txt
+1,2025,paper,HARMONY: Hidden Activation Representations and Model Output-Aware Uncertainty Estimation for Vision-Language Models,Erum Mushtaq; Zalan Fabian; Yavuz Faruk Bakman; Anil Ramakrishna; Mahdi Soltanolkotabi; Salman Avestimehr,,,tmmow2025.txt
+1,2025,paper,Vision Language Models for Massive MIMO Semantic Communication,Stephen D. Liang,,,tmmow2025.txt

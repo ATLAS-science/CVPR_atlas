@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Appearance-based object reacquisition for mobile manipulation,Matthew R. Walter; Yuli Friedman; Matthew E. Antone; Seth J. Teller,,,cvhri2010.txt
+1,2010,paper,Integrating vision for human-robot interaction,Benjamin R. Fransen; Wallace E. Lawson; Magdalena D. Bugajska,,,cvhri2010.txt
+1,2010,paper,A Graphical Model for unifying tracking and classification within a multimodal Human-Robot Interaction scenario,Tobias Rehrl; Jürgen Gast; Nikolaus Theißing; Alexander Bannat; Dejan Arsic; Frank Wallhoff; Gerhard Rigoll; Christoph Mayer; Bernd Radig,,,cvhri2010.txt
+1,2010,paper,Viewing direction estimation based on 3D eyeball construction for HRI,Michael Reale; Terry Hung; Lijun Yin,,,cvhri2010.txt
+1,2010,paper,Single snapshot-based 3D head pose initialization for tracking in a HRI scenario,Fadi Dornaika; Bogdan Raducanu,,,cvhri2010.txt

@@ -1,0 +1,20 @@
+# WMF 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w39 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Detecting CNN-Generated Facial Images in Real-World Scenarios | Nils Hulzebosch {Nils Hulzebosch Dblpcgexjfie}; Sarah Ibrahimi {Sarah Ibrahimi Dblpbdixjaae}; Marcel Worring {Marcel Worring Dblpdfxegbd}
+PipeNet: Selective Modal Pipeline of Fusion Network for Multi-Modal Face Anti-Spoofing | Qing Yang {Qing Yang Dblpehxdhejybe}; Xia Zhu {Xia Zhu Dblpfexcfjb}; Jong-Kae Fwu {Jong-Kae Fwu Dblpijxegcc}; Yun Ye {Yun Ye Dblpbhxfhedyb}; Ganmei You {Ganmei You Dblpejxcjib}; Yuan Zhu {Yuan Zhu Dblpdfxfjcj}
+The Role of 'Sign' and 'Direction' of Gradient on the Performance of CNN | Akshay Agarwal {Akshay Agarwal Dblpbfcxdghcyb}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}
+Adversarial Attack on Deep Learning-Based Splice Localization | Andras Rozsa {Andras Rozsa Dblpbgjxjbbc}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}; Zheng Zhong {Zheng Zhong Dblpgjxhchj}
+Multi-Modal Face Anti-Spoofing Based on Central Difference Networks | Zitong Yu {Zitong Yu Dblpbfcxjiabyc}; Yunxiao Qin {Yunxiao Qin Dblpcdaxeahf}; Xiaobai Li {Xiaobai Li Dblpijxgai}; Zezheng Wang {Zezheng Wang Dblpjbxbbbifyc}; Chenxu Zhao {Chenxu Zhao Dblpahxfhcdyc}; Zhen Lei {Zhen Lei Dblpffxbbcyb}; Guoying Zhao {Guoying Zhao Dblpdfxibe}
+Fake News Detection using Higher-order User to User Mutual-attention Progression in Propagation Paths | Rahul Mishra {Rahul Mishra Dblpggxjffdye}
+Towards Untrusted Social Video Verification to Combat Deepfakes via Face Geometry Consistency | Eleanor Tursman {Eleanor Tursman Dblpchbxhdfi}; Marilyn George {Marilyn George Dblpchbxhbda}; Seny Kamara {Seny Kamara Dblpggxgge}; James Tompkin {James Tompkin Dblpjfxhgih}
+OC-FakeDect: Classifying Deepfakes Using One-class Variational Autoencoder | Hasam Khalid {Hasam Khalid Dblpchbxhcbb}; Simon S. Woo {Simon S. Woo Dblpfdxchbg}
+Evading Deepfake-Image Detectors with White- and Black-Box Attacks | Nicholas Carlini {Nicholas Carlini Dblpbefxbiag}; Hany Farid {Hany Farid Dblpfaxgjjd}
+Detecting Deep-Fake Videos from Phoneme-Viseme Mismatches | Shruti Agarwal {Shruti Agarwal Dblpbibxbbeh}; Hany Farid {Hany Farid Dblpfaxgjjd}; Ohad Fried {Ohad Fried Dblpbfjxeihh}; Maneesh Agrawala {Maneesh Agrawala Dblpgexcedb}
+Forgery Detection in Hyperspectral Document Images using Graph Orthogonal Nonnegative Matrix Factorization | Abderrahmane Rahiche {Abderrahmane Rahiche Dblpcegxgbha}; Mohamed Cheriet {Mohamed Cheriet Dblpgjxedbh}
+Manipulation Detection in Satellite Images Using Deep Belief Networks | János Horváth {János Horváth Dblpabxichc}; Daniel Mas Montserrat {Daniel Mas Montserrat Dblpcccxfhbe}; Hanxiang Hao {Hanxiang Hao Dblpcebxfjcc}; Edward J. Delp {Edward J. Delp Dblpdxedwardjdelp}
+DeepFake Detection by Analyzing Convolutional Traces | Luca Guarnera {Luca Guarnera Dblpcagxjiie}; Oliver Giudice {Oliver Giudice Dblpbcgxahjj}; Sebastiano Battiato {Sebastiano Battiato Dblpbxsbattiato}
+Deepfakes Detection with Automatic Face Weighting | Daniel Mas Montserrat {Daniel Mas Montserrat Dblpcccxfhbe}; Hanxiang Hao {Hanxiang Hao Dblpcebxfjcc}; Sri Kalyan Yarlagadda {Sri Kalyan Yarlagadda Dblpcacxheec}; Sriram Baireddy {Sriram Baireddy Dblpcedxdcia}; Ruiting Shao {Ruiting Shao Dblpcfixaeae}; János Horváth {János Horváth Dblpabxichc}; Emily R. Bartusiak {Emily R. Bartusiak Dblpcdjxhddd}; Justin Yang {Justin Yang Dblpbefxjicj}; David Güera {David Guera Dblpbjfxfefi}; Fengqing Zhu {Fengqing Maggie Zhu Dblpehxdcga}; Edward J. Delp {Edward J. Delp Dblpdxedwardjdelp}
+Detecting Video Speed Manipulation | Brian C. Hosler {Brian C. Hosler Dblpcedxggae}; Matthew C. Stamm {Matthew C. Stamm Dblphhxeccf}
+Detecting GANs and Retouching based Digital Alterations via DAD-HCNN | Anubhav Jain {Anubhav Jain Dblpbcjxfhdayc}; Puspita Majumdar {Puspita Majumdar Dblpcdaxccdf}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}

@@ -1,0 +1,7 @@
+# FGVC 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/FGVC13 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Agentic Prompt Optimization with Visual Contrastive Reasoning for Fine-Grained Classification | Lucas Goncalves {Lucas Goncalves Dblpdcbxgica}; Robert A Barton {Robert A Barton Dblpcjcxhjhb}; Vidit Bansal {Vidit Bansal Dblpdfxbcf}; Karim Bouyarmane {Karim Bouyarmane Dblpaixhhdg}
+Efficient Fine-grained Image Retrieval with Vision Foundation Models for Industrial Objects | Yushi Liu; Christian Graf; Markus Spies {Markus Spies Dblpbigxhfeh}; Margret Keuper {Margret Keuper Dblpjfxhfij}
+Positive-First Most Ambiguous: A Simple Active Learning Criterion for Interactive Retrieval of Rare Categories | Kawtar Zaher {Kawtar Zaher Dblpebhxhcdi}; Olivier Buisson {Olivier Buisson Dblpbcxehba}; Alexis Joly {Alexis Joly Dblpjhxfacg}
+Masked Autoencoders with Limited Data: Does It Work? A Fine-Grained Bioacoustics Case Study | Wuao Liu {Wuao Liu Dblpeaixghfb}; Mustafa Chasmai {Mustafa Chasmai Dblpcjfxjabj}; Subhransu Maji {Subhransu Maji Dblpjcxgfji}; Grant Van Horn {Grant Van Horn Dblpbeexiadd}

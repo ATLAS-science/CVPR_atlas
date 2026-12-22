@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,Are External Face Features Useful for Automatic Face Classification?,Àgata Lapedriza; David Masip; Jordi Vitrià,,,frgc2005.txt
+1,2005,paper,Face Identification by a Cascade of Rejection Classifiers,Quan Yuan; Ashwin Thangali; Stan Sclaroff,,,frgc2005.txt
+1,2005,paper,Redundant Class-Dependence Feature Analysis Based on Correlation Filters Using FRGC2.0 Data,Chunyan Xie; Marios Savvides; B. V. K. Vijaya Kumar,,,frgc2005.txt
+1,2005,paper,Performance of Geometrix ActiveID^TM 3D Face Recognition Engine on the FRGC Data,Thomas Maurer; David Guigonis; Igor Maslov; Bastien Pesenti; Alexei Tsaregorodtsev; David West; Gérard G. Medioni,,,frgc2005.txt
+1,2005,paper,A GENERIC FACE REPRESENTATION APPROACH FOR LOCAL APPEARANCE BASED FACE VERIFICATION,Hazim Kemal Ekenel; Rainer Stiefelhagen,,,frgc2005.txt
+1,2005,paper,Evolving Effective Color Features for Improving FRGC Baseline Performance,Peichung Shih; Chengjun Liu,,,frgc2005.txt
+1,2005,paper,Adaptive Rigid Multi-region Selection for Handling Expression Variation in 3D Face Recognition,Kyong I. Chang; Kevin W. Bowyer; Patrick J. Flynn,,,frgc2005.txt
+1,2005,paper,Experimental Evaluation of Iris Recognition,Xiaomei Liu; Kevin W. Bowyer; Patrick J. Flynn,,,frgc2005.txt
+1,2005,paper,An Illuminance-Reflectance Model for Nonlinear Enhancement of Color Images,Li Tao; Richard C. Tompkins; Vijayan K. Asari,,,frgc2005.txt
+1,2005,paper,A New Nonlinear Dimensionality Reduction Technique for Pose and Lighting Invariant Face Recognition,Ming-Jung Seow; Richard C. Tompkins; Vijayan K. Asari,,,frgc2005.txt
+1,2005,paper,"Pose Angle Determination by Face, Eyes and Nose Localization",Praveen Sankaran; Satyanadh Gundimada; Richard C. Tompkins; Vijayan K. Asari,,,frgc2005.txt
+1,2005,paper,Evaluation of the Modelling of Local Areas and Errors of Localization in FRGC' 05,Onur C. Hamsici; Aleix M. Martinez,,,frgc2005.txt
+1,2005,paper,Fast and Accurate Face Recognition Using Support Vector Machines,Kevin E. Gates,,,frgc2005.txt
+1,2005,paper,Automatic Eye Detection and Its Validation,Peng Wang; Matthew B. Green; Qiang Ji; James L. Wayman,,,frgc2005.txt
+1,2005,paper,A New Face Recognition Algorithm using Bijective Mappings,Christine Podilchuk; Ankur Patel; Ashwath Harthattu; Saket Anand; Richard J. Mammone,,,frgc2005.txt
+1,2005,paper,Integral Normalized Gradient Image A Novel Illumination Insensitive Representation,S. Samsung,,,frgc2005.txt
+1,2005,paper,LBP Discriminant Analysis for Face Verification,Jiali Zhao; Haitao Wang; Haibing Ren; Seok-Cheol Kee,,,frgc2005.txt
+1,2005,paper,A Prescreener for 3D Face Recognition Using Radial Symmetry and the Hausdorff Fraction,Melissa L. Koudelka; Mark W. Koch; Trina D. Russ,,,frgc2005.txt
+1,2005,paper,A 2D Range Hausdorff Approach for 3D Face Recognition,Trina D. Russ; Mark W. Koch; Charles Q. Little,,,frgc2005.txt
+1,2005,paper,A Binary Tree for Probability Learning in Eye Detection,Junwen Wu; Mohan M. Trivedi,,,frgc2005.txt
+1,2005,paper,Evaluation of 3D Face Recognition in the presence of facial expressions: an Annotated Deformable Model approach,Georgios Passalis; Ioannis A. Kakadiaris; Theoharis Theoharis; George Toderici; Mohammed N. Murtuza,,,frgc2005.txt
+1,2005,paper,UMD Experiments with FRGC Data,Gaurav Aggarwal; Soma Biswas; Rama Chellappa,,,frgc2005.txt
+1,2005,paper,Designing A.ne Transformations based Face Recognition Algorithms,Pranab K. Mohanty; Sudeep Sarkar; Rangachar Kasturi,,,frgc2005.txt
+1,2005,paper,Strategies and Benefits of Fusion of 2D and 3D Face Recognition,Michael Hüsken; Michael Brauckmann; Stefan Gehlen; Christoph von der Malsburg,,,frgc2005.txt
+1,2005,paper,3D Face Recognition using Mapped Depth Images,Gang Pan; Shi Han; Zhaohui Wu; Yueming Wang,,,frgc2005.txt

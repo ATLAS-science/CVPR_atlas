@@ -1,0 +1,9 @@
+# CogVL 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/COGVL (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Multimodal Graph-of-Thoughts: Hypothesis-Verification Graphs for Multimodal Reasoning in Vision-Language Models | Irina Belyaeva {Irina Belyaeva Dblpcicxeceb}
+Action Without Interaction: Probing the Physical Foundations of Video LMMs via Contact-Release Detection | Daniel Harari {Daniel Harari Dblpdfxdid}; Michael Sidorov {Michael Sidorov Dblpdaaxihdi}; Chen Shterental {Chen Shterental Dblpecdxhggg}; Liel David {Liel David Dblpdiexgjch}; Abrham Kahsay Gebreselasie {Abrham Kahsay Gebreselasie Dblpcgaxbjah}; Muhammad Haris Khan {Muhammad Haris Khan Dblpbffxdahgya}
+Latent-Stability Gated SAM: Detecting Hallucinated Segmentations under Domain Shift | Muhammad Imran; Yugyung Lee {Yugyung Lee Dblpbexbfij}
+Can Vision-Language Models Count? A Synthetic Benchmark and Analysis of Attention-Based Interventions | Saurav Sengupta {Saurav Sengupta Dblpcehxbbge}; Nazanin Moradinasab {Nazanin Moradinasab Dblpbdaxaffb}; Jiebei Liu {Jiebei Liu Dblpdbdxjjfc}; Donald E Brown {Donald E Brown Dblpbjxbbej}
+MEBench: A Novel Benchmark for Understanding Mutual Exclusivity Bias in Vision-Language Models | Anh Thai {Anh Thai Dblpcfaxedje}; Stefan Stojanov {Stefan Stojanov Dblpcdjxfafi}; Zixuan Huang {Zixuan Huang Dblpcbixchbcyb}; Bikram Boote {Bikram Boote Dblpcjcxchah}; James M. Rehg {James M. Rehg Dblprxjmrehg}
+Vision-Language Pretraining with Structured Distractor Augmentation | Prasanth Yadla {Prasanth Yadla Dblpecixihdd}

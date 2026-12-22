@@ -1,0 +1,12 @@
+# Prompting in Vision 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/PV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+What Makes Multimodal In-Context Learning Work? | Folco Bertini Baldassini {Folco Bertini Baldassini Dblpdghxadbc}; Mustafa Shukor {Mustafa Shukor Dblpcijxhabe}; Matthieu Cord {Matthieu Cord Dblpgixdbbh}; Laure Soulier {Laure Soulier Dblpaaxbbfbe}; Benjamin Piwowarski {Benjamin Piwowarski Dblpbfxcbeg}
+Conv-Adapter: Exploring Parameter Efficient Transfer Learning for ConvNets | Hao Chen {Hao Chen Dblpbhfxddceybac}; Ran Tao {Ran Tao Dblpjjxjffybd}; Han Zhang {Han Zhang Dblpcgxebijyei}; Yidong Wang {Yidong Wang Dblpfjxghfjyd}; Xiang Li {Xiang Li Dblpeaxbejbybag}; Wei Ye {Wei Ye Dblpajxfdjeye}; Jindong Wang {Jindong Wang Dblpbjxcjgjyb}; Guosheng Hu {Guosheng Hu Dblpjixhghg}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+Enhancing Visual Question Answering through Question-Driven Image Captions as Prompts | Övgü Özdemir {Övgü Özdemir Dblpdffxjjja}; Erdem Akagündüz {Erdem Akagündüz Dblpcgxfacf}
+AAPL: Adding Attributes to Prompt Learning for Vision-Language Models | Gahyeon Kim {Gahyeon Kim Dblpcjfxaigf}; Sohee Kim {Sohee Kim Dblpfdxddhd}; Seokju Lee {Seokju Lee Dblpbgaxcgha}
+Prompting Foundational Models for Omni-supervised Instance Segmentation | Arnav M. Das {Arnav M. Das Dblpcgdxhheh}; Ritwick Chaudhry {Ritwick Chaudhry Dblpcbbxeabj}; Kaustav Kundu {Kaustav Kundu Dblpbcexchfa}; Davide Modolo {Davide Modolo Dblpbgaxicaf}
+Low-Rank Few-Shot Adaptation of Vision-Language Models | Maxime Zanella {Maxime Zanella Dblpddexaidf}; Ismail Ben Ayed {Ismail Ben Ayed Dblpgixeehi}
+PointPrompt: A Multi-modal Prompting Dataset for Segment Anything Model | Jorge Quesada {Jorge Quesada Dblpcabxheeh}; Mohammad Alotaibi {Mohammad Alotaibi Dblpbdbxcgjd}; Mohit Prabhushankar {Mohit Prabhushankar Dblpbifxhedf}; Ghassan AlRegib {Ghassan AlRegib Dblpidxbgff}
+Uncovering the Hidden Cost of Model Compression | Diganta Misra {Diganta Misra Dblpcdcxddee}; Muawiz Chaudhary {Muawiz Chaudhary Dblpcggxjacb}; Agam Goyal {Agam Goyal Dblpbcexdiha}; Bharat Runwal {Bharat Runwal Dblpdbhxgjec}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}

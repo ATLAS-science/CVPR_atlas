@@ -1,0 +1,10 @@
+# NAS 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/CVPR-NAS (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+CycleGANAS: Differentiable Neural Architecture Search for CycleGAN | Taegun An {Taegun An Dblpdcfxajfb}; Changhee Joo {Changhee Joo Dblpjxchangheejoo}
+The devil is in discretization discrepancy. Robustifying Differentiable NAS with Single-Stage Searching Protocol | Konstanty Subbotko {Konstanty Subbotko Dblpdhixbaej}; Wojciech Jablonski {Wojciech Jablonski Dblpdhixbebb}; Piotr Bilinski {Piotr Bilinski Dblpgixbabhc}
+UP-NAS: Unified Proxy for Neural Architecture Search | Yi-Cheng Huang {Yi-Cheng Huang Dblpfjxdcec}; Wei-Hua Li {Wei-Hua Li Dblphexgdhya}; Chih-Han Tsou {Chih-Han Tsou Dblpdigxjehe}; Jun-Cheng Chen {Jun-Cheng Chen Dblphhxcfb}; Chu-Song Chen {Chu-Song Chen Dblpghxbaah}
+CSCO: Connectivity Search of Convolutional Operators | Tunhou Zhang {Tunhou Zhang Dblpcedxchbd}; Shiyu Li {Shiyu Li Dblpehxbeaayb}; Hsin-Pai Cheng {Hsin-Pai Cheng Dblpbifxihcj}; Feng Yan {Feng Yan Dblpgcxdjgayb}; Hai Li {Hai Li Dblpdaxfddayb}; Yiran Chen {Yiran Chen Dblpiaxbgeb}
+GRASP-GCN: Graph-Shape Prioritization for Neural Architecture Search under Distribution Shifts | Sofia Casarin {Sofia Casarin Dblpddbxjbdg}; Oswald Lanz {Oswald Lanz Dblpacxbeej}; Sergio Escalera {Sergio Escalera Dblphhxffch}
+QuantNAS: Quantization-aware Neural Architecture Search For Efficient Deployment On Mobile Device | Tianxiao Gao {Tianxiao Gao Dblpcibxjicb}; Li Guo {Li Guo Dblpacxjcjyg}; Shanwei Zhao {Shanwei Zhao Dblpcbfxgihh}; Peihan Xu {Peihan Xu Dblpdigxjbhh}; Yukun Yang {Yukun Yang Dblpcdexebge}; Xionghao Liu {Xionghao Liu Dblpbfaxggdi}; Shihao Wang {Shihao Wang Dblpffxicdj}; Shiai Zhu {Shiai Zhu Dblpdaxichi}; Dajiang Zhou {Dajiang Zhou Dblphjxdfab}

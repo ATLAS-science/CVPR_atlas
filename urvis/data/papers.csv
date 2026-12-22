@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Joint Multi-Camera LiDAR Extrinsic Calibration via Learned Pairwise Initialization and Geometric Refinement,Aziz Al-Najjar; Marzieh Amini; James R Green; Felix Kwamena,,,urvis2026.txt
+1,2026,paper,Le MuMo JEPA: Multi-Modal Self-Supervised Representation Learning with Learnable Fusion Tokens,Ciem Cornelissen; Sam Leroux; Pieter Simoens,,,urvis2026.txt
+1,2026,paper,"Toward Efficient Visual Gyroscopes: Spherical Moments, Harmonics Filtering, and Masking Techniques for Spherical Camera Applications",Yao Du; Carlos Mateo; Mirjana Maras; Tsun-Hsuan Wang; Marc Blanchon; Alexander Amini; Daniela Rus; Omar Tahri,,,urvis2026.txt
+1,2026,paper,GBG-SLAM: Key-frame Centered Monocular Gaussian SLAM with Scale Consistent Dense Geometry Boosting,Chuanmao Fan; Chenxi Zhao; Ye Duan,,,urvis2026.txt
+1,2026,paper,GeomPrompt: Geometric Prompt Learning for RGB-D Semantic Segmentation Under Missing and Degraded Depth,Krishna Jaganathan; Patricio Vela,,,urvis2026.txt
+1,2026,paper,MARVEL: Multimodal Adaptive Reasoning-intensiVe Expand-rerank and retrievaL,Mahmoud SalahEldin Kasem; Mohamed Mahmoud; Mostafa Farouk Senussi; Mahmoud Abdalla; Abdelrahman Abdallah; Hyun-Soo Kang,,,urvis2026.txt
+1,2026,paper,InfoCalib: Information-Theoretic Collapse Diagnosis and Dynamic Calibration for Robust Multimodal Frequency Fusion,Shenzhi Li; Boao Qin; Peng Wang; Rangyu Deng,,,urvis2026.txt
+1,2026,paper,Object Tracking in the Real World: URVIS 2026 Study and Benchmark,Andong Lu; Zhaodong Ding; Chenglong Li; Jin Tang; Zongwei Wu; Yuedong Tan; Radu Timofte; Xiantao Hu; He Wang; Zhangyong Tang; Tianyang Xu; Xiaojun Wu; Ying Tai; Jian Yang; Yabin Zhu; Chunhui Zhang; Li Liu; Hao Wen; Xi Zhou; Yanfeng Wang; Shilei Wang; Yipin Du; Yongkang Cheng; Pujian Lai; Dong Gao; Gong Cheng; Jihuan Xi; Yong Zhou; Jinglin Zhou; Xuefeng Zhu,,,urvis2026.txt
+1,2026,paper,Event-to-Frame Vehicle Re-identification for Heterogeneous Camera Networks: Dataset and Algorithm,Nitesh Menon; Scott McCloskey,,,urvis2026.txt
+1,2026,paper,Hear2See: Speech-Driven Visual Reasoning under Linguistic Variability,Joel Santos; Zongwei Wu; Radu Timofte,,,urvis2026.txt
+1,2026,paper,DCTrack: Divide-and-Conquer for Modality-Missing RGBT Tracking,Shilei Wang; Yipin Du; Yongkang Cheng; Pujian Lai; Dong Gao; Gong Cheng,,,urvis2026.txt
+1,2026,paper,Adverse-to-the-eXtreme Panoptic Segmentation: URVIS 2026 Study and Benchmark,Yiting Wang; Nolwenn Peyratout; Tim Broedermann; Jiahui Wang; Yusi Cao; Michele Cazzola; Elie Tarassov; Takuya Kobayashi; Abderrahim Kasmi; Guillaume Allibert; Cédric Demonceaux; Valentina Donzella; Kurt Debattista; Radu Timofte; Zongwei Wu; Christos Sakaridis,,,urvis2026.txt

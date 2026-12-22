@@ -1,0 +1,7 @@
+# IMW 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Image_Matching_Local_Features_and_Beyond (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning Data-Adaptive Interest Points through Epipolar Adaptation | Guandao Yang {Guandao Yang Dblpcajxjgce}; Tomasz Malisiewicz {Tomasz Malisiewicz Dblpdfxbjac}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}
+Boosting Local Matches with Convolutional Co-Segmentation | Erez Farhan {Erez Farhan Dblpbfixgddf}
+An End-to-end Deep Convolutional Neural Network for a Multi-scale Image Matching and Localization Problem | Sungsoo Ha {Sungsoo Ha Dblpbcaxfbic}; Yuewei Lin {Yuewei Lin Dblpebxbbaa}; Xiaojing Huang {Xiaojing Huang Dblpbixgajg}; Hanfei Yan {Hanfei Yan Dblpccfxhggj}; Wei Xu {Wei Xu Dblpdcxbcbdyca}

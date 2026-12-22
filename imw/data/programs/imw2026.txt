@@ -1,0 +1,12 @@
+# IMW 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/IMW (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Are Pretrained Image Matchers Good Enough for SAR-Optical Satellite Registration? | Isaac Corley {Isaac Corley Dblpcbhxidia}; Alex Stoken {Alex Stoken Dblpdfexibgb}; Gabriele Berton {Gabriele Berton Dblpebhxjfda}
+Turntable-Constrained Camera Pose Estimation | Norio Kosaka {Norio Kosaka Dblpcgaxaade}; Shinichi Higashino {Shinichi Higashino Dblpbicxhbhi}; Shuji Yamaguchi {Shuji Yamaguchi Dblpcafxfjch}
+Who Handles Orientation? Investigating Invariance in Feature Matching | David Nordstrom {David Nordstrom Dblpdbfxajeg}; Johan Edstedt {Johan Edstedt Dblpcijxbhce}; Fredrik Kahl {Fredrik Kahl Dblpabxhabd}; Georg Bokman {Georg Bökman Dblpdahxgfjg}
+RetailGlue: Semantic Product-Level Image Stitching for Retail Shelf Panoramas | Arda Oztuner {Arda Oztuner Dblpedfxdifj}; Ayberk Celik; Ibrahim Samil Yalciner {Ibrahim Samil Yalciner Dblpdcixehfi}; Server Calap {Server Calap Dblpdcixejcc}
+Privacy-Preserving Structureless Visual Localization via Image Obfuscation | Vojtech Panek {Vojtech Panek Dblpdcexibid}; Patrik Beliansky {Patrik Beliansky Dblpcihxeibg}; Zuzana Kukelova {Zuzana Kukelova Dblpbhxefid}; Torsten Sattler {Torsten Sattler Dblpfbxjafe}
+Can we make NeRF-based visual localization privacy-preserving? | Maxime Pietrantoni {Maxime Pietrantoni Dblpchjxdbfb}; Martin Humenberger {Martin Humenberger Dblpfdxciha}; Torsten Sattler {Torsten Sattler Dblpfbxjafe}; Gabriela Csurka {Gabriela Csurka Dblpcxgabrielacsurka}
+GOOP-PnPL: Global optimization of orthogonal projection error based PnPL | Yasuyuki Sugaya {Yasuyuki Sugaya Dblpcgxgdfj}; Fumiya Okamoto; Norio Kosaka {Norio Kosaka Dblpcgaxaade}; Sakiko Nishi {Sakiko Nishi Dblpbicxhagd}; Kazuhiro Ninomiya
+Covisibility-Aware Token Pruning for Scalable Semi-Dense Image Matching | Keisuke Toida {Keisuke Toida Dblpdihxccch}; Kazuhiro Hotta {Kazuhiro Hotta Dblpfexhei}
+DeepShapeMatchingKit: Accelerated Functional Map Solver and Shape Matching Pipelines Revisited | Yizheng Xie {Yizheng Xie Dblpdgdxhfde}; Lennart Bastian {Lennart Bastian Dblpdbhxadch}; Congyue Deng {Congyue Deng Dblpcghxffcb}; Thomas W. Mitchel {Thomas W. Mitchel Dblpccdxedie}; Maolin Gao {Maolin Gao Dblpcafxdeab}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}

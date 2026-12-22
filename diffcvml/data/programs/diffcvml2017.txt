@@ -1,0 +1,12 @@
+# Diff-CVML 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W7 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The Square Root Velocity Framework for Curves in a Homogeneous Space | Zhe Su {Zhe Su Dblpbffxhfcd}; Eric Klassen {Eric Klassen Dblpecxfcdh}; Martin Bauer {Martin Bauer Dblpgcxeiahye}
+Poisson Disk Sampling on the Grassmannnian: Applications in Subspace Optimization | Rushil Anirudh {Rushil Anirudh Dblpbdgxfdjb}; Bhavya Kailkhura {Bhavya Kailkhura Dblpbdcxijdi}; Jayaraman J. Thiagarajan {Jayaraman J. Thiagarajan Dblpbgxhiad}; Peer-Timo Bremer {Peer-Timo Bremer Dblpcaxdfjb}
+Riemannian Variance Filtering: An Independent Filtering Scheme for Statistical Tests on Manifold-Valued Data | Ligang Zheng {Ligang Zheng Dblpidxifei}; Hyunwoo J. Kim {Hyunwoo J. Kim Dblpbfaxecfj}; Nagesh Adluru {Nagesh Adluru Dblpfjxgiaf}; Michael A. Newton {Michael A. Newton Dblpacxbbabg}; Vikas Singh {Vikas Singh Dblpcgxbiba}
+Measuring Glide-Reflection Symmetry in Human Movements Using Elastic Shape Analysis | Qiao Wang {Qiao Wang Dblpcfxbfjd}; Chaitanya Potaraju {Chaitanya Potaraju Dblpcafxdjbc}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}
+Learning Shape Trends: Parameter Estimation in Diffusions on Shape Manifolds | Valentina Staneva {Valentina Staneva Dblpadxbbfh}; Laurent Younes {Laurent Younes Dblpeixfegj}
+A Riemannian Framework for Linear and Quadratic Discriminant Analysis on the Tangent Space of Shapes | Susovan Pal {Susovan Pal Dblpcafxdjca}; Roger P. Woods {Roger P. Woods Dblpgbxcfhb}; Suchit Panjiyar {Suchit Panjiyar Dblpcafxdiji}; Elizabeth R. Sowell {Elizabeth R. Sowell Dblpiixffaa}; Katherine L. Narr {Katherine L. Narr Dblpgbxghed}; Shantanu H. Joshi {Shantanu H. Joshi Dblpjxshantanuhjoshi}
+Signal Classification in Quotient Spaces via Globally Optimal Variational Calculus | Gregory S. Chirikjian {Gregory S. Chirikjian Dblpcbxghfb}
+Manifold Guided Label Transfer for Deep Domain Adaptation | Breton L. Minnehan {Breton L. Minnehan Dblpbfexjaje}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}

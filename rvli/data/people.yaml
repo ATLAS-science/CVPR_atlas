@@ -1,0 +1,34 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:a-ardeshir-goshtasby-dblpgxaardeshirgoshtasby, dblp: "g/AArdeshirGoshtasby"}
+  - {id: name:a-n-rajagopalan-dblphdxdehd, dblp: "73/3473"}
+  - {id: name:abhijith-punnappurath-dblpbebxjijf, dblp: "141/9895"}
+  - {id: name:aristeidis-sotiras-dblpcixhecf, dblp: "28/7425"}
+  - {id: name:atsushi-imiya-dblpfdxbabb, dblp: "53/1011"}
+  - {id: name:babak-matinfar-dblpbfixfhdi, dblp: "158/5738"}
+  - {id: name:brian-p-jackson-dblpahxibbg, dblp: "07/8116"}
+  - {id: name:guna-seetharaman-dblpdixfajj, dblp: "38/5099"}
+  - {id: name:helen-f-webb-dblpgixbjag, dblp: "68/1906"}
+  - {id: name:joseph-l-mundy-dblpdcxfcjh, dblp: "32/5297"}
+  - {id: name:konstantinos-karantzalos-dblpfaxcggb, dblp: "50/2661"}
+  - {id: name:lyubomir-zagorchev-dblpebxggfb, dblp: "41/6651"}
+  - {id: name:nathan-s-netanyahu-dblpfaxdee, dblp: "50/344"}
+  - {id: name:nikos-paragios-dblppxnikosparagios, dblp: "p/NikosParagios"}
+  - {id: name:omid-e-david-dblpjexbfae, dblp: "94/1504"}
+  - {id: name:ozge-can-ozcanli-dblpbhfxccgc, dblp: "175/2262"}
+  - {id: name:riad-i-hammoud-dblpidxh, dblp: "83/7"}
+  - {id: name:sarit-chicotay-dblpbfixfica, dblp: "158/5820"}
+  - {id: name:shun-inagaki-dblpbdaxbibj, dblp: "130/1819"}
+  - {id: name:victor-tom-dblpjjxfgfe, dblp: "99/5654"}
+  - {id: name:vijay-rengarajan-dblpbffxdchd, dblp: "155/3273"}
+  - {id: name:yi-dong-dblpahxcjce, dblp: "07/2924"}

@@ -1,0 +1,13 @@
+# O-DRUM 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/O-DRUM (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+TEVAD: Improved video anomaly detection with captions | Weiling Chen {Weiling Chen Dblpcahxjjea}; Keng Teck Ma {Keng Teck Ma Dblpcexfcjb}; Zi Jian Yew {Zi Jian Yew Dblpccexaagd}; Minhoe Hur {Minhoe Hur Dblpbhaxhgda}; David Aik-Aun Khoo {David Aik-Aun Khoo Dblpcbgxcbae}
+Improving language-supervised object detection with linguistic structure analysis | Arushi Rai {Arushi Rai Dblpdecxiajj}; Adriana Kovashka {Adriana Kovashka Dblpfbxigfc}
+BMRN: Boundary Matching and Refinement Network for Temporal Moment Localization with Natural Language | Muah Seol {Muah Seol Dblpdfexibid}; Jonghee Kim {Jonghee Kim Dblpbebxibed}; Jinyoung Moon {Jinyoung Moon Dblpdexdjb}
+Making the V in Text-VQA Matter | Shamanthak Hegde {Shamanthak Hegde Dblpdejxdbcf}; Soumya Jahagirdar {Soumya Jahagirdar Dblpdaaxhija}; Shankar Gangisetty {Shankar Gangisetty Dblpbeixiigg}
+Weakly Supervised Visual Question Answer Generation | Charani Alampalle {Charani Alampalle Dblpdejxcegb}; Shamanthak Hegde {Shamanthak Hegde Dblpdejxdbcf}; Soumya Jahagirdar {Soumya Jahagirdar Dblpdaaxhija}; Shankar Gangisetty {Shankar Gangisetty Dblpbeixiigg}
+Visual Semantic Relatedness Dataset for Image Captioning | Ahmed Sabir {Ahmed Sabir Dblpcchxgfhh}; Francesc Moreno-Noguer {Francesc Moreno-Noguer Dblpeexjjb}; Lluís Padró {Lluís Padró Dblpfgxfheh}
+CLIP-Guided Vision-Language Pre-training for Question Answering in 3D Scenes | Maria Parelli {Maria Parelli Dblpcicxcbaf}; Alexandros Delitzas {Alexandros Delitzas Dblpdacxdibc}; Nikolas Hars {Nikolas Hars Dblpdeexfghb}; Georgios Vlassis {Georgios Vlassis Dblpdeexficd}; Sotiris Anagnostidis {Sotiris Anagnostidis Dblpcigxbhgd}; Gregor Bachmann {Gregor Bachmann Dblpcfexbaij}; Thomas Hofmann {Thomas Hofmann Dblphxthhofmann}
+T2V2T: Text-to-Video-to-Text Fusion for Text-to-Video Retrieval | Jonghee Kim {Jonghee Kim Dblpbebxibed}; Youngwan Lee {Youngwan Lee Dblpbiexfgcf}; Jinyoung Moon {Jinyoung Moon Dblpdexdjb}
+Curriculum Learning for Data-Efficient Vision-Language Alignment | Tejas Srinivasan {Tejas Srinivasan Dblpceexcfdc}; Xiang Ren {Xiang Ren Dblpdgxdgayb}; Jesse Thomason {Jesse Thomason Dblpbdaxcigd}

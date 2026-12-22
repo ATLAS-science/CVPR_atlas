@@ -1,0 +1,10 @@
+# VUHCS 2018, held with CVPR 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W6 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Adaptation and Re-Identification Network: An Unsupervised Deep Transfer Learning Approach to Person Re-Identification | Yu-Jhe Li {Yu-Jhe Li Dblpbchxdfch}; Fu-En Yang {Fu-En Yang Dblpcbixgcee}; Yen-Cheng Liu {Yen-Cheng Liu Dblpcjxhfie}; Yu-Ying Yeh {Yu-Ying Yeh Dblpcbixfgbg}; Xiaofei Du {Xiaofei Du Dblpebxdgfgyb}; Yu-Chiang Frank Wang {Yu-Chiang Frank Wang Dblpdaxbgja}
+Attention in Multimodal Neural Networks for Person Re-Identification | Aske R. Lejbølle {Aske R. Lejbølle Dblpcahxeaja}; Benjamin Krogh {Benjamin Krogh Dblpcahxeahf}; Kamal Nasrollahi {Kamal Nasrollahi Dblpacxeigb}; Thomas B. Moeslund {Thomas B. Moeslund Dblpbcxghib}
+Pose Encoding for Robust Skeleton-Based Action Recognition | Girum G. Demisse {Girum G. Demisse Dblpbffxbegg}; Konstantinos Papadopoulos {Konstantinos Papadopoulos Dblpcexccifyc}; Djamila Aouada {Djamila Aouada Dblpcaxhihc}; Björn E. Ottersten {Björn E. Ottersten Dblpefxcjad}
+An Aggregated Multicolumn Dilated Convolution Network for Perspective-Free Counting | Diptodip Deb {Diptodip Deb Dblpcbixgaji}; Jonathan Ventura {Jonathan Ventura Dblpdixbbjh}
+Learning to Refine Human Pose Estimation | Mihai Fieraru {Mihai Fieraru Dblpcbixgcbc}; Anna Khoreva {Anna Khoreva Dblpbfcxfaaf}; Leonid Pishchulin {Leonid Pishchulin Dblpgbxjgag}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+Crowd Activity Change Point Detection in Videos via Graph Stream Mining | Meng Yang {Meng Yang Dblpeexchgbyh}; Lida Rashidi {Lida Rashidi Dblpaixbaceh}; Sutharshan Rajasegarar {Sutharshan Rajasegarar Dblpigxdcah}; Christopher Leckie {Christopher Leckie Dblphdxbbdj}; Aravinda S. Rao {Aravinda S. Rao Dblpbdfxgfce}; Marimuthu Palaniswami {Marimuthu Palaniswami Dblpbaxfehh}

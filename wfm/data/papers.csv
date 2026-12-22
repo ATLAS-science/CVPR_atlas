@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,ConvMLP: Hierarchical Convolutional MLPs for Vision,Jiachen Li; Ali Hassani; Steven Walton; Humphrey Shi,,,wfm2023.txt
+1,2023,paper,Cali-NCE: Boosting Cross-modal Video Representation Learning with Calibrated Alignment,Nanxuan Zhao; Jianbo Jiao; Weidi Xie; Dahua Lin,,,wfm2023.txt
+1,2023,paper,Open-TransMind: A New Baseline and Benchmark for 1st Foundation Model Challenge of Intelligent Transportation,Yifeng Shi; Feng Lv; Xinliang Wang; Chunlong Xia; Shaojie Li; Shujie Yang; Teng Xi; Gang Zhang,,,wfm2023.txt
+2,2024,paper,How to Benchmark Vision Foundation Models for Semantic Segmentation?,Tommie Kerssies; Daan de Geus; Gijs Dubbelman,,,wfm2024.txt
+2,2024,paper,Exploring the Benefits of Vision Foundation Models for Unsupervised Domain Adaptation,Brunó Bence Englert; Fabrizio J. Piva; Tommie Kerssies; Daan de Geus; Gijs Dubbelman,,,wfm2024.txt

@@ -1,0 +1,19 @@
+# VCL-ViSU 2009, held with CVPR 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Adaptive object classification in surveillance system by exploiting scene context | Jitao Sang {Jitao Sang Dblpiexcig}; Zhen Lei {Zhen Lei Dblpffxbbcyb}; Shengcai Liao {Shengcai Liao Dblpbgxidbd}; Stan Z. Li {Stan Z. Li Dblplxstanzli}
+Multiple label prediction for image annotation with multiple Kernel correlation models | Oksana Yakhnenko {Oksana Yakhnenko Dblpdfxbic}; Vasant G. Honavar {Vasant G. Honavar Dblphxvasanthonavar}
+HANOLISTIC: A Hierarchical Automatic Image Annotation System Using Holistic Approach | Özge Öztimur Karadag {Özge Öztimur Karadag Dblpbddxjfcb}; Fatos T. Yarman-Vural {Fatos T. Yarman-Vural Dblpyxfatostyarmanvural}
+Combining appearance and motion for human action classification in videos | Paramveer S. Dhillon {Paramveer S. Dhillon Dblpdfxdjjd}; Sebastian Nowozin {Sebastian Nowozin Dblpbfxcdbc}; Christoph H. Lampert {Christoph H. Lampert Dblpghxcbdg}
+Using closed captions to train activity recognizers that improve video retrieval | Sonal Gupta {Sonal Gupta Dblpebxdeag}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Event detection using local binary pattern based dynamic textures | Yunqian Ma {Yunqian Ma Dblpcaxcghi}; Petr Císar {Petr Císar Dblpfcxbejh}
+Nonparametric bottom-up saliency detection by self-resemblance | Hae Jong Seo {Hae Jong Seo Dblpjfxdahb}; Peyman Milanfar {Peyman Milanfar Dblpeixgiic}
+Categorization in natural time-varying image sequences | Teresa Ko {Teresa Ko Dblpcixfjhc}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}; Deborah Estrin {Deborah Estrin Dblpexdeborahestrin}
+Content and context-based multi-label image annotation | Hong Lu {Hong Lu Dblpehxcdebyb}; Yingbin Zheng {Yingbin Zheng Dblpaexggjj}; Xiangyang Xue {Xiangyang Xue Dblpiexdhjb}; Yuejie Zhang {Yuejie Zhang Dblpajxfhig}
+Estimating object region from local contour configuration | Tetsuaki Suzuki {Tetsuaki Suzuki Dblpaaxibag}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
+Head and gaze dynamics in visual attention and context learning | Anup Doshi {Anup Doshi Dblpchxfcde}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}
+Efficient acquisition of human existence priors from motion trajectories | Hitoshi Habe {Hitoshi Habe Dblpajxedh}; Hidehito Nakagawa {Hidehito Nakagawa Dblpbhcxdfff}; Masatsugu Kidode {Masatsugu Kidode Dblpccxcfhj}
+Scenes vs. objects: A comparative study of two approaches to context based recognition | Andrew Rabinovich {Andrew Rabinovich Dblpibxebjd}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}
+Mining discriminative adjectives and prepositions for natural scene recognition | Bangpeng Yao {Bangpeng Yao Dblpcgxghfb}; Juan Carlos Niebles {Juan Carlos Niebles Dblpcgxgeh}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+Hierarchical audio-visual cue integration framework for activity analysis in intelligent meeting rooms | Shankar T. Shivappa {Shankar T. Shivappa Dblpgdxhhcj}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}; Bhaskar D. Rao {Bhaskar D. Rao Dblpdcxbeia}

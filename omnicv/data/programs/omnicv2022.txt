@@ -1,0 +1,11 @@
+# OmniCV 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/OmniCV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Rethinking Supervised Depth Estimation for 360° Panoramic Imagery | Lu He {Lu He Dblpiixheie}; Bing Jian {Bing Jian Dblpihxcid}; Yangming Wen {Yangming Wen Dblpcbexejij}; Haichao Zhu {Haichao Zhu Dblpgfxbcbj}; Kelin Liu {Kelin Liu Dblpdbfxgcec}; Weiwei Feng {Weiwei Feng Dblpbgcxdccf}; Shan Liu {Shan Liu Dblpejxecbfyb}
+SPIN: Simplifying Polar Invariance for Neural networks Application to vision-based irradiance forecasting | Quentin Paletta {Quentin Paletta Dblpcggxbfcb}; Anthony Hu {Anthony Hu Dblpccaxfdibyb}; Guillaume Arbod {Guillaume Arbod Dblpciexiajg}; Philippe Blanc {Philippe Blanc Dblphdxbajeb}; Joan Lasenby {Joan Lasenby Dblpgcxdidd}
+3D Room Layout Recovery Generalizing across Manhattan and Non-Manhattan Worlds | Haijing Jia {Haijing Jia Dblpdchxdfgd}; Hong Yi {Hong Yi Dblpdbxieh}; Hirochika Fujiki {Hirochika Fujiki Dblpdbfxfdcc}; Hengzhi Zhang {Hengzhi Zhang Dblpbfexdgfh}; Wei Wang {Wei Wang Dblpdfxhajc}; Makoto Odamaki {Makoto Odamaki Dblpcajxcbcc}
+Pose Estimation for Two-View Panoramas based on Keypoint Matching: a Comparative Study and Critical Analysis | Jeffri Murrugarra-Llerena {Jeffri Murrugarra-Llerena Dblpcjexihhj}; Thiago Lopes Trugillo da Silveira {Thiago Lopes Trugillo da Silveira Dblpbebxgbch}; Cláudio R. Jung {Cláudio R. Jung Dblpahxfhfe}
+HiMODE: A Hybrid Monocular Omnidirectional Depth Estimation Model | Masum Shah Junayed {Masum Shah Junayed Dblpccaxdjbf}; Arezoo Sadeghzadeh {Arezoo Sadeghzadeh Dblpcgcxgjaf}; Md Baharul Islam {Md Baharul Islam Dblpbhfxdhie}; Lai-Kuan Wong {Lai-Kuan Wong Dblpaexibaj}; Tarkan Aydin {Tarkan Aydin Dblpcfxhchb}
+A New Non-central Model for Fisheye Calibration | Radka Tezaur {Radka Tezaur Dblpbgjxjbfa}; Avinash Kumar {Avinash Kumar Dblpgfxgfcc}; Oscar Nestares {Oscar Nestares Dblpfbxehjh}
+Photometric Visual Gyroscope for Full-View Spherical Camera | Antoine N. André {Antoine N. André Dblpchbxdcfa}; Guillaume Caron {Guillaume Caron Dblpffxhhdg}

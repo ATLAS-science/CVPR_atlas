@@ -1,0 +1,6 @@
+# VOCVALC 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/VOCVALC (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Transformer-Based Text Detection in the Wild | Zobeir Raisi {Zobeir Raisi Dblpcghxbieg}; Mohamed A. Naiel {Mohamed A. Naiel Dblpgcxbaahc}; Georges Younes {Georges Younes Dblpbidxfaceyb}; Steven Wardell {Steven Wardell Dblpcghxbfgd}; John S. Zelek {John S. Zelek Dblpibxhaab}
+HSiPu2 - A New Human Physical Fitness Action Dataset for Recognition and 3D Reconstruction Evaluation | Chuanlei Zhang {Chuanlei Zhang Dblphjxbcjf}; Lixin Liu {Lixin Liu Dblphcxhgcd}; Minda Yao {Minda Yao Dblpcjjxajbh}; Wei Chen {Wei Chen Dblpcxweichendg}; Dufeng Chen {Dufeng Chen Dblpcjexbhdi}; Yuliang Wu {Yuliang Wu Dblpaaxfcef}

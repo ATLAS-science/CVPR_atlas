@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Hierarchical Semantic Segmentation with Autoregressive Language Modeling,Josh Myers-Dean; Brian L. Price; Yifei Fan; Danna Gurari,,,pixfoundation2025.txt
+1,2025,paper,Prompt-Guided Attention Head Selection for Focus-Oriented Image Retrieval,Yuji Nozawa; Yu-Chieh Lin; Kazumoto Nakamura; Youyang Ng,,,pixfoundation2025.txt
+1,2025,paper,"ITACLIP: Boosting Training-Free Semantic Segmentation with Image, Text, and Architectural Enhancements",M. Arda Aydin; Efe Mert Çirpar; Elvin Abdinli; Gozde Unal; Yusuf Hüseyin Sahin,,,pixfoundation2025.txt
+1,2025,paper,Show or Tell? A Benchmark To Evaluate Visual and Textual Prompts in Semantic Segmentation,Gabriele Rosi; Fabio Cermelli,,,pixfoundation2025.txt

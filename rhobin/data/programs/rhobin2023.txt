@@ -1,0 +1,7 @@
+# RHOBIN 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/RHOBIN (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+DeepRM: Deep Recurrent Matching for 6D Pose Refinement | Alexander Avery {Alexander Avery Dblpdcbxeecg}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}
+KBody: Towards general, robust, and aligned monocular whole-body estimation | Nikolaos Zioulis {Nikolaos Zioulis Dblpbgjxdedd}; James F. O'Brien {James F. O'Brien Dblpjgxfdcg}
+Pretrained Pixel-Aligned Reference Network for 3D Human Reconstruction | Gee-Sern Hsu {Gee-Sern Hsu Dblpgexdged}; Yu-Hong Lin {Yu-Hong Lin Dblpgdxeibh}; Chin-Cheng Chang {Chin-Cheng Chang Dblpdfexiibf}

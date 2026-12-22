@@ -1,0 +1,19 @@
+# All WMF workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2017, dates: "July 21-26, 2017", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W28", program: "wmf2017.txt", checked: true, host: cvpr}
+- {n: 2, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Media_Forensics", program: "wmf2019.txt", checked: true, host: cvpr}
+- {n: 3, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w39", program: "wmf2020.txt", checked: true, host: cvpr}
+- {n: 4, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/WMF", program: "wmf2021.txt", checked: true, host: cvpr}
+- {n: 5, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/WMF", program: "wmf2022.txt", checked: true, host: cvpr}
+- {n: 6, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/WMF", program: "wmf2023.txt", checked: true, host: cvpr}
+- {n: 7, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/WMF", program: "wmf2024.txt", checked: true, host: cvpr}

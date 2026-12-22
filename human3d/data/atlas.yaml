@@ -1,0 +1,24 @@
+# Settings of the Human Pose, Motion, Activities and Shape in 3D atlas. It has no repository of its own: it lives in
+# the folder human3d/ of the CVPR atlas, and its page is docs/human3d/
+# (build: ATLAS_SUB=human3d). Made by tools/import_workshops.py.
+id: human3d
+short: "Human Pose, Motion, Activities and Shape in 3D"
+name: "Workshop on Human Pose, Motion, Activities and Shape in 3D"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/human3d/
+intro: >-
+  Every circle is a person who gave a paper at Human Pose, Motion, Activities and Shape in 3D, the Workshop on Human Pose, Motion, Activities and Shape in 3D.
+  It is about the human body in 3D.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2018), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

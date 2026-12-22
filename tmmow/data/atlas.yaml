@@ -1,0 +1,24 @@
+# Settings of the TMM-OpenWorld atlas. It has no repository of its own: it lives in
+# the folder tmmow/ of the CVPR atlas, and its page is docs/tmmow/
+# (build: ATLAS_SUB=tmmow). Made by tools/import_workshops.py.
+id: tmmow
+short: "TMM-OpenWorld"
+name: "Workshop on Navigating the Future: Ensuring Trustworthiness in Multi-Modal Open-World Intelligence"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/tmmow/
+intro: >-
+  Every circle is a person who gave a paper at TMM-OpenWorld, the Workshop on Navigating the Future: Ensuring Trustworthiness in Multi-Modal Open-World Intelligence.
+  It is about large models that can be trusted.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,19 @@
+# ACVA 2003, held with CVPR 2003
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fast Fragment Assemblage Using Boundary Line and Surface Matching | Georgios Papaioannou {Georgios Papaioannou Dblpjcxgfjfyb}; Theoharis Theoharis {Theoharis Theoharis Dblpdaxgai}
+Archaeological Fragment Reconstruction Using Curve-Matching | Jonah C. McBride {Jonah C. McBride Dblpjbxgjbg}; Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}
+Profile-based Pottery Reconstruction | Martin Kampel {Martin Kampel Dblpahxdiag}; Robert Sablatnig {Robert Sablatnig Dblpfcxdacf}
+Accurately Estimating Sherd 3D Surface Geometry with Application to Pot Reconstruction | Andrew R. Willis {Andrew R. Willis Dblphcxecec}; Xavier Orriols {Xavier Orriols Dblpbhxeegf}; David B. Cooper {David B. Cooper Dblpdhxbaif}
+Deformable Model Based Shape Analysis Stone Tool Application | Kyoungju Park {Kyoungju Park Dblpacxbcaj}; April Nowell {April Nowell Dblpbhixffbe}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+Automatic 3D modeling of archaeological objects | Marco Andreetto {Marco Andreetto Dblpaxmarcoandreetto}; Nicola Brusco {Nicola Brusco Dblpchxhed}; Guido M. Cortelazzo {Guido M. Cortelazzo Dblpcxguidomcortelazzo}
+Design and Use of an In-Museum System for Artifact Capture | Holly E. Rushmeier {Holly E. Rushmeier Dblpbdxgfhb}; José Gomes {José Gomes Dblpbixhga}; Frank Giordano {Frank Giordano Dblpcfxbbcc}; Hisham El-Shishiny {Hisham El-Shishiny Dblpidxfcja}; Karen A. Magerlein {Karen A. Magerlein Dblpdaxcaji}; Fausto Bernardini {Fausto Bernardini Dblpchxejga}
+Low-Overlap Range Image Registration for Archaeological Applications | Luciano Silva {Luciano Silva Dblpgjxcdab}; Olga R. P. Bellon {Olga R. P. Bellon Dblpcgxdijc}; Kim L. Boyer {Kim L. Boyer Dblpgdxdbbh}; Paulo F. U. Gotardo {Paulo F. U. Gotardo Dblpddxecag}
+The Beauvais Cathedral Project | Peter K. Allen {Peter K. Allen Dblpaxpeterkallen}; Alejandro J. Troccoli {Alejandro J. Troccoli Dblpggxgdbe}; Benjamin Smith {Benjamin Smith Dblpeaxdbiayb}; Ioannis Stamos {Ioannis Stamos Dblpedxbjaf}; Stephen Murray {Stephen Murray Dblpbgxghge}
+Laser range imaging in archaeology: issues and results | Guy Godin {Guy Godin Dblpahxdfjf}; François Blais {François Blais Dblphhxbjjd}; Luc Cournoyer {Luc Cournoyer Dblpiixcbbj}; J.-Angelo Beraldin {J.-Angelo Beraldin Dblpfbxgaa}; Jacques Domey {Jacques Domey Dblpabxcfjh}; John Taylor {John Taylor Dblpbexcefb}; Marc Rioux {Marc Rioux Dblpfdxfghf}; Sabry F. El-Hakim {Sabry F. El-Hakim Dblpcdxdggf}
+Creating Virtual Buddha Statues through Observation | Katsushi Ikeuchi {Katsushi Ikeuchi Dblpeexehhb}; Atsushi Nakazawa {Atsushi Nakazawa Dblpacxcbfb}; Ko Nishino {Ko Nishino Dblpahxchag}; Takeshi Oishi {Takeshi Oishi Dblpghxcde}
+Image-based Automated Reconstruction of the Great Buddha of Bamiyan, Afghanistan | Armin Gruen {Armin Gruen Dblpfgxhghb}; Fabio Remondino {Fabio Remondino Dblpdcxgdae}; Li Zhang {Li Zhang Dblpijxfjjcyf}
+Realistic Textures for Virtual Anastylosis | Alexey Zalesny {Alexey Zalesny Dblpcgxcgia}; Dominik Auf der Maur {Dominik Auf der Maur Dblpdaxgdge}; Rupert Paget {Rupert Paget Dblpfjxbghf}; Maarten Vergauwen {Maarten Vergauwen Dblpaixdeji}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Drawing Accurate Ground Plans Using Optical Triangulation Data | Kevin Cain {Kevin Cain Dblpgbxdcac}; Philippe Martinez {Philippe Martinez Dblpgjxcbie}
+A photogrammetric process driven by an Expert System: A new approach for underwater archaeological surveying applied to the 'Grand Ribaud F' Etruscan wreck | Pierre Drap {Pierre Drap Dblphhxdeja}; Julien Seinturier {Julien Seinturier Dblpbfxjdii}; Luc Long {Luc Long Dblpbexcjej}

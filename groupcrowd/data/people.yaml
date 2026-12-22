@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alberto-del-bimbo-dblpbxalbertodelbimbo, dblp: "b/AlbertoDelBimbo"}
+  - {id: name:alessandro-perina-dblpfexbbjf, dblp: "54/1195"}
+  - {id: name:arash-vahdat-dblpjcxibai, dblp: "92/8108"}
+  - {id: name:federico-bartoli-dblpbffxdbba, dblp: "155/3110"}
+  - {id: name:francesco-setti-dblpjjxijbe, dblp: "99/8914"}
+  - {id: name:francesco-solera-dblpbddxjeca, dblp: "133/9420"}
+  - {id: name:giuseppe-lisanti-dblpbexigbi, dblp: "14/8618"}
+  - {id: name:greg-mori-dblpmxgregmori, dblp: "m/GregMori"}
+  - {id: name:guang-tong-zhou-dblpdhxidbf, dblp: "37/8315"}
+  - {id: name:hamed-kiani-dblpbbjxadgd, dblp: "119/0363"}
+  - {id: name:hossein-hajimirsadeghi-dblpgexibdb, dblp: "64/8131"}
+  - {id: name:larry-s-davis-dblpdxlarrysdavis, dblp: "d/LarrySDavis"}
+  - {id: name:li-wei-dblpcdxbej, dblp: "23/149"}
+  - {id: name:lorenzo-seidenari-dblpgdxibai, dblp: "63/8108"}
+  - {id: name:mahmood-fathy-dblpiexcjj, dblp: "84/299"}
+  - {id: name:marco-cristani-dblpfixcibb, dblp: "58/2811"}
+  - {id: name:mehran-khodabandeh-dblpbfjxcagf, dblp: "159/2065"}
+  - {id: name:mehrsan-javan-roshtkhari-dblpgbxbgj, dblp: "61/169"}
+  - {id: name:mohammad-sabokrou-dblpbgdxcada, dblp: "163/2030"}
+  - {id: name:mojtaba-hosseini-dblphhxegcd, dblp: "77/4623"}
+  - {id: name:r-venkatesh-babu-dblpcaxgcij, dblp: "20/6289"}
+  - {id: name:reinhard-klette-dblpkxreinhardklette, dblp: "k/ReinhardKlette"}
+  - {id: name:rita-cucchiara-dblpcxritacucchiara, dblp: "c/RitaCucchiara"}
+  - {id: name:sadegh-mohammadi-dblpbfjxbbgbyb, dblp: "159/1161-1"}
+  - {id: name:sameh-khamis-dblpbbhxeifa, dblp: "117/4850"}
+  - {id: name:shishir-k-shah-dblpifxigbd, dblp: "85/8613"}
+  - {id: name:simone-calderara-dblpbdxecc, dblp: "13/422"}
+  - {id: name:srinivas-s-kruthiventi-dblpbgcxgbid, dblp: "162/6183"}
+  - {id: name:stephen-se-dblpehxecba, dblp: "47/4210"}
+  - {id: name:svebor-karaman-dblphjxidbh, dblp: "79/8317"}
+  - {id: name:vittorio-murino-dblpgcxghja, dblp: "62/6790"}

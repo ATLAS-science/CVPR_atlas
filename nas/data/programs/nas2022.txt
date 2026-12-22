@@ -1,0 +1,10 @@
+# NAS 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/NAS (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Network Amplification with Efficient MACs Allocation | Chuanjian Liu {Chuanjian Liu Dblpcdjxeaba}; Kai Han {Kai Han Dblpfbxehfhyc}; An Xiao {An Xiao Dblpbcexbccf}; Ying Nie {Ying Nie Dblpddxifig}; Wei Zhang {Wei Zhang Dblpbaxeggbybjg}; Yunhe Wang {Yunhe Wang Dblpgdxicbhyb}
+Searching for Energy-Efficient Hybrid Adder-Convolution Neural Networks | Wenshuo Li {Wenshuo Li Dblpbiixadbi}; Xinghao Chen {Xinghao Chen Dblpdaxejdhyb}; Jinyu Bai {Jinyu Bai Dblpccexfgih}; Xuefei Ning {Xuefei Ning Dblpcacxjfcf}; Yunhe Wang {Yunhe Wang Dblpgdxicbhyb}
+Less is More: Proxy Datasets in NAS approaches | Brian B. Moser {Brian B. Moser Dblpceixfgib}; Federico Raue {Federico Raue Dblpbgjxeiia}; Jörn Hees {Jörn Hees Dblpedxheab}; Andreas Dengel {Andreas Dengel Dblpdxandreasdengel}
+SpiderNet: Hybrid Differentiable-Evolutionary Architecture Search via Train-Free Metrics | Rob Geada {Rob Geada Dblpcghxffcg}; Andrew Stephen McGough {Andrew Stephen McGough Dblpmxasmcgough}
+Hot-started NAS for Task-specific Embedded Applications | Lotte Hendrickx {Lotte Hendrickx Dblpdchxddjh}; Wiebe Van Ranst {Wiebe Van Ranst Dblpbhaxeage}; Toon Goedemé {Toon Goedemé Dblpbdxbadc}
+DNAS: A Decoupled Global Neural Architecture Search Method | Kepeng Xu {Kepeng Xu Dblpcehxebib}; Gang He {Gang He Dblpjgxdbidyc}

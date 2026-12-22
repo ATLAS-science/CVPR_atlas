@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,HierSum: A Global and Local Attention Mechanism for Video Summarization,Apoorva Beedu; Irfan Essa,,,ai4rwc2026.txt
+1,2026,paper,Opinion Mining and Dynamic Topic Modeling in Streaming Public Discourse with LLMs,Rite Bo; Deming Guo; Hongda Zhang; Zhiqi Zhang; Lida Shi; Hao Xu; Daqian Shi,,,ai4rwc2026.txt
+1,2026,paper,Zero-Shot Chinese Character Recognition via Global-Local Dual-Branch Alignment and Hierarchical Inference,Wei Cao; Hao Xu; Xiaolei Diao,,,ai4rwc2026.txt
+1,2026,paper,Can LLM-Generated Text Empower Surgical Vision-Language Pre-training?,Chengan Che; Chao Wang; Jiayuan Huang; Xinyue Chen; Luis C. Garcia-Peraza-Herrera,,,ai4rwc2026.txt
+1,2026,paper,Ultrasound-led stratification of carpal tunnel syndrome reveals structure-function mismatch,Jishizhan Chen; Daqian Shi; Jiaqi Su; Xiaohai Huang; Yun Qian,,,ai4rwc2026.txt
+1,2026,paper,"Look, Reason, Defuse: Bridging Perception and Domain Knowledge for Real-World Unexploded Ordnance Identification",Gheorghe Marian Craioveanu; Grigore Stamatescu; Olga Saukh,,,ai4rwc2026.txt
+1,2026,paper,Crowdsourcing of Real-world Image Annotation via Visual Properties,Xiaolei Diao; Fausto Giunchiglia,,,ai4rwc2026.txt
+1,2026,paper,AOI-SSL: Self-Supervised Framework for Efficient Segmentation of Wire-bonded Semiconductors In Optical Inspection,Joaquín Figueira; Rob van Gastel; Giacomo D'Amicantonio; Zhuoran Liu; Ioan Gabriel Bucur; Faysal Boughorbel; Egor Bondarev,,,ai4rwc2026.txt
+1,2026,paper,WildFireVQA: A Large-Scale Radiometric Thermal VQA Benchmark for Aerial Wildfire Monitoring,Mobin Habibpour; Niloufar Alipour Talemi; John Spodnik; Camren J Khoury; Fatemeh Afghah,,,ai4rwc2026.txt
+1,2026,paper,Z-IRIS: Zero-Shot Road Presence Detection in Aerial Tiles via Segment Proposals and Vision-Language Scoring,Janos Horvath,,,ai4rwc2026.txt
+1,2026,paper,"VisText-Mosquito: A Unified Multimodal Dataset for Visual Detection, Segmentation, and Textual Explanation on Mosquito Breeding Sites",Md. Adnanul Islam; Md. Faiyaz Abdullah Sayeedi; Md. Asaduzzaman Shuvo; Shahanur Rahman Bappy; Muhammad Ziaur Rahman; Md Asiful Islam; Swakkhar Shatabda,,,ai4rwc2026.txt
+1,2026,paper,"R3PM-Net: Real-time, Robust, Real-world Point Matching Network",Yasaman Kashefbahrami; Erkut Akdag; Panagiotis Meletis; Evgeniya Balmashnova; Dip Goswami; Egor Bondarau,,,ai4rwc2026.txt
+1,2026,paper,Event-Level Detection of Surgical Instrument Handovers in Videos with Interpretable Vision Model,Katerina Katsarou; George Zountsas; Karam Tomotaki-Dawoud; Alex Ehrenhoefer; Paul Chojecki; David Przewozny; Detlef Runde; Igor Maximilian Sauer; Amira Mouakher; Sebastian Bosse,,,ai4rwc2026.txt
+1,2026,paper,Refining Image-to-3D Foundation Models via Geometric Supervision for Industrial Plant Reconstruction,SangEun Lee; Wonseok Chae; Hoyoung Yoo; Geunyong Kim; NackWoo Kim; Hyeonjin Kim,,,ai4rwc2026.txt
+1,2026,paper,Boxes2Pixels: Learning Defect Segmentation from Noisy SAM Masks,Camile Lendering; Erkut Akdag; Egor Bondarau,,,ai4rwc2026.txt
+1,2026,paper,Layout-Aware Representation Learning for Open-Set ID Fraud Discovery,Jinxing Li; Nicholas Ren; Cathy Chang; Hongkai Pan; Daniel George,,,ai4rwc2026.txt
+1,2026,paper,"VisChainBench: Benchmarking Multi-Image, Multi-Turn Visual Reasoning Beyond Language Priors for Real-World AI Challenges",Wenbo Lyu; Yingjun Du; Jinglin Zhao; Xiantong Zhen; Ling Shao,,,ai4rwc2026.txt
+1,2026,paper,Stop Position Ranking: Safety Benchmarking of Automated Drive Systems for Picking up Passengers,Gaëtan Margueritte; Pacharapon Arpanantikul; Anirudh Kondapally; Benedict Magnus Runte; Kentaro Yamada; Hitomi Yanaka,,,ai4rwc2026.txt
+1,2026,paper,GazeVLM: A Vision-Language Model for Multi-Task Gaze Understanding,Athul M Mathew; Haithem Hermassi; Thariq Kadavil; Arshad Ali Khan,,,ai4rwc2026.txt
+1,2026,paper,PathoFusion: Scalable Multimodal Foundations for Integrating Clinical and Preclinical Imaging Analyses in Real-World Pharmaceutical discovery workflows,Arijit Patra; Phil Scordis,,,ai4rwc2026.txt
+1,2026,paper,"Towards AI Alignment for Medical Imaging: A Unified Framework for Cross-Modal Fairness, Uncertainty Quantification, and Robustness",Arijit Patra,,,ai4rwc2026.txt
+1,2026,paper,How CT Window Configurations Affect the Grading Performance of 3D Radiology diagnostics,Bo Peng; Chao Xu; Boyu Chen; Daqian Shi,,,ai4rwc2026.txt
+1,2026,paper,SynthPID: P&ID digitization from Topology-Preserving Synthetic Data,Suraj Prasad; Pinak Mahapatra,,,ai4rwc2026.txt
+1,2026,paper,Rethinking Data Augmentation for Multi-View Underwater Species Dataset: A Data-Centric Analysis of Feature Space Study,Mushfika Sharmin Rahman; Greg Hamerly,,,ai4rwc2026.txt
+1,2026,paper,Hyperbolic Twins: Efficient Finetuning Vision Language Model for Few-Shot Learning via Hyperbolic Geometry,Teng Jiek See,,,ai4rwc2026.txt
+1,2026,paper,From Pixels to Semantics: A Multi-Stage AI Framework for Structural Damage Detection in Satellite Imagery,Bijay Shakya; Catherine Hoier; Khandaker Mamun Ahmed,,,ai4rwc2026.txt
+1,2026,paper,Log-Gated Dual-Path Conditioning Framework for Multimodal Geological Core Image Generation,Daqian Shi; Cedric M John,,,ai4rwc2026.txt
+1,2026,paper,RAG4Outcome: A Retrieval-Augmented Multimodal Framework for Prognostic Prediction in Chronic Osteomyelitis,Daqian Shi; Pei Han; Jishizhan Chen; Yang Wang; Xiaolei Diao; Xianyou Zheng; Pengfei Cheng,,,ai4rwc2026.txt
+1,2026,paper,DRCoD: Toward Robust Continual Learning of Diffusion Models for Tire Manufacturing Prototyping,Jisu Shin; Sol Lee; Sungrae Hong; A young Kim; Youngbin You; Jeongheon Park; Jungsoo Oh; Mun Yi,,,ai4rwc2026.txt
+1,2026,paper,HyperRealm: Hyperbolic Vision Language Models for Real-World Hierarchical Multimodal Understanding,Sarthak Srivastava; Kathy Wu,,,ai4rwc2026.txt
+1,2026,paper,STONE: Stable Optimization in Noisy Environments for Robust Vision-Language Models,Sarthak Srivastava; Kathy Wu,,,ai4rwc2026.txt
+1,2026,paper,Improving Efficiency and Reliability of Computer Vision Models in Real-World Deployment with MX Quantization,Jinghao Wen; Ruixuan Wang; Shaohuang Wang; Xun Jiao,,,ai4rwc2026.txt
+1,2026,paper,SinSEMI: A One-Shot Image Generation Model and Data-Efficient Evaluation Framework for Semiconductor Inspection Equipment,ChunLiang Wu; Xiaochun Li,,,ai4rwc2026.txt
+1,2026,paper,Omni-NegCLIP: Enhancing CLIP with Front-Layer Contrastive Fine-Tuning for Comprehensive Negation Understanding,Jingqi Xu,,,ai4rwc2026.txt
+1,2026,paper,Zero-Shot Polyp Detection in Open-World Endoscopy via A Cascaded Detector-Verifier Framework,Shengkai Xu; Junqiao Wang; Kunyu Wu; Yimeng Wan; Yuqi Ouyang,,,ai4rwc2026.txt
+1,2026,paper,Cross-Source Supervision for Bone Infection Segmentation in Dual-Modality PET-CT,Zonglin Yang; Xiaolei Diao; Jishizhan Chen; Man Xiaozhuang; Wei Kong; Gen Wen; Pengfei Cheng; Daqian Shi,,,ai4rwc2026.txt
+1,2026,paper,FruitEnsemble: MLLM-Guided Arbitration for Heterogeneous ensemble in Fine-Grained Fruit Recognition,Enhui Yu; Junhui Li; Ruitong Lu; Jialu Li; Youshan Zhang,,,ai4rwc2026.txt
+1,2026,paper,MOTOR-Bench: A Real-world Dataset and Multi-agent Framework for Zero-shot Human Mental State Understanding,Xiaoyu Yuan; Niklas Heikkala; Tiina Törmänen; Hanna Järvenoja; Guoying Zhao; Haoyu Chen,,,ai4rwc2026.txt

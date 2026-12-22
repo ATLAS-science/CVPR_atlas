@@ -1,0 +1,10 @@
+# CNWASA 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W17 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Exploring Structural Information and Fusing Multiple Features for Person Re-identification | Yang Hu {Yang Hu Dblpedxegif}; Shengcai Liao {Shengcai Liao Dblpbgxidbd}; Zhen Lei {Zhen Lei Dblpffxbbcyb}; Dong Yi {Dong Yi Dblpgaxbich}; Stan Z. Li {Stan Z. Li Dblplxstanzli}
+Grouping Crowd-Sourced Mobile Videos for Cross-Camera Tracking | Nathan Frey {Nathan Frey Dblpbebxbchh}; Matthew Antone {Matthew Antone Dblpbbhxicjh}
+A Temporal Scheme for Fast Learning of Image-Patch Correspondences in Realistic Multi-camera Setups | Jens Eisenbach {Jens Eisenbach Dblpbdgxadbb}; Christian Conrad {Christian Conrad Dblpfgxchei}; Rudolf Mester {Rudolf Mester Dblpaexchch}
+Target Trajectory Prediction in PTZ Camera Networks | Vahab Akbarzadeh {Vahab Akbarzadeh Dblpjcxhabb}; Christian Gagné {Christian Gagné Dblpiaxfaieyb}; Marc Parizeau {Marc Parizeau Dblpgfxfdia}
+Tracking in Wide Area Motion Imagery Using Phase Vector Fields | Varun Santhaseelan {Varun Santhaseelan Dblpiaxjidf}; Vijayan K. Asari {Vijayan K. Asari Dblphbxdfbi}
+Tracking People across Multiple Non-overlapping RGB-D Sensors | Emilio J. Almazan {Emilio J. Almazan Dblpcebxjgbh}; Graeme A. Jones {Graeme A. Jones Dblpedxebgb}

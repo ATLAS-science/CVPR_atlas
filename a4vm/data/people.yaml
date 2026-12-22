@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-htet-kyaw-dblpdiixbbfc, dblp: "388/1152"}
+  - {id: name:alona-strugatski-dblpbbhxdfie, dblp: "117/3584"}
+  - {id: name:andong-hua-dblpdgexabab, dblp: "364/0101"}
+  - {id: name:anthony-yang-dblpceexcebh, dblp: "244/2417"}
+  - {id: name:balaji-vasan-srinivasan-dblpdbxebic, dblp: "31/4182"}
+  - {id: name:bingli-zhang-dblpecxbbede, dblp: "42/11434"}
+  - {id: name:chao-dong-dblpbgxbchi, dblp: "16/1278"}
+  - {id: name:gedas-bertasius-dblpbffxjhid, dblp: "155/9783"}
+  - {id: name:guozhong-zhang-dblpegxcgcb, dblp: "46/2621"}
+  - {id: name:heather-yu-dblpfixbifi, dblp: "58/1858"}
+  - {id: name:kaijie-chen-dblpbexhhcj, dblp: "14/7729"}
+  - {id: name:kenan-tang-dblpdbexfhjb, dblp: "314/5791"}
+  - {id: name:krishna-roy-dblpebcxfhch, dblp: "412/5727"}
+  - {id: name:lenin-ravindranath-sivalingam-dblpccxeefd, dblp: "22/4453"}
+  - {id: name:marc-niethammer-dblpiixddae, dblp: "88/3304"}
+  - {id: name:ning-lyu-dblpcbcxhffe, dblp: "212/7554"}
+  - {id: name:nurislam-tursynbek-dblpcahxjjfd, dblp: "207/9953"}
+  - {id: name:praveen-arunshankar-dblpedexiaac, dblp: "434/8002"}
+  - {id: name:sagi-eppel-dblpbeexhfji, dblp: "144/7598"}
+  - {id: name:sosmita-paul-dblpeefxehgd, dblp: "445/4763"}
+  - {id: name:srikrishna-karanam-dblpbgbxgbba, dblp: "161/6110"}
+  - {id: name:tripti-shukla-dblpdbgxfajg, dblp: "316/5096"}
+  - {id: name:weixiong-sun-dblpedexjhgg, dblp: "434/9766"}
+  - {id: name:xiang-yin-dblpbixbacc, dblp: "18/1022"}
+  - {id: name:yao-qin-dblpggxbaecayb, dblp: "66/10420-1"}
+  - {id: name:zhiqiang-lao-dblpjbxhcb, dblp: "91/721"}

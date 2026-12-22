@@ -1,0 +1,8 @@
+# DynaVis 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/DynaVis (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Dynamic Appearance Modelling From Minimal Cameras | Lewis Bridgeman {Lewis Bridgeman Dblpcfaxfgfd}; Jean-Yves Guillemaut {Jean-Yves Guillemaut Dblpjixddj}; Adrian Hilton {Adrian Hilton Dblpgdxde}
+Consistent 3D Human Shape From Repeatable Action | Keisuke Shibata {Keisuke Shibata Dblpdaaxhaje}; Sangeun Lee {Sangeun Lee Dblpfjxgj}; Shohei Nobuhara {Shohei Nobuhara Dblpccxeage}; Ko Nishino {Ko Nishino Dblpahxchag}
+Temporal Consistency Loss for High Resolution Textured and Clothed 3D Human Reconstruction From Monocular Video | Akin Caliskan {Akin Caliskan Dblpbijxdjbg}; Armin Mustafa {Armin Mustafa Dblpedxbabgj}; Adrian Hilton {Adrian Hilton Dblpgdxde}
+Super-Resolution Appearance Transfer for 4D Human Performances | Marco Pesavento {Marco Pesavento Dblpchgxcehd}; Marco Volino {Marco Volino Dblpbdbxagbc}; Adrian Hilton {Adrian Hilton Dblpgdxde}

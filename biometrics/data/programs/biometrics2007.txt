@@ -1,0 +1,29 @@
+# Biometrics 2007, held with CVPR 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Pose and Illumination Invariant Face Recognition in Video | Yilei Xu {Yilei Xu Dblpiixgbcd}; Amit K. Roy-Chowdhury {Amit K. Roy-Chowdhury Dblpcxamitkroychowdhury}; Keyur Patel {Keyur Patel Dblpifxeghc}
+Online Appearance Model Learning for Video-Based Face Recognition | Liang Liu {Liang Liu Dblpbaxgbhi}; Yunhong Wang {Yunhong Wang Dblpjfxgcfb}; Tieniu Tan {Tieniu Tan Dblptxtieniutan}
+Face Recognition in Video: Adaptive Fusion of Multiple Matchers | Unsang Park {Unsang Park Dblpihxbcij}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}; Arun Ross {Arun Ross Dblprxarunross}
+Non-intrusive Iris Image Capturing System Using Light Stripe Projection and Pan-Tilt-Zoom Camera | Sowon Yoon {Sowon Yoon Dblpchxbfie}; Ho Gi Jung {Ho Gi Jung Dblpfixgeie}; Jae Kyu Suhr {Jae Kyu Suhr Dblpagxfaaa}; Jaihie Kim {Jaihie Kim Dblpdhxgdcb}
+On the Efficacy of Correcting for Refractive Effects in Iris Recognition | Jeffery R. Price {Jeffery R. Price Dblpijxefig}; Timothy F. Gee {Timothy F. Gee Dblpdfxdagf}; Vincent C. Paquit {Vincent C. Paquit Dblpbbxdafc}; Kenneth W. Tobin {Kenneth W. Tobin Dblpgaxedeh}
+Automated Individualization of Deformable Eye Region Model and Its Application to Eye Motion Analysis | Tsuyoshi Moriyama {Tsuyoshi Moriyama Dblpjdxcjji}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Anonymous and Revocable Fingerprint Recognition | Faisal Farooq {Faisal Farooq Dblpaaxegjh}; Ruud M. Bolle {Ruud M. Bolle Dblpcdxeacd}; Tsai-Yang Jea {Tsai-Yang Jea Dblpgexgbce}; Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}
+Real-time Automatic Deceit Detection from Involuntary Facial Expressions | Zhi Zhang {Zhi Zhang Dblpdgxffje}; Vartika Singh {Vartika Singh Dblpajxfhid}; Thomas E. Slowe {Thomas E. Slowe Dblpeixjfh}; Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf}; Venugopal Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+Using Genetic Algorithms to Improve Matching Performance of Changeable biometrics from Combining PCA and ICA Methods | MinYi Jeong {MinYi Jeong Dblpaexghjd}; Jeung-Yoon Choi {Jeung-Yoon Choi Dblpbfxbbbh}; Jaihie Kim {Jaihie Kim Dblpdhxgdcb}
+Secure Biometric Templates from Fingerprint-Face Features | Yagiz Sutcu {Yagiz Sutcu Dblpifxebid}; Qiming Li {Qiming Li Dblpagxfigj}; Nasir D. Memon {Nasir D. Memon Dblpijxgebj}
+Fusion of Palmprint and Palm Vein Images for Person Recognition Based on "Laplacianpalm" Feature | Jian-Gang Wang {Jian-Gang Wang Dblpeaxfdadyb}; Wei-Yun Yau {Wei-Yun Yau Dblpbfxgibj}; Andy Suwandy {Andy Suwandy Dblpajxddaf}; Eric Sung {Eric Sung Dblpgdxcefc}
+A Novel Approach to Improve Biometric Recognition Using Rank Level Fusion | Jay R. Bhatnagar {Jay R. Bhatnagar Dblpcjfxhccd}; Ajay Kumar {Ajay Kumar Dblpifxeghayb}; Nipun Saggar {Nipun Saggar Dblphdxgghe}
+Multi-modal Person Identification in a Smart Environment | Hazim Kemal Ekenel {Hazim Kemal Ekenel Dblpcgxbdjg}; Mika Fischer {Mika Fischer Dblpcdxggff}; Qin Jin {Qin Jin Dblpehxcgha}; Rainer Stiefelhagen {Rainer Stiefelhagen Dblpdbxegjj}
+Improving Iris Identification using User Quality and Cohort Information | Arun Passi {Arun Passi Dblpghxfaed}; Ajay Kumar {Ajay Kumar Dblpifxeghayb}
+Biometric Authentication using Finger-Back Surface | Ch. Ravikanth {Ch. Ravikanth Dblpjcxfcbd}; Ajay Kumar {Ajay Kumar Dblpifxeghayb}
+A Robust Warping Method for Fingerprint Matching | Dongjin Kwon {Dongjin Kwon Dblpjixehbi}; Il Dong Yun {Il Dong Yun Dblpghxbdgh}; Sang Uk Lee {Sang Uk Lee Dblplxsanguklee}
+A Component-Based Approach to Hand Verification | Gholamreza Amayeh {Gholamreza Amayeh Dblpfcxhif}; George Bebis {George Bebis Dblpdixgcab}; Ali Erol {Ali Erol Dblpahxdjfa}; Mircea Nicolescu {Mircea Nicolescu Dblpihxece}
+Are Digraphs Good for Free-Text Keystroke Dynamics? | Terence Sim {Terence Sim Dblphixdjc}; Rajkumar Janakiraman {Rajkumar Janakiraman Dblpdhxccif}
+Facial Expression Biometrics Using Tracker Displacement Features | Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf}; Thomas E. Slowe {Thomas E. Slowe Dblpeixjfh}; Zhi Zhang {Zhi Zhang Dblpdgxffje}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+Improving Variance Estimation in Biometric Systems | Ross J. Micheals {Ross J. Micheals Dblpjbxfcdj}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Recognizing Faces of Moving People by Hierarchical Image-Set Matching | Masashi Nishiyama {Masashi Nishiyama Dblpacxcfdd}; Mayumi Yuasa {Mayumi Yuasa Dblpecxggih}; Tomoyuki Shibata {Tomoyuki Shibata Dblpidxdbj}; Tomokazu Wakasugi {Tomokazu Wakasugi Dblpihxfgja}; Tomokazu Kawahara {Tomokazu Kawahara Dblphcxfcjc}; Osamu Yamaguchi {Osamu Yamaguchi Dblphgxbace}
+Robustness of the New Owner-Tester Approach for Face Identification Experiments | Wai Han Ho {Wai Han Ho Dblpgjxfjjd}; Paul Andrew Watters {Paul Andrew Watters Dblpifxbajbb}; Dominic R. Verity {Dominic R. Verity Dblpghxfihj}
+Kernel Fukunaga-Koontz Transform Subspaces For Enhanced Face Recognition | Yung-hui Li {Yung-hui Li Dblpjhxbjcg}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+An Active Illumination and Appearance (AIA) Model for Face Alignment | Fatih Kahraman {Fatih Kahraman Dblphexgjib}; Muhittin Gökmen {Muhittin Gökmen Dblpgxmuhittingokman}; Sune Darkner {Sune Darkner Dblpafxfjii}; Rasmus Larsen {Rasmus Larsen Dblpbaxbbicyb}
+Robust Face Alignment for Illumination and Pose Invariant Face Recognition | Fatih Kahraman {Fatih Kahraman Dblphexgjib}; Binnur Kurt {Binnur Kurt Dblpdhxegbg}; Muhittin Gökmen {Muhittin Gökmen Dblpgxmuhittingokman}

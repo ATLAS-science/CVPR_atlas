@@ -1,0 +1,10 @@
+# VOCVALC 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W10 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Scene-Text-Detection Method Robust Against Orientation and Discontiguous Components of Characters | Rei Endo {Rei Endo Dblpdgxhfie}; Yoshihiko Kawai {Yoshihiko Kawai Dblphexfbei}; Hideki Sumiyoshi {Hideki Sumiyoshi Dblpeixie}; Masanori Sano {Masanori Sano Dblpacxfibj}
+Uncertainty Quantification of Lucas Kanade Feature Track and Application to Visual Odometry | Xue Iuan Wong {Xue Iuan Wong Dblpcafxdjfi}; Manoranjan Majji {Manoranjan Majji Dblpbfixggea}
+Cluster-Wise Ratio Tests for Fast Camera Localization | Raúl Díaz {Raúl Díaz Dblpbggxbbhi}; Charless C. Fowlkes {Charless C. Fowlkes Dblpjaxebfh}
+Ground Truth Accuracy and Performance of the Matching Pipeline | Josef Maier {Josef Maier Dblpcexjje}; Martin Humenberger {Martin Humenberger Dblpfdxciha}; Oliver Zendel {Oliver Zendel Dblpbeaxedeb}; Markus Vincze {Markus Vincze Dblpcdxgafg}
+EgoTracker: Pedestrian Tracking with Re-identification in Egocentric Videos | Jyoti Nigam {Jyoti Nigam Dblpcafxdiij}; Renu M. Rameshan {Renu M. Rameshan Dblpibxbagji}
+Probabilistic Global Scale Estimation for MonoSLAM Based on Generic Object Detection | Edgar Sucar {Edgar Sucar Dblpcaaxigce}; Jean-Bernard Hayet {Jean-Bernard Hayet Dblpgixdejc}

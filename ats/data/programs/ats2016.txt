@@ -1,0 +1,10 @@
+# Automatic Traffic Surveillance 2016, held with CVPR 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W25 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Vehicle Re-identification for Automatic Video Traffic Surveillance | Dominik Zapletal {Dominik Zapletal Dblpbjbxjdhd}; Adam Herout {Adam Herout Dblpcfxegj}
+Semantic Depth Map Fusion for Moving Vehicle Detection in Aerial Video | Mahdieh Poostchi {Mahdieh Poostchi Dblpihxfgcc}; Hadi Aliakbarpour {Hadi Aliakbarpour Dblpcjxibce}; Raphael Viguier {Raphael Viguier Dblpbhdxhbfa}; Filiz Bunyak {Filiz Bunyak Dblpagxdbhc}; Kannappan Palaniappan {Kannappan Palaniappan Dblpcbxhaa}; Guna Seetharaman {Guna Seetharaman Dblpdixfajj}
+Towards Semantic Understanding of Surrounding Vehicular Maneuvers: A Panoramic Vision-Based Framework for Real-World Highway Studies | Miklas S. Kristoffersen {Miklas S. Kristoffersen Dblpbigxbiaa}; Jacob V. Dueholm {Jacob V. Dueholm Dblpbigxbhac}; Ravi Kumar Satzoda {Ravi Kumar Satzoda Dblpbdxbjbi}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}; Andreas Møgelmose {Andreas Møgelmose Dblpbccxdead}; Thomas B. Moeslund {Thomas B. Moeslund Dblpbcxghib}
+The Counting App, or How to Count Vehicles in 500 Hours of Video | Adrien Lessard {Adrien Lessard Dblpbjbxjeaf}; François Bélisle {François Bélisle Dblpabxbeai}; Guillaume-Alexandre Bilodeau {Guillaume-Alexandre Bilodeau Dblpjaxcafe}; Nicolas Saunier {Nicolas Saunier Dblpijxceeb}
+Analyzing Wheels of Vehicles in Motion Using Laser Scanning | Andreas Møgelmose {Andreas Møgelmose Dblpbccxdead}; Thomas B. Moeslund {Thomas B. Moeslund Dblpbcxghib}
+Fast Classification of Empty and Occupied Parking Spaces Using Integral Channel Features | Martin Ahrnbom {Martin Ahrnbom Dblpbjbxjeae}; Kalle Åström {Kalle Åström Dblpefxcajh}; Mikael G. Nilsson {Mikael G. Nilsson Dblpbhaxjaeb}

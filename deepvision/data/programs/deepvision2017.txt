@@ -1,0 +1,13 @@
+# DeepVision 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W37 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Concurrence-Aware Long Short-Term Sub-Memories for Person-Person Action Recognition | Xiangbo Shu {Xiangbo Shu Dblpbgjxdeba}; Jinhui Tang {Jinhui Tang Dblphfxbada}; Guo-Jun Qi {Guo-Jun Qi Dblpebxjed}; Yan Song {Yan Song Dblpajxbdjiyf}; Zechao Li {Zechao Li Dblpfbxigjd}; Liyan Zhang {Liyan Zhang Dblpfexefjgyb}
+Crowd-11: A Dataset for Fine Grained Crowd Behaviour Analysis | Camille Dupont {Camille Dupont Dblpcafxdiih}; Luis Tobias {Luis Tobias Dblpbjixjeaf}; Bertrand Luvison {Bertrand Luvison Dblpeexeaej}
+Temporal Domain Neural Encoder for Video Representation Learning | Hao Hu {Hao Hu Dblpghxgjceyba}; Zhaowen Wang {Zhaowen Wang Dblpeexgahg}; Joon-Young Lee {Joon-Young Lee Dblpjexjjij}; Zhe Lin {Zhe Lin Dblpecxbgiayb}; Guo-Jun Qi {Guo-Jun Qi Dblpebxjed}
+Recurrent Memory Addressing for Describing Videos | Arnav Kumar Jain {Arnav Kumar Jain Dblpbjaxhicg}; Abhinav Agarwalla {Abhinav Agarwalla Dblpbjaxhaag}; Kumar Krishna Agrawal {Kumar Krishna Agrawal Dblpbjaxhbbb}; Pabitra Mitra {Pabitra Mitra Dblpmxpabitramitra}
+Temporally Steered Gaussian Attention for Video Understanding | Shagan Sah {Shagan Sah Dblpbicxegca}; Thang Nguyen {Thang Nguyen Dblpfaxidhiyf}; Miguel Domínguez {Miguel Domínguez Dblpdixfgbj}; Felipe Petroski Such {Felipe Petroski Such Dblpbjixagii}; Raymond W. Ptucha {Raymond W. Ptucha Dblphbxggfg}
+SANet: Structure-Aware Network for Visual Tracking | Heng Fan {Heng Fan Dblpcaxbabcayb}; Haibin Ling {Haibin Ling Dblpjdxdeii}
+Fixation Prediction in Videos Using Unsupervised Hierarchical Features | Julius Wang {Julius Wang Dblpcafxdiid}; Hamed R. Tavakoli {Hamed R. Tavakoli Dblphgxiagg}; Jorma Laaksonen {Jorma Laaksonen Dblphbxehai}
+Learning Latent Temporal Connectionism of Deep Residual Visual Abstractions for Identifying Surgical Tools in Laparoscopy Procedures | Kaustuv Mishra {Kaustuv Mishra Dblpcafxdijf}; Rachana Sathish {Rachana Sathish Dblpcafxdjgc}; Debdoot Sheet {Debdoot Sheet Dblpbcaxdjaj}
+Kernalised Multi-resolution Convnet for Visual Tracking | Di Wu {Di Wu Dblpfcxdciyj}; Wenbin Zou {Wenbin Zou Dblpbcgxahbiyb}; Xia Li {Xia Li Dblpjhxdayg}; Yong Zhao {Yong Zhao Dblpbexbdfgyba}

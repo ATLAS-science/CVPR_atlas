@@ -1,0 +1,18 @@
+# WMSC 2007, held with CVPR 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Multimodal Surveillance: an Introduction | Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Multi-Modal Biometrics Involving the Human Ear | Christopher Middendorff {Christopher Middendorff Dblpegxbeed}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}; Ping Yan {Ping Yan Dblpiixghjh}
+Fusion of Face and Palmprint for Personal Identification Based on Ordinal Features | Rufeng Chu {Rufeng Chu Dblpjbxgcbh}; Shengcai Liao {Shengcai Liao Dblpbgxidbd}; Yufei Han {Yufei Han Dblphexcfah}; Zhenan Sun {Zhenan Sun Dblpbdxfjbg}; Stan Z. Li {Stan Z. Li Dblplxstanzli}; Tieniu Tan {Tieniu Tan Dblptxtieniutan}
+Human Identification using Gait and Face | Rama Chellappa {Rama Chellappa Dblpcxramachellappa}; Amit K. Roy-Chowdhury {Amit K. Roy-Chowdhury Dblpcxamitkroychowdhury}; Amit A. Kale {Amit A. Kale Dblpfexfbgj}
+Audio-Visual Speech Fusion Using Coupled Hidden Markov Models | Stephen M. Chu {Stephen M. Chu Dblpeixhfc}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Multimodal Tracking for Smart Videoconferencing and Video Surveillance | Dmitry N. Zotkin {Dmitry N. Zotkin Dblpcfxdcfe}; Vikas C. Raykar {Vikas C. Raykar Dblpcdxibg}; Ramani Duraiswami {Ramani Duraiswami Dblpdxramaniduraiswami}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Sensor Fusion and Environmental Modelling for Multimodal Sentient Computing | Christopher Town {Christopher Town Dblpcexhhh}; Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}
+An end-to-end eChronicling System for Mobile Human Surveillance | Gopal Pingali {Gopal Pingali Dblppxgopalsarmapingali}; Ying-li Tian {Ying-li Tian Dblpfexicfa}; Shahram Ebadollahi {Shahram Ebadollahi Dblpfdxchee}; Jason W. Pelecanos {Jason W. Pelecanos Dblpcaxhicd}; Mark Podlaseck {Mark Podlaseck Dblpjgxfihc}; Harry Stavropoulos {Harry Stavropoulos Dblpjcxefjd}
+Systems issues in distributed multi-modal surveillance | Li Yu {Li Yu Dblphaxfjbd}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Multimodal workbench for automatic surveillance applications | Dragos Datcu {Dragos Datcu Dblpigxecjd}; Zhenke Yang {Zhenke Yang Dblpdgxeejf}; Léon J. M. Rothkrantz {Léon J. M. Rothkrantz Dblpgaxfbge}
+The ARL Multi-Modal Sensor: A research tool for target signature collection, algorithm validation, and emplacement studies | Jeff Houser {Jeff Houser Dblpcjxcafg}; Lei Zong {Lei Zong Dblpgaxgdig}
+Design and Deployment of Visible-Thermal Biometric Surveillance Systems | Diego A. Socolinsky {Diego A. Socolinsky Dblpdgxcfid}
+LDV Sensing and Processing for Remote Hearing in a Multimodal Surveillance System | Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Weihong Li {Weihong Li Dblpgcxdcgc}; Edgardo Molina {Edgardo Molina Dblpggxiee}; George Wolberg {George Wolberg Dblpegxdhgd}
+Sensor and Data Systems, Audio-Assisted Cameras and Acoustic Doppler Sensors | Kaustubh Kalgaonkar {Kaustubh Kalgaonkar Dblphjxchhb}; Paris Smaragdis {Paris Smaragdis Dblpadxeaei}; Bhiksha Raj {Bhiksha Raj Dblpgaxdjjg}

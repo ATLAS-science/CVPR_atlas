@@ -1,0 +1,20 @@
+# Biometrics 2015, held with CVPR 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W2 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+TAEF: A cross-distance/environment face recognition method | Chun-Ting Huang {Chun-Ting Huang Dblpghxidci}; Zhengning Wang {Zhengning Wang Dblpajxbage}; C.-C. Jay Kuo {C.-C. Jay Kuo Dblpkxccjaykuo}
+Perspective distortion modeling, learning and compensation | Joachim Valente {Joachim Valente Dblpbgjxjbdg}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}
+Locality-constrained discriminative learning and coding | Shuyang Wang {Shuyang Wang Dblpbgxidih}; Yun Fu {Yun Fu Dblpaaxfibfyb}
+A preliminary investigation on the sensitivity of COTS face recognition systems to forensic analyst-style face processing for occlusions | Felix Juefei-Xu {Felix Juefei-Xu Dblpdfxbbbad}; Dipan K. Pal {Dipan K. Pal Dblpbeixbaaf}; Karanhaar Singh {Karanhaar Singh Dblpbbxbagji}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+Exploratory analysis of an operational iris recognition dataset from a CBSA border-crossing application | Estefan Ortiz {Estefan Ortiz Dblpajxgejc}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+Evaluation of combined visible/NIR camera for iris authentication on smartphones | Shejin Thavalengal {Shejin Thavalengal Dblpbddxjdcc}; Petronel Bigioi {Petronel Bigioi Dblpbcaxjbbe}; Peter M. Corcoran {Peter M. Corcoran Dblpbcaxjbec}
+A preliminary study on identifying sensors from iris images | Nathan D. Kalka {Nathan D. Kalka Dblpibxfgaa}; Nick Bartlow {Nick Bartlow Dblpcgxcgfi}; Bojan Cukic {Bojan Cukic Dblpahxbach}; Arun Ross {Arun Ross Dblprxarunross}
+The emperor's new masks: On demographic differences and disguises | Katherine L. Gibson {Katherine L. Gibson Dblpbefxcagh}; Jonathan M. Smith {Jonathan M. Smith Dblpsxjonathanmsmith}
+Latent max-margin metric learning for comparing video face tubes | Gaurav Sharma {Gaurav Sharma Dblpbibxcice}; Patrick Pérez {Patrick Pérez Dblphbxbbgh}
+Unsupervised learning of overcomplete face descriptors | Juha Ylioinas {Juha Ylioinas Dblpegxjfjg}; Juho Kannala {Juho Kannala Dblpehxegfg}; Abdenour Hadid {Abdenour Hadid Dblpcjxchgf}; Matti Pietikäinen {Matti Pietikäinen Dblpjfxejff}
+Person identification from action styles | Igor Kviatkovsky {Igor Kviatkovsky Dblpbcjxjbea}; Ilan Shimshoni {Ilan Shimshoni Dblpbcxfcae}; Ehud Rivlin {Ehud Rivlin Dblpdcxfjhi}
+A facial features detector integrating holistic facial information and part-based model | Eslam A. Mostafa {Eslam A. Mostafa Dblpbbgxihie}; Asem A. Ali {Asem A. Ali Dblpbgjxjbcj}; Ahmed Shalaby {Ahmed Shalaby Dblpecxbagjh}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+Genetic algorithm attack on minutiae-based fingerprint authentication and protected template fingerprint systems | Andras Rozsa {Andras Rozsa Dblpbgjxjbbc}; Albert E. Glock {Albert E. Glock Dblpbgjxjbci}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Electromyograph and keystroke dynamics for spoof-resistant biometric authentication | Shreyas Venugopalan {Shreyas Venugopalan Dblphaxjbhb}; Felix Juefei-Xu {Felix Juefei-Xu Dblpdfxbbbad}; Benjamin Cowley {Benjamin Cowley Dblpdgxddefyc}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+A multiple server scheme for fingerprint fuzzy vaults | Jesse Hartloff {Jesse Hartloff Dblpbedxciba}; Matthew Morse {Matthew Morse Dblpbfixfhhd}; Bingsheng Zhang {Bingsheng Zhang Dblpgfxhfge}; Thomas Effland {Thomas Effland Dblpbfixfiaa}; Jennifer Cordaro {Jennifer Cordaro Dblpbfixficg}; Jim Schuler {Jim Schuler Dblpbfixfhfe}; Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf}; Atri Rudra {Atri Rudra Dblpaexejia}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+Pore-based ridge reconstruction for fingerprint recognition | Maurício Pamplona Segundo {Maurício Pamplona Segundo Dblpifxgcfe}; Rubisley de Paula Lemes {Rubisley de Paula Lemes Dblpfdxgjaj}

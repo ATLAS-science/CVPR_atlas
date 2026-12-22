@@ -1,0 +1,24 @@
+# Settings of the LTDT atlas. It has no repository of its own: it lives in
+# the folder ltdt/ of the CVPR atlas, and its page is docs/ltdt/
+# (build: ATLAS_SUB=ltdt). Made by tools/import_workshops.py.
+id: ltdt
+short: "LTDT"
+name: "Workshop on Long-Term Detection and Tracking"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/ltdt/
+intro: >-
+  Every circle is a person who gave a paper at LTDT, the Workshop on Long-Term Detection and Tracking.
+  It is about following an object for a very long time.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2014), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

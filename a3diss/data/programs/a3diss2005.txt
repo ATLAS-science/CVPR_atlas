@@ -1,0 +1,20 @@
+# A3DISS 2005, held with CVPR 2005
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3D Assisted Face Recognition: A Survey of 3D Imaging, Modelling and Recognition Approachest | Josef Kittler {Josef Kittler Dblpkxjosefkittler}; Adrian Hilton {Adrian Hilton Dblpgdxde}; Miroslav Hamouz {Miroslav Hamouz Dblpfbxdajc}; John Illingworth {John Illingworth Dblpjaxgaia}
+3D Facial Normalization with Spin Images and Influence of Range Data Calculation over Face Verification | Cristina Conde {Cristina Conde Dblpcaxbaai}; Ángel Serrano {Ángel Serrano Dblpgfxffbbyc}
+Least Squares Fitting Articulated Objects | Christina Grönwall {Christina Grönwall Dblpdfxefjg}; Pierre Anderson {Pierre Anderson Dblpbhcxhiga}; Fredrik Gustafsson {Fredrik Gustafsson Dblpdjexeejh}
+3D Face Recognition Using Two Views Face Modeling and Labeling | Yi Sun {Yi Sun Dblpgfxchaj}; Lijun Yin {Lijun Yin Dblpyxlijunyin}
+Detection of Anchor Points for 3D Face Veri.cation | Dirk Colbry {Dirk Colbry Dblpjdxjcg}; George C. Stockman {George C. Stockman Dblpdexbeci}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}
+A New Method for Automatic 3D Face Registration | Venkat R. Ayyagari {Venkat R. Ayyagari Dblpbhcxhhih}; Faysal Boughorbel {Faysal Boughorbel Dblpjdxfeib}; Andreas F. Koschan {Andreas F. Koschan Dblpcaxdefe}; Mongi A. Abidi {Mongi A. Abidi Dblpcbxcdfg}
+Matching Tensors for Pose Invariant Automatic 3D Face Recognition | Ajmal S. Mian {Ajmal S. Mian Dblpgdxiah}; Mohammed Bennamoun {Mohammed Bennamoun Dblpaaxdcbe}; Robyn A. Owens {Robyn A. Owens Dblpccxeaic}
+Ear Biometrics Using 2D and 3D Images | Ping Yan {Ping Yan Dblpiixghjh}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}
+Shape Model-Based 3D Ear Detection from Side Face Range Images | Hui Chen {Hui Chen Dblpbcxebhybj}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+Instant Scene Modeler for Crime Scene Reconstruction | Stephen Se {Stephen Se Dblpehxecba}; Piotr Jasiobedzki {Piotr Jasiobedzki Dblpiixbchc}
+3D Modeling of Indoor Environments for a Robotic Security Guard | Peter Biber {Peter Biber Dblpjhxgfaj}; Sven Fleck {Sven Fleck Dblpbaxejdb}; Tom Duckett {Tom Duckett Dblpcexgfa}
+3D and Moving Target Extraction from Dynamic Pushbroom Stereo Mosaics | Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Hao Tang {Hao Tang Dblpahxfhfbybb}; Bing Shen {Bing Shen Dblphcxfjjc}; George Wolberg {George Wolberg Dblpegxdhgd}
+3D Measurements in Cargo Inspection with a Gamma-Ray Linear Pushbroom Stereo System | Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Li Zhao {Li Zhao Dblpjhxehai}; Jiayan Lei {Jiayan Lei Dblpbaxbbdeh}
+3D Site Modelling and Verification of Plant Design for Nuclear Security Applications | Vítor Sequeira {Vítor Sequeira Dblpaexficd}; Gunnar Boström {Gunnar Boström Dblpbexccde}; Marco Fiocco {Marco Fiocco Dblphbxbebj}; David Puig {David Puig Dblpbbixdcdf}; João G. M. Gonçalves {João G. M. Gonçalves Dblphexdfcj}
+Single Camera Stereo for Mobile Robot Surveillance | Jonah C. McBride {Jonah C. McBride Dblpjbxgjbg}; Magnús Snorrason {Magnús Snorrason Dblpagxeajc}; Thomas G. Goodsell {Thomas G. Goodsell Dblpifxgdci}; Ross S. Eaton {Ross S. Eaton Dblpcjxejjc}; Mark R. Stevens {Mark R. Stevens Dblpijxbdgc}
+Synthetic Aperture Focusing using a Shear-Warp Factorization of the Viewing Transform | Vaibhav Vaish {Vaibhav Vaish Dblpafxfag}; Gaurav Garg {Gaurav Garg Dblpcdxgfa}; Eino-Ville Talvala {Eino-Ville Talvala Dblpibxeidf}; Emilio R. Antúnez {Emilio R. Antúnez Dblpjbxcfee}; Bennett Wilburn {Bennett Wilburn Dblpidxdfba}; Mark Horowitz {Mark Horowitz Dblphxmarkhorowitz}; Marc Levoy {Marc Levoy Dblplxmarclevoy}

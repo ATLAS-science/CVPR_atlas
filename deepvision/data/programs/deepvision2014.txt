@@ -1,0 +1,9 @@
+# DeepVision 2014, held with CVPR 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W15 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Heterogeneous Multi-task Learning for Human Pose Estimation with Deep Convolutional Neural Network | Sijin Li {Sijin Li Dblpfgxbaeje}; Zhi-Qiang Liu {Zhi-Qiang Liu Dblpcjxdhecyf}; Antoni B. Chan {Antoni B. Chan Dblpffxfibe}
+Generalized Autoencoder: A Neural Network Framework for Dimensionality Reduction | Wei Wang {Wei Wang Dblpdfxhajcyabbf}; Yan Huang {Yan Huang Dblphfxgedeyi}; Yizhou Wang {Yizhou Wang Dblphbxddihyb}; Liang Wang {Liang Wang Dblpfgxeejjyb}
+Unrolling Loopy Top-Down Semantic Feedback in Convolutional Deep Networks | Carlo Gatta {Carlo Gatta Dblpajxcfaa}; Adriana Romero {Adriana Romero Dblpfexbahhb}; Joost van de Weijer {Joost van de Weijer Dblpghxddhj}
+CNN Features Off-the-Shelf: An Astounding Baseline for Recognition | Ali Sharif Razavian {Ali Sharif Razavian Dblpbedxhdeg}; Hossein Azizpour {Hossein Azizpour Dblpbbjxbdch}; Josephine Sullivan {Josephine Sullivan Dblpdcxdghb}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+A Piggyback Representation for Action Recognition | Lior Wolf {Lior Wolf Dblpidxebad}; Yair Hanani {Yair Hanani Dblpbebxbdbg}; Tal Hassner {Tal Hassner Dblpgcxg}

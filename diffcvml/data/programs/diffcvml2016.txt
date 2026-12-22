@@ -1,0 +1,18 @@
+# Diff-CVML 2016, held with CVPR 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W23 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The Assignment Manifold: A Smooth Model for Image Labeling | Freddie Åström {Freddie Åström Dblpeexjfjg}; Stefania Petra {Stefania Petra Dblpggxfidd}; Bernhard Schmitzer {Bernhard Schmitzer Dblpedxbaghd}; Christoph Schnörr {Christoph Schnörr Dblpfjxfccg}
+A Statistical Framework for Elastic Shape Analysis of Spatio-Temporal Evolutions of Planar Closed Curves | Chafik Samir {Chafik Samir Dblpgcxbgjg}; Sebastian Kurtek {Sebastian Kurtek Dblpbjxfjjh}; Justin D. Strait {Justin D. Strait Dblpdccxjbaf}; Shantanu H. Joshi {Shantanu H. Joshi Dblpjxshantanuhjoshi}
+Testing Stationarity of Brain Functional Connectivity Using Change-Point Detection in fMRI Data | Mengyu Dai {Mengyu Dai Dblpbjbxjebi}; Zhengwu Zhang {Zhengwu Zhang Dblpjbxigjd}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
+Partial Matchings and Growth Mapped Evolutions in Shape Spaces | Irene Kaltenmark {Irene Kaltenmark Dblpbjbxjdjg}; Alain Trouvé {Alain Trouvé Dblpgbxdijj}
+Human Object Interaction Recognition Using Rate-Invariant Shape Analysis of Inter Joint Distances Trajectories | Meng Meng {Meng Meng Dblpfgxcddj}; Hassen Drira {Hassen Drira Dblpcgxfjcb}; Mohamed Daoudi {Mohamed Daoudi Dblphdxcebh}; Jacques Boonaert {Jacques Boonaert Dblpjgxfgja}
+Riemannian Geometric Approaches for Measuring Movement Quality | Anirudh Som {Anirudh Som Dblpbiixcjcd}; Rushil Anirudh {Rushil Anirudh Dblpbdgxfdjb}; Qiao Wang {Qiao Wang Dblpcfxbfjd}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}
+Differential Geometry Boosts Convolutional Neural Networks for Object Detection | Chu Wang {Chu Wang Dblpefxbfed}; Kaleem Siddiqi {Kaleem Siddiqi Dblpsxkaleemsiddiqi}
+On Time-Series Topological Data Analysis: New Data and Opportunities | Lee M. Seversky {Lee M. Seversky Dblpaexbdbf}; Shelby Davis {Shelby Davis Dblpbjbxjdjh}; Matthew Berger {Matthew Berger Dblpbbixchbb}
+A Riemannian Framework for Statistical Analysis of Topological Persistence Diagrams | Rushil Anirudh {Rushil Anirudh Dblpbdgxfdjb}; Vinay Venkataraman {Vinay Venkataraman Dblpbebxbdad}; Karthikeyan Natesan Ramamurthy {Karthikeyan Natesan Ramamurthy Dblpfixhiaa}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}
+A Survey on Rotation Optimization in Structure from Motion | Roberto Tron {Roberto Tron Dblpgdxbhja}; Xiaowei Zhou {Xiaowei Zhou Dblpdaxbchdyb}; Kostas Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis}
+Bayesian Model-Based Automatic Landmark Detection for Planar Curves | Justin D. Strait {Justin D. Strait Dblpdccxjbaf}; Sebastian Kurtek {Sebastian Kurtek Dblpbjxfjjh}
+Consensus-Based Image Segmentation via Topological Persistence | Qian Ge {Qian Ge Dblpbfdxfiee}; Edgar J. Lobaton {Edgar J. Lobaton Dblpcexgdaa}
+Robust Domain Adaptation on the L1-Grassmannian Manifold | Sriram Kumar {Sriram Kumar Dblpbhdxhgdg}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}
+Fast Dynamic Programming for Elastic Registration of Curves | Javier Bernal {Javier Bernal Dblpjfxgich}; Günay Dogan {Günay Dogan Dblphixhibc}; Charles R. Hagwood {Charles R. Hagwood Dblpbgjxejca}

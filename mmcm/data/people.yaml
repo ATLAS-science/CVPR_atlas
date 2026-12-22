@@ -1,0 +1,24 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aashish-bhandari-dblpbffxgbdf, dblp: "155/6135"}
+  - {id: name:akash-anil-valsangkar-dblpcdfxdajd, dblp: "235/3093"}
+  - {id: name:jiahe-steven-lee-dblpdigxjfbi, dblp: "386/9518"}
+  - {id: name:mehwish-nasim-dblpjbxidhg, dblp: "91/8376"}
+  - {id: name:mong-li-lee-dblplxmonglilee, dblp: "l/MongLiLee"}
+  - {id: name:phanideep-gampa-dblpcedxhaib, dblp: "243/7081"}
+  - {id: name:pooja-a-dblphjxbbcae, dblp: "79/11204"}
+  - {id: name:shailesh-choubey-dblpdfexiibi, dblp: "354/8818"}
+  - {id: name:siddhant-bikram-shah-dblpddhxdcfd, dblp: "337/3253"}
+  - {id: name:surendrabikram-thapa-dblpchfxhfeg, dblp: "275/7546"}
+  - {id: name:usman-naseem-dblpcfdxgjhc, dblp: "253/6972"}
+  - {id: name:wynne-hsu-dblphxwynnehsu, dblp: "h/WynneHsu"}

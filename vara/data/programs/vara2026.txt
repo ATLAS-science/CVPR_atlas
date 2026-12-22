@@ -1,0 +1,4 @@
+# VAR 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/VAR (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Binary Verification for Zero-Shot Vision | Rongbin Hu {Rongbin Hu Dblpcgixjgcj}; Jeffrey Liu {Jeffrey Liu Dblpadxbfjd}

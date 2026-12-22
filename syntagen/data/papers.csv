@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,RePoseDM: Recurrent Pose Alignment and Gradient Guidance for Pose Guided Image Synthesis,Anant Khandelwal,,,syntagen2024.txt
+1,2024,paper,Is Synthetic Data all We Need? Benchmarking the Robustness of Models Trained with Synthetic Images,Krishnakant Singh; Thanush Navaratnam; Jannik Holmer; Simone Schaub-Meyer; Stefan Roth,,,syntagen2024.txt
+2,2025,paper,NeIn: Telling What You Don't Want,Nhat-Tan Bui; Dinh-Hieu Hoang; Quoc-Huy Trinh; Minh-Triet Tran; Truong Nguyen; Susan Gauch,,,syntagen2025.txt
+2,2025,paper,Noise Consistency Regularization for Improved Subject-Driven Image Synthesis,Yao Ni; Song Wen; Piotr Koniusz; Anoop Cherian,,,syntagen2025.txt
+2,2025,paper,AnomalyHybrid: A Domain-agnostic Generative Framework for General Anomaly Detection,Ying Zhao,,,syntagen2025.txt
+2,2025,paper,SVAD: From Single Image to 3D Avatar via Synthetic Data Generation with Video Diffusion and Data Augmentation,Yonwoo Choi,,,syntagen2025.txt
+2,2025,paper,good4cir: Generating Detailed Synthetic Captions for Composed Image Retrieval,Pranavi Kolouju; Eric Xing; Robert Pless; Nathan Jacobs; Abby Stylianou,,,syntagen2025.txt
+2,2025,paper,Syn3DTxt: Embedding 3D Cues for Scene Text Generation,Li-Syun Hsiung; Jun-Kai Tu; Kuan-Wu Chu; Yu-Hsuan Chiu; Yan-Tsung Peng; Sheng-Luen Chung; Gee-Sern Hsu,,,syntagen2025.txt
+2,2025,paper,Eyes Tell the Truth: GazeVal Highlights Shortcomings of Generative AI in Medical Imaging,David C. Wong; Bin Wang; Gorkem Durak; Marouane Tliba; Akshay Chaudhari; Aladine Chetouani; Ahmet Enis Çetin; Cagdas Topel; Nicolo Gennaro; Camila Lopes Vendrami; Tugce Agirlar Trabzonlu; Amir Ali Rahsepar; Laetitia Perronne; Matthew Antalek; Onural Ozturk; Gokcan Okur; Andrew C. Gordon; Ayis Pyrros; Frank H. Miller; Amir Borhani; Hatice Savas; Eric M. Hart; Drew A. Torigian; Jayaram K. Udupa; Elizabeth A. Krupinski; Ulas Bagci,,,syntagen2025.txt

@@ -1,0 +1,8 @@
+# CVCG 2012, held with CVPR 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Gamesourcing to acquire labeled human pose estimation data | Richard Souvenir {Richard Souvenir Dblpjfxfffd}; Ayman Hajja {Ayman Hajja Dblpbbhxiceh}; Scott Spurlock {Scott Spurlock Dblpegxihdi}
+G3D: A gaming action dataset and real time action recognition evaluation framework | Victoria Bloom {Victoria Bloom Dblpbbhxicij}; Dimitrios Makris {Dimitrios Makris Dblpifxegfhyb}; Vasileios Argyriou {Vasileios Argyriou Dblpdcxeih}
+Computer vision based assessment of hand-eye coordination in young gamers: A baseline approach | Jeremy Svendsen {Jeremy Svendsen Dblphbxjfjh}; Trevor Beugeling {Trevor Beugeling Dblpbaxdaj}; Alexandra Branzan Albu {Alexandra Branzan Albu Dblpacxdjeb}
+Reinforcement learning based visual attention with application to face detection | Benjamin Goodrich {Benjamin Goodrich Dblpfjxbbaij}; Itamar Arel {Itamar Arel Dblpadxeeab}

@@ -1,0 +1,19 @@
+# LCVPR 2004, held with CVPR 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning Chance Probability Functions for Shape Retrieval or Classification | Boaz J. Super {Boaz J. Super Dblpdixefhj}
+On Labeling Noise and Outliers for Robust Concept Learning for Image Databases | Anlei Dong {Anlei Dong Dblpcixgdif}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+Learning with the Optimized Data-Dependent Kernel | Huilin Xiong {Huilin Xiong Dblpfbxedci}; M. N. S. Swamy {M. N. S. Swamy Dblpgexdca}; M. Omair Ahmad {M. Omair Ahmad Dblpjdxdeg}
+Learning From a Small Number of Training Examples by Exploiting Object Categories | Kobi Levi {Kobi Levi Dblphaxbfgb}; Michael Fink {Michael Fink Dblpfxmfinkc}; Yair Weiss {Yair Weiss Dblpeexbajc}
+Optimal Subclass Discovery for Discriminant Analysis | Manli Zhu {Manli Zhu Dblpcjxjjf}; Aleix M. Martinez {Aleix M. Martinez Dblpmxaleixmmartinez}
+Efficient Regularized Least Squares Classification | Peng Zhang {Peng Zhang Dblpcbxbaeiybg}; Jing Peng {Jing Peng Dblpafxedddyb}
+Kernel Optimal Component Analysis | Qiang Zhang {Qiang Zhang Dblphcxdfch}; Xiuwen Liu {Xiuwen Liu Dblpijxdahhyb}
+On-line Learning of Motion Patterns using an Expert Learning Framework | Sanjit Jhala {Sanjit Jhala Dblpeixgjac}; Suresh K. Lodha {Suresh K. Lodha Dblpfgxfed}
+Learning to Detect Scene Text Using a Higher-Order MRF with Belief Propagation | Dong-Qing Zhang {Dong-Qing Zhang Dblpegxdaca}; Shih-Fu Chang {Shih-Fu Chang Dblpcxshihfuchang}
+Integrating Algebraic Functions of Views with Indexing and Learning for 3D Object Recognition | Wenjing Li {Wenjing Li Dblpaixgfei}; George Bebis {George Bebis Dblpdixgcab}; Nikolaos G. Bourbakis {Nikolaos G. Bourbakis Dblpbxnikolaosgbourbakis}
+Forestry Scene Geometry Estimation Via Statistical Learning | Li Cheng {Li Cheng Dblpbdxejdiyb}; Terry Caelli {Terry Caelli Dblpcxterrycaelli}
+A Generalized Temporal Context Model for Semantic Scene Classification | Matthew R. Boutell {Matthew R. Boutell Dblpbxmatthewrboutell}; Jiebo Luo {Jiebo Luo Dblpcfxffef}
+AdaTree: Boosting a Weak Classifier into a Decision Tree | Etienne Grossmann {Etienne Grossmann Dblpjcxgea}
+Learning a Synchronous MAP for Improved Face Recognition | Penio S. Penev {Penio S. Penev Dblphgxbaj}
+Slightly Supervised Learning of Part-Based Appearance Models | Lexing Xie {Lexing Xie Dblpfjxeaac}; Patrick Pérez {Patrick Pérez Dblphbxbbgh}

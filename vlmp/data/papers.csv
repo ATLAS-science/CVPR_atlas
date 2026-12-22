@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Dense linear-time correspondences for tracking,Stepán Obdrzálek; Michal Perdoch; Jiri Matas,,,vlmp2008.txt
+1,2008,paper,A dual-layer estimator architecture for long-term localization,Anastasios I. Mourikis; Stergios I. Roumeliotis,,,vlmp2008.txt
+1,2008,paper,Camera localization and building reconstruction from single monocular images,Ruisheng Wang; Frank P. Ferrie,,,vlmp2008.txt
+1,2008,paper,Improving the selection and detection of visual landmarks through object tracking,Pablo Espinace; Álvaro Soto,,,vlmp2008.txt
+1,2008,paper,3D tracking in unknown environments using on-line keypoint learning for mobile augmented reality,Gerhard Schall; Helmut Grabner; Michael Grabner; Paul Wohlhart; Dieter Schmalstieg; Horst Bischof,,,vlmp2008.txt
+1,2008,paper,Visual map matching and localization using a global feature map,Oliver Pink,,,vlmp2008.txt
+1,2008,paper,Autonomous navigation and mapping using monocular low-resolution grayscale vision,Vidya N. Murali; Stanley T. Birchfield,,,vlmp2008.txt
+1,2008,paper,Spatio-temporal consistency and distributivity as qualities of features,Michael Eckmann; Terrance E. Boult,,,vlmp2008.txt
+1,2008,paper,Improving RANSAC for fast landmark recognition,Pablo Márquez-Neila; Jacobo Garcia Miro; José Miguel Buenaposada; Luis Baumela,,,vlmp2008.txt
+1,2008,paper,Incremental estimation without specifying a-priori covariance matrices for the novel parameters,Christian Beder; Richard Steffen,,,vlmp2008.txt
+1,2008,paper,Experiments on visual loop closing using vocabulary trees,Ankita Kumar; Jean-Philippe Tardif; Roy Anati; Kostas Daniilidis,,,vlmp2008.txt
+1,2008,paper,Boosting descriptors condensed from video sequences for place recognition,Tat-Jun Chin; Hanlin Goh; Joo-Hwee Lim,,,vlmp2008.txt
+1,2008,paper,Visual detection of lintel-occluded doors from a single image,Zhichao Chen; Stanley T. Birchfield,,,vlmp2008.txt
+1,2008,paper,Detecting and locating crosswalks using a camera phone,Volodymyr Ivanchenko; James M. Coughlan; Huiying Shen,,,vlmp2008.txt

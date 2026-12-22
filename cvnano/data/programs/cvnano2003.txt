@@ -1,0 +1,8 @@
+# CV for the Nano-Scale 2003, held with CVPR 2003
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Application of Structured Illumination in Nano-Scale Vision | J. Ryu {J. Ryu Dblpcgxbaaag}; Berthold K. P. Horn {Berthold K. P. Horn Dblphxbertholdkphorn}; Michael S. Mermelstein {Michael S. Mermelstein Dblpbhixffbg}; S. Hong {S. Hong Dblpejxbjic}; D. M. Freeman {D. M. Freeman Dblpbhixffag}
+Noise Adaptive Channel Smoothing of Low-Dose Images | Hanno Scharr {Hanno Scharr Dblpgexcdcj}; Michael Felsberg {Michael Felsberg Dblpaaxhi}; Per-Erik Forssén {Per-Erik Forssén Dblpiexdag}
+A branch-and-bound technique for nano-structure image segmentation | Yoram Gat {Yoram Gat Dblpfjxciii}
+Computer Vision Algorithms for Quantifying the Growth and Behavior of Neurons Cultured on Nanofabricated Surfaces | Muhammad-Amri Abdul-Karim {Muhammad-Amri Abdul-Karim Dblpgdxejba}; Khalid A. Al-Kofahi {Khalid A. Al-Kofahi Dblphjxcbfe}; Badrinath Roysam {Badrinath Roysam Dblprxbroysam}; Natalie M. Dowell-Mesfin {Natalie M. Dowell-Mesfin Dblpabxjbda}; Rifat J. Hussain {Rifat J. Hussain Dblpbbjxcgib}; William Shain {William Shain Dblpghxcgfj}; James N. Turner {James N. Turner Dblpjjxfbjh}

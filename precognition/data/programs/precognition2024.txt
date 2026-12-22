@@ -1,0 +1,9 @@
+# Precognition 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/PRECOGNITION (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+H3Net: Irregular Posture Detection by Understanding Human Character and Core Structures | Seungha Noh {Seungha Noh Dblpdigxjbha}; Kangmin Bae {Kangmin Bae Dblpcicxgcfc}; Yuseok Bae {Yuseok Bae Dblpbhxchji}; Byong-Dai Lee {Byong-Dai Lee Dblpdigxjagf}
+CONDA: Continual Unsupervised Domain Adaptation Learning in Visual Perception for Self-Driving Cars | Thanh-Dat Truong {Thanh-Dat Truong Dblpcbdxfhhb}; Pierce Helton {Pierce Helton Dblpdcixjfji}; Ahmed Moustafa {Ahmed Moustafa Dblpbbhxbghc}; Jackson David Cothren {Jackson David Cothren Dblpddfxbhih}; Khoa Luu {Khoa Luu Dblpedxiajc}
+VT-Former: An Exploratory Study on Vehicle Trajectory Prediction for Highway Surveillance through Graph Isomorphism and Transformer | Armin Danesh Pazho {Armin Danesh Pazho Dblpdbdxcefc}; Ghazal Alinezhad Noghre {Ghazal Alinezhad Noghre Dblpdbdxbghi}; Vinit Katariya {Vinit Katariya Dblpcjixhjcd}; Hamed Tabkhi {Hamed Tabkhi Dblpehxdcfi}
+VMRNN: Integrating Vision Mamba and LSTM for Efficient and Accurate Spatiotemporal Forecasting | Yujin Tang {Yujin Tang Dblpbjaxbbhh}; Peijie Dong {Peijie Dong Dblpdbfxehde}; Zhenheng Tang {Zhenheng Tang Dblpcdexhfeg}; Xiaowen Chu {Xiaowen Chu Dblpcexcfdg}; Junwei Liang {Junwei Liang Dblpgcxbahaeyb}
+Exploration of Data Augmentation Techniques for Bush Detection in Blueberry Orchards | Boris Culjak {Boris Culjak Dblpdigxjbcg}; Nina Pajevic {Nina Pajevic Dblpdfexiaed}; Vladan Filipovic {Vladan Filipovic Dblpdadxfebb}; Dimitrije Stefanovic {Dimitrije Stefanovic Dblpdddxigib}; Zeljana Grbovic {Zeljana Grbovic Dblpcffxacjb}; Nemanja Djuric {Nemanja Djuric Dblpdfxjjij}; Marko Panic {Marko Panic Dblpchxhcgb}

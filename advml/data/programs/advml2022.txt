@@ -1,0 +1,19 @@
+# AdvML 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/ArtOfRobust (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Rethinking Adversarial Examples in Wargames | Yuwei Chen {Yuwei Chen Dblpbcaxeaig}
+Privacy Leakage of Adversarial Training Models in Federated Learning Systems | Jingyang Zhang {Jingyang Zhang Dblpbibxhfag}; Yiran Chen {Yiran Chen Dblpiaxbgeb}; Hai Helen Li {Hai Helen Li Dblpdaxfddayb}
+Towards Comprehensive Testing on the Robustness of Cooperative Multi-agent Reinforcement Learning | Jun Guo {Jun Guo Dblphdxchdyj}; Yonghong Chen {Yonghong Chen Dblphcxeeea}; Yihang Hao {Yihang Hao Dblpdbixchcd}; Zixin Yin {Zixin Yin Dblpadxgid}; Yin Yu {Yin Yu Dblphjxjjaa}; Simin Li {Simin Li Dblpbdfxahcb}
+Robustness and Adaptation to Hidden Factors of Variation | William Paul {William Paul Dblpagxedde}; Philippe Burlina {Philippe Burlina Dblpabxjj}
+PAT: Pseudo-Adversarial Training For Detecting Adversarial Videos | Nupur Thakur {Nupur Thakur Dblpchaxifee}; Baoxin Li {Baoxin Li Dblpdgxdjf}
+Adversarial Robustness through the Lens of Convolutional Filters | Paul Gavrikov {Paul Gavrikov Dblpcdexbdga}; Janis Keuper {Janis Keuper Dblpaexgfhi}
+Strengthening the Transferability of Adversarial Examples Using Advanced Looking Ahead and Self-CutMix | Donggon Jang {Donggon Jang Dblpdahxgjcd}; Sanghyeok Son {Sanghyeok Son Dblpcjexegjf}; Dae-Shik Kim {Dae-Shik Kim Dblpcfxcdei}
+AugLy: Data Augmentations for Adversarial Robustness | Zoë Papakipos {Zoë Papakipos Dblpccexabbd}; Joanna Bitton {Joanna Bitton Dblpcghxfhac}
+RODD: A Self-Supervised Approach for Robust Out-of-Distribution Detection | Umar Khalid {Umar Khalid Dblpbejxfigb}; Ashkan Esmaeili {Ashkan Esmaeili Dblpbicxcfdg}; Nazmul Karim {Nazmul Karim Dblpccjxaaja}; Nazanin Rahnavard {Nazanin Rahnavard Dblphbxceii}
+An Empirical study of Data-Free Quantization's Tuning Robustness | Hong Chen {Hong Chen Dblpfcxebfaybe}; Yuxuan Wen {Yuxuan Wen Dblpdchxdecf}; Yifu Ding {Yifu Ding Dblpcbjxbjjfyb}; Zhen Yang {Zhen Yang Dblphaxcfdj}; Yufei Guo {Yufei Guo Dblpcdxcjibyb}; Haotong Qin {Haotong Qin Dblpcgcxdgcg}
+Exploring Robustness Connection between Artificial and Natural Adversarial Examples | Akshay Agarwal {Akshay Agarwal Dblpbfcxdghcyb}; Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Richa Singh {Richa Singh Dblphfxdfbc}
+Generalizing Adversarial Explanations with Grad-CAM | Tanmay Chakraborty {Tanmay Chakraborty Dblpcdaxbdgd}; Utkarsh Trehan {Utkarsh Trehan Dblpcijxhdic}; Khawla Mallat {Khawla Mallat Dblpcbjxegci}; Jean-Luc Dugelay {Jean-Luc Dugelay Dblpjgxgecj}
+CorrGAN: Input Transformation Technique Against Natural Corruptions | Mirazul Haque {Mirazul Haque Dblpchcxahjg}; Christof J. Budnik {Christof J. Budnik Dblpajxhaag}; Wei Yang {Wei Yang Dblpadxbajeybd}
+Poisons that are learned faster are more effective | Pedro Sandoval Segura {Pedro Sandoval Segura Dblpcecxegae}; Vasu Singla {Vasu Singla Dblpchaxjcde}; Liam Fowl {Liam Fowl Dblpcebxgjea}; Jonas Geiping {Jonas Geiping Dblpbjaxhccj}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; David Jacobs {David Jacobs Dblpjxdavidwjacobs}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+Adversarial Machine Learning Attacks Against Video Anomaly Detection Systems | Furkan Mumcu {Furkan Mumcu Dblpdbixbabe}; Keval Doshi {Keval Doshi Dblpcebxcddi}; Yasin Yilmaz {Yasin Yilmaz Dblphfxfahhyb}

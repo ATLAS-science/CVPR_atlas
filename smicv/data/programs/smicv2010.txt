@@ -1,0 +1,8 @@
+# SMiCV 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning prototypical shapes for object categories | Nhon H. Trinh {Nhon H. Trinh Dblphdxffdc}; Benjamin B. Kimia {Benjamin B. Kimia Dblpjaxcjbh}
+Discriminative models for static human-object interactions | Chaitanya Desai {Chaitanya Desai Dblpdbxhdh}; Deva Ramanan {Deva Ramanan Dblpejxeii}; Charless C. Fowlkes {Charless C. Fowlkes Dblpjaxebfh}
+Multiple pose context trees for estimating human pose in object context | Vivek Kumar Singh {Vivek Kumar Singh Dblpaaxgefbye}; Furqan Muhammad Khan {Furqan Muhammad Khan Dblpfgxcfi}; Ram Nevatia {Ram Nevatia Dblpnxramakantnevatia}
+Learning class-specific image transformations with higher-order Boltzmann machines | Gary B. Huang {Gary B. Huang Dblpbbxefdb}; Erik G. Learned-Miller {Erik G. Learned-Miller Dblplxerikglearnedmiller}

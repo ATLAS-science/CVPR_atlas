@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Real-time hybrid ToF multi-camera rig fusion system for depth map enhancement,Frederic Garcia; Djamila Aouada; Bruno Mirbach; Thomas Solignac; Björn E. Ottersten,,,hau3d2011.txt
+1,2011,paper,Connected operators on 3D data for human body analysis,Marcel Alcoverro; Adolfo López-Mendez; Montse Pardàs; Josep R. Casas,,,hau3d2011.txt
+1,2011,paper,Human detection using depth information by Kinect,Lu Xia; Chia-Chih Chen; Jake K. Aggarwal,,,hau3d2011.txt
+1,2011,paper,Real-time tracking of unconstrained full-body motion using Niching Swarm Filtering combined with local optimization,Zheng Zhang; Hock Soon Seah,,,hau3d2011.txt
+1,2011,paper,3D Pose tracking of walker users' lower limb with a structured-light camera on a moving platform,Richard Zhi-Ling Hu; Adam Hartfiel; James Yungjen Tung; Adel H. Fakih; Jesse Hoey; Pascal Poupart,,,hau3d2011.txt
+1,2011,paper,Multi-object detection and behavior recognition from motion 3D data,Kyungnam Kim; Michael Cao; Shankar Rao; Jiejun Xu; Swarup Medasani; Yuri Owechko,,,hau3d2011.txt
+1,2011,paper,Pedestrian sensing using time-of-flight range camera,Xue Wei; Son Lam Phung; Abdesselam Bouzerdoum,,,hau3d2011.txt
+1,2011,paper,3D Human pose and shape estimation from multi-view imagery,Atul Kanaujia; Niels Haering; Geoffrey Taylor; Christoph Bregler,,,hau3d2011.txt
+1,2011,paper,Viewpoint invariants from three-dimensional data: The role of reflection in human activity understanding,Ramakrishna Kakarala; Prabhu Kaliamoorthi; Wanqing Li,,,hau3d2011.txt
+2,2012,paper,An online HDP-HMM for joint action segmentation and classification in motion capture data,Ava Bargi; Richard Yi Da Xu; Massimo Piccardi,,,hau3d2012.txt
+2,2012,paper,Sequence of the Most Informative Joints (SMIJ): A new representation for human skeletal action recognition,Ferda Ofli; Rizwan Chaudhry; Gregorij Kurillo; René Vidal; Ruzena Bajcsy,,,hau3d2012.txt
+2,2012,paper,EigenJoints-based action recognition using Naïve-Bayes-Nearest-Neighbor,Xiaodong Yang; Yingli Tian,,,hau3d2012.txt
+2,2012,paper,View invariant human action recognition using histograms of 3D joints,Lu Xia; Chia-Chih Chen; Jake K. Aggarwal,,,hau3d2012.txt
+2,2012,paper,Two-person interaction detection using body-pose features and multiple instance learning,Kiwon Yun; Jean Honorio; Debaleena Chattopadhyay; Tamara L. Berg; Dimitris Samaras,,,hau3d2012.txt
+2,2012,paper,Human pose tracking by parametric annealing,Prabhu Kaliamoorthi; Ramakrishna Kakarala,,,hau3d2012.txt
+2,2012,paper,Head pose estimation on depth data based on Particle Swarm Optimization,Pashalis Padeleris; Xenophon Zabulis; Antonis A. Argyros,,,hau3d2012.txt
+2,2012,paper,Scene flow by tracking in intensity and depth data,Julian Quiroga; Frederic Devernay; James L. Crowley,,,hau3d2012.txt
+2,2012,paper,3D skeletal reconstruction from low-resolution multi-view images,Mayank Rana; Graham W. Taylor; Ian Spiro; Christoph Bregler,,,hau3d2012.txt
+2,2012,paper,Fast quality-guided phase unwrapping algorithm for 3D profilometry based on object image edge detection,Ke Chen; Jiangtao Xi; Yanguang Yu,,,hau3d2012.txt
+3,2013,paper,Joint Angles Similarities and HOG2 for Action Recognition,Eshed Ohn-Bar; Mohan M. Trivedi,,,hau3d2013.txt
+3,2013,paper,Bio-inspired Dynamic 3D Discriminative Skeletal Features for Human Action Recognition,Rizwan Chaudhry; Ferda Ofli; Gregorij Kurillo; Ruzena Bajcsy; René Vidal,,,hau3d2013.txt
+3,2013,paper,Recognizing Actions from Depth Cameras as Weakly Aligned Multi-part Bag-of-Poses,Lorenzo Seidenari; Vincenzo Varano; Stefano Berretti; Alberto Del Bimbo; Pietro Pala,,,hau3d2013.txt
+3,2013,paper,Fusing Spatiotemporal Features and Joints for 3D Action Recognition,Yu Zhu; Wenbin Chen; Guodong Guo,,,hau3d2013.txt
+3,2013,paper,Grassmannian Sparse Representations and Motion Depth Surfaces for 3D Action Recognition,Sherif Azary; Andreas E. Savakis,,,hau3d2013.txt
+3,2013,paper,Edge Enhanced Depth Motion Map for Dynamic Hand Gesture Recognition,Chenyang Zhang; Yingli Tian,,,hau3d2013.txt
+3,2013,paper,Similarity Measure between Two Gestures Using Triplets,RaviKiran Krishnan; Sudeep Sarkar,,,hau3d2013.txt
+3,2013,paper,Attractor-Shape for Dynamical Analysis of Human Movement: Applications in Stroke Rehabilitation and Action Recognition,Vinay Venkataraman; Pavan K. Turaga; Nicole Lehrer; Michael Baran; Thanassis Rikakis; Steven L. Wolf,,,hau3d2013.txt
+3,2013,paper,Home Monitoring Musculo-skeletal Disorders with a Single 3D Sensor,Ruizhe Wang; Gérard G. Medioni; Carolee J. Winstein; Cesar Blanco,,,hau3d2013.txt
+3,2013,paper,Reliable Human Detection and Tracking in Top-View Depth Images,Michael Rauter,,,hau3d2013.txt
+3,2013,paper,A Novel Human Detection Approach Based on Depth Map via Kinect,Yujie Shen; Zhonghua Hao; Pengfei Wang; Shiwei Ma; Wanquan Liu,,,hau3d2013.txt
+3,2013,paper,Part Segmentation of Visual Hull for 3D Human Pose Estimation,Atul Kanaujia; Nicholas Kittens; Narayanan Ramanathan,,,hau3d2013.txt
+3,2013,paper,Content Based 3D Human Document Retrieval Using Latent Semantic Mapping,Yohan Jin; Balakrishnan Prabhakaran,,,hau3d2013.txt
+3,2013,paper,A Compensation Method of Motion Features with Regression for Deficient Depth Image,Ryo Yumiba; Yoshiki Agata; Hironobu Fujiyoshi,,,hau3d2013.txt

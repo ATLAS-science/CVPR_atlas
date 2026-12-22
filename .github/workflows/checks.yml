@@ -19,12 +19,6 @@ jobs:
       - name: Build the atlas again
         run: python3 tools/build_atlas.py
       - name: Check and build the workshops held together with the conference (one folder each, see tools/import_workshops.py)
-        run: |
-          for d in */data/atlas.yaml; do
-            [ -e "$d" ] || continue
-            s="${d%%/*}"
-            ATLAS_SUB="$s" python3 tools/check_atlas.py
-            ATLAS_SUB="$s" python3 tools/build_atlas.py
-          done
+        run: sh tools/build_workshops.sh
       - name: The committed atlas must be up to date
         run: git diff --exit-code

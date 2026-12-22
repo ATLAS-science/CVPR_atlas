@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,"Connecting NeRFs, Images, and Text",Francesco Ballerini; Pierluigi Zama Ramirez; Roberto Mirabella; Samuele Salti; Luigi Di Stefano,,,inrv2024.txt
+1,2024,paper,Contextualising Implicit Representations for Semantic Tasks,Theo W. Costain; Kejie Li; Victor Adrian Prisacariu,,,inrv2024.txt
+1,2024,paper,StegaNeRV: Video Steganography using Implicit Neural Representation,Monsij Biswal; Tong Shao; Kenneth Rose; Peng Yin; Sean McCarthy,,,inrv2024.txt
+1,2024,paper,ImplicitTerrain: a Continuous Surface Model for Terrain Data Analysis,Haoan Feng; Xin Xu; Leila De Floriani,,,inrv2024.txt

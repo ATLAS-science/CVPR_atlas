@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Learning to Separate Object Sounds by Watching Unlabeled Video,Ruohan Gao; Rogério Schmidt Feris; Kristen Grauman,,,sightsound2018.txt
+1,2018,paper,Visual to Sound: Generating Natural Sound for Videos in the Wild,Yipin Zhou; Zhaowen Wang; Chen Fang; Trung Bui; Tamara L. Berg,,,sightsound2018.txt
+1,2018,paper,Fast Forwarding Egocentric Videos by Listening and Watching,Vinicius Signori Furlan; Ruzena Bajcsy; Erickson R. Nascimento,,,sightsound2018.txt
+1,2018,paper,On Learning Association of Sound Source and Visual Scenes,Arda Senocak; Tae-Hyun Oh; Junsik Kim; Ming-Hsuan Yang; In So Kweon,,,sightsound2018.txt
+1,2018,paper,Image Generation Associated With Music Data,Yue Qiu; Hirokatsu Kataoka,,,sightsound2018.txt
+1,2018,paper,Semantic Speech Retrieval With a Visually Grounded Model of Untranscribed Speech,Herman Kamper; Gregory Shakhnarovich; Karen Livescu,,,sightsound2018.txt
+1,2018,paper,Weakly Supervised Representation Learning for Unsynchronized Audio-Visual Events,Sanjeel Parekh; Slim Essid; Alexey Ozerov; Ngoc Q. K. Duong; Patrick Pérez; Gaël Richard,,,sightsound2018.txt
+1,2018,paper,The Excitement of Sports: Automatic Highlights Using Audio/Visual Cues,Michele Merler; Dhiraj Joshi; Khoi-Nguyen C. Mac; Quoc-Bao Nguyen; Stephen Hammer; John Kent; Jinjun Xiong; Minh N. Do; John R. Smith; Rogério Schmidt Feris,,,sightsound2018.txt
+1,2018,paper,A Multimodal Approach to Mapping Soundscapes,Tawfiq Salem; Menghua Zhai; Scott Workman; Nathan Jacobs,,,sightsound2018.txt
+1,2018,paper,Multimodal Attention for Fusion of Audio and Spatiotemporal Features for Video Description,Chiori Hori; Takaaki Hori; Gordon Wichern; Jue Wang; Teng-Yok Lee; Anoop Cherian; Tim K. Marks,,,sightsound2018.txt
+1,2018,paper,Visual Rhythm and Beat,Abe Davis; Maneesh Agrawala,,,sightsound2018.txt
+1,2018,paper,Inverting Audio-Visual Simulation for Shape and Material Perception,Zhoutong Zhang; Jiajun Wu; Qiujia Li; Zhengjia Huang; Joshua B. Tenenbaum; William T. Freeman,,,sightsound2018.txt
+2,2019,paper,Sound to Visual: Hierarchical Cross-Modal Talking Face Generation,Lele Chen; Haitian Zheng; Ross K. Maddox; Zhiyao Duan; Chenliang Xu,,,sightsound2019.txt
+2,2019,paper,Audio-Visual Event Localization in the Wild,Yapeng Tian; Jing Shi; Bochen Li; Zhiyao Duan; Chenliang Xu,,,sightsound2019.txt
+2,2019,paper,Audio-Visual Interpretable and Controllable Video Captioning,Yapeng Tian; Chenxiao Guan; Justin Goodman; Marc Moore; Chenliang Xu,,,sightsound2019.txt
+2,2019,paper,Reflection and Diffraction-Aware Sound Source Localization,Inkyu An; Jung-Woo Choi; Dinesh Manocha; Sung-Eui Yoon,,,sightsound2019.txt
+2,2019,paper,Generating Video from Single Image and Sound,Yukitaka Tsuchiya; Takahiro Itazuri; Ryota Natsume; Shintaro Yamamoto; Takuya Kato; Shigeo Morishima,,,sightsound2019.txt
+2,2019,paper,WAV2PIX: Speech-conditioned Face Generation using Generative Adversarial Networks,Amanda Cardoso Duarte; Francisco Roldan; Miquel Tubau; Janna Escur; Santiago Pascual; Amaia Salvador; Eva Mohedano; Kevin McGuinness; Jordi Torres; Xavier Giró-i-Nieto,,,sightsound2019.txt
+2,2019,paper,On Attention Modules for Audio-Visual Synchronization,Naji Khosravan; Shervin Ardeshir; Rohit Puri,,,sightsound2019.txt
+2,2019,paper,Grounding Spoken Words in Unlabeled Video,Angie W. Boggust; Kartik Audhkhasi; Dhiraj Joshi; David Harwath; Samuel Thomas; Rogério Schmidt Feris; Danny Gutfreund; Yang Zhang; Antonio Torralba; Michael Picheny; James R. Glass,,,sightsound2019.txt
+2,2019,paper,A Neurorobotic Experiment for Crossmodal Conflict Resolution,German Ignacio Parisi; Pablo V. A. Barros; Di Fu; Sven Magg; Haiyan Wu; Xun Liu; Stefan Wermter,,,sightsound2019.txt
+2,2019,paper,End-to-End Speech-Driven Realistic Facial Animation with Temporal GANs,Konstantinos Vougioukas; Stavros Petridis; Maja Pantic,,,sightsound2019.txt

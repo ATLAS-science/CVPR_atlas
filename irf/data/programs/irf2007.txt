@@ -1,0 +1,17 @@
+# Image Registration and Fusion 2007, held with CVPR 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Metropolis-Hasting techniques for finite-element-based registration | Frédéric J. P. Richard {Frédéric J. P. Richard Dblpecxfici}; Adeline M. M. Samson {Adeline M. M. Samson Dblpjexjfe}
+Research issues in image registration for remote sensing | Roger D. Eastman {Roger D. Eastman Dblpgdxgiad}; Jacqueline Le Moigne {Jacqueline Le Moigne Dblpccjxejii}; Nathan S. Netanyahu {Nathan S. Netanyahu Dblpfaxdee}
+Fourier Methods for Nonparametric Image Registration | Nathan D. Cahill {Nathan D. Cahill Dblpeixbghd}; J. Alison Noble {J. Alison Noble Dblpnxjalisonnoble}; David J. Hawkes {David J. Hawkes Dblpbexcdbh}
+Gradient Intensity: A New Mutual Information-Based Registration Method | Ramtin Shams {Ramtin Shams Dblpiixfeii}; Parastoo Sadeghi {Parastoo Sadeghi Dblpcixciih}; Rodney A. Kennedy {Rodney A. Kennedy Dblpfgxgcbh}
+Keypoint Descriptors for Matching Across Multiple Image Modalities and Non-linear Intensity Variations | Avi Kelman {Avi Kelman Dblpdexjg}; Michal Sofka {Michal Sofka Dblpedxdjgj}; Charles V. Stewart {Charles V. Stewart Dblpedxehb}
+Local Shape Registration Using Boundary-Constrained Match of Skeletons | Yun Zhu {Yun Zhu Dblpaaxgdagyb}; Xenophon Papademetris {Xenophon Papademetris Dblpdcxbhae}; Albert J. Sinusas {Albert J. Sinusas Dblpjaxgdf}; James S. Duncan {James S. Duncan Dblpjgxeeij}
+Map-Enhanced UAV Image Sequence Registration and Synchronization of Multiple Image Sequences | Yuping Lin {Yuping Lin Dblpicxejge}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Robust Bayesian Estimation and Normalized Convolution for Super-resolution Image Reconstruction | Antonis Katartzis {Antonis Katartzis Dblpcbxcbeg}; Maria Petrou {Maria Petrou Dblpiaxghfj}
+Real-Time Image Matching Based on Multiple View Kernel Projection | Quan Wang {Quan Wang Dblpigxfhciyb}; Suya You {Suya You Dblpjixdefb}
+Multiphase Segmentation of Deformation using Logarithmic Priors | Igor Yanovsky {Igor Yanovsky Dblpjdxeedi}; Paul M. Thompson {Paul M. Thompson Dblptxpaulmthompson}; Stanley J. Osher {Stanley J. Osher Dblpcexfdfj}; Luminita A. Vese {Luminita A. Vese Dblpgjxbcje}; Alex D. Leow {Alex D. Leow Dblpgixdhec}
+Shape matching through particle dynamics warping | Gady Agam {Gady Agam Dblpaxgadyagam}; Suneel Suresh {Suneel Suresh Dblpihxfibb}
+The Effect of Pixel-Level Fusion on Object Tracking in Multi-Sensor Surveillance Video | Nedeljko Cvejic {Nedeljko Cvejic Dblphbxgahj}; Stavri G. Nikolov {Stavri G. Nikolov Dblpfgxfedi}; Henry D. Knowles {Henry D. Knowles Dblpjjxbee}; Artur Loza {Artur Loza Dblpfaxcfdj}; Alin Achim {Alin Achim Dblpfhxhhf}; David R. Bull {David R. Bull Dblpaaxcac}; Cedric Nishan Canagarajah {Cedric Nishan Canagarajah Dblpigxfgae}
+An Adaptive Focal Connectivity Algorithm for Multifocus Fusion | Harishwaran Hariharan {Harishwaran Hariharan Dblpijxfadb}; Andreas F. Koschan {Andreas F. Koschan Dblpcaxdefe}; Mongi A. Abidi {Mongi A. Abidi Dblpcbxcdfg}

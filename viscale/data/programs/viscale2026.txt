@@ -1,0 +1,12 @@
+# ViSCALE 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/Viscale (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Rethinking Dense Optical Flow without Test-Time Scaling | Praroop Chanda {Praroop Chanda Dblpedhxddia}; Suryansh Kumar {Suryansh Kumar Dblpbcexchid}
+EmbodiedEval: Evaluate Multimodal LLMs as Embodied Agents | Zhili Cheng {Zhili Cheng Dblpfaxbffa}; Ran Li {Ran Li Dblpjgxggci}; Jinyi Hu {Jinyi Hu Dblpcgbxjcjb}; Yuge Tu {Yuge Tu Dblpchbxgbeg}; Shiqi Dai {Shiqi Dai Dblpchdxjgec}; Shengding Hu {Shengding Hu Dblpcgixffde}; Yang Shi {Yang Shi Dblpbfxfcdd}; Lei Shi {Lei Shi Dblpcjxfgd}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+ProFuse: Efficient Open-Vocabulary 3D Gaussian Splatting with Early-Saturating Semantic Uplifting | Yen-Jen Chiou {Yen-Jen Chiou Dblpecgxfcae}
+IMA & TMA: Efficient Test-Time Adaptation for VLMs via Linear Transformation in Embedding Space | Rishik Vamshi Rohith Vempati; Eswar Venkata Sai Kadava; Konda Reddy Mopuri {Konda Reddy Mopuri Dblpbgcxaaif}
+Understanding the Limits of Vision Test-Time Scaling: Path Redundancy, Instance Difficulty, and Adaptive Compute | Youla Yang {Youla Yang Dblpecbxabch}
+TreeReasoner: Reinforcing Tool-Augmented Tree-of-Videos Reasoning | Hongcheng Gao {Hongcheng Gao Dblpdbixbeae}; Jingyi Tang {Jingyi Tang Dblpcijxfajb}; Zihao Huang; Liang Li {Liang Li Dblpbexbdjfyd}; Li Su {Li Su Dblpafxdgfyd}; Qingming Huang {Qingming Huang Dblpgixedii}
+MetaWorld: Skill Transfer and Composition in a Hierarchical World Model for Grounding High-Level Instructions | Yutong Shen {Yutong Shen Dblpcdbxedah}; Hangxu Liu {Hangxu Liu Dblpdgexffce}; Kailin Pei {Kailin Pei Dblpechxheed}; Ruizhe Xia {Ruizhe Xia Dblpebdxebbh}; Tongtong Feng {Tongtong Feng Dblpceixgajf}
+SA-TTS: Stress-Aware Test-Time Scaling for Vision Models | Youla Yang {Youla Yang Dblpecbxabch}
+Mind over Space: Can Multimodal Large Language Models Mentally Navigate? | Qihui Zhu {Qihui Zhu Dblpbbxccf}; Shouwei Ruan {Shouwei Ruan Dblpddaxjeid}; Xiao Yang {Xiao Yang Dblpfhxddifyci}; Hao Jiang {Hao Jiang Dblpdixgaej}; Yao Huang {Yao Huang Dblpcbxcbfiyd}; Shiji Zhao {Shiji Zhao Dblpcihxaffj}; Hanwei Fan {Hanwei Fan Dblpcihxeifb}; Hang Su {Hang Su Dblpcgxfdhbyg}; Xingxing Wei {Xingxing Wei Dblpfhxeaggyb}

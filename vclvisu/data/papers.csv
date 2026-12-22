@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Adaptive object classification in surveillance system by exploiting scene context,Jitao Sang; Zhen Lei; Shengcai Liao; Stan Z. Li,,,vclvisu2009.txt
+1,2009,paper,Multiple label prediction for image annotation with multiple Kernel correlation models,Oksana Yakhnenko; Vasant G. Honavar,,,vclvisu2009.txt
+1,2009,paper,HANOLISTIC: A Hierarchical Automatic Image Annotation System Using Holistic Approach,Özge Öztimur Karadag; Fatos T. Yarman-Vural,,,vclvisu2009.txt
+1,2009,paper,Combining appearance and motion for human action classification in videos,Paramveer S. Dhillon; Sebastian Nowozin; Christoph H. Lampert,,,vclvisu2009.txt
+1,2009,paper,Using closed captions to train activity recognizers that improve video retrieval,Sonal Gupta; Raymond J. Mooney,,,vclvisu2009.txt
+1,2009,paper,Event detection using local binary pattern based dynamic textures,Yunqian Ma; Petr Císar,,,vclvisu2009.txt
+1,2009,paper,Nonparametric bottom-up saliency detection by self-resemblance,Hae Jong Seo; Peyman Milanfar,,,vclvisu2009.txt
+1,2009,paper,Categorization in natural time-varying image sequences,Teresa Ko; Stefano Soatto; Deborah Estrin,,,vclvisu2009.txt
+1,2009,paper,Content and context-based multi-label image annotation,Hong Lu; Yingbin Zheng; Xiangyang Xue; Yuejie Zhang,,,vclvisu2009.txt
+1,2009,paper,Estimating object region from local contour configuration,Tetsuaki Suzuki; Martial Hebert,,,vclvisu2009.txt
+1,2009,paper,Head and gaze dynamics in visual attention and context learning,Anup Doshi; Mohan M. Trivedi,,,vclvisu2009.txt
+1,2009,paper,Efficient acquisition of human existence priors from motion trajectories,Hitoshi Habe; Hidehito Nakagawa; Masatsugu Kidode,,,vclvisu2009.txt
+1,2009,paper,Scenes vs. objects: A comparative study of two approaches to context based recognition,Andrew Rabinovich; Serge J. Belongie,,,vclvisu2009.txt
+1,2009,paper,Mining discriminative adjectives and prepositions for natural scene recognition,Bangpeng Yao; Juan Carlos Niebles; Li Fei-Fei,,,vclvisu2009.txt
+1,2009,paper,Hierarchical audio-visual cue integration framework for activity analysis in intelligent meeting rooms,Shankar T. Shivappa; Mohan M. Trivedi; Bhaskar D. Rao,,,vclvisu2009.txt

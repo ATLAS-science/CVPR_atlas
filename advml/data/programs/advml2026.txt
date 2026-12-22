@@ -1,0 +1,10 @@
+# AdvML 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/6thAdvML@CV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Evaluating Vulnerabilities in Vision-Language Models: Impact of Behavior-Induced Interference | Yuwei Chen {Yuwei Chen Dblpbcaxeaig}; Shiyong Chu {Shiyong Chu Dblpdfexifde}
+MirrorCheck: Efficient Adversarial Defense for Vision-Language Models | Samar Fares {Samar Fares Dblpdhjxdhid}; Klea Ziu {Klea Ziu Dblpdiaxaacb}; Toluwani Aremu {Toluwani Aremu Dblpdgexjeaa}; Nikita Durasov {Nikita Durasov Dblpcdaxegga}; Martin Takáč {Martin Takáč Dblpecxdhfjyb}; Pascal Fua {Pascal Fua Dblpfxpfua}; Ivan Laptev {Ivan Laptev Dblpebxbife}; Karthik Nandakumar {Karthik Nandakumar Dblpidxdihe}
+Robustness of Vision Foundation Models to Common Perturbations | Hongbin Liu {Hongbin Liu Dblpicxgbebyf}; Zhengyuan Jiang {Zhengyuan Jiang Dblpdagxiaeb}; Cheng Hong {Cheng Hong Dblphixbaaacyb}; Neil Zhenqiang Gong {Neil Zhenqiang Gong Dblpadxjedh}
+Auditing Traffic-Sign Robustness via DDIM Inversion: Do Diffusion Latents Preserve Shadow Attacks? | Ashton McEntarffer {Ashton McEntarffer Dblpeaexjgff}; Amir Salarpour {Amir Salarpour Dblpbhbxgccd}; Pedram MohajerAnsari {Pedram MohajerAnsari Dblpdibxihfa}; Mert D Pesé {Mert D Pesé Dblpcbexicij}
+Interpretable Adversarial Prompt Tuning via Semantic Concepts | Pedram MohajerAnsari {Pedram MohajerAnsari Dblpdibxihfa}; Zongxi Liu {Zongxi Liu Dblpeixbacjg}; Yi Zhu; Amir Salarpour {Amir Salarpour Dblpbhbxgccd}; Mert D Pesé {Mert D Pesé Dblpcbexicij}
+SASA: Sequence-Aware Shadow Attacks via Attention Alignment for Traffic Sign Recognition | Amir Salarpour {Amir Salarpour Dblpbhbxgccd}; Pedram MohajerAnsari {Pedram MohajerAnsari Dblpdibxihfa}; David Fernandez {David Fernandez Dblpdfxhaae}; Mert D Pesé {Mert D Pesé Dblpcbexicij}
+ATAC: Augmentation-Based Test-Time Adversarial Correction for CLIP | Linxiang Su {Linxiang Su Dblpecdxgbfh}; András Balogh {András Balogh Dblphfxfjfh}

@@ -1,0 +1,9 @@
+# MMLV 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_MMLV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The Emotionally Intelligent Robot: Improving Socially-aware Human Prediction in Crowded Environments | Aniket Bera {Aniket Bera Dblpjdxbbehg}; Tanmay Randhavane {Tanmay Randhavane Dblpbegxaajc}; Dinesh Manocha {Dinesh Manocha Dblpmxdineshmanocha}
+Adversarial Inference for Multi-Sentence Video Description | Jae Sung Park {Jae Sung Park Dblpcjxbjcf}; Marcus Rohrbach {Marcus Rohrbach Dblpgfxhchb}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}; Anna Rohrbach {Anna Rohrbach Dblpbfcxfbbe}
+Self-Supervised Segmentation and Source Separation on Videos | Andrew Rouditchenko {Andrew Rouditchenko Dblpcbixfefi}; Hang Zhao {Hang Zhao Dblpdbxcjfaycb}; Chuang Gan {Chuang Gan Dblpbdjxgjjd}; Josh H. McDermott {Josh H. McDermott Dblpfjxjihg}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}
+Grounded Video Description | Luowei Zhou {Luowei Zhou Dblpbccxhdfh}; Yannis Kalantidis {Yannis Kalantidis Dblpddxigjd}; Xinlei Chen {Xinlei Chen Dblpebxjjcc}; Jason J. Corso {Jason J. Corso Dblpgixceeh}; Marcus Rohrbach {Marcus Rohrbach Dblpgfxhchb}
+2.5D Visual Sound | Ruohan Gao {Ruohan Gao Dblpbhgxfhih}; Kristen Grauman {Kristen Grauman Dblpfhxeffd}

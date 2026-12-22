@@ -1,0 +1,9 @@
+# SketchDL 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/SketchDL (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The Role of Shape for Domain Generalization on Sparsely-Textured Images | Narges Honarvar Nazari {Narges Honarvar Nazari Dblpcicxggga}; Adriana Kovashka {Adriana Kovashka Dblpfbxigfc}
+SSR-GNNs: Stroke-based Sketch Representation with Graph Neural Networks | Sheng Cheng {Sheng Cheng Dblpdcxcccf}; Yi Ren {Yi Ren Dblphfxgfgi}; Yezhou Yang {Yezhou Yang Dblphixheff}
+Constellations: A novel dataset for studying iterative inference in humans and AI | Tarun Khajuria {Tarun Khajuria Dblpbhaxejcg}; Kadi Tulver {Kadi Tulver Dblpdchxddfj}; Taavi Luik {Taavi Luik Dblpdchxdbga}; Jaan Aru {Jaan Aru Dblpbghxdgid}
+Leveraging Unlabeled Data for Sketch-based Understanding | Javier Morales {Javier Morales Dblpgfxdajh}; Nils Murrugarra-Llerena {Nils Murrugarra-Llerena Dblpbgaxeeha}; José M. Saavedra {José M. Saavedra Dblphbxieie}
+Signature Detection, Restoration, and Verification: A Novel Chinese Document Signature Forgery Detection Benchmark | Kaihong Yan {Kaihong Yan Dblpdchxddai}; Ying Zhang {Ying Zhang Dblpbdxghgj}; Haoran Tang {Haoran Tang Dblpbjaxhhad}; Chengkai Ren {Chengkai Ren Dblpdchxdhii}; Jian Zhang {Jian Zhang Dblpahxdbeyid}; Gaoang Wang {Gaoang Wang Dblpbhgxhfcd}; Hongwei Wang {Hongwei Wang Dblpbdxfgebyb}

@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhishek-shinde-dblpdbcxgbeg, dblp: "312/6146"}
+  - {id: name:adithya-iyer-dblpdhbxbaha, dblp: "371/1070"}
+  - {id: name:akash-sharma-dblpccgxjddd, dblp: "226/9333"}
+  - {id: name:avinash-paliwal-dblpcfjxcihd, dblp: "259/2873"}
+  - {id: name:danda-pani-paudel-dblpbfbxiidg, dblp: "151/8836"}
+  - {id: name:deep-patel-dblpebdxggci, dblp: "413/6628"}
+  - {id: name:deheng-zhang-dblpdebxajjh, dblp: "341/0997"}
+  - {id: name:denis-rozumny-dblpedcxjfed, dblp: "432/9543"}
+  - {id: name:deva-ramanan-dblpejxeii, dblp: "49/488"}
+  - {id: name:dibyendusekhar-goswami-dblpcbxhcaf, dblp: "21/7205"}
+  - {id: name:jay-karhade-dblpcibxhddc, dblp: "281/7332"}
+  - {id: name:johannes-schonberger-dblpbegxdchi, dblp: "146/3278"}
+  - {id: name:jonathon-luiten-dblpcbbxhjjc, dblp: "211/7992"}
+  - {id: name:justin-kasowski-dblpcigxbbbi, dblp: "286/1118"}
+  - {id: name:luc-van-gool-dblpgbxfabh, dblp: "61/5017"}
+  - {id: name:martin-renqiang-min-dblpcjxhaei, dblp: "29/7048"}
+  - {id: name:midhun-harikumar-dblpdeaxeage, dblp: "340/4064"}
+  - {id: name:miqdad-naduthodi-dblpedfxchbb, dblp: "435/2711"}
+  - {id: name:muhammad-afridi-dblpedfxhbji, dblp: "435/7198"}
+  - {id: name:nikhil-keetha-dblpcgbxdgdh, dblp: "261/3637"}
+  - {id: name:numair-khan-dblpbhdxfahc, dblp: "173/5072"}
+  - {id: name:peter-kontschieder-dblpjdxiagg, dblp: "93/8066"}
+  - {id: name:qi-ma-dblpdexfcci, dblp: "34/5228"}
+  - {id: name:ryan-brant-dblpbddxhdhh, dblp: "133/7377"}
+  - {id: name:sebastian-scherer-dblpeixdfaf, dblp: "48/3505"}
+  - {id: name:shivin-yadav-dblpcbbxhabb, dblp: "211/7011"}
+  - {id: name:shurui-gui-dblpchcxaghe, dblp: "272/0674"}
+  - {id: name:suryansh-kumar-dblpbcexchid, dblp: "124/2783"}
+  - {id: name:tanisha-gupta-dblpcehxdejh, dblp: "247/3497"}
+  - {id: name:timo-kleger-dblpedhxdcgf, dblp: "437/3265"}
+  - {id: name:xiner-li-dblpcghxgefj, dblp: "267/6459"}
+  - {id: name:yeeun-park-dblpedfxcjcc, dblp: "435/2922"}
+  - {id: name:yuchen-zhang-dblpajxfggb, dblp: "09/5661"}

@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Scene-Text-Detection Method Robust Against Orientation and Discontiguous Components of Characters,Rei Endo; Yoshihiko Kawai; Hideki Sumiyoshi; Masanori Sano,,,vocvalc2017.txt
+1,2017,paper,Uncertainty Quantification of Lucas Kanade Feature Track and Application to Visual Odometry,Xue Iuan Wong; Manoranjan Majji,,,vocvalc2017.txt
+1,2017,paper,Cluster-Wise Ratio Tests for Fast Camera Localization,Raúl Díaz; Charless C. Fowlkes,,,vocvalc2017.txt
+1,2017,paper,Ground Truth Accuracy and Performance of the Matching Pipeline,Josef Maier; Martin Humenberger; Oliver Zendel; Markus Vincze,,,vocvalc2017.txt
+1,2017,paper,EgoTracker: Pedestrian Tracking with Re-identification in Egocentric Videos,Jyoti Nigam; Renu M. Rameshan,,,vocvalc2017.txt
+1,2017,paper,Probabilistic Global Scale Estimation for MonoSLAM Based on Generic Object Detection,Edgar Sucar; Jean-Bernard Hayet,,,vocvalc2017.txt
+2,2018,paper,Drone-View Building Identification by Cross-View Visual Learning and Relative Spatial Estimation,Chun-Wei Chen; Yin-Hsi Kuo; Tang Lee; Cheng-Han Lee; Winston H. Hsu,,,vocvalc2018.txt
+2,2018,paper,Integration of Absolute Orientation Measurements in the KinectFusion Reconstruction Pipeline,Silvio Giancola; Jens Schneider; Peter Wonka; Bernard Ghanem,,,vocvalc2018.txt
+2,2018,paper,Optimal Linear Attitude Estimator for Alignment of Point Clouds,Xue Iuan Wong; Taewook Lee; Puneet Singla; Manoranjan Majji,,,vocvalc2018.txt
+2,2018,paper,Multi-Scale Voxel Hashing and Efficient 3D Representation for Mobile Augmented Reality,Yi Xu; Yuzhang Wu; Hui Zhou,,,vocvalc2018.txt
+2,2018,paper,A Deep CNN-Based Framework for Enhanced Aerial Imagery Registration With Applications to UAV Geolocalization,Ahmed Nassar; Karim Amer; Reda ElHakim; Mohamed El-Helw,,,vocvalc2018.txt
+2,2018,paper,Automated Virtual Navigation and Monocular Localization of Indoor Spaces From Videos,Qiong Wu; Ambrose Li,,,vocvalc2018.txt
+2,2018,paper,Deep Visual Teach and Repeat on Path Networks,Tristan Swedish; Ramesh Raskar,,,vocvalc2018.txt
+2,2018,paper,Semantic Metric 3D Reconstruction for Concrete Inspection,Liang Yang; Bing Li; Wei Li; Biao Jiang; Jizhong Xiao,,,vocvalc2018.txt
+3,2019,paper,CeMNet: Self-Supervised Learning for Accurate Continuous Ego-Motion Estimation,Minhaeng Lee; Charless C. Fowlkes,,,vocvalc2019.txt
+3,2019,paper,Motion and Depth Augmented Semantic Segmentation for Autonomous Navigation,Hazem Rashed; Ahmad El Sallab; Senthil Kumar Yogamani; Mohamed El-Helw,,,vocvalc2019.txt
+3,2019,paper,Visual-GPS: Ego-Downward and Ambient Video Based Person Location Association,Liang Yang; Hao Jiang; Zhouyuan Huo; Jizhong Xiao,,,vocvalc2019.txt
+3,2019,paper,Unsupervised Monocular Depth and Ego-Motion Learning With Structure and Semantics,Vincent Casser; Sören Pirk; Reza Mahjourian; Anelia Angelova,,,vocvalc2019.txt
+4,2021,paper,Transformer-Based Text Detection in the Wild,Zobeir Raisi; Mohamed A. Naiel; Georges Younes; Steven Wardell; John S. Zelek,,,vocvalc2021.txt
+4,2021,paper,HSiPu2 - A New Human Physical Fitness Action Dataset for Recognition and 3D Reconstruction Evaluation,Chuanlei Zhang; Lixin Liu; Minda Yao; Wei Chen; Dufeng Chen; Yuliang Wu,,,vocvalc2021.txt
+5,2022,paper,Coupling Vision and Proprioception for Navigation of Legged Robots,Zipeng Fu; Ashish Kumar; Ananye Agarwal; Haozhi Qi; Jitendra Malik; Deepak Pathak,,,vocvalc2022.txt
+5,2022,paper,Revisiting the Receptive Field of Conv-GRU in DROID-SLAM,Antyanta Bangunharcana; Soohyun Kim; Kyung-Soo Kim,,,vocvalc2022.txt
+5,2022,paper,Parallel Generative Adversarial Network for Third-person to First-person Image Generation,Gaowen Liu; Hugo Latapie; Özkan Kiliç; Adam Lawrence,,,vocvalc2022.txt
+5,2022,paper,Exploring Motion Information for Distractor Suppression in Visual Tracking,Kaiwen Liu; Jin Gao; Haowei Liu; Liang Li; Bing Li; Weiming Hu,,,vocvalc2022.txt
+6,2023,paper,Online LiDAR-to-Vehicle Alignment Using Lane Markings and Traffic Signs,Yao Hu; Xinyu Du; Shengbing Jiang,,,vocvalc2023.txt
+6,2023,paper,DeepSmooth: Efficient and Smooth Depth Completion,Sriram Krishna; Basavaraja Shanthappa Vandrotti,,,vocvalc2023.txt
+6,2023,paper,Network Specialization via Feature-level Knowledge Distillation,Gaowen Liu; Yuzhang Shang; Yuguang Yao; Ramana Kompella,,,vocvalc2023.txt
+6,2023,paper,ST-RoomNet: Learning Room Layout Estimation From Single Image Through Unsupervised Spatial Transformations,Hatem Ibrahem; Ahmed Salem; Hyun Soo Kang,,,vocvalc2023.txt
+6,2023,paper,PanopticVis: Integrated Panoptic Segmentation for Visibility Estimation at Twilight and Night,Hidetomo Sakaino,,,vocvalc2023.txt
+7,2024,paper,Camera Motion Estimation from RGB-D-Inertial Scene Flow,Samuel Cerezo; Javier Civera,,,vocvalc2024.txt
+7,2024,paper,BAA-NGP: Bundle-Adjusting Accelerated Neural Graphics Primitives,Sainan Liu; Shan Lin; Jingpei Lu; Alexey Supikov; Michael C. Yip,,,vocvalc2024.txt
+7,2024,paper,Weakly Supervised End2End Deep Visual Odometry,Amin Abouee; Ashwanth Ravi; Lars Hinneburg; Mateusz Dziwulski; Florian Ölsner; Jürgen Hess; Stefan Milz; Patrick Mäder,,,vocvalc2024.txt
+8,2025,paper,Splat-SLAM: Globally Optimized RGB-only SLAM with 3D Gaussians,Erik Sandström; Ganlin Zhang; Keisuke Tateno; Michael Oechsle; Michael Niemeyer; Youmin Zhang; Manthan Patel; Luc Van Gool; Martin R. Oswald; Federico Tombari,,,vocvalc2025.txt
+8,2025,paper,Salient Object Detection with Dynamic Convolutions,Rohit Venkata Sai Dulam; Chandra Kambhamettu,,,vocvalc2025.txt
+8,2025,paper,Feature Matching in the Dark: Homography-Based RGB-IR Feature Transformation for Low-Light Vision,Kyle O'Donnell; Chandra Kambhamettu,,,vocvalc2025.txt
+9,2026,paper,SCAR: Satellite Imagery-Based Calibration for Aerial Recordings,Henry Hölzemann; Michael Schleiss,,,vocvalc2026.txt
+9,2026,paper,RF-Loc: Robust Visual-Radio Frequency Localization via Hierarchical Point Cloud Registration in Large-Scale Environments,Csaba M. Józsa; Attila Bóta; Krisztián Zs. Varga; Ferenc Kovács,,,vocvalc2026.txt
+9,2026,paper,VGGT-SLAM++,Avilasha Mandal; Rajesh Kumar; Sudarshan Sunil Harithas; Chetan Arora,,,vocvalc2026.txt
+9,2026,paper,Gram-Schmidt Feature Reduction for Local Feature Descriptor Compression,Kaveh Safavigerdini; Bahram Yaghooti; Bruno Sinopoli; Kannappan Palaniappan,,,vocvalc2026.txt

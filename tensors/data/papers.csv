@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Efficient Tensor Voting with 3D tensorial harmonics,Marco Reisert; Hans Burkhardt,,,tensors2008.txt
+1,2008,paper,Orientation distribution estimation for Q-ball imaging,Yogesh Rathi; Oleg V. Michailovich; Sylvain Bouix; Martha Elizabeth Shenton,,,tensors2008.txt
+1,2008,paper,Variational registration of tensor-valued images,Sebastiano Barbieri; Martin Welk; Joachim Weickert,,,tensors2008.txt
+1,2008,paper,A methodology for quality assessment in tensor images,Emma Muñoz-Moreno; Santiago Aja-Fernández; Marcos Martín-Fernández,,,tensors2008.txt
+1,2008,paper,A multi-resolution framework for diffusion tensor images,Luc Florack; Laura Astola,,,tensors2008.txt
+1,2008,paper,Codomain scale space and regularization for high angular resolution diffusion imaging,Luc Florack,,,tensors2008.txt
+1,2008,paper,Strain Rate Tensor estimation in cine cardiac MRI based on elastic image registration,Gonzalo Vegas-Sánchez-Ferrero; Antonio Tristán-Vega; Lucilio Cordero-Grande; Pablo Casaseca-de-la-Higuera; Santiago Aja-Fernández; Marcos Martín-Fernández; Carlos Alberola-López,,,tensors2008.txt
+1,2008,paper,Multi-view matching tensors from lines for general camera models,Simone Gasparini; Peter F. Sturm,,,tensors2008.txt
+1,2008,paper,Binocular dance pose recognition and body orientation estimation via multilinear analysis,Bo Peng; Gang Qian,,,tensors2008.txt
+1,2008,paper,Regularizing optical-flow computation using tensor theory and complex analysis,Dan Koppel; Chang-Ming Tsai; Yuan-Fang Wang,,,tensors2008.txt

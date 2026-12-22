@@ -1,0 +1,17 @@
+# SLAM 2007, held with CVPR 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Kernel Sharing With Joint Boosting For Multi-Class Concept Detection | Wei Jiang {Wei Jiang Dblpcbxdidjyb}; Shih-Fu Chang {Shih-Fu Chang Dblpcxshihfuchang}; Alexander C. Loui {Alexander C. Loui Dblplxalexandercloui}
+Automatic Image Annotation by Ensemble of Visual Descriptors | Emre Akbas {Emre Akbas Dblphixbbad}; Fatos T. Yarman-Vural {Fatos T. Yarman-Vural Dblpyxfatostyarmanvural}
+Home Interior Classification using SIFT Keypoint Histograms | Brian Ayers {Brian Ayers Dblpgexehid}; Matthew R. Boutell {Matthew R. Boutell Dblpbxmatthewrboutell}
+Recognizing Groceries in situ Using in vitro Training Data | Michele Merler {Michele Merler Dblpgexgbe}; Carolina Galleguillos {Carolina Galleguillos Dblpbcxbbfh}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}
+Hierarchical Recognition of Human Activities Interacting with Objects | Michael S. Ryoo {Michael S. Ryoo Dblprxmichaelsryoo}; J. K. Aggarwal {J. K. Aggarwal Dblpaxjakekaggarwal}
+Accurate Dynamic Sketching of Faces from Video | Zijian Xu {Zijian Xu Dblpefxdgcjyb}; Jiebo Luo {Jiebo Luo Dblpcfxffef}
+Scene Segmentation and Categorization Using NCuts | Yanjun Zhao {Yanjun Zhao Dblpjbxbaih}; Tao Wang {Tao Wang Dblpbcxfidiyd}; Peng Wang {Peng Wang Dblpjfxeeec}; Wei Hu {Wei Hu Dblpfcxbhdyc}; Yangzhou Du {Yangzhou Du Dblpeaxjfb}; Yimin Zhang {Yimin Zhang Dblpbhxgijcyc}; Guangyou Xu {Guangyou Xu Dblpxxguangyouxu}
+Fusing Local Image Descriptors for Large-Scale Image Retrieval | Eva Hörster {Eva Hörster Dblphexcjhj}; Rainer Lienhart {Rainer Lienhart Dblplxrainerlienhart}
+Diverse Active Ranking for Multimedia Search | Shyamsundar Rajaram {Shyamsundar Rajaram Dblpbhxbh}; Charlie K. Dagli {Charlie K. Dagli Dblpjcxeefb}; Nemanja Petrovic {Nemanja Petrovic Dblppxnemanjapetrovic}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Using Group Prior to Identify People in Consumer Images | Andrew C. Gallagher {Andrew C. Gallagher Dblphdxcfj}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+A Multimodality Framework for Creating Speaker/Non-Speaker Profile Databases for Real-World Video | Jehanzeb Abbas {Jehanzeb Abbas Dblpfbxfddf}; Charlie K. Dagli {Charlie K. Dagli Dblpjcxeefb}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Segmental Hidden Markov Models for View-based Sport Video Analysis | Yi Ding {Yi Ding Dblpijxffad}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfe}
+Salient Object Detection on Large-Scale Video Data | Shile Zhang {Shile Zhang Dblpffxebjd}; Jianping Fan {Jianping Fan Dblpgjxcdga}; Hong Lu {Hong Lu Dblpehxcdebyb}; Xiangyang Xue {Xiangyang Xue Dblpiexdhjb}

@@ -1,0 +1,15 @@
+# Stochastic Image Grammars 2009, held with CVPR 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Generative hierarchical models for image analysis | Stuart Geman {Stuart Geman Dblphhxgijf}
+Learning a hierarchical compositional representation of multiple object classes | Ales Leonardis {Ales Leonardis Dblplxalesleonardis}
+A bottom-up and top-down optimization framework for learning a compositional hierarchy of object classes | Sanja Fidler {Sanja Fidler Dblpaixggah}; Marko Boben {Marko Boben Dblphbxgjbc}; Ales Leonardis {Ales Leonardis Dblplxalesleonardis}
+Is there a general structure for grammars? | David Mumford {David Mumford Dblphcxcah}
+Recursive compositional models: Representation, learning, and inference | Long Zhu {Long Zhu Dblpzxlongzhu}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+Inference and learning with hierarchical compositional models | Iasonas Kokkinos {Iasonas Kokkinos Dblpcbxejcc}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+Predicate logic based image grammars for complex pattern recognition | Vinay D. Shet {Vinay D. Shet Dblpehxeiaa}; Maneesh Singh {Maneesh Singh Dblpcgdxjcafyb}; Claus Bahlmann {Claus Bahlmann Dblpbhxbhei}; Visvanathan Ramesh {Visvanathan Ramesh Dblpabxejag}
+Image parsing with stochastic grammar: The Lotus Hill dataset and inference scheme | Benjamin Z. Yao {Benjamin Z. Yao Dblpbdexhbgc}; Xiong Yang {Xiong Yang Dblpadxecfa}; Tianfu Wu {Tianfu Wu Dblpaixebeiyd}
+A syntax for image understanding | Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}
+Stochastic representation and recognition of high-level group activities: Describing structural uncertainties in human activities | Michael S. Ryoo {Michael S. Ryoo Dblprxmichaelsryoo}; Jake K. Aggarwal {Jake K. Aggarwal Dblpaxjakekaggarwal}
+Beyond one-to-one feature correspondence: The need for many-to-many matching and image abstraction | Sven J. Dickinson {Sven J. Dickinson Dblpdxsvenjdickinson}

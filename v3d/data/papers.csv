@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Fusing image data with location and orientation sensor data streams for consumer video applications,Yoram Gat; Igor Kozintsev; Oscar Nestares,,,v3d2010.txt
+1,2010,paper,Structure and motion from road-driving stereo sequences,Hoang Trinh; David A. McAllester,,,v3d2010.txt
+1,2010,paper,3D structure estimation from monocular video clips,Arturo Donate; Xiuwen Liu,,,v3d2010.txt
+1,2010,paper,Action recognition in spatiotemporal volume,Yu Zhong; Mark Stevens,,,v3d2010.txt
+1,2010,paper,Fast probabilisitic estimation of egomotion from image intensities,Jamil Draréni; Nicolas Martin; Sébastien Roy,,,v3d2010.txt
+1,2010,paper,Unscented transformation for depth from motion-blur in videos,Chandramouli Paramanand; A. N. Rajagopalan,,,v3d2010.txt
+1,2010,paper,A swarm intelligence based searching strategy for articulated 3D human body tracking,Xiaoqin Zhang; Weiming Hu; Xiangyang Wang; Yu Kong; Nianhua Xie; Hanzi Wang; Haibin Ling; Stephen J. Maybank,,,v3d2010.txt
+1,2010,paper,3-D scene representation with layered non-uniform global sampling,Huei-Yung Lin; Yu-Hua Xiao,,,v3d2010.txt
+1,2010,paper,A spatio-temporal clustering method using real-time motion analysis on event-based 3D vision,Stephan Schraml; Ahmed Nabil Belbachir,,,v3d2010.txt
+1,2010,paper,Shot boundary detection in videos using robust three-dimensional tracking,Arturo Donate; Xiuwen Liu,,,v3d2010.txt
+1,2010,paper,Error model for scene reconstruction from motion and stereo,Songfan Yang; Bir Bhanu; Anastasios I. Mourikis,,,v3d2010.txt

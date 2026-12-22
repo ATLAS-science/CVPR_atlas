@@ -1,0 +1,18 @@
+# PBVS 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W13 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Tri-modal Person Re-identification with RGB, Depth and Thermal Features | Andreas Møgelmose {Andreas Møgelmose Dblpbccxdead}; Chris Bahnsen {Chris Bahnsen Dblpbebxbcji}; Thomas B. Moeslund {Thomas B. Moeslund Dblpbcxghib}; Albert Clapés {Albert Clapés Dblpbbgxegee}; Sergio Escalera {Sergio Escalera Dblphhxffch}
+Fast and Accurate Registration of Visible and Infrared Videos | Socheat Sonn {Socheat Sonn Dblpbebxbcgg}; Guillaume-Alexandre Bilodeau {Guillaume-Alexandre Bilodeau Dblpjaxcafe}; Philippe Galinier {Philippe Galinier Dblpccxbghe}
+A Multi-sensor Fusion Framework in 3-D | Vishal Jain {Vishal Jain Dblpiixdgjgyd}; Andrew Miller {Andrew Miller Dblpdjxbiff}; Joseph L. Mundy {Joseph L. Mundy Dblpdcxfcjh}
+Overhead-Based Image and Video Geo-localization Framework | Riad I. Hammoud {Riad I. Hammoud Dblpidxh}; Scott A. Kuzdeba {Scott A. Kuzdeba Dblpbebxbdbd}; Brian Berard {Brian Berard Dblpbebxbdbi}; Victor Tom {Victor Tom Dblpjjxfgfe}; Richard Ivey {Richard Ivey Dblpfdxjcbe}; Renu Bostwick {Renu Bostwick Dblpbebxbdbj}; Jason C. HandUber {Jason C. HandUber Dblpdgxjdb}; Lori Vinciguerra {Lori Vinciguerra Dblpeaxfdb}; Nathan Shnidman {Nathan Shnidman Dblpjjxhaaf}; Byron Smiley {Byron Smiley Dblpbebxbdbf}
+A Comparative Evaluation of Spectral Reflectance Representations for Spectrum Reconstruction, Interpolation and Classification | Cong Phuoc Huynh {Cong Phuoc Huynh Dblpafxebcd}; Antonio Robles-Kelly {Antonio Robles-Kelly Dblpahxdhje}
+A Fully Automatic Method to Extract the Heart Rate from Thermal Video | Travis R. Gault {Travis R. Gault Dblpbcgxeceb}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+One-Class Multiple-Look Fusion: A Theoretical Comparison of Different Approaches with Examples from Infrared Video | Mark W. Koch {Mark W. Koch Dblpecxfjbg}
+The CASIA NIR-VIS 2.0 Face Database | Stan Z. Li {Stan Z. Li Dblplxstanzli}; Dong Yi {Dong Yi Dblpgaxbich}; Zhen Lei {Zhen Lei Dblpffxbbcyb}; Shengcai Liao {Shengcai Liao Dblpbgxidbd}
+A Non-invasive Method for Measuring Blood Flow Rate in Superficial Veins from a Single Thermal Image | Ali H. Mahmoud {Ali H. Mahmoud Dblpcidxciabyb}; Ahmed El-Barkouky {Ahmed El-Barkouky Dblpbbxbaggh}; Heba Farag {Heba Farag Dblpbebxbdaj}; James H. Graham {James H. Graham Dblpeexfagf}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+X-Ray Testing by Computer Vision | Domingo Mery {Domingo Mery Dblpddxgaea}
+Automated X-Ray Object Recognition Using an Efficient Search Algorithm in Multiple Views | Domingo Mery {Domingo Mery Dblpddxgaea}; Vladimir Riffo {Vladimir Riffo Dblpbexbaegb}; Irene Zuccar {Irene Zuccar Dblpjhxbhij}; Christian Pieringer {Christian Pieringer Dblphjxbaahd}
+Shadow Segmentation in SAS and SAR Using Bayesian Elastic Contours | Darshan W. Bryner {Darshan W. Bryner Dblpcigxfcce}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
+Audio-Visual Feature Fusion for Vehicles Classification in a Surveillance System | Tao Wang {Tao Wang Dblpbcxfidiyhg}; Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}
+Applications of Human Motion Tracking: Smart Lighting Control | Sung Yong Chun {Sung Yong Chun Dblpebxheji}; Chan-Su Lee {Chan-Su Lee Dblpjaxfbcc}

@@ -1,0 +1,5 @@
+# MMCM 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/MMCM (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+An End-to-End Vision Transformer Approach for Image Copy Detection | Jiahe Steven Lee {Jiahe Steven Lee Dblpdigxjfbi}; Wynne Hsu {Wynne Hsu Dblphxwynnehsu}; Mong-Li Lee {Mong-Li Lee Dblplxmonglilee}

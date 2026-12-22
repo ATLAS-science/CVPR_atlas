@@ -1,0 +1,29 @@
+# FRGC 2005, held with CVPR 2005
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Are External Face Features Useful for Automatic Face Classification? | Àgata Lapedriza {Àgata Lapedriza Dblpiaxciih}; David Masip {David Masip Dblpaixejbj}; Jordi Vitrià {Jordi Vitrià Dblpebxhf}
+Face Identification by a Cascade of Rejection Classifiers | Quan Yuan {Quan Yuan Dblpcjxfhic}; Ashwin Thangali {Ashwin Thangali Dblpcdxccbf}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}
+Redundant Class-Dependence Feature Analysis Based on Correlation Filters Using FRGC2.0 Data | Chunyan Xie {Chunyan Xie Dblphgxceaf}; Marios Savvides {Marios Savvides Dblpbdxdhjd}; B. V. K. Vijaya Kumar {B. V. K. Vijaya Kumar Dblphexbhjj}
+Performance of Geometrix ActiveID^TM 3D Face Recognition Engine on the FRGC Data | Thomas Maurer {Thomas Maurer Dblpidxghdh}; David Guigonis {David Guigonis Dblpbhcxhife}; Igor Maslov {Igor Maslov Dblpbhcxhiea}; Bastien Pesenti {Bastien Pesenti Dblpeixfgdc}; Alexei Tsaregorodtsev {Alexei Tsaregorodtsev Dblpbhcxhiaj}; David West {David West Dblphfxgiej}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+A GENERIC FACE REPRESENTATION APPROACH FOR LOCAL APPEARANCE BASED FACE VERIFICATION | Hazim Kemal Ekenel {Hazim Kemal Ekenel Dblpcgxbdjg}; Rainer Stiefelhagen {Rainer Stiefelhagen Dblpdbxegjj}
+Evolving Effective Color Features for Improving FRGC Baseline Performance | Peichung Shih {Peichung Shih Dblpicxeafc}; Chengjun Liu {Chengjun Liu Dblpicxdeib}
+Adaptive Rigid Multi-region Selection for Handling Expression Variation in 3D Face Recognition | Kyong I. Chang {Kyong I. Chang Dblpafxbceh}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}; Patrick J. Flynn {Patrick J. Flynn Dblpefxcddi}
+Experimental Evaluation of Iris Recognition | Xiaomei Liu {Xiaomei Liu Dblpgaxfj}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}; Patrick J. Flynn {Patrick J. Flynn Dblpefxcddi}
+An Illuminance-Reflectance Model for Nonlinear Enhancement of Color Images | Li Tao {Li Tao Dblphgxgdjc}; Richard C. Tompkins {Richard C. Tompkins Dblpgaxfbdf}; Vijayan K. Asari {Vijayan K. Asari Dblphbxdfbi}
+A New Nonlinear Dimensionality Reduction Technique for Pose and Lighting Invariant Face Recognition | Ming-Jung Seow {Ming-Jung Seow Dblpjaxffjd}; Richard Cortland Tompkins {Richard C. Tompkins Dblpgaxfbdf}; Vijayan K. Asari {Vijayan K. Asari Dblphbxdfbi}
+Pose Angle Determination by Face, Eyes and Nose Localization | Praveen Sankaran {Praveen Sankaran Dblpddxgjgf}; Satyanadh Gundimada {Satyanadh Gundimada Dblpfjxbahh}; Richard C. Tompkins {Richard C. Tompkins Dblpgaxfbdf}; Vijayan K. Asari {Vijayan K. Asari Dblphbxdfbi}
+Evaluation of the Modelling of Local Areas and Errors of Localization in FRGC' 05 | Onur C. Hamsici {Onur C. Hamsici Dblpfbxbcdd}; Aleix M. Martinez {Aleix M. Martinez Dblpmxaleixmmartinez}
+Fast and Accurate Face Recognition Using Support Vector Machines | Kevin E. Gates {Kevin E. Gates Dblpefxfab}
+Automatic Eye Detection and Its Validation | Peng Wang {Peng Wang Dblpjfxeeecyf}; Matthew B. Green {Matthew B. Green Dblpbhcxhicb}; Qiang Ji {Qiang Ji Dblpecxdfig}; James L. Wayman {James L. Wayman Dblpjixbejg}
+A New Face Recognition Algorithm using Bijective Mappings | Christine Podilchuk {Christine Podilchuk Dblpefxfchc}; Ankur Patel {Ankur Patel Dblpefxdijg}; Ashwath Harthattu {Ashwath Harthattu Dblpeexccaa}; Saket Anand {Saket Anand Dblpbbxeheh}; Richard J. Mammone {Richard J. Mammone Dblpecxefdb}
+Integral Normalized Gradient Image A Novel Illumination Insensitive Representation | S. Samsung {S. Samsung Dblpbhcxhich}
+LBP Discriminant Analysis for Face Verification | Jiali Zhao {Jiali Zhao Dblpefxdigh}; Haitao Wang {Haitao Wang Dblphbxdigd}; Haibing Ren {Haibing Ren Dblpbgxgedf}; Seok-Cheol Kee {Seok-Cheol Kee Dblpgbxebhj}
+A Prescreener for 3D Face Recognition Using Radial Symmetry and the Hausdorff Fraction | Melissa L. Koudelka {Melissa L. Koudelka Dblpabxgfff}; Mark W. Koch {Mark W. Koch Dblpecxfjbg}; Trina D. Russ {Trina D. Russ Dblpbhcxhibj}
+A 2D Range Hausdorff Approach for 3D Face Recognition | Trina D. Russ {Trina D. Russ Dblpbhcxhibj}; Mark W. Koch {Mark W. Koch Dblpecxfjbg}; Charles Q. Little {Charles Q. Little Dblpefxdij}
+A Binary Tree for Probability Learning in Eye Detection | Junwen Wu {Junwen Wu Dblpbixcbaf}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}
+Evaluation of 3D Face Recognition in the presence of facial expressions: an Annotated Deformable Model approach | Georgios Passalis {Georgios Passalis Dblpefxfjai}; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}; Theoharis Theoharis {Theoharis Theoharis Dblpdaxgai}; George Toderici {George Toderici Dblpghxfce}; Mohammed N. Murtuza {Mohammed N. Murtuza Dblpaaxfaa}
+UMD Experiments with FRGC Data | Gaurav Aggarwal {Gaurav Aggarwal Dblpbexfcbi}; Soma Biswas {Soma Biswas Dblpicxcggf}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+Designing A.ne Transformations based Face Recognition Algorithms | Pranab K. Mohanty {Pranab K. Mohanty Dblpbhcxhigi}; Sudeep Sarkar {Sudeep Sarkar Dblphcxdeha}; Rangachar Kasturi {Rangachar Kasturi Dblpkxrangacharkasturi}
+Strategies and Benefits of Fusion of 2D and 3D Face Recognition | Michael Hüsken {Michael Hüsken Dblpdexbddh}; Michael Brauckmann {Michael Brauckmann Dblpbcxcdi}; Stefan Gehlen {Stefan Gehlen Dblpcgxebgg}; Christoph von der Malsburg {Christoph von der Malsburg Dblpvxvdmalsburg}
+3D Face Recognition using Mapped Depth Images | Gang Pan {Gang Pan Dblpigxebidyb}; Shi Han {Shi Han Dblpcdxddjf}; Zhaohui Wu {Zhaohui Wu Dblpfexgcfcyb}; Yueming Wang {Yueming Wang Dblpabxdjgcyb}

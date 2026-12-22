@@ -1,0 +1,8 @@
+# ViSCALE 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/ViSCALE (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+On the Suitability of Reinforcement Fine-Tuning to Visual Tasks | Xiaxu Chen {Xiaxu Chen Dblpdgexijad}; Wei Li {Wei Li Dblpgexgacfydbe}; Chunxu Liu {Chunxu Liu Dblpccdxccab}; Chi Xie {Chi Xie Dblpiexccaiyb}; Xiaoyan Hu {Xiaoyan Hu Dblpggxbffh}; Chengqian Ma {Chengqian Ma Dblpcixhgcd}; Feng Zhu {Feng Zhu Dblphbxchjbyg}; Rui Zhao {Rui Zhao Dblpcgxcfhiyb}
+Scaling Test-Time Compute can Outperform Larger Architectures in Computer Vision | Erfan Darzi {Erfan Darzi Dblpcfcxfefd}; Dylan Nguyen; George Cheng {George Cheng Dblpcahxgife}
+TTGen: Incorporating Test-time Scaling to Diffusion Models | Yuming Qiao {Yuming Qiao Dblpdgcxdibe}; Yuechen Wang {Yuechen Wang Dblpcddxhhji}; Xudong Zhang {Xudong Zhang Dblpfixgcaf}; Dan Meng {Dan Meng Dblpabxcfdiyb}
+Get a GRIP on Test Time Adaptation! - Group Robust Inference-Time Policy Optimization for Vision Models | Prabhav Sanga {Prabhav Sanga Dblpebaxdhab}; Jaskaran Singh {Jaskaran Singh Dblpfaxifci}; Tapabrata Chakraborti {Tapabrata Chakraborti Dblpbehxjjbh}

@@ -1,0 +1,8 @@
+# WVU 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Image authentication by detecting traces of demosaicing | Andrew C. Gallagher {Andrew C. Gallagher Dblphdxcfj}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+A novel quality measure for information hiding in images | K. A. Navas {K. A. Navas Dblpjgxgjjb}; M. L. Aravind {M. L. Aravind Dblpiaxfecd}; M. Sasikumar {M. Sasikumar Dblpcexbhbi}
+Confidence weighting for sensor fingerprinting | Scott McCloskey {Scott McCloskey Dblpdaxee}
+The Unseen Challenge data sets | Anderson Rocha {Anderson Rocha Dblpibxceeg}; Siome Goldenstein {Siome Goldenstein Dblpgxsiomegoldenstein}; Walter J. Scheirer {Walter J. Scheirer Dblpiaxejaa}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}

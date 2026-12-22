@@ -1,0 +1,15 @@
+# DeepVision 2015, held with CVPR 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W3 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Self-tuned deep super resolution | Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}; Yingzhen Yang {Yingzhen Yang Dblpggxdidi}; Zhaowen Wang {Zhaowen Wang Dblpeexgahg}; Shiyu Chang {Shiyu Chang Dblpcixjjii}; Wei Han {Wei Han Dblpicxbjbbyc}; Jianchao Yang {Jianchao Yang Dblpjgxdidf}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Channel-Max, Channel-Drop and Stochastic Max-pooling | Yuchi Huang {Yuchi Huang Dblpjjxciaa}; Xiuyu Sun {Xiuyu Sun Dblpeaxiief}; Ming Lu {Ming Lu Dblpbfxfjjh}; Ming Xu {Ming Xu Dblpedxddgc}
+Convolutional recurrent neural networks: Learning spatial dependencies for image representation | Zhen Zuo {Zhen Zuo Dblpgdxgjea}; Bing Shuai {Bing Shuai Dblpbbixdghg}; Gang Wang {Gang Wang Dblphbxecjcybc}; Xiao Liu {Xiao Liu Dblpicxbdge}; Xingxing Wang {Xingxing Wang Dblpjaxjfeb}; Bing Wang {Bing Wang Dblpagxbjajyd}; Yushi Chen {Yushi Chen Dblpggxjebeyc}
+Deep learning of binary hash codes for fast image retrieval | Kevin Lin {Kevin Lin Dblpgjxbaiid}; Huei-Fang Yang {Huei-Fang Yang Dblpfgxhdhj}; Jen-Hao Hsiao {Jen-Hao Hsiao Dblpbgxbgac}; Chu-Song Chen {Chu-Song Chen Dblpghxbaah}
+From generic to specific deep representations for visual recognition | Hossein Azizpour {Hossein Azizpour Dblpbbjxbdch}; Ali Sharif Razavian {Ali Sharif Razavian Dblpbedxhdeg}; Josephine Sullivan {Josephine Sullivan Dblpdcxdghb}; Atsuto Maki {Atsuto Maki Dblpdgxfeda}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+Subset feature learning for fine-grained category classification | ZongYuan Ge {ZongYuan Ge Dblpbehxchfh}; Christopher McCool {Christopher McCool Dblpjcxdacc}; Conrad Sanderson {Conrad Sanderson Dblpgexiad}; Peter I. Corke {Peter I. Corke Dblphfxdfce}
+Exploiting local features from deep networks for image retrieval | Joe Yue-Hei Ng {Joe Yue-Hei Ng Dblpbgaxihic}; Fan Yang {Fan Yang Dblpcjxdaibybg}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Object level deep feature pooling for compact image representation | Konda Reddy Mopuri {Konda Reddy Mopuri Dblpbgcxaaif}; R. Venkatesh Babu {R. Venkatesh Babu Dblpcaxgcij}
+Multi-scale pyramid pooling for deep convolutional representation | Donggeun Yoo {Donggeun Yoo Dblpbeexcjad}; Sunggyun Park {Sunggyun Park Dblpbeexciia}; Joon-Young Lee {Joon-Young Lee Dblpjexjjij}; In So Kweon {In So Kweon Dblphexejbh}
+Color constancy using CNNs | Simone Bianco {Simone Bianco Dblpdgxbfbbyb}; Claudio Cusano {Claudio Cusano Dblpfdxgibg}; Raimondo Schettini {Raimondo Schettini Dblpehxdabe}
+Learning to count with deep object features | Santi Seguí {Santi Seguí Dblpicxgid}; Oriol Pujol {Oriol Pujol Dblpaaxgabe}; Jordi Vitrià {Jordi Vitrià Dblpebxhf}

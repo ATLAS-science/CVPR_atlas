@@ -1,0 +1,10 @@
+# Inferring Emotion 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w29 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Challenges in Recognizing Spontaneous and Intentionally Expressed Reactions to Positive and Negative Images | Jennifer Healey {Jennifer Healey Dblpcdxgdjc}; Haoliang Wang {Haoliang Wang Dblphjxbgaa}; Niyati Chhaya {Niyati Chhaya Dblpidxjjcd}
+Discriminant Distribution-Agnostic Loss for Facial Expression Recognition in the Wild | Amir Hossein Farzaneh {Amir Hossein Farzaneh Dblpcchxhcdg}; Xiaojun Qi {Xiaojun Qi Dblpdhxciccyb}
+Predicting Sentiments in Image Advertisements using Semantic Relations among Sentiment Labels | Stephen Pilli {Stephen Pilli Dblpchbxhdag}; Manasi Patwardhan {Manasi Patwardhan Dblpbhhxhdbf}; Niranjan Pedanekar {Niranjan Pedanekar Dblpbdbxjdfe}; Shirish Karande {Shirish Karande Dblpbdgxidhh}
+Facial Action Unit Recognition in the Wild with Multi-Task CNN Self-Training for the EmotioNet Challenge | Philipp Werner {Philipp Werner Dblpccxdidj}; Frerk Saxen {Frerk Saxen Dblpbcfxbefb}; Ayoub Al-Hamadi {Ayoub Al-Hamadi Dblpfbxgjec}
+TAL EmotioNet Challenge 2020 Rethinking the Model Chosen Problem in Multi-Task Learning | Pengcheng Wang {Pengcheng Wang Dblpcixihea}; Zihao Wang {Zihao Wang Dblpbeixjgff}; Zhilong Ji {Zhilong Ji Dblpcgdxghhc}; Xiao Liu {Xiao Liu Dblpicxbdgeyea}; Songfan Yang {Songfan Yang Dblpjexjgaf}; Zhongqin Wu {Zhongqin Wu Dblpcccxfhcc}
+Multiple Transfer Learning and Multi-label Balanced Training Strategies for Facial AU Detection In the Wild | Sijie Ji {Sijie Ji Dblpchbxhahb}; Kai Wang {Kai Wang Dblphixcaccydg}; Xiaojiang Peng {Xiaojiang Peng Dblpbddxgffg}; Jianfei Yang {Jianfei Yang Dblpagxfifcyb}; Zhaoyang Zeng {Zhaoyang Zeng Dblpcahxbiih}; Yu Qiao {Yu Qiao Dblpqxyuqiaob}

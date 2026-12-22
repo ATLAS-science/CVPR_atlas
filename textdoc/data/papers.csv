@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,A method for detecting text of arbitrary shapes in natural scenes that improves text spotting,Qitong Wang; Yi Zheng; Margrit Betke,,,textdoc2020.txt
+1,2020,paper,Textual Visual Semantic Dataset for Text Spotting,Ahmed Sabir; Francesc Moreno-Noguer; Lluís Padró,,,textdoc2020.txt
+1,2020,paper,READ: Recursive Autoencoders for Document Layout Generation,Akshay Gadi Patil; Omri Ben-Eliezer; Or Perel; Hadar Averbuch-Elor,,,textdoc2020.txt
+1,2020,paper,On Recognizing Texts of Arbitrary Shapes with 2D Self-Attention,Junyeop Lee; Sungrae Park; Jeonghun Baek; Seong Joon Oh; Seonghyeon Kim; Hwalsuk Lee,,,textdoc2020.txt
+1,2020,paper,A Large Dataset of Historical Japanese Documents with Complex Layouts,Zejiang Shen; Kaixuan Zhang; Melissa Dell,,,textdoc2020.txt
+1,2020,paper,An Accurate Segmentation-Based Scene Text Detector with Context Attention and Repulsive Text Border,Xi Liu; Gaojing Zhou; Rui Zhang; Xiaolin Wei,,,textdoc2020.txt
+1,2020,paper,Illegible Text to Readable Text: An Image-to-Image Transformation using Conditional Sliced Wasserstein Adversarial Networks,Mostafa Karimi; Gopalkrishna Veni; Yen-Yun Yu,,,textdoc2020.txt
+1,2020,paper,Optical Braille Recognition Based on Semantic Segmentation Network with Auxiliary Learning Strategy,Renqiang Li; Hong Liu; Xiangdong Wang; Jianxing Xu; Yueliang Qian,,,textdoc2020.txt
+1,2020,paper,Font-ProtoNet: Prototypical Network based Font Identification of Document Images in Low Data Regime,Nikita Goel; Monika Sharma; Lovekesh Vig,,,textdoc2020.txt
+1,2020,paper,Information Extraction from Document Images via FCA based Template Detection and Knowledge Graph Rule Induction,Mouli Rastogi; Syed Afshan Ali; Mrinal Rawat; Lovekesh Vig; Puneet Agarwal; Gautam Shroff; Ashwin Srinivasan,,,textdoc2020.txt
+1,2020,paper,An OCR for Classical Indic Documents Containing Arbitrarily Long Words,Agam Dwivedi; Rohit Saluja; Ravi Kiran Sarvadevabhatla,,,textdoc2020.txt
+1,2020,paper,Visual and Textual Deep Feature Fusion for Document Image Classification,Souhail Bakkali; Zuheng Ming; Mickaël Coustaty; Marçal Rusiñol,,,textdoc2020.txt
+1,2020,paper,CLEval: Character-Level Evaluation for Text Detection and Recognition Tasks,Youngmin Baek; Daehyun Nam; Sungrae Park; Junyeop Lee; Seung Shin; Jeonghun Baek; Chae Young Lee; Hwalsuk Lee,,,textdoc2020.txt
+1,2020,paper,Recognizing handwritten mathematical expressions via paired dual loss attention network and printed mathematical expressions,Anh Duc Le,,,textdoc2020.txt
+1,2020,paper,Symbol Spotting on Digital Architectural Floor Plans Using a Deep Learning-based Framework,Alireza Rezvanifar; Melissa Cote; Alexandra Branzan Albu,,,textdoc2020.txt
+1,2020,paper,Visual Parsing with Query-Driven Global Graph Attention (QD-GGA): Preliminary Results for Handwritten Math Formula Recognition,Mahshad Mahdavi; Leilei Sun; Richard Zanibbi,,,textdoc2020.txt
+1,2020,paper,CascadeTabNet: An approach for end to end table detection and structure recognition from image-based documents,Devashish Prasad; Ayan Gadpal; Kshitij Kapadni; Manish Visave; Kavita Sultanpure,,,textdoc2020.txt

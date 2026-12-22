@@ -23,8 +23,11 @@ The papers of every CVPR from 1988 to 2026. The exact numbers of the current bui
   did not get into the main programme), which carry the name of the track.
 - **Demos**: the demonstrations printed in the proceedings of 1998, 2000 and 2005 are shown with a label and
   counted apart from the papers.
-- **Workshops**: dblp keeps the workshops held together with CVPR under the name CVPR too. They have their own
-  organizers and programme committees, so they are not counted as CVPR papers here.
+- **Workshops**: 198 workshops that were held only together with CVPR (2003-2026) are atlases of their own, because
+  they have their own organizers and programme committees. Each has a folder here with its data and a page of its
+  own: see the list in [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as CVPR papers.
+  Workshops that were also held with other conferences are in
+  [CV-Workshops_atlas](https://github.com/ATLAS-science/CV-Workshops_atlas).
 
 The first CVPR was in 1983. There was no CVPR in 1984, 1987, 1990, 1995 and 2002, so CVPR 2026 is the 39th.
 
@@ -36,10 +39,16 @@ The first CVPR was in 1983. There was no CVPR in 1984, 1987, 1990, 1995 and 2002
   on 2026-12-22, and the papers dblp lacks were added (`data/sources/extra-cvpr.tsv`: the Findings Track of 2026
   and three single papers of 1997 and 2000).
 
+- The [open archive of the Computer Vision Foundation](https://openaccess.thecvf.com/): which paper belongs to which
+  workshop (2013-2026), and the workshop papers of 2026. The books of 2003-2012 do not name the workshop of a paper:
+  there the papers are told apart by their order, pages and topics.
+
 ## What is missing
 
 - The papers of 1983, 1985 and 1986: they are in no open database.
 - Sessions, session chairs, keynotes and tutorials.
+- The programmes of the workshops (sessions, chairs, invited talks).
+- Seven workshop papers of 2004-2011 whose workshop is not known yet.
 - Eight papers that were withdrawn after the conference are left out: their records no longer name the authors.
 - About 650 author names of the Findings Track fit no single person in dblp and are written as printed.
 
@@ -54,7 +63,10 @@ Do you know something that is missing or wrong? Press "Suggestions & corrections
 | `data/programs/cvpr<year>.txt` | the papers of one conference, one line each ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | the list of conferences: number, dates, place |
 | `data/sources/extra-cvpr.tsv` | the papers dblp lacks |
+| `data/sources/workshop-*.tsv`, `extra-workshops.tsv` | the workshops, their papers and pages |
+| `<workshop>/data/`, `docs/<workshop>/` | the data and the page of one workshop |
 | `tools/import_dblp.py` | writes the programme files |
+| `tools/import_workshops.py`, `tools/build_workshops.sh` | write and build the workshops |
 | `tools/build_atlas.py`, `tools/check_atlas.py` | build and check the atlas (the same in all [conference atlases](CONFERENCE-ATLAS.md)) |
 
 To rebuild: `pip install -r requirements.txt`, then `python3 tools/check_atlas.py && python3 tools/build_atlas.py`.

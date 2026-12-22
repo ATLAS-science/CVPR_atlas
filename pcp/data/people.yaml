@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:agis-mesolongitis-dblpbbhxicih, dblp: "117/8287"}
+  - {id: name:brad-davis-dblpgjxcbch, dblp: "69/2127"}
+  - {id: name:clement-creusot-dblpfbxjjeb, dblp: "51/9941"}
+  - {id: name:david-doria-dblpbbhxibfd, dblp: "117/8153"}
+  - {id: name:frank-p-ferrie-dblpfhxehab, dblp: "57/4701"}
+  - {id: name:ioannis-stamos-dblpedxbjaf, dblp: "43/1905"}
+  - {id: name:jane-macfarlane-dblphgxbhii, dblp: "76/1788"}
+  - {id: name:jiaping-zhao-dblpdaxbbced, dblp: "30/11243"}
+  - {id: name:jim-austin-dblpaxjimaustin, dblp: "a/JimAustin"}
+  - {id: name:jing-huang-dblpbexeideyca, dblp: "14/4834-20"}
+  - {id: name:joseph-lam-dblpcgxbejg, dblp: "26/1496"}
+  - {id: name:julie-digne-dblpbbxigji, dblp: "11/8698"}
+  - {id: name:li-guan-dblpidxjdh, dblp: "83/937"}
+  - {id: name:michael-a-greenspan-dblpgxmichaelagreenspan, dblp: "g/MichaelAGreenspan"}
+  - {id: name:michael-gschwandtner-dblpbbxgchb, dblp: "11/6271"}
+  - {id: name:nick-e-pears-dblppxnickepears, dblp: "p/NickEPears"}
+  - {id: name:pat-marion-dblpbbhxicic, dblp: "117/8282"}
+  - {id: name:peter-h-tu-dblpjhxcebg, dblp: "97/2416"}
+  - {id: name:richard-j-radke-dblpcbxdfg, dblp: "21/356"}
+  - {id: name:roland-kwitt-dblpgaxebea, dblp: "60/4140"}
+  - {id: name:ruisheng-wang-dblpecxfcbb, dblp: "42/5211"}
+  - {id: name:sam-friedman-dblpeixjjeb, dblp: "48/9941"}
+  - {id: name:ser-nam-lim-dblpaexggdd, dblp: "04/6633"}
+  - {id: name:suya-you-dblpjixdefb, dblp: "98/3451"}
+  - {id: name:ting-yu-dblpyxtingyuyd, dblp: "y/TingYu-3"}

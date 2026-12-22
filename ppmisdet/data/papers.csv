@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Beyond Deepfake vs Real: Facial Deepfake Detection in the Open-Set Paradigm,Thiru Thillai Nadarasar Bahavan; Sachith Seneviratne; Sanjay Saha; Ken Chen; Sanka Rasnayaka; Saman Halgamuge,,,ppmisdet2026.txt
+1,2026,paper,From Detection to Audit: Deterministic Where/When OoC Verification with EvidenceSPOTL,Ryuichi Matsukura; Ryosuke Abe; Shigeya Suzuki; Osamu Nakamura,,,ppmisdet2026.txt
+1,2026,paper,RW-Post: Auditable Evidence-Grounded Multimodal Fact-Checking in the Wild,Danni Xu; Shaojing Fan; Harry Cheng; Mohan Kankanhalli,,,ppmisdet2026.txt
+1,2026,paper,TRIMOE: Three-Domain Mixture-of-Experts Framework for Deepfake Identification,Anurag Dutta; Ruchira Naskar; Rajat Subhra Chakraborty,,,ppmisdet2026.txt
+1,2026,paper,WGN: Wavelet-Guided Network for Efficient and Generalised Deepfake Detection,Tanusree Ghosh; Ruchira Naskar,,,ppmisdet2026.txt
+1,2026,paper,Evidence-Grounded Multimodal Misinformation Detection with Attention-Based GNNs,Sharad Duwal; Mir Nafis Sharear Shopnil; Abhishek Tyagi; Adiba Mahbub Proma,,,ppmisdet2026.txt
+1,2026,paper,HybridNet: Efficient Multimodal Fake News Detection,Shreyas Kumar Tah; Anshul Singh; Prajeet Katari; Aditya Agarwala; Shwetabh Biswas; Lucky Gupta; Siddhartha Baneerjee; Faheema AGJ; Ashika Ashika; Soma Biswas,,,ppmisdet2026.txt
+1,2026,paper,Tracing Online Misinformation Sources: A Systematic Review,Gagandeep Singh; Prabhjit Kaur; Priyanka Singh; Samya Muhuri,,,ppmisdet2026.txt
+1,2026,paper,Adv-HAMMER: Adversarially Robust Multimodal Fake Detection with Perturbation-Aware Training,Gagandeep Singh; Achal Nawal; Prabhjit Kaur; Priyanka Singh; Samya Muhuri,,,ppmisdet2026.txt
+1,2026,paper,Unsupervised Domain Adaptation for Audio Deepfake Detection with Modular Statistical Transformations,Urawee Thani; Gagandeep Singh; Priyanka Singh,,,ppmisdet2026.txt
+1,2026,paper,Countering Fabricated Legal Documents: Aligning Verification Attention to Salient Objects through Zero-Shot Detection of Confounding or Obscuring Symbols,Vrishan Inukollu; Porfirio Montoya; Ross Greer; Alisha Ukani; Katherine Izhikevich; Earlence Fernandes; Stefan Savage; Alex C. Snoeren,,,ppmisdet2026.txt

@@ -1,0 +1,7 @@
+# WFM 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/WFM (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+ConvMLP: Hierarchical Convolutional MLPs for Vision | Jiachen Li {Jiachen Li Dblpbdhxidbgyd}; Ali Hassani {Ali Hassani Dblpcfaxjcjcyb}; Steven Walton {Steven Walton Dblpcjaxbfhjyb}; Humphrey Shi {Humphrey Shi Dblpbhgxffbg}
+Cali-NCE: Boosting Cross-modal Video Representation Learning with Calibrated Alignment | Nanxuan Zhao {Nanxuan Zhao Dblpccexahaj}; Jianbo Jiao {Jianbo Jiao Dblpbfaxggcc}; Weidi Xie {Weidi Xie Dblpbjjxbhbi}; Dahua Lin {Dahua Lin Dblpfdxgaii}
+Open-TransMind: A New Baseline and Benchmark for 1st Foundation Model Challenge of Intelligent Transportation | Yifeng Shi {Yifeng Shi Dblpcejxfeji}; Feng Lv {Feng Lv Dblpgcxhhec}; Xinliang Wang {Xinliang Wang Dblphexbbefg}; Chunlong Xia {Chunlong Xia Dblpcijxcjje}; Shaojie Li {Shaojie Li Dblpbhaxcddd}; Shujie Yang {Shujie Yang Dblphixbagce}; Teng Xi {Teng Xi Dblpbhgxaafd}; Gang Zhang {Gang Zhang Dblpdhxeajg}

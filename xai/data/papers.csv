@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Visualizing Deep Networks by Optimizing with Integrated Gradients,Zhongang Qi; Saeed Khorram; Fuxin Li,,,xai2019.txt
+1,2019,paper,Deep Coupling of Random Ferns,Sangwon Kim; Mira Jeong; Deokwoo Lee; ByoungChul Ko,,,xai2019.txt
+1,2019,paper,Unsupervised clustering based understanding of CNN,Deeptha Girish; Vineeta Singh; Anca L. Ralescu,,,xai2019.txt
+1,2019,paper,Identifying Interpretable Action Concepts in Deep Networks,Kandan Ramakrishnan; Mathew Monfort; Barry A. McNamara; Alex Lascelles; Dan Gutfreund; Rogério Schmidt Feris; Aude Oliva,,,xai2019.txt
+1,2019,paper,Beyond Explainability: Leveraging Interpretability for Improved Adversarial Learning,Devinder Kumar; Ibrahim Ben Daya; Kanav Vats; Jeffery Feng; Graham W. Taylor; Alexander Wong,,,xai2019.txt
+1,2019,paper,Building Explainable AI Evaluation for Autonomous Perception,Chi Zhang; Biyao Shang; Ping Wei; Li Li; Yuehu Liu; Nanning Zheng,,,xai2019.txt
+1,2019,paper,Unit Impulse Response as an Explainer of Redundancy in a Deep Convolutional Neural Network,Rachana Sathish; Debdoot Sheet,,,xai2019.txt
+1,2019,paper,Localizing Common Objects Using Common Component Activation Map,Weihao Li; Omid Hosseini Jafari; Carsten Rother,,,xai2019.txt
+1,2019,paper,Interpretation of Deep CNN Recognition with Filter Space Clustering in Feature Extraction and Reconstruction,Sukhan Lee; Naeem Ul Islam,,,xai2019.txt
+1,2019,paper,Interpretation of Feature Space using Multi-Channel Attentional Sub-Networks,Masanari Kimura; Masayuki Tanaka,,,xai2019.txt
+1,2019,paper,Relevance Regularization of Convolutional Neural Network for Interpretable Classification,Chae Hwa Yoo; Na-Young Kim; Je-Won Kang,,,xai2019.txt
+1,2019,paper,Interpretable Machine Learning for Generating Semantically Meaningful Formative Feedback,Nese Alyüz; Tevfik Metin Sezgin,,,xai2019.txt
+1,2019,paper,To believe or not to believe: Validating explanation fidelity for dynamic malware analysis,Li Chen; Carter Yagemann; Evan Downing,,,xai2019.txt
+1,2019,paper,Learning Semantically Meaningful Embeddings Using Linear Constraints,Shuyu Lin; Bo Yang; Robert Birke; Ronald Clark,,,xai2019.txt
+1,2019,paper,Deep Visual City Recognition Visualization,Xiangwei Shi; Seyran Khademi; Jan van Gemert,,,xai2019.txt
+1,2019,paper,Explainable Hierarchical Semantic Convolutional Neural Network for Lung Cancer Diagnosis,Shiwen Shen; Simon X. Han; Denise R. Aberle; Alex A. T. Bui; William Hsu,,,xai2019.txt
+1,2019,paper,Are CNN Predictions based on Reasonable Evidence?,Sarah Adel Bargal; Andrea Zunino; Vitali Petsiuk; Jianming Zhang; Kate Saenko; Vittorio Murino; Stan Sclaroff,,,xai2019.txt
+1,2019,paper,Explaining the PointNet: What Has Been Learned Inside the PointNet?,Binbin Zhang; Shikun Huang; Wen Shen; Zhihua Wei,,,xai2019.txt
+1,2019,paper,Towards an Understanding of Neural Networks in Natural-Image Spaces,Yifei Fan; Anthony J. Yezzi,,,xai2019.txt
+1,2019,paper,Geometric interpretation of a CNN's last layer,Alejandro de la Calle; Aitor Aller; Javier Tovar; Emilio J. Almazán,,,xai2019.txt
+1,2019,paper,Medical Time Series Classification with Hierarchical Attention-based Temporal Convolutional Networks: A Case Study of Myotonic Dystrophy Diagnosis,Lei Lin; Beilei Xu; Wencheng Wu; Trevor W. Richardson; Edgar A. Bernal,,,xai2019.txt
+1,2019,paper,Natural Language Interaction with Explainable AI Models,Arjun R. Akula; Sinisa Todorovic; Joyce Y. Chai; Song-Chun Zhu,,,xai2019.txt
+1,2019,paper,Explainable AI as Collaborative Task Solving,Arjun R. Akula; Changsong Liu; Sinisa Todorovic; Joyce Y. Chai; Song-Chun Zhu,,,xai2019.txt
+1,2019,paper,Explainability for Content-Based Image Retrieval,Bo Dong; Roddy Collins; Anthony Hoogs,,,xai2019.txt
+1,2019,paper,Analysis of the contribution and temporal dependency of LSTM layers for reinforcement learning tasks,Teng-Yok Lee; Jeroen van Baar; Kent Wittenburg; Alan Sullivan,,,xai2019.txt
+1,2019,paper,Directing DNNs Attention for Facial Attribution Classification using Gradient-weighted Class Activation Mapping,Xi Yang; Bojian Wu; Issei Sato; Takeo Igarashi,,,xai2019.txt
+1,2019,paper,Visualizing the Resilience of Deep Convolutional Network Interpretations,Bhavan Vasu; Andreas E. Savakis,,,xai2019.txt
+1,2019,paper,Beauty Learning and Counterfactual Inference,Tao Li,,,xai2019.txt
+1,2019,paper,Visualizing the Decision-making Process in Deep Neural Decision Forest,Shichao Li; Kwang-Ting Cheng,,,xai2019.txt
+1,2019,paper,L1-Norm Gradient Penalty for Noise Reduction of Attribution Maps,Keisuke Kiritoshi; Ryosuke Tanno; Tomonori Izumitani,,,xai2019.txt

@@ -1,0 +1,10 @@
+# HCIS 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/HCIS (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Person Re-identification Method Based on Color Attack and Joint Defence | Yunpeng Gong {Yunpeng Gong Dblpcbjxcehe}; Liqing Huang {Liqing Huang Dblpbbhxfidc}; Lifei Chen {Lifei Chen Dblpcaxebij}
+Improving Robustness to Texture Bias via Shape-focused Augmentation | Sangjun Lee {Sangjun Lee Dblpjbxffcf}; Inwoo Hwang {Inwoo Hwang Dblpdbhxahdc}; Gi-Cheon Kang {Gi-Cheon Kang Dblpcdgxgcfg}; Byoung-Tak Zhang {Byoung-Tak Zhang Dblpajxfgic}
+Holistic Approach to Measure Sample-level Adversarial Vulnerability and its Utility in Building Trustworthy Systems | Gaurav Kumar Nayak {Gaurav Kumar Nayak Dblpcebxgcee}; Ruchit Rawal {Ruchit Rawal Dblpcgdxhabe}; Rohit Lal {Rohit Lal Dblpcgbxbhdd}; Himanshu Patil {Himanshu Patil Dblpdbjxjicb}; Anirban Chakraborty {Anirban Chakraborty Dblphdxccigyb}
+HMIway-env: A Framework for Simulating Behaviors and Preferences to Support Human-AI Teaming in Driving | Deepak E. Gopinath {Deepak E. Gopinath Dblpcbcxgafi}; Jonathan A. DeCastro {Jonathan A. DeCastro Dblpbdjxdfgj}; Guy Rosman {Guy Rosman Dblpfdxdeeb}; Emily Sumner {Emily Sumner Dblpcigxhhfd}; Allison Morgan {Allison Morgan Dblpdchxdefh}; Shabnam Hakimi {Shabnam Hakimi Dblpdabxijgb}; Simon Stent {Simon Stent Dblpbegxcegb}
+PyTorch-OOD: A Library for Out-of-Distribution Detection based on PyTorch | Konstantin Kirchheim {Konstantin Kirchheim Dblpcchxaaji}; Marco Filax {Marco Filax Dblpbibxfdgb}; Frank Ortmeier {Frank Ortmeier Dblpgexbfhj}
+Efficient Two-stage Model Retraining for Machine Unlearning | Junyaup Kim {Junyaup Kim Dblpcfjxggjf}; Simon S. Woo {Simon S. Woo Dblpfdxchbg}

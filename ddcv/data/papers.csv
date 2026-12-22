@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Exploring the Impact of Dataset Bias on Dataset Distillation,Yao Lu; Jianyang Gu; Xuguang Chen; Saeed Vahidian; Qi Xuan,,,ddcv2024.txt
+1,2024,paper,Generative Dataset Distillation: Balancing Global Structure and Local Details,Longzhen Li; Guang Li; Ren Togo; Keisuke Maeda; Takahiro Ogawa; Miki Haseyama,,,ddcv2024.txt
+1,2024,paper,AugData Distillation for Monocular 3D Human Pose Estimation,Jiman Kim,,,ddcv2024.txt
+1,2024,paper,Coreset Selection for Object Detection,Hojun Lee; Suyoung Kim; Junhoo Lee; Jaeyoung Yoo; Nojun Kwak,,,ddcv2024.txt
+1,2024,paper,ATOM: Attention Mixer for Efficient Dataset Distillation,Samir Khaki; Ahmad Sajedi; Kai Wang; Lucy Z. Liu; Yuri A. Lawryshyn; Konstantinos N. Plataniotis,,,ddcv2024.txt
+1,2024,paper,Dataset condensation with latent quantile matching,Wei Wei; Tom De Schepper; Kevin Mets,,,ddcv2024.txt
+1,2024,paper,Large-scale Dataset Pruning with Dynamic Uncertainty,Muyang He; Shuo Yang; Tiejun Huang; Bo Zhao,,,ddcv2024.txt
+1,2024,paper,DeepDistAL: Deepfake Dataset Distillation using Active Learning,Md. Shohel Rana; Mohammad Nur Nobi; Andrew H. Sung,,,ddcv2024.txt
+1,2024,paper,DynaDistill: Leveraging Real-Time Feedback for Effective Dataset Distillation,Zongxiong Chen; Derui Zhu; Jiahui Geng; Sonja Schimmler; Manfred Hauswirth,,,ddcv2024.txt
+1,2024,paper,Leveraging Perceptual Scores for Dataset Pruning in Computer Vision Tasks,Raghavendra Singh,,,ddcv2024.txt
+1,2024,paper,CheckMATE: Efficient Video Summarization by Checking Mutually Averaged Temporal Encapsulation,Masud An-Nur Islam Fahim; Jani Boutellier,,,ddcv2024.txt

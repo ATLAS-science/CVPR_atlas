@@ -1,0 +1,14 @@
+# Gesture Recognition 2012, held with CVPR 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+ChaLearn gesture challenge: Design and first results | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}; Vassilis Athitsos {Vassilis Athitsos Dblpbaxcbc}; Pat Jangyodsuk {Pat Jangyodsuk Dblpebxbbcje}; Ben Hamner {Ben Hamner Dblpdbxjace}; Hugo Jair Escalante {Hugo Jair Escalante Dblpigxcgjd}
+One shot learning gesture recognition from RGBD images | Di Wu {Di Wu Dblpfcxdciyj}; Fan Zhu {Fan Zhu Dblpjgxceefyb}; Ling Shao {Ling Shao Dblphfxbcib}
+A least squares regression framework on manifolds and its application to gesture recognition | Yui Man Lui {Yui Man Lui Dblphfxhj}
+Magic Mirror: A virtual handbag shopping system | Lu Wang {Lu Wang Dblpejxdiaa}; Ryan Villamil {Ryan Villamil Dblpbbhxibff}; Supun Samarasekera {Supun Samarasekera Dblpcgxeebd}; Rakesh Kumar {Rakesh Kumar Dblpjixedhbyb}
+Gaze estimation from multimodal Kinect data | Kenneth Alberto Funes Mora {Kenneth Alberto Funes Mora Dblpbbhxibhg}; Jean-Marc Odobez {Jean-Marc Odobez Dblpjixbcai}
+Randomized decision forests for static and dynamic hand shape classification | Cem Keskin {Cem Keskin Dblpjexhdig}; Furkan Kiraç {Furkan Kiraç Dblpcgxbafg}; Yunus Emre Kara {Yunus Emre Kara Dblphgxiagj}; Lale Akarun {Lale Akarun Dblpbcxfhie}
+Real-time gesture recognition using bio inspired 3D vision sensor | Bernhard Kohn {Bernhard Kohn Dblphbxigeb}; Ahmed Nabil Belbachir {Ahmed Nabil Belbachir Dblpjfxgfhf}; Aneta Nowakowska {Aneta Nowakowska Dblpacxbahic}
+A temporal Bayesian model for classifying, detecting and localizing activities in video sequences | Manavender R. Malgireddy {Manavender R. Malgireddy Dblpfaxigbg}; Ifeoma Nwogu {Ifeoma Nwogu Dblpjixdicc}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+Exploring human visual system: Study to aid the development of automatic facial expression recognition framework | Rizwan Ahmed Khan {Rizwan Ahmed Khan Dblpccxbagjh}; Alexandre Meyer {Alexandre Meyer Dblpdhxbhee}; Hubert Konik {Hubert Konik Dblpfjxcfci}; Saïda Bouakaz {Saïda Bouakaz Dblpcdxeecb}
+Enhanced continuous sign language recognition using PCA and neural network features | Yannick L. Gweth {Yannick L. Gweth Dblpbbhxibgd}; Christian Plahl {Christian Plahl Dblpbbxjcdc}; Hermann Ney {Hermann Ney Dblpnxhermannney}

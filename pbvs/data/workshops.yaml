@@ -1,0 +1,34 @@
+# All PBVS workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2004, dates: "June 27 - July 2, 2004", place: "Washington, DC, USA", web: "https://dblp.org/db/conf/cvpr/", program: "pbvs2004.txt", checked: true, host: cvpr}
+- {n: 2, year: 2005, dates: "June 20-26, 2005", place: "San Diego, CA, USA", web: "https://dblp.org/db/conf/cvpr/", program: "pbvs2005.txt", checked: true, host: cvpr}
+- {n: 3, year: 2006, dates: "June 17-22, 2006", place: "New York, NY, USA", web: "https://dblp.org/db/conf/cvpr/", program: "pbvs2006.txt", checked: true, host: cvpr}
+- {n: 4, year: 2007, dates: "June 18-23, 2007", place: "Minneapolis, MN, USA", web: "https://dblp.org/db/conf/cvpr/", program: "pbvs2007.txt", checked: true, host: cvpr}
+- {n: 5, year: 2008, dates: "June 24-26, 2008", place: "Anchorage, AK, USA", web: "https://dblp.org/db/conf/cvpr/", program: "pbvs2008.txt", checked: true, host: cvpr}
+- {n: 6, year: 2009, dates: "June 20-25, 2009", place: "Miami, FL, USA", web: "https://dblp.org/db/conf/cvpr/", program: "pbvs2009.txt", checked: true, host: cvpr}
+- {n: 7, year: 2010, dates: "June 13-18, 2010", place: "San Francisco, CA, USA", web: "https://dblp.org/db/conf/cvpr/", program: "pbvs2010.txt", checked: true, host: cvpr}
+- {n: 8, year: 2011, dates: "June 20-25, 2011", place: "Colorado Springs, CO, USA", web: "https://dblp.org/db/conf/cvpr/", program: "pbvs2011.txt", checked: true, host: cvpr}
+- {n: 9, year: 2013, dates: "June 23-28, 2013", place: "Portland, OR, USA", web: "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W13", program: "pbvs2013.txt", checked: true, host: cvpr}
+- {n: 10, year: 2014, dates: "June 23-28, 2014", place: "Columbus, OH, USA", web: "https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W4", program: "pbvs2014.txt", checked: true, host: cvpr}
+- {n: 11, year: 2015, dates: "June 7-12, 2015", place: "Boston, MA, USA", web: "https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W5", program: "pbvs2015.txt", checked: true, host: cvpr}
+- {n: 12, year: 2016, dates: "June 27-30, 2016", place: "Las Vegas, NV, USA", web: "https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W9", program: "pbvs2016.txt", checked: true, host: cvpr}
+- {n: 13, year: 2017, dates: "July 21-26, 2017", place: "Honolulu, HI, USA", web: "https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W3", program: "pbvs2017.txt", checked: true, host: cvpr}
+- {n: 14, year: 2018, dates: "June 18-22, 2018", place: "Salt Lake City, UT, USA", web: "https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W21", program: "pbvs2018.txt", checked: true, host: cvpr}
+- {n: 15, year: 2019, dates: "June 16-20, 2019", place: "Long Beach, CA, USA", web: "https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_PBVS", program: "pbvs2019.txt", checked: true, host: cvpr}
+- {n: 16, year: 2020, dates: "June 13-19, 2020", place: "online (planned in Seattle, WA, USA)", web: "https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w6", program: "pbvs2020.txt", checked: true, host: cvpr}
+- {n: 17, year: 2021, dates: "June 19-25, 2021", place: "online", web: "https://openaccess.thecvf.com/CVPR2021_workshops/PBVS", program: "pbvs2021.txt", checked: true, host: cvpr}
+- {n: 18, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/PBVS", program: "pbvs2022.txt", checked: true, host: cvpr}
+- {n: 19, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/PBVS", program: "pbvs2023.txt", checked: true, host: cvpr}
+- {n: 20, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/PBVS", program: "pbvs2024.txt", checked: true, host: cvpr}
+- {n: 21, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/PBVS", program: "pbvs2025.txt", checked: true, host: cvpr}
+- {n: 22, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/PBVS", program: "pbvs2026.txt", checked: true, host: cvpr}

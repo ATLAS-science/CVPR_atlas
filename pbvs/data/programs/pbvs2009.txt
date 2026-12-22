@@ -1,0 +1,20 @@
+# PBVS 2009, held with CVPR 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The HFB Face Database for Heterogeneous Face Biometrics research | Stan Z. Li {Stan Z. Li Dblplxstanzli}; Zhen Lei {Zhen Lei Dblpffxbbcyb}; Meng Ao {Meng Ao Dblpdaxcjfj}
+Object recognition in 3D lidar data with recurrent neural network | Danil V. Prokhorov {Danil V. Prokhorov Dblphexfbeh}
+Fusion of a camera and a laser range sensor for vehicle recognition | S. Mohottala {S. Mohottala Dblpbhcxdfii}; Shintaro Ono {Shintaro Ono Dblpcdxgjif}; Masataka Kagesawa {Masataka Kagesawa Dblpfixegbh}; Katsushi Ikeuchi {Katsushi Ikeuchi Dblpeexehhb}
+Vehicle matching and recognition under large variations of pose and illumination | Tingbo Hou {Tingbo Hou Dblpdfxdjig}; Sen Wang {Sen Wang Dblpgjxgead}; Hong Qin {Hong Qin Dblphjxgchyb}
+Feature based person detection beyond the visible spectrum | Kai Jüngling {Kai Jüngling Dblpddxiiee}; Michael Arens {Michael Arens Dblpgjxfdjb}
+Pedestrian association and localization in monocular FIR video sequence | Mayank Bansal {Mayank Bansal Dblpaixgeja}; Shunguang Wu {Shunguang Wu Dblpdexeddh}; Jayan Eledath {Jayan Eledath Dblpihxgdge}
+Appearance learning by adaptive Kalman filters for FLIR tracking | Vijay Venkataraman {Vijay Venkataraman Dblpdjxddbc}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfeyb}; Xin Fan {Xin Fan Dblpihxdacbyb}; Joseph P. Havlicek {Joseph P. Havlicek Dblphxjosephphavlicek}
+Dual domain auxiliary particle filter with integrated target signature update | Colin M. Johnston {Colin M. Johnston Dblphfxibag}; Nick A. Mould {Nick A. Mould Dblpegxcbc}; Joseph P. Havlicek {Joseph P. Havlicek Dblphxjosephphavlicek}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfeyb}
+Fuzzy statistical modeling of dynamic backgrounds for moving object detection in infrared videos | Fida El Baf {Fida El Baf Dblpbfxegdg}; Thierry Bouwmans {Thierry Bouwmans Dblpeixfdgh}; Bertrand Vachon {Bertrand Vachon Dblpacxeegi}
+Background subtraction in varying illuminations using an ensemble based on an enlarged feature set | Brendan Klare {Brendan Klare Dblpgjxigbd}; Sudeep Sarkar {Sudeep Sarkar Dblphcxdeha}
+Robust real-time 3D modeling of static scenes using solely a Time-of-Flight sensor | Johannes Feulner {Johannes Feulner Dblpafxcgfg}; Jochen Penne {Jochen Penne Dblpcfxgidi}; Eva N. K. Kollorz {Eva N. K. Kollorz Dblpebxgfec}; Joachim Hornegger {Joachim Hornegger Dblpchxdbij}
+A rapidly deployable virtual presence extended defense system | Mark W. Koch {Mark W. Koch Dblpecxfjbg}; Casey Giron {Casey Giron Dblpbhcxdffg}; Hung D. Nguyen {Hung D. Nguyen Dblpadxejhb}
+Geometric Sequence (GS) imaging with Bayesian smoothing for optical and capacitive imaging sensors | Kuntal Sengupta {Kuntal Sengupta Dblphgxcjcj}; Fatih Porikli {Fatih Porikli Dblppxfatihmuratporikli}
+A smart sensor with hyperspectral/range fovea and panoramic peripheral view | Tao Wang {Tao Wang Dblpbcxfidiyhg}; Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Harvey E. Rhody {Harvey E. Rhody Dblpchxegec}
+A machine learning approach for material detection in hyperspectral images | Raphaël Marée {Raphaël Marée Dblphhxgbee}; Benjamin Stevens {Benjamin Stevens Dblpbejxhhei}; Pierre Geurts {Pierre Geurts Dblpgjxebec}; Y. Guern {Y. Guern Dblpbhcxdfij}; P. Mack {P. Mack Dblpbhcxdfhh}
+An affine Invariant hyperspectral texture descriptor based upon heavy-tailed distributions and fourier analysis | Pattaraporn Khuwuthyakorn {Pattaraporn Khuwuthyakorn Dblpjexgjjc}; Antonio Robles-Kelly {Antonio Robles-Kelly Dblpahxdhje}; Jun Zhou {Jun Zhou Dblpjjxdiehyb}

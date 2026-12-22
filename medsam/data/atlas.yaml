@@ -1,0 +1,24 @@
+# Settings of the MedSAM on Laptop atlas. It has no repository of its own: it lives in
+# the folder medsam/ of the CVPR atlas, and its page is docs/medsam/
+# (build: ATLAS_SUB=medsam). Made by tools/import_workshops.py.
+id: medsam
+short: "MedSAM on Laptop"
+name: "Workshop and Challenge on Segment Anything in Medical Images (on Laptop 2024, Foundation Models for Interactive 3D Biomedical Image Segmentation 2025)"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/medsam/
+intro: >-
+  Every circle is a person who gave a paper at MedSAM on Laptop, the Workshop and Challenge on Segment Anything in Medical Images.
+  It is about outlining organs and tumours in medical pictures.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2024-2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

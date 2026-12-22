@@ -1,0 +1,13 @@
+# UG2+ 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/UG2 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+DarkLight Networks for Action Recognition in the Dark | Rui Chen {Rui Chen Dblpacxbaad}; Jiajun Chen {Jiajun Chen Dblpecxedbf}; Zixi Liang {Zixi Liang Dblpdaaxhedd}; Huaien Gao {Huaien Gao Dblpdcxfhhb}; Shan Lin {Shan Lin Dblpbcxdjbc}
+Delta Sampling R-BERT for Limited Data and Low-Light Action Recognition | Sanchit Hira {Sanchit Hira Dblpcjbxjfhf}; Ritwik Das {Ritwik Das Dblpccixgabd}; Abhinav Modi {Abhinav Modi Dblpcjhxdbid}; Daniil Pakhomov {Daniil Pakhomov Dblpbjixbcga}
+Dissecting the High-Frequency Bias in Convolutional Neural Networks | Antonio A. Abello {Antonio A. Abello Dblpcbgxibhf}; Roberto Hirata {Roberto Hirata Dblpjexejhh}; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}
+Multi-Scale Hourglass Hierarchical Fusion Network for Single Image Deraining | Xiang Chen {Xiang Chen Dblpgexdagcybf}; Yufeng Huang {Yufeng Huang Dblpbcfxjcef}; Lei Xu {Lei Xu Dblpbjxdga}
+Two-Stage Network for Single Image Super-Resolution | Yuzhuo Han {Yuzhuo Han Dblpbjixiedg}; Xiaobiao Du {Xiaobiao Du Dblpcijxghdj}; Zhi Yang {Zhi Yang Dblpjaxffih}
+Expectation-Maximization Attention Cross Residual Network for Single Image Super-Resolution | Xiaobiao Du {Xiaobiao Du Dblpcijxghdj}; Jie Niu {Jie Niu Dblpbdixfjce}; Chongjin Liu {Chongjin Liu Dblpcfxiief}
+VRHI: Visibility Restoration for Hazy Images Using a Haze Density Model | Mingye Ju {Mingye Ju Dblpcacxgfdi}; Chuheng Chen {Chuheng Chen Dblpdaaxhhca}; Juping Liu {Juping Liu Dblpcgixfhbf}; Kai Chen {Kai Chen Dblpbibxcidj}; Dengyin Zhang {Dengyin Zhang Dblpfhxdd}
+E2VTS: Energy-Efficient Video Text Spotting From Unmanned Aerial Vehicles | Zhenyu Hu {Zhenyu Hu Dblpdaxiejd}; Pengcheng Pi {Pengcheng Pi Dblpcjfxghac}; Zhenyu Wu {Zhenyu Wu Dblpihxgfibyc}; Yunhe Xue {Yunhe Xue Dblpcjfxhcda}; Jiayi Shen {Jiayi Shen Dblpbfjxdbjf}; Jianchao Tan {Jianchao Tan Dblpbgfxjjdi}; Xiangru Lian {Xiangru Lian Dblpbgexfgcf}; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}; Ji Liu {Ji Liu Dblpfbxeeddyc}
+CE-PeopleSeg: Real-Time People Segmentation With 10% CPU Usage for Video Conference | Ziyu Jiang {Ziyu Jiang Dblpcdcxjhci}; Zhenhua He {Zhenhua He Dblpecxhdce}; Xueqin Huang {Xueqin Huang Dblpchxifd}; Zibin Yang {Zibin Yang Dblpcaexdefa}; Pearl Tan {Pearl Tan Dblpcdjxbgei}

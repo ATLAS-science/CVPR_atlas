@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Historical Perspectives on 4D Virtualized Reality,Takeo Kanade; P. J. Narayanan,,,cine3d2006.txt
+1,2006,paper,Model-Driven Video-Based Rendering for Vehicles,Ismail Oner Sebe; Suya You; Ulrich Neumann,,,cine3d2006.txt
+1,2006,paper,Synchronous Image Acquisition based on Network Synchronization,Georgios C. Litos; Xenophon Zabulis; Georgios A. Triantafyllidis,,,cine3d2006.txt
+1,2006,paper,Cinematized Reality: Cinematographic 3D Video System for Daily Life Using Multiple Outer/Inner Cameras,Hansung Kim; Ryuuki Sakamoto; Kiyoshi Kogure; Itaru Kitahara,,,cine3d2006.txt
+1,2006,paper,Content-Based Dynamic 3D Mosaics,Zhigang Zhu; Hao Tang,,,cine3d2006.txt
+1,2006,paper,Space-Sampling Method for 3D Cinemas,Takanori Senoh; Terumasa Aoki; Hiroshi Yasuda; Takuyo Kogure,,,cine3d2006.txt
+1,2006,paper,Towards Robust and Physically Plausible Shaded Stereoscopic Segmentation,Dejun Wang; Stefano Soatto; Emmanuel Prados,,,cine3d2006.txt
+1,2006,paper,FTV (Free Viewpoint Television) for 3D Scene Reproduction and Creation,Masayuki Tanimoto,,,cine3d2006.txt
+2,2012,paper,Keystone correction for stereoscopic cinematography,Feng Liu; Yuzhen Niu; Hailin Jin,,,cine3d2012.txt
+2,2012,paper,"Perceptual based stereoscopic content analysis using salient information, dense disparity maps, and modified random walk framework",Wei-Jia Huang; An-Chun Luo; Wen-Chao Chen; Wei-Hao Huang,,,cine3d2012.txt
+2,2012,paper,2D-to-3D image conversion by learning depth from examples,Janusz Konrad; Meng Wang; Prakash Ishwar,,,cine3d2012.txt
+2,2012,paper,"The measurement of eyestrain caused from diverse binocular disparities, viewing time and display sizes in watching stereoscopic 3D content",Sang-Hyun Cho; Hang-Bong Kang,,,cine3d2012.txt
+2,2012,paper,Calibration for high-definition camera rigs with marker chessboard,Jianhui Chen; Karim Benzeroual; Robert S. Allison,,,cine3d2012.txt
+2,2012,paper,Capture considerations for multiview panoramic cameras,Harlyn Baker; Gregorij Kurillo; Zeyu Li; Quang-Tuan Luong; Constantin Papadas,,,cine3d2012.txt
+2,2012,paper,3D display size matters: Compensating for the perceptual effects of S3D display scaling,Karim Benzeroual; Robert S. Allison; Laurie M. Wilcox,,,cine3d2012.txt

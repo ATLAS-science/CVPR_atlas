@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Network Amplification with Efficient MACs Allocation,Chuanjian Liu; Kai Han; An Xiao; Ying Nie; Wei Zhang; Yunhe Wang,,,nas2022.txt
+1,2022,paper,Searching for Energy-Efficient Hybrid Adder-Convolution Neural Networks,Wenshuo Li; Xinghao Chen; Jinyu Bai; Xuefei Ning; Yunhe Wang,,,nas2022.txt
+1,2022,paper,Less is More: Proxy Datasets in NAS approaches,Brian B. Moser; Federico Raue; Jörn Hees; Andreas Dengel,,,nas2022.txt
+1,2022,paper,SpiderNet: Hybrid Differentiable-Evolutionary Architecture Search via Train-Free Metrics,Rob Geada; Andrew Stephen McGough,,,nas2022.txt
+1,2022,paper,Hot-started NAS for Task-specific Embedded Applications,Lotte Hendrickx; Wiebe Van Ranst; Toon Goedemé,,,nas2022.txt
+1,2022,paper,DNAS: A Decoupled Global Neural Architecture Search Method,Kepeng Xu; Gang He,,,nas2022.txt
+2,2023,paper,PerfHD: Efficient ViT Architecture Performance Ranking using Hyperdimensional Computing,Dongning Ma; Pengfei Zhao; Xun Jiao,,,nas2023.txt
+2,2023,paper,AutoShot: A Short Video Dataset and State-of-the-Art Shot Boundary Detection,Wentao Zhu; Yufang Huang; Xiufeng Xie; Wenxian Liu; Jincan Deng; Debing Zhang; Zhangyang Wang; Ji Liu,,,nas2023.txt
+2,2023,paper,Pareto-aware Neural Architecture Generation for Diverse Computational Budgets,Yong Guo; Yaofo Chen; Yin Zheng; Qi Chen; Peilin Zhao; Junzhou Huang; Jian Chen; Mingkui Tan,,,nas2023.txt
+2,2023,paper,Exploring the Potential of Neural Dataset Search,Ryosuke Yamada; Risa Shinoda; Hirokatsu Kataoka,,,nas2023.txt
+2,2023,paper,A2-Aug: Adaptive Automated Data Augmentation,Lujun Li; Anggeng Li,,,nas2023.txt
+2,2023,paper,Hardware-aware NAS by Genetic Optimisation with a Design Space Exploration Simulator,Lotte Hendrickx; Arne Symons; Wiebe Van Ranst; Marian Verhelst; Toon Goedemé,,,nas2023.txt
+2,2023,paper,Systematic Architectural Design of Scale Transformed Attention Condenser DNNs via Multi-Scale Class Representational Response Similarity Analysis,Andrew Hryniowski; Alexander Wong,,,nas2023.txt
+2,2023,paper,Fast GraspNeXt: A Fast Self-Attention Neural Network Architecture for Multi-task Learning in Computer Vision Tasks for Robotic Grasping on the Edge,Alexander Wong; Yifan Wu; Saad Abbasi; Saeejith Nair; Yuhao Chen; Mohammad Javad Shafiee,,,nas2023.txt
+3,2024,paper,CycleGANAS: Differentiable Neural Architecture Search for CycleGAN,Taegun An; Changhee Joo,,,nas2024.txt
+3,2024,paper,The devil is in discretization discrepancy. Robustifying Differentiable NAS with Single-Stage Searching Protocol,Konstanty Subbotko; Wojciech Jablonski; Piotr Bilinski,,,nas2024.txt
+3,2024,paper,UP-NAS: Unified Proxy for Neural Architecture Search,Yi-Cheng Huang; Wei-Hua Li; Chih-Han Tsou; Jun-Cheng Chen; Chu-Song Chen,,,nas2024.txt
+3,2024,paper,CSCO: Connectivity Search of Convolutional Operators,Tunhou Zhang; Shiyu Li; Hsin-Pai Cheng; Feng Yan; Hai Li; Yiran Chen,,,nas2024.txt
+3,2024,paper,GRASP-GCN: Graph-Shape Prioritization for Neural Architecture Search under Distribution Shifts,Sofia Casarin; Oswald Lanz; Sergio Escalera,,,nas2024.txt
+3,2024,paper,QuantNAS: Quantization-aware Neural Architecture Search For Efficient Deployment On Mobile Device,Tianxiao Gao; Li Guo; Shanwei Zhao; Peihan Xu; Yukun Yang; Xionghao Liu; Shihao Wang; Shiai Zhu; Dajiang Zhou,,,nas2024.txt
+4,2026,paper,Enhancing LLM-Based Neural Network Generation: Few-Shot Prompting and Efficient Validation for Automated Architecture Design,Raghuvir Duvvuri; Chandini Vysyaraju; Avi Goyal; Dmitry Ignatov; Radu Timofte,,,nas2026.txt
+4,2026,paper,From Memorization to Creativity: LLM as a Designer of Novel Neural Architectures,Waleed Khalid; Dmitry Ignatov; Radu Timofte,,,nas2026.txt
+4,2026,paper,NNGPT: Rethinking AutoML with Large Language Models,Roman Kochnev; Waleed Khalid; Tolgay Atinc Uzun; Xi Zhang; Yashkumar Sanjaybhai Dhameliya; Furui Qin; Chandini Vysyaraju; Raghuvir Duvvuri; Avi Goyal; Dmitry Ignatov; Radu Timofte,,,nas2026.txt
+4,2026,paper,CoLLM-NAS: Collaborative Large Language Models for Efficient Knowledge-Guided Neural Architecture Search,Zhe Li; Zhiwei Lin; Yongtao Wang,,,nas2026.txt
+4,2026,paper,YOLO-NAS-Bench: A Surrogate Benchmark with Self-Evolving Predictors for YOLO Architecture Search,Zhe Li; Xiaoyu Ding; Jiaxin Zheng; Yongtao Wang,,,nas2026.txt
+4,2026,paper,LEMUR 2: Unlocking Neural Network Diversity for AI,Tolgay Atinc Uzun; Waleed Khalid; Saif U Din; Sai Revanth Mulukuledu; Akashdeep Singh; Chandini Vysyaraju; Raghuvir Duvvuri; Avi Goyal; Yashkumar R. Lukhi; Muhammad A Hussain; Krunal Jesani; Usha Shrestha; Yash Mittal; Roman Kochnev; Pritam Kadam; Mohsin Ikram; Harsh Moradiya; Alice Arslanian; Dmitry Ignatov; Radu Timofte,,,nas2026.txt

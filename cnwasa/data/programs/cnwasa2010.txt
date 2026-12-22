@@ -1,0 +1,10 @@
+# CNWASA 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Event driven software architecture for multi-camera and distributed surveillance research systems | Roberto Vezzani {Roberto Vezzani Dblpvxrobertovezzani}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}
+Traffic analysis with low frame rate camera networks | Tae Eun Choe {Tae Eun Choe Dblpehxefij}; Mun Wai Lee {Mun Wai Lee Dblphhxcdaf}; Niels Haering {Niels Haering Dblpicxfafa}
+Multiple instance learning from multiple cameras | Peter M. Roth {Peter M. Roth Dblpbixeifh}; Christian Leistner {Christian Leistner Dblphaxefje}; Armin Berger {Armin Berger Dblpcbcxaeag}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Design and implementation of a wide area, large-scale camera network | Thomas Kuo {Thomas Kuo Dblpijxcacg}; Zefeng Ni {Zefeng Ni Dblpfaxbdhj}; Carter De Leo {Carter De Leo Dblphgxbabaj}; B. S. Manjunath {B. S. Manjunath Dblpmxbsmanjunath}
+Distributed calibration of pan-tilt camera network using multi-layered belief propagation | Ayesha Choudhary {Ayesha Choudhary Dblpafxghdh}; Gaurav Sharma {Gaurav Sharma Dblpsxgauravsharmae}; Santanu Chaudhury {Santanu Chaudhury Dblpdbxcdee}; Subhashis Banerjee {Subhashis Banerjee Dblpjcxcceb}
+Rapidly Deployable Video Analysis Sensor units for wide area surveillance | Zeeshan Rasheed {Zeeshan Rasheed Dblpfaxgfibyc}; Geoffrey Taylor {Geoffrey Taylor Dblpddxegjh}; Li Yu {Li Yu Dblphaxfjbd}; Mun Wai Lee {Mun Wai Lee Dblphhxcdaf}; TeaEun Choe {TeaEun Choe Dblpcfgxebfh}; Feng Guo {Feng Guo Dblpadxfejjyg}; Asaad Hakeem {Asaad Hakeem Dblpddxfcbh}; Krishnan Ramnath {Krishnan Ramnath Dblpbaxgehd}; M. Smith {M. Smith Dblpajxejhd}; Atul Kanaujia {Atul Kanaujia Dblpdixcgii}; D. Eubanks {D. Eubanks Dblpbhcxdeje}; Niels Haering {Niels Haering Dblpicxfafa}

@@ -1,0 +1,8 @@
+# FedVision 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/FedVision-2024 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+FedProK: Trustworthy Federated Class-Incremental Learning via Prototypical Feature Knowledge Transfer | Xin Gao {Xin Gao Dblpfgxccadydi}; Xin Yang {Xin Yang Dblpeexbbfcybc}; Hao Yu {Hao Yu Dblpgexeidcycd}; Yan Kang {Yan Kang Dblpdcxbgfeyb}; Tianrui Li {Tianrui Li Dblpehxdaad}
+Collaborative Visual Place Recognition through Federated Learning | Mattia Dutto {Mattia Dutto Dblpdhgxagdi}; Gabriele Moreno Berton {Gabriele Moreno Berton Dblpchgxfdad}; Debora Caldarola {Debora Caldarola Dblpcjbxdhge}; Eros Fanì {Eros Fanì Dblpdbexhjfg}; Gabriele Trivigno {Gabriele Trivigno Dblpdbixbafj}; Carlo Masone {Carlo Masone Dblpcgxidgf}
+On the Efficiency of Privacy Attacks in Federated Learning | Nawrin Tabassum {Nawrin Tabassum Dblpdfexafig}; Ka-Ho Chow {Ka-Ho Chow Dblpdghxjcddyb}; Xuyu Wang {Xuyu Wang Dblpchxbaiab}; Wenbin Zhang {Wenbin Zhang Dblpdfxeahdyc}; Yanzhao Wu {Yanzhao Wu Dblpgbxjgcayb}
+Federated Hyperparameter Optimization through Reward-Based Strategies: Challenges and Insights | Krishna Kanth Nakka {Krishna Kanth Nakka Dblpbibxeeba}; Ahmed Frikha {Ahmed Frikha Dblpaexheeiyc}; Ricardo Mendes {Ricardo Mendes Dblpbexhce}; Xue Jiang {Xue Jiang Dblphaxiafg}; Xuebing Zhou {Xuebing Zhou Dblphjxijb}

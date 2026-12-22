@@ -1,0 +1,11 @@
+# Subjective Attributes 2018, held with CVPR 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W48 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Human Action Adverb Recognition: ADHA Dataset and a Three-Stream Hybrid Model | Bo Pang {Bo Pang Dblpbgxgdeeyd}; Kaiwen Zha {Kaiwen Zha Dblpcbdxgbfj}; Cewu Lu {Cewu Lu Dblpjgxbafhb}
+Pay Attention to Virality: Understanding Popularity of Social Media Videos With the Attention Mechanism | Adam Bielski {Adam Bielski Dblpcbfxdfhj}; Tomasz Trzcinski {Tomasz Trzcinski Dblpafxbbeai}
+Learning Fashion by Simulated Human Supervision | Eli Alshan {Eli Alshan Dblpcdaxcbff}; Sharon Alpert {Sharon Alpert Dblpdbxegge}; Assaf Neuberger {Assaf Neuberger Dblpcdaxcdcb}; Nathaniel Bubis {Nathaniel Bubis Dblpcdaxcbgh}; Eduard Oks {Eduard Oks Dblpghxjaa}
+Finding Your Lookalike: Measuring Face Similarity Rather Than Face Identity | Amir Sadovnik {Amir Sadovnik Dblpecxbagjj}; Wassim Gharbi {Wassim Gharbi Dblpcccxbhha}; Thanh Vu {Thanh Vu Dblpbfbxifhayb}; Andrew C. Gallagher {Andrew C. Gallagher Dblphdxcfj}
+Behavior and Personality Analysis in a Nonsocial Context Dataset | Dario Dotti {Dario Dotti Dblpcaaxabei}; Mirela Popa {Mirela Popa Dblpbgfxgagf}; Stylianos Asteriadis {Stylianos Asteriadis Dblphhxgibb}
+Ambiance in Social Media Venues: Visual Cue Interpretation by Machines and Crowds | Gülcan Can {Gülcan Can Dblpbcaxcdbi}; Yassir Benkhedda {Yassir Benkhedda Dblpcahxbjgd}; Daniel Gatica-Perez {Daniel Gatica-Perez Dblpffxbdci}
+From Apparent to Real Age: Gender, Age, Ethnic, Makeup, and Expression Bias Analysis in Real Age Estimation | Albert Clapés {Albert Clapés Dblpbbgxegee}; Ozan Bilici {Ozan Bilici Dblpcagxddag}; Dariia Temirova {Dariia Temirova Dblpcdaxccci}; Egils Avots {Egils Avots Dblpbhbxhjih}; Gholamreza Anbarjafari {Gholamreza Anbarjafari Dblphdxcadd}; Sergio Escalera {Sergio Escalera Dblphhxffch}

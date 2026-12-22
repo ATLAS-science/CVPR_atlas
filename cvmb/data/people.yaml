@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdou-youssef-dblpeixeg, dblp: "48/46"}
+  - {id: name:alexander-churkin-dblpccxigg, dblp: "22/866"}
+  - {id: name:alexandre-matov-dblpffxjeeh, dblp: "55/9447"}
+  - {id: name:amnon-shashua-dblpehxbejc, dblp: "47/1492"}
+  - {id: name:bong-kyung-chun-dblpaexccdj, dblp: "04/2239"}
+  - {id: name:chao-hsien-chu-dblpacxedcj, dblp: "02/4329"}
+  - {id: name:danny-barash-dblpegxfibg, dblp: "46/5816"}
+  - {id: name:dechang-chen-dblpgaxgjaj, dblp: "60/6909"}
+  - {id: name:dong-hua-dblpdgxcea, dblp: "36/240"}
+  - {id: name:eric-mjolsness-dblphbxchei, dblp: "71/2748"}
+  - {id: name:gaudenz-danuser-dblpgfxceb, dblp: "65/241"}
+  - {id: name:ge-yang-dblpeixefgb, dblp: "48/4561"}
+  - {id: name:hee-jeong-jin-dblpcdxcaeg, dblp: "23/2046"}
+  - {id: name:hongyuan-zha-dblpzxhongyuanzha, dblp: "z/HongyuanZha"}
+  - {id: name:hwan-gue-cho-dblphaxeie, dblp: "70/484"}
+  - {id: name:jianjun-paul-tian-dblpafxggeg, dblp: "05/6646"}
+  - {id: name:jiuzhou-z-song-dblpaixegbd, dblp: "08/4613"}
+  - {id: name:kan-ming-duan-dblpcgxjccf, dblp: "26/9225"}
+  - {id: name:laurent-d-cohen-dblpcxlaurentdcohen, dblp: "c/LaurentDCohen"}
+  - {id: name:lior-wolf-dblpidxebad, dblp: "83/4103"}
+  - {id: name:maxime-dahan-dblpiixfjbd, dblp: "88/5913"}
+  - {id: name:michael-b-elowitz-dblpgexbajji, dblp: "64/10998"}
+  - {id: name:michael-g-surette-dblphhxgeij, dblp: "77/6489"}
+  - {id: name:natalya-muzinich-dblpbhcxhhhj, dblp: "172/7779"}
+  - {id: name:peter-bajcsy-dblpeaxbcfa, dblp: "40/1250"}
+  - {id: name:sayan-mukherjee-dblpfcxfdhfyb, dblp: "52/5375-1"}
+  - {id: name:stephane-bonneau-dblpgjxbhed, dblp: "69/1743"}
+  - {id: name:tigran-bacarian-dblpbhcxhibc, dblp: "172/7812"}
+  - {id: name:victoria-gor-dblpgfxghda, dblp: "65/6730"}
+  - {id: name:xiang-ji-dblpegxcfgdyb, dblp: "46/2563-1"}
+  - {id: name:ya-zhang-dblpifxdhbeyc, dblp: "85/3714-2"}
+  - {id: name:zhenqiu-liu-dblpehxceie, dblp: "47/2484"}

@@ -1,0 +1,6 @@
+# CIVILS 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/CIVILS (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Shape-Net: Room Layout Estimation from Panoramic Images Robust to Occlusion using Knowledge Distillation with 3D Shapes as Additional Inputs | Mizuki Tabata {Mizuki Tabata Dblpdbexbiif}; Kana Kurata {Kana Kurata Dblpcdfxfedf}; Junichiro Tamamatsu {Junichiro Tamamatsu Dblpdbexbgjb}
+U2RLE: Uncertainty-Guided 2-Stage Room Layout Estimation | Pooya Fayyazsanavi {Pooya Fayyazsanavi Dblpdbfxagcd}; Zhiqiang Wan {Zhiqiang Wan Dblpcacxgfeh}; Will Hutchcroft {Will Hutchcroft Dblpbijxchcg}; Ivaylo Boyadzhiev {Ivaylo Boyadzhiev Dblpbccxeibh}; Yuguang Li {Yuguang Li Dblpajxhggj}; Jana Kosecka {Jana Kosecka Dblpjxjanakosecka}; Sing Bing Kang {Sing Bing Kang Dblpkxsingbingkang}

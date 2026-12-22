@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Inferring Temporal Compositions of Actions Using Probabilistic Automata,Rodrigo Santa Cruz; Anoop Cherian; Basura Fernando; Dylan Campbell; Stephen Gould,,,cicv2020.txt
+1,2020,paper,Understanding action recognition in still images,Deeptha Girish; Vineeta Singh; Anca L. Ralescu,,,cicv2020.txt
+1,2020,paper,Decomposing Image Generation into Layout Prediction and Conditional Synthesis,Anna Volokitin; Ender Konukoglu; Luc Van Gool,,,cicv2020.txt

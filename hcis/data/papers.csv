@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Person Re-identification Method Based on Color Attack and Joint Defence,Yunpeng Gong; Liqing Huang; Lifei Chen,,,hcis2022.txt
+1,2022,paper,Improving Robustness to Texture Bias via Shape-focused Augmentation,Sangjun Lee; Inwoo Hwang; Gi-Cheon Kang; Byoung-Tak Zhang,,,hcis2022.txt
+1,2022,paper,Holistic Approach to Measure Sample-level Adversarial Vulnerability and its Utility in Building Trustworthy Systems,Gaurav Kumar Nayak; Ruchit Rawal; Rohit Lal; Himanshu Patil; Anirban Chakraborty,,,hcis2022.txt
+1,2022,paper,HMIway-env: A Framework for Simulating Behaviors and Preferences to Support Human-AI Teaming in Driving,Deepak E. Gopinath; Jonathan A. DeCastro; Guy Rosman; Emily Sumner; Allison Morgan; Shabnam Hakimi; Simon Stent,,,hcis2022.txt
+1,2022,paper,PyTorch-OOD: A Library for Out-of-Distribution Detection based on PyTorch,Konstantin Kirchheim; Marco Filax; Frank Ortmeier,,,hcis2022.txt
+1,2022,paper,Efficient Two-stage Model Retraining for Machine Unlearning,Junyaup Kim; Simon S. Woo,,,hcis2022.txt

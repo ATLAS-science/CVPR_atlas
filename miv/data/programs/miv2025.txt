@@ -1,0 +1,15 @@
+# MIV 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/MIV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Disentangling Polysemantic Channels in Convolutional Neural Networks | Robin Hesse {Robin Hesse Dblpbihxbfjd}; Jonas Fischer {Jonas Fischer Dblpgixbahab}; Simone Schaub-Meyer {Simone Schaub-Meyer Dblpbgjxejdf}; Stefan Roth {Stefan Roth Dblpcexdefc}
+Naturally Computed Scale Invariance in the Residual Stream of ResNet18 | André Longon {André Longon Dblpdicxiagg}
+Uncovering Branch-specialization in InceptionV1 using k sparse autoencoders | Matthew Bozoukov {Matthew Bozoukov Dblpeafxdihg}
+Embedding Shift Dissection on CLIP: Effects of Augmentations on VLM's Representation Learning | Ashim Dahal {Ashim Dahal Dblpdjdxcdba}; Saydul Akbar Murad {Saydul Akbar Murad Dblpdahxjebi}; Nick Rahimi {Nick Rahimi Dblpbjdxjbae}
+Decoding Vision Transformers: the Diffusion Steering Lens | Ryota Takatsuki {Ryota Takatsuki Dblpeafxehfe}; Sonia Joseph {Sonia Joseph Dblpdidxiacd}; Ippei Fujisawa {Ippei Fujisawa Dblpddexaehe}; Ryota Kanai {Ryota Kanai Dblpgaxigjj}
+Visualizing and Controlling Cortical Responses Using Voxel-Weighted Activation Maximization | Matthew W. Shinkle {Matthew W. Shinkle Dblpdhgxcaij}; Mark D. Lescroart {Mark D. Lescroart Dblpbiaxadcb}
+Wavelet-Based Mechanistic Interpretability of Vision Transformers via Frequency-Aware Ablations | Sophia J. Abraham {Sophia J. Abraham Dblpcgexhabj}; Jonathan D. Hauenstein {Jonathan D. Hauenstein Dblpfjxihbh}; Walter J. Scheirer {Walter J. Scheirer Dblpiaxejaa}
+Analyzing Hierarchical Structure in Vision Models with Sparse Autoencoders | Matthew Lyle Olson {Matthew Lyle Olson Dblpcejxibfh}; Musashi Hinck {Musashi Hinck Dblpdgjxhghi}; Neale Ratzlaff {Neale Ratzlaff Dblpcbixfcge}; Changbai Li {Changbai Li Dblpchexdehh}; Phillip Howard {Phillip Howard Dblpcbcxcigi}; Vasudev Lal {Vasudev Lal Dblpcjaxgjhi}; Shao-Yen Tseng {Shao-Yen Tseng Dblpgbxjiei}
+Leveraging Vision-Language Foundation Models to Reveal Hidden Image-Attribute Relationships in Medical Imaging | Amar Kumar {Amar Kumar Dblpghxhehj}; Anita Kriz {Anita Kriz Dblpdjexcbib}; Barak Pertzov {Barak Pertzov Dblpeacxgcfi}; Tal Arbel {Tal Arbel Dblpcaxbdbf}
+Language-Guided Trajectory Traversal in Disentangled Stable Diffusion Latent Space for Factorized Medical Image Generation | Zahra Tehraninasab {Zahra Tehraninasab Dblpdeexfdig}; Amar Kumar {Amar Kumar Dblpghxhehj}; Tal Arbel {Tal Arbel Dblpcaxbdbf}
+Investigating Mechanisms for In-Context Vision Language Binding | Darshana Saravanan {Darshana Saravanan Dblpdgixdhga}; Makarand Tapaswi {Makarand Tapaswi Dblpgjxbeie}; Vineet Gandhi {Vineet Gandhi Dblpbbhxcacb}

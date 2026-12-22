@@ -1,0 +1,144 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Eye in the Sky: Real-Time Drone Surveillance System (DSS) for Violent Individuals Identification Using ScatterNet Hybrid Deep Learning Network,Amarjot Singh; Devendra Patil; S. N. Omkar,,,ecv2018.txt
+1,2018,paper,SqueezeNext: Hardware-Aware Neural Network Design,Amir Gholami; Kiseok Kwon; Bichen Wu; Zizheng Tai; Xiangyu Yue; Peter H. Jin; Sicheng Zhao; Kurt Keutzer,,,ecv2018.txt
+1,2018,paper,Recurrent Segmentation for Variable Computational Budgets,Lane McIntosh; Niru Maheswaranathan; David Sussillo; Jonathon Shlens,,,ecv2018.txt
+1,2018,paper,Highway Network Block With Gates Constraints for Training Very Deep Networks,Oyebade K. Oyedotun; Abd El Rahman Shabayek; Djamila Aouada; Björn E. Ottersten,,,ecv2018.txt
+1,2018,paper,MUNet: Macro Unit-Based Convolutional Neural Network for Mobile Devices,Dae Ha Kim; Seung Hyun Lee; Byung Cheol Song,,,ecv2018.txt
+1,2018,paper,Ultra Power-Efficient CNN Domain Specific Accelerator With 9.3TOPS/Watt for Mobile and Embedded Applications,Baohua Sun; Lin Yang; Patrick Dong; Wenhan Zhang; Jason Dong; Charles Young,,,ecv2018.txt
+1,2018,paper,Merging Deep Neural Networks for Mobile Devices,Yi-Min Chou; Yi-Ming Chan; Jia-Hong Lee; Chih-Yi Chiu; Chu-Song Chen,,,ecv2018.txt
+1,2018,paper,Efficient Deep Learning Inference Based on Model Compression,Qing Zhang; Mengru Zhang; Mengdi Wang; Wanchen Sui; Chen Meng; Jun Yang; Weidan Kong; Xiaoyuan Cui; Wei Lin,,,ecv2018.txt
+1,2018,paper,Learning Network Architectures of Deep CNNs Under Resource Constraints,Michael T. Chan; Daniel Scarafoni; Ronald Duarte; Jason Thornton; Luke J. Skelly,,,ecv2018.txt
+2,2020,paper,BAMSProd: A Step towards Generalizing the Adaptive Optimization Methods to Deep Binary Model,Junjie Liu; Dongchao Wen; Deyu Wang; Wei Tao; Tse-Wei Chen; Kinya Osa; Masami Kato,,,ecv2020.txt
+2,2020,paper,Dynamic Inference: A New Approach Toward Efficient Video Action Recognition,Wenhao Wu; Dongliang He; Xiao Tan; Shifeng Chen; Yi Yang; Shilei Wen,,,ecv2020.txt
+2,2020,paper,Learning Low-rank Deep Neural Networks via Singular Vector Orthogonality Regularization and Singular Value Sparsification,Huanrui Yang; Minxue Tang; Wei Wen; Feng Yan; Daniel Hu; Ang Li; Hai Li; Yiran Chen,,,ecv2020.txt
+2,2020,paper,Low-bit Quantization Needs Good Distribution,Haibao Yu; Tuopu Wen; Guangliang Cheng; Jiankai Sun; Qi Han; Jianping Shi,,,ecv2020.txt
+2,2020,paper,Attentive Semantic Preservation Network for Zero-Shot Learning,Ziqian Lu; Yunlong Yu; Zhe-Ming Lu; Feng-Li Shen; Zhongfei Zhang,,,ecv2020.txt
+2,2020,paper,Mimic The Raw Domain: Accelerating Action Recognition in the Compressed Domain,Barak Battash; Haim Barad; Hanlin Tang; Amit Bleiweiss,,,ecv2020.txt
+2,2020,paper,Constraint-Aware Importance Estimation for Global Filter Pruning under Multiple Resource Constraints,Yu-Cheng Wu; Chih-Ting Liu; Bo-Ying Chen; Shao-Yi Chien,,,ecv2020.txt
+2,2020,paper,Computer-aided diagnosis system of lung carcinoma using Convolutional Neural Networks,Fangjian Han; Li Yu; Yi Jiang,,,ecv2020.txt
+2,2020,paper,Fast Hardware-Aware Neural Architecture Search,Li Lyna Zhang; Yuqing Yang; Yuhang Jiang; Wenwu Zhu; Yunxin Liu,,,ecv2020.txt
+2,2020,paper,Learning Sparse Neural Networks Through Mixture-Distributed Regularization,Chang-Ti Huang; Jun-Cheng Chen; Ja-Ling Wu,,,ecv2020.txt
+2,2020,paper,LSQ+: Improving low-bit quantization through learnable offsets and better initialization,Yash Bhalgat; Jinwon Lee; Markus Nagel; Tijmen Blankevoort; Nojun Kwak,,,ecv2020.txt
+2,2020,paper,Least squares binary quantization of neural networks,Hadi Pouransari; Zhucheng Tu; Oncel Tuzel,,,ecv2020.txt
+2,2020,paper,RefineDetLite: A Lightweight One-stage Object Detection Framework for CPU-only Devices,Chen Chen; Mengyuan Liu; Xiandong Meng; Wanpeng Xiao; Qi Ju,,,ecv2020.txt
+2,2020,paper,Randaugment: Practical automated data augmentation with a reduced search space,Ekin D. Cubuk; Barret Zoph; Jonathon Shlens; Quoc V. Le,,,ecv2020.txt
+2,2020,paper,Any-Width Networks,Thanh Vu; Marc Eder; True Price; Jan-Michael Frahm,,,ecv2020.txt
+2,2020,paper,AdaMT-Net: An Adaptive Weight Learning Based Multi-Task Learning Model For Scene Understanding,Ankit Jha; Awanish Kumar; Biplab Banerjee; Subhasis Chaudhuri,,,ecv2020.txt
+2,2020,paper,Ternary MobileNets via Per-Layer Hybrid Filter Banks,Dibakar Gope; Jesse G. Beu; Urmish Thakker; Matthew Mattina,,,ecv2020.txt
+2,2020,paper,Data-Free Network Quantization With Adversarial Knowledge Distillation,Yoojin Choi; Jihwan P. Choi; Mostafa El-Khamy; Jungwon Lee,,,ecv2020.txt
+2,2020,paper,"Now that I can see, I can improve: Enabling data-driven finetuning of CNNs on the edge",Aditya Rajagopal; Christos-Savvas Bouganis,,,ecv2020.txt
+2,2020,paper,Structured Weight Unification and Encoding for Neural Network Compression and Acceleration,Wei Jiang; Wei Wang; Shan Liu,,,ecv2020.txt
+2,2020,paper,Neural Network Compression Using Higher-Order Statistics and Auxiliary Reconstruction Losses,Christos Chatzikonstantinou; Georgios Th. Papadopoulos; Kosmas Dimitropoulos; Petros Daras,,,ecv2020.txt
+2,2020,paper,Monte Carlo Gradient Quantization,Gonçalo Mordido; Matthijs Van Keirsbilck; Alexander Keller,,,ecv2020.txt
+2,2020,paper,Dithered backprop: A sparse and quantized backpropagation algorithm for more efficient deep neural network training,Simon Wiedemann; Temesgen Mehari; Kevin Kepp; Wojciech Samek,,,ecv2020.txt
+2,2020,paper,Learning Sparse & Ternary Neural Networks with Entropy-Constrained Trained Ternarization (EC2T),Arturo Marbán; Daniel Becking; Simon Wiedemann; Wojciech Samek,,,ecv2020.txt
+2,2020,paper,Intelligent Scene Caching to Improve Accuracy for Energy-Constrained Embedded Vision,Benjamin Simpson; Ekdeep Singh Lubana; Yuchen Liu; Robert P. Dick,,,ecv2020.txt
+2,2020,paper,Adaptive Posit: Parameter aware numerical format for deep learning inference on the edge,Hamed Fatemi Langroudi; Vedant Karia; John L. Gustafson; Dhireesha Kudithipudi,,,ecv2020.txt
+3,2021,paper,Width Transfer: On the (In)variance of Width Optimization,Ting-Wu Chin; Diana Marculescu; Ari S. Morcos,,,ecv2021.txt
+3,2021,paper,Generative Zero-Shot Network Quantization,Xiangyu He; Jiahao Lu; Weixiang Xu; Qinghao Hu; Peisong Wang; Jian Cheng,,,ecv2021.txt
+3,2021,paper,CompConv: A Compact Convolution Module for Efficient Feature Learning,Chen Zhang; Yinghao Xu; Yujun Shen,,,ecv2021.txt
+3,2021,paper,Discovering Multi-Hardware Mobile Models via Architecture Search,Grace Chu; Okan Arikan; Gabriel Bender; Weijun Wang; Achille Brighton; Pieter-Jan Kindermans; Hanxiao Liu; Berkin Akin; Suyog Gupta; Andrew Howard,,,ecv2021.txt
+3,2021,paper,Extracurricular Learning: Knowledge Transfer Beyond Empirical Distribution,Hadi Pouransari; Mojan Javaheripi; Vinay Sharma; Oncel Tuzel,,,ecv2021.txt
+3,2021,paper,Is In-Domain Data Really Needed? A Pilot Study on Cross-Domain Calibration for Network Quantization,Haichao Yu; Linjie Yang; Humphrey Shi,,,ecv2021.txt
+3,2021,paper,Network Space Search for Pareto-Efficient Spaces,Min-Fong Hong; Hao-Yun Chen; Min-Hung Chen; Yu-Syuan Xu; Hsien-Kai Kuo; Yi-Min Tsai; Hung-Jen Chen; Kevin Jou,,,ecv2021.txt
+3,2021,paper,In-Hindsight Quantization Range Estimation for Quantized Training,Marios Fournarakis; Markus Nagel,,,ecv2021.txt
+3,2021,paper,Rethinking the Self-Attention in Vision Transformers,Kyungmin Kim; Bichen Wu; Xiaoliang Dai; Peizhao Zhang; Zhicheng Yan; Peter Vajda; Seon Joo Kim,,,ecv2021.txt
+3,2021,paper,Efficient Two-Stream Action Recognition on FPGA,Jia-Ming Lin; Kuan-Ting Lai; Bin-Ray Wu; Ming-Syan Chen,,,ecv2021.txt
+3,2021,paper,BasisNet: Two-Stage Model Synthesis for Efficient Inference,Mingda Zhang; Chun-Te Chu; Andrey Zhmoginov; Andrew Howard; Brendan Jou; Yukun Zhu; Li Zhang; Rebecca Hwa; Adriana Kovashka,,,ecv2021.txt
+3,2021,paper,Pareto-Optimal Quantized ResNet Is Mostly 4-Bit,AmirAli Abdolrashidi; Lisa Wang; Shivani Agrawal; Jonathan Malmaud; Oleg Rybakov; Chas Leichner; Lukasz Lew,,,ecv2021.txt
+3,2021,paper,ALPS: Adaptive Quantization of Deep Neural Networks With GeneraLized PositS,Hamed Fatemi Langroudi; Vedant Karia; Zachariah Carmichael; Abdullah M. Zyarah; Tej Pandit; John L. Gustafson; Dhireesha Kudithipudi,,,ecv2021.txt
+3,2021,paper,Dynamic-OFA: Runtime DNN Architecture Switching for Performance Scaling on Heterogeneous Embedded Platforms,Wei Lou; Lei Xun; Amin Sabet; Jia Bi; Jonathon S. Hare; Geoff V. Merrett,,,ecv2021.txt
+3,2021,paper,Data-Efficient Language-Supervised Zero-Shot Learning With Self-Distillation,Ruizhe Cheng; Bichen Wu; Peizhao Zhang; Peter Vajda; Joseph E. Gonzalez,,,ecv2021.txt
+4,2022,paper,Discriminability-enforcing loss to improve representation learning,Florinel-Alin Croitoru; Diana-Nicoleta Grigore; Radu Tudor Ionescu,,,ecv2022.txt
+4,2022,paper,ANT: Adapt Network Across Time for Efficient Video Processing,Feng Liang; Ting-Wu Chin; Yang Zhou; Diana Marculescu,,,ecv2022.txt
+4,2022,paper,An Once-for-All Budgeted Pruning Framework for ConvNets Considering Input Resolution,Wenyu Sun; Jian Cao; Pengtao Xu; Xiangcheng Liu; Yuan Zhang; Yuan Wang,,,ecv2022.txt
+4,2022,paper,DA3: Dynamic Additive Attention Adaption for Memory-Efficient On-Device Multi-Domain Learning,Li Yang; Adnan Siraj Rakin; Deliang Fan,,,ecv2022.txt
+4,2022,paper,Simple and Efficient Architectures for Semantic Segmentation,Dushyant Mehta; Andrii Skliar; Haitam Ben Yahia; Shubhankar Borse; Fatih Porikli; Amirhossein Habibian; Tijmen Blankevoort,,,ecv2022.txt
+4,2022,paper,YOLO-Pose: Enhancing YOLO for Multi Person Pose Estimation Using Object Keypoint Similarity Loss,Debapriya Maji; Soyeb Nagori; Manu Mathew; Deepak Poddar,,,ecv2022.txt
+4,2022,paper,Momentum Contrastive Pruning,Siyuan Pan; Yiming Qin; Tingyao Li; Xiaoshuang Li; Liang Hou,,,ecv2022.txt
+4,2022,paper,Integrating Pose and Mask Predictions for Multi-person in Videos,Miran Heo; Sukjun Hwang; Seoung Wug Oh; Joon-Young Lee; Seon Joo Kim,,,ecv2022.txt
+4,2022,paper,Searching for Efficient Neural Architectures for On-Device ML on Edge TPUs,Berkin Akin; Suyog Gupta; Yun Long; Anton Spiridonov; Zhuo Wang; Marie White; Hao Xu; Ping Zhou; Yanqi Zhou,,,ecv2022.txt
+4,2022,paper,Event Transformer. A sparse-aware solution for efficient event data processing,Alberto Sabater; Luis Montesano; Ana C. Murillo,,,ecv2022.txt
+4,2022,paper,A Low Memory Footprint Quantized Neural Network for Depth Completion of Very Sparse Time-of-Flight Depth Maps,Xiaowen Jiang; Valerio Cambareri; Gianluca Agresti; Cynthia Ifeyinwa Ugwu; Adriano Simonetto; Fabien Cardinaux; Pietro Zanuttigh,,,ecv2022.txt
+4,2022,paper,Towards efficient feature sharing in MIMO architectures,Rémy Sun; Alexandre Ramé; Clément Masson; Nicolas Thome; Matthieu Cord,,,ecv2022.txt
+4,2022,paper,TinyOps: ImageNet Scale Deep Learning on Microcontrollers,Sulaiman Sadiq; Jonathon S. Hare; Partha Maji; Simon Craske; Geoff V. Merrett,,,ecv2022.txt
+4,2022,paper,"TorMentor: Deterministic dynamic-path, data augmentations with fractals",Anguelos Nicolaou; Vincent Christlein; Edgar Riba; Jian Shi; Georg Vogeler; Mathias Seuret,,,ecv2022.txt
+4,2022,paper,Active Object Detection with Epistemic Uncertainty and Hierarchical Information Aggregation,Younghyun Park; Soyeong Kim; Wonjeong Choi; Dong-Jun Han; Jaekyun Moon,,,ecv2022.txt
+4,2022,paper,SqueezeNeRF: Further factorized FastNeRF for memory-efficient inference,Krishna Wadhwani; Tamaki Kojima,,,ecv2022.txt
+4,2022,paper,Hybrid Consistency Training with Prototype Adaptation for Few-Shot Learning,Meng Ye; Xiao Lin; Giedrius Burachas; Ajay Divakaran; Yi Yao,,,ecv2022.txt
+4,2022,paper,ResNeSt: Split-Attention Networks,Hang Zhang; Chongruo Wu; Zhongyue Zhang; Yi Zhu; Haibin Lin; Zhi Zhang; Yue Sun; Tong He; Jonas Mueller; R. Manmatha; Mu Li; Alexander J. Smola,,,ecv2022.txt
+4,2022,paper,MAPLE: Microprocessor A Priori for Latency Estimation,Saad Abbasi; Alexander Wong; Mohammad Javad Shafiee,,,ecv2022.txt
+4,2022,paper,"Simulated Quantization, Real Power Savings",Mart van Baalen; Brian Kahne; Eric Mahurin; Andrey Kuzmin; Andrii Skliar; Markus Nagel; Tijmen Blankevoort,,,ecv2022.txt
+4,2022,paper,Cyclical Pruning for Sparse Neural Networks,Suraj Srinivas; Andrey Kuzmin; Markus Nagel; Mart van Baalen; Andrii Skliar; Tijmen Blankevoort,,,ecv2022.txt
+4,2022,paper,Linear Combination Approximation of Feature for Channel Pruning,Donggyu Joo; Doyeon Kim; Eojindl Yi; Junmo Kim,,,ecv2022.txt
+4,2022,paper,When NAS Meets Trees: An Efficient Algorithm for Neural Architecture Search,Guocheng Qian; Xuanyang Zhang; Guohao Li; Chen Zhao; Yukang Chen; Xiangyu Zhang; Bernard Ghanem; Jian Sun,,,ecv2022.txt
+4,2022,paper,Disentangled Loss for Low-Bit Quantization-Aware Training,Thibault Allenet; David Briand; Olivier Bichler; Olivier Sentieys,,,ecv2022.txt
+4,2022,paper,Conjugate Adder Net (CAddNet) - a Space-Efficient Approximate CNN,Lulan Shen; Maryam Ziaeefard; Brett H. Meyer; Warren J. Gross; James J. Clark,,,ecv2022.txt
+4,2022,paper,PEA: Improving the Performance of ReLU Networks for Free by Using Progressive Ensemble Activations,Ákos Utasi,,,ecv2022.txt
+4,2022,paper,Area Under the ROC Curve Maximization for Metric Learning,Bojana Gajic; Ariel Amato; Ramon Baldrich; Joost van de Weijer; Carlo Gatta,,,ecv2022.txt
+4,2022,paper,Semi-Supervised Few-Shot Learning from A Dependency-Discriminant Perspective,Zejiang Hou; Sun-Yuan Kung,,,ecv2022.txt
+5,2023,paper,Localized Latent Updates for Fine-Tuning Vision-Language Models,Moritz Ibing; Isaak Lim; Leif Kobbelt,,,ecv2023.txt
+5,2023,paper,Data-Free Model Pruning at Initialization via Expanders,James Stewart; Umberto Michieli; Mete Ozay,,,ecv2023.txt
+5,2023,paper,ETAD: Training Action Detection End to End on a Laptop,Shuming Liu; Mengmeng Xu; Chen Zhao; Xu Zhao; Bernard Ghanem,,,ecv2023.txt
+5,2023,paper,DynaShare: Task and Instance Conditioned Parameter Sharing for Multi-Task Learning,Elahe Rahimian; Golara Javadi; Frederick Tung; Gabriel Leivas Oliveira,,,ecv2023.txt
+5,2023,paper,Content-Adaptive Downsampling in Convolutional Neural Networks,Robin Hesse; Simone Schaub-Meyer; Stefan Roth,,,ecv2023.txt
+5,2023,paper,STAR: Sparse Thresholded Activation under partial-Regularization for Activation Sparsity Exploration,Zeqi Zhu; Arash Pourtaherian; Luc Waeijen; Egor Bondarev; Orlando Moreira,,,ecv2023.txt
+5,2023,paper,MIMMO: Multi-Input Massive Multi-Output Neural Network,Martin Ferianc; Miguel Rodrigues,,,ecv2023.txt
+5,2023,paper,Revisiting Class Imbalance for End-to-end Semi-Supervised Object Detection,Purbayan Kar; Vishal M. Chudasama; Naoyuki Onoe; Pankaj Wasnik,,,ecv2023.txt
+5,2023,paper,MARRS: Modern Backbones Assisted Co-training for Rapid and Robust Semi-Supervised Domain Adaptation,Saurabh Kumar Jain; Sukhendu Das,,,ecv2023.txt
+5,2023,paper,Similar Class Style Augmentation for Efficient Cross-Domain Few-Shot Learning,Manogna Sreenivas; Soma Biswas,,,ecv2023.txt
+5,2023,paper,Token Merging for Fast Stable Diffusion,Daniel Bolya; Judy Hoffman,,,ecv2023.txt
+5,2023,paper,Accelerable Lottery Tickets with the Mixed-Precision Quantization,Zhangheng Li; Yu Gong; Zhenyu Zhang; Xingyun Xue; Tianlong Chen; Yi Liang; Bo Yuan; Zhangyang Wang,,,ecv2023.txt
+5,2023,paper,Vision Transformers with Mixed-Resolution Tokenization,Tomer Ronen; Omer Levy; Avram Golbert,,,ecv2023.txt
+5,2023,paper,Envisioning a Next Generation Extended Reality Conferencing System with Efficient Photorealistic Human Rendering,Chuanyue Shen; Letian Zhang; Zhangsihao Yang; Masood Mortazavi; Xiyun Song; Liang Peng; Heather Yu,,,ecv2023.txt
+5,2023,paper,Quantized Proximal Averaging Networks for Compressed Image Recovery,Kartheek Kumar Reddy Nareddy; Mani Madhoolika Bulusu; Praveen Kumar Pokala; Chandra Sekhar Seelamantula,,,ecv2023.txt
+5,2023,paper,Phase-field Models for Lightweight Graph Convolutional Networks,Hichem Sahbi,,,ecv2023.txt
+5,2023,paper,Speed Is All You Need: On-Device Acceleration of Large Diffusion Models via GPU-Aware Optimizations,Yu-Hui Chen; Raman Sarokin; Juhyun Lee; Jiuqiang Tang; Chuo-Ling Chang; Andrei Kulik; Matthias Grundmann,,,ecv2023.txt
+5,2023,paper,DeepGEMM: Accelerated Ultra Low-Precision Inference on CPU Architectures using Lookup Tables,Darshan C. Ganji; Saad Ashfaq; Ehsan Saboori; Sudhakar Sah; Saptarshi Mitra; MohammadHossein AskariHemmat; Alexander Hoffman; Ahmed Hassanien; Mathieu Léonardon,,,ecv2023.txt
+5,2023,paper,BinaryViT: Pushing Binary Vision Transformers Towards Convolutional Models,Phuoc-Hoan Charles Le; Xinlin Li,,,ecv2023.txt
+5,2023,paper,Rethinking Dilated Convolution for Real-time Semantic Segmentation,Roland Gao,,,ecv2023.txt
+5,2023,paper,Making Models Shallow Again: Jointly Learning to Reduce Non-Linearity and Depth for Latency-Efficient Private Inference,Souvik Kundu; Yuke Zhang; Dake Chen; Peter A. Beerel,,,ecv2023.txt
+5,2023,paper,BlazeStyleGAN: A Real-Time On-Device StyleGAN,Haolin Jia; Qifei Wang; Omer Tov; Yang Zhao; Fei Deng; Lu Wang; Chuo-Ling Chang; Tingbo Hou; Matthias Grundmann,,,ecv2023.txt
+5,2023,paper,DeCAtt: Efficient Vision Transformers with Decorrelated Attention Heads,Mayukh Bhattacharyya; Soumitri Chattopadhyay; Sayan Nag,,,ecv2023.txt
+5,2023,paper,Dataset Efficient Training with Model Ensembling,Yeonju Ro; Cong Xu; Agnieszka Ciborowska; Suparna Bhattacharya; Frankie Li; Martin Foltin,,,ecv2023.txt
+5,2023,paper,Recursions Are All You Need: Towards Efficient Deep Unfolding Networks,Rawwad Alhejaili; Motaz Alfarraj; Hamzah Luqman; Ali Al-Shaikhi,,,ecv2023.txt
+5,2023,paper,CFDP: Common Frequency Domain Pruning,Samir Khaki; Weihan Luo,,,ecv2023.txt
+5,2023,paper,Dynamic Inference Acceleration of 3D Point Cloud Deep Neural Networks Using Point Density and Entropy,Gyudo Park; Soohyeok Kang; Wencan Cheng; Jong Hwan Ko,,,ecv2023.txt
+5,2023,paper,AdaMTL: Adaptive Input-dependent Inference for Efficient Multi-Task Learning,Marina Neseem; Ahmed Agiza; Sherief Reda,,,ecv2023.txt
+5,2023,paper,Pre-training Auto-generated Volumetric Shapes for 3D Medical Image Segmentation,Ryu Tadokoro; Ryosuke Yamada; Hirokatsu Kataoka,,,ecv2023.txt
+6,2024,paper,Masked Autoencoders are Secretly Efficient Learners,Zihao Wei; Chen Wei; Jieru Mei; Yutong Bai; Zeyu Wang; Xianhang Li; Hongru Zhu; Huiyu Wang; Alan L. Yuille; Yuyin Zhou; Cihang Xie,,,ecv2024.txt
+6,2024,paper,MA-AVT: Modality Alignment for Parameter-Efficient Audio-Visual Transformers,Tanvir Mahmud; Shentong Mo; Yapeng Tian; Diana Marculescu,,,ecv2024.txt
+6,2024,paper,ELSA: Exploiting Layer-wise N: M Sparsity for Vision Transformer Acceleration,Ning-Chi Huang; Chi-Chih Chang; Wei-Cheng Lin; Endri Taka; Diana Marculescu; Kai-Chiang Wu,,,ecv2024.txt
+6,2024,paper,FlowIBR: Leveraging Pre-Training for Efficient Neural Image-Based Rendering of Dynamic Scenes,Marcel Büsching; Josef Bengtson; David Nilsson; Mårten Björkman,,,ecv2024.txt
+6,2024,paper,Improving the Efficiency-Accuracy Trade-off of DETR-Style Models in Practice,Yumin Suh; Dongwan Kim; Abhishek Aich; Samuel Schulter; Jong-Chyi Su; Bohyung Han; Manmohan Chandraker,,,ecv2024.txt
+6,2024,paper,Multi-Objective Hardware Aware Neural Architecture Search using Hardware Cost Diversity,Nilotpal Sinha; Peyman Rostami; Abd El Rahman Shabayek; Anis Kacem; Djamila Aouada,,,ecv2024.txt
+6,2024,paper,Cache and Reuse: Rethinking the Efficiency of On-device Transfer Learning,Yuedong Yang; Hung-Yueh Chiang; Guihong Li; Diana Marculescu; Radu Marculescu,,,ecv2024.txt
+6,2024,paper,SuperLoRA: Parameter-Efficient Unified Adaptation for Large Vision Models,Xiangyu Chen; Jing Liu; Ye Wang; Pu Perry Wang; Matthew Brand; Guanghui Wang; Toshiaki Koike-Akino,,,ecv2024.txt
+6,2024,paper,Data-Efficient and Robust Task Selection for Meta-Learning,Donglin Zhan; James Anderson,,,ecv2024.txt
+6,2024,paper,The revenge of BiSeNet: Efficient Multi-Task Image Segmentation,Gabriele Rosi; Claudia Cuttano; Niccolò Cavagnero; Giuseppe Averta; Fabio Cermelli,,,ecv2024.txt
+6,2024,paper,ShiftAddAug: Augment Multiplication-Free Tiny Neural Network with Hybrid Computation,Yipin Guo; Zihao Li; Yilin Lang; Qinyuan Ren,,,ecv2024.txt
+6,2024,paper,LVS: A Learned Video Storage for Fast and Efficient Video Understanding,Yunghee Lee; Jongse Park,,,ecv2024.txt
+6,2024,paper,Block Selective Reprogramming for On-device Training of Vision Transformers,Sreetama Sarkar; Souvik Kundu; Kai Zheng; Peter A. Beerel,,,ecv2024.txt
+6,2024,paper,Selectively Dilated Convolution for Accuracy-Preserving Sparse Pillar-based Embedded 3D Object Detection,Seongmin Park; Minjae Lee; Junwon Choi; Jungwook Choi,,,ecv2024.txt
+7,2026,paper,Two Steps Are All You Need: Efficient 3D Point Cloud Anomaly Detection with Consistency Models,Pranav A; Shashank B; Pranav Siddappa; Dominik Seuss; Minal Moharir; Subramanya KN,,,ecv2026.txt
+7,2026,paper,PMT: Plain Mask Transformer for Image and Video Segmentation with Frozen Vision Encoders,Niccolò Cavagnero; Narges Norouzi; Gijs Dubbelman; Daan de Geus,,,ecv2026.txt
+7,2026,paper,LILogic Net: Compact Logic Gate Networks with Learnable Connectivity for Efficient Hardware Deployment,Katarzyna Fojcik; Renaldas Zioma; Jogundas Armaitis,,,ecv2026.txt
+7,2026,paper,Video Patch Pruning: Efficient Video Instance Segmentation via Early Token Reduction,Patrick Glandorf; Thomas Norrenbrock; Bodo Rosenhahn,,,ecv2026.txt
+7,2026,paper,FALO: Fast and Accurate LiDAR 3D Object Detection on Resource-Constrained Devices,Shizhong Han; Hsin-Pai Cheng; Hong Cai; Jihad Marsi; Soyeb Nagori; Fatih Porikli,,,ecv2026.txt
+7,2026,paper,Mitigating Token Homogenization in Token Merging via Source Selection Switching and Merge Embedding,Yuki Ichikawa; Tatsuya Kaneko; Masato Motomura; Daichi Fujiki,,,ecv2026.txt
+7,2026,paper,How Should Video LLMs Output Time? An Analysis of Efficient Temporal Grounding Paradigms,Shengji Jin; Yuanhao Zou; Victor Zhu; Zhengping Ji; Chen Chen,,,ecv2026.txt
+7,2026,paper,Understanding Pruning Regimes in Vision-Language Models through Domain-Aware Layer Selection,Saeed Khaki; Nima Safaei; Kamal Ginotra,,,ecv2026.txt
+7,2026,paper,MetaDepth-CPU: Zero-Shot Monocular Depth Estimation for Edge Devices,Marc Mapeke; Zaiwei Zhang; Wei Ye; Rakesh Ranjan; JQ Huang,,,ecv2026.txt
+7,2026,paper,Fixing Quantization with Lightweight Adapters,Mohammadreza Mohammadi; Matthew Grenier; Ramtin Zand,,,ecv2026.txt
+7,2026,paper,The Space Between Sensing and Processing: In-Sensor and Near-Sensor Computing for Embedded Vision Systems,Mohammadreza Mohammadi; Lily Lamb; Aishneet Juneja; Sepehr Tabrizchi; Deniz Najafi; Shaahin Angizi; Arman Roohi; Ramtin Zand,,,ecv2026.txt
+7,2026,paper,Image Hashing via Cross-View Code Alignment in the Age of Foundation Models,Ilyass Moummad; Kawtar Zaher; Hervé Goëau; Alexis Joly,,,ecv2026.txt
+7,2026,paper,Mix-QViT: Mixed-Precision Vision Transformer Quantization Driven by Layer Importance and Quantization Sensitivity,Navin Ranjan; Andreas Savakis,,,ecv2026.txt
+7,2026,paper,PointTransformerX: Portable and Efficient 3D Point Cloud Processing without Sparse Algorithms,Laurenz Reichardt; Nikolas Ebert; Oliver Wasenmüller,,,ecv2026.txt
+7,2026,paper,Training a Student Expert via Semi-Supervised Foundation Model Distillation,Pardis Taghavi; Tian Liu; Renjie Li; Reza Langari; Zhengzhong Tu,,,ecv2026.txt
+7,2026,paper,AdaVTG-LLM: A VideoLLM-Based Efficient Video Temporal Grounding Framework,Te Tao; Shao-Lun Huang,,,ecv2026.txt
+7,2026,paper,OP-LoRA: The Blessing of Dimensionality with Overparameterized Low-Rank Adaptation,Piotr Teterwak; Kate Saenko; Bryan A. Plummer; Ser-Nam Lim,,,ecv2026.txt
+7,2026,paper,Firebolt-VL: Efficient Vision-Language Understanding with Cross-Modality Modulation,Quoc-Huy Trinh; Mustapha Abdullahi; Bo Zhao; Debesh Jha,,,ecv2026.txt
+7,2026,paper,LightMedSeg: Lightweight 3D Medical Image Segmentation with Learned Spatial Anchors,Kavyansh Tyagi; Vishwas Rathi; Puneet Goyal,,,ecv2026.txt
+7,2026,paper,SWIFT: Efficient Warping-Only Optical Flow via Scale-Specialized Refinement,Robert J. Wang; Charles X. Ling,,,ecv2026.txt
+7,2026,paper,VDPP: Video Depth Post-Processing for Speed and Scalability,Daewon Yoon; Injun Baek; Sangyu Han; Yearim Kim; Nojun Kwak,,,ecv2026.txt
+7,2026,paper,Temporal Cluster Assignment for Efficient Real-Time Video Segmentation,Ka-Wai Yung; Felix J. S. Bragman; Jialang Xu; Imanol Luengo; Danail Stoyanov; Evangelos B. Mazomenos,,,ecv2026.txt

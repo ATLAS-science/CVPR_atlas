@@ -1,0 +1,8 @@
+# CVCG 2011, held with CVPR 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Analysis of patterns of motor behavior in gamers with down syndrome | Jeremy Svendsen {Jeremy Svendsen Dblphbxjfjh}; Alexandra Branzan Albu {Alexandra Branzan Albu Dblpacxdjeb}; Naznin Virji-Babul {Naznin Virji-Babul Dblpfbxejda}
+Wii Remote calibration using the sensor bar | Alparslan Yildiz {Alparslan Yildiz Dblpacxeghg}; Abdullah Akay {Abdullah Akay Dblpbehxeaje}; Yusuf Sinan Akgül {Yusuf Sinan Akgül Dblpjjxcaeg}
+Using eye gaze, head pose, and facial expression for personalized non-player character interaction | Michael Reale {Michael Reale Dblpfjxcjbb}; Peng Liu {Peng Liu Dblpcbxgbcbydj}; Lijun Yin {Lijun Yin Dblpyxlijunyin}
+Approximate partitioning of observations in hierarchical particle filter body tracking | Adolfo López-Mendez {Adolfo López-Mendez Dblpicxcjjc}; Marcel Alcoverro {Marcel Alcoverro Dblpdjxgejd}; Montse Pardàs {Montse Pardàs Dblpfbxfbbh}; Josep R. Casas {Josep R. Casas Dblpdfxgejg}

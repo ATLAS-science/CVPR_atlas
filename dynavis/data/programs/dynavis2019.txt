@@ -1,0 +1,6 @@
+# DynaVis 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_DynaVis (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3D Human Pose Estimation From Multi Person Stereo 360 Scenes | Matthew Shere {Matthew Shere Dblpcfaxfgda}; Hansung Kim {Hansung Kim Dblpeexeihbyb}; Adrian Hilton {Adrian Hilton Dblpgdxde}
+Live Reconstruction of Large-Scale Dynamic Outdoor Worlds | Ondrej Miksik {Ondrej Miksik Dblpifxjjge}; Vibhav Vineet {Vibhav Vineet Dblpacxiagh}

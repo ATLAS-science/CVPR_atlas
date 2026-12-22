@@ -1,0 +1,7 @@
+# CV4AEC 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/CV4AEC (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+USIVA: Uncertainty-guided Spatiotemporal Mapping for Indoor Ventilation Assessment | Weijia Cai {Weijia Cai Dblphjxhbjc}; Zhengbo Zou {Zhengbo Zou Dblpcdexgafb}
+Building-Diffusion: Graph Discrete Diffusion Model For Architectural Volumetric Design Generation | Mohammed El Amine Sehaba {Mohammed El Amine Sehaba Dblpdgexiche}; Igor Krawczuk {Igor Krawczuk Dblpceexhdia}; Serge Miguet {Serge Miguet Dblpjixfje}; Xavier Marsault {Xavier Marsault Dblphfxebjj}
+BridgeCode: Grammar-Constrained Scan-to-Program Bridge Reconstruction for As-Built-to-As-Designed Feedback | Takayuki Shinohara {Takayuki Shinohara Dblpbegxcejg}; Hidetaka Saomoto {Hidetaka Saomoto Dblpecixihhb}; Jun Katagiri
+EgoWorkPM: A Worker-Centric Approach for Activity-level Progress Monitoring in Construction via Egocentric Vision | Christine Wun Ki Suen {Christine Wun Ki Suen Dblpdeixgcif}; Zhengbo Zou {Zhengbo Zou Dblpcdexgafb}

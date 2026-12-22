@@ -1,0 +1,10 @@
+# VAND 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/VAND (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+PALADIN: Prompt-Aligned Localization and Anomaly Detection with DINOv3 | Arda Basaran
+Are Anomaly Scores Telling the Whole Story? A Benchmark for Multilevel Anomaly Detection | Tri Cao {Tri Cao Dblpcbhxdfac}; Minh-Huy Trinh {Minh-Huy Trinh Dblpdgcxefcg}; Ailin Deng {Ailin Deng Dblphaxdfia}; Quoc-Nam Nguyen {Quoc-Nam Nguyen Dblpdffxgaeg}; Khoa Duong {Khoa Duong Dblpchjxhhhi}; Ngai-Man Cheung {Ngai-Man Cheung Dblpicxdgaf}; Bryan Hooi {Bryan Hooi Dblpbgjxjjhf}
+Not All NVFP4 QAT Recipes Are Equal: How Architecture and Scale Shape Model Quality for Anomaly Segmentation | Zijian Du {Zijian Du Dblpbiaxeadi}; Oleg Rybakov {Oleg Rybakov Dblpcdixcfde}
+MIRAGE: Model-agnostic Industrial Realistic Anomaly Generation and Evaluation for Visual Anomaly Detection | Jinwei Hu {Jinwei Hu Dblpfcxcihg}; Francesco Borsatti {Francesco Borsatti Dblpdhhxddcj}; Arianna Stropeni {Arianna Stropeni Dblpeahxibgd}; Davide Dalle Pezze {Davide Dalle Pezze Dblpdajxgifd}; Manuel Barusco {Manuel Barusco Dblpdcgxbfgi}; Gian Antonio Susto {Gian Antonio Susto Dblpdbxbadbi}
+STREAM-OOD: Regime-Aware Sequential Monitoring for Streaming Out-of-Distribution Detection | Boshra Khalili {Boshra Khalili Dblpddixcggb}; Alec Bardey; Andrew W Smyth {Andrew W Smyth Dblpdhxchcj}
+Novel Anomaly Detection Scenarios and Evaluation Metrics to Address the Ambiguity in the Definition of Normal Samples | Reiji Saito {Reiji Saito Dblpeabxhbfb}; Satoshi Kamiya {Satoshi Kamiya Dblpdgxbifc}; Kazuhiro Hotta {Kazuhiro Hotta Dblpfexhei}
+From Surveillance to Mobile Robots: Regime-Aware Video Anomaly Detection | Tatsuya Sasaki {Tatsuya Sasaki Dblpccxbahad}; Yoshiki Ito {Yoshiki Ito Dblpcabxhdjf}; Koichiro Yawata {Koichiro Yawata Dblpddjxhjhc}; Kota Dohi {Kota Dohi Dblpciixcaai}; Yusuke Ohtsubo {Yusuke Ohtsubo Dblpcfixgjda}; Koki Takeshita {Koki Takeshita Dblpchbxefia}

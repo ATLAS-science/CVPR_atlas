@@ -1,0 +1,7 @@
+# VOCVALC 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/VOCVALC (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+SCAR: Satellite Imagery-Based Calibration for Aerial Recordings | Henry Hölzemann {Henry Hölzemann Dblpeacxhcaf}; Michael Schleiss {Michael Schleiss Dblpccjxfegi}
+RF-Loc: Robust Visual-Radio Frequency Localization via Hierarchical Point Cloud Registration in Large-Scale Environments | Csaba M. Józsa; Attila Bóta {Attila Bóta Dblpeehxgegi}; Krisztián Zs. Varga; Ferenc Kovács {Ferenc Kovács Dblpjgxcicj}
+VGGT-SLAM++ | Avilasha Mandal {Avilasha Mandal Dblpecexiifd}; Rajesh Kumar {Rajesh Kumar Dblpdaxfgii}; Sudarshan Sunil Harithas {Sudarshan Sunil Harithas Dblpcgfxgdfd}; Chetan Arora {Chetan Arora Dblpbjxbaagyb}
+Gram-Schmidt Feature Reduction for Local Feature Descriptor Compression | Kaveh Safavigerdini {Kaveh Safavigerdini Dblpdcgxfiaf}; Bahram Yaghooti {Bahram Yaghooti Dblpcbixicha}; Bruno Sinopoli {Bruno Sinopoli Dblpfdxccja}; Kannappan Palaniappan {Kannappan Palaniappan Dblpcbxhaa}

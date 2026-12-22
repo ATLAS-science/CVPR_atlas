@@ -1,0 +1,10 @@
+# SUMO 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_SUMO (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Convolutions on Spherical Images | Marc Eder {Marc Eder Dblpcebxfiic}; Jan-Michael Frahm {Jan-Michael Frahm Dblpbjxgabb}
+Kernel Transformer Networks for Compact Spherical Convolution | Yu-Chuan Su {Yu-Chuan Su Dblpfdxgcjj}; Kristen Grauman {Kristen Grauman Dblpfhxeffd}
+Learning Single-View 3D Reconstruction with Limited Pose Supervision | Guandao Yang {Guandao Yang Dblpcajxjgce}; Yin Cui {Yin Cui Dblpehxiacd}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}; Bharath Hariharan {Bharath Hariharan Dblpafxiebc}
+Multi-planar Monocular Reconstruction of Manhattan Indoor Scenes | Seongdo Kim {Seongdo Kim Dblpcixcdciyb}; Roberto Manduchi {Roberto Manduchi Dblpmxrobertomanduchi}
+Multi-layer Depth and Epipolar Feature Transformers for 3D Scene Reconstruction | Daeyun Shin {Daeyun Shin Dblpbgjxeibc}; Zhile Ren {Zhile Ren Dblpbdfxejdh}; Erik B. Sudderth {Erik B. Sudderth Dblpccxdjcd}; Charless C. Fowlkes {Charless C. Fowlkes Dblpjaxebfh}
+Efficient Plane-Based Optimization of Geometry and Texture for Indoor RGB-D Reconstruction | Chao Wang {Chao Wang Dblpbiixhhfjyii}; Xiaohu Guo {Xiaohu Guo Dblpgixfdjg}

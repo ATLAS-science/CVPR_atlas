@@ -1,0 +1,14 @@
+# Precognition 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Precognition (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Leveraging the Present to Anticipate the Future in Videos | Antoine Miech {Antoine Miech Dblpcacxbhcb}; Ivan Laptev {Ivan Laptev Dblpebxbife}; Josef Sivic {Josef Sivic Dblphbxfaag}; Heng Wang {Heng Wang Dblpgbxfgbi}; Lorenzo Torresani {Lorenzo Torresani Dblphfxcife}; Du Tran {Du Tran Dblpdexgeii}
+Predicting the What and How - a Probabilistic Semi-Supervised Approach to Multi-Task Human Activity Modeling | Judith Bütepage {Judith Bütepage Dblpbhfxbhif}; Hedvig Kjellström {Hedvig Kjellström Dblpkxhedvigkjellstrom}; Danica Kragic {Danica Kragic Dblpicxbcbb}
+Multimodal 2D and 3D for In-The-Wild Facial Expression Recognition | Son Thai Ly {Son Thai Ly Dblpcfaxffbd}; Nhu-Tai Do {Nhu-Tai Do Dblpbjdxadef}; Gueesang Lee {Gueesang Lee Dblpaexbabe}; Soo-Hyung Kim {Soo-Hyung Kim Dblpbfxfhfj}; Hyung-Jeong Yang {Hyung-Jeong Yang Dblpfdxbjjh}
+Future Event Prediction: If and When | Lukás Neumann {Lukás Neumann Dblpcebxgdcg}; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman}; Andrea Vedaldi {Andrea Vedaldi Dblpjjxcicf}
+Robust Aleatoric Modeling for Future Vehicle Localization | Max Hudnell {Max Hudnell Dblpcfaxfgie}; True Price {True Price Dblpbfaxdahj}; Jan-Michael Frahm {Jan-Michael Frahm Dblpbjxgabb}
+Learning to Infer Relations for Future Trajectory Forecast | Chiho Choi {Chiho Choi Dblpbhgxbfea}; Behzad Dariush {Behzad Dariush Dblpbaxbjie}
+Anticipation of Human Actions With Pose-Based Fine-Grained Representations | Sebastian Agethen {Sebastian Agethen Dblpbfdxccjf}; Hu-Cheng Lee {Hu-Cheng Lee Dblpbgbxjaeb}; Winston H. Hsu {Winston H. Hsu Dblpbgxfggi}
+Peeking Into the Future: Predicting Future Person Activities and Locations in Videos | Junwei Liang {Junwei Liang Dblpgcxbahaeyb}; Lu Jiang {Lu Jiang Dblpccxhfcye}; Juan Carlos Niebles {Juan Carlos Niebles Dblpcgxgeh}; Alexander G. Hauptmann {Alexander G. Hauptmann Dblphxalexanderghauptmann}; Li Fei-Fei {Li Fei-Fei Dblphjxcfci}
+Social Ways: Learning Multi-Modal Distributions of Pedestrian Trajectories With GANs | Javad Amirian {Javad Amirian Dblpcdjxffhd}; Jean-Bernard Hayet {Jean-Bernard Hayet Dblpgixdejc}; Julien Pettré {Julien Pettré Dblpeaxhhg}
+SuperTML: Two-Dimensional Word Embedding for the Precognition on Structured Tabular Data | Baohua Sun {Baohua Sun Dblpbccxiada}; Lin Yang {Lin Yang Dblpcaxcjhaybf}; Wenhan Zhang {Wenhan Zhang Dblpegxeefcyb}; Michael Lin {Michael Lin Dblpdixbgif}; Patrick Dong {Patrick Dong Dblpccaxdajb}; Charles Young {Charles Young Dblpbfdxbffb}; Jason Dong {Jason Dong Dblpccaxdeha}

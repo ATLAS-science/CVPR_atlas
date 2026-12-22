@@ -1,0 +1,24 @@
+# Settings of the PBVS atlas. It has no repository of its own: it lives in
+# the folder pbvs/ of the CVPR atlas, and its page is docs/pbvs/
+# (build: ATLAS_SUB=pbvs). Made by tools/import_workshops.py.
+id: pbvs
+short: "PBVS (OTCBVS)"
+name: "IEEE Workshop on Perception Beyond the Visible Spectrum (Object Tracking and Classification in and Beyond the Visible Spectrum, OTCBVS, until 2012)"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/pbvs/
+intro: >-
+  Every circle is a person who gave a paper at PBVS, the IEEE Workshop on Perception Beyond the Visible Spectrum.
+  It is about seeing with other light than the eye does: infrared, thermal and radar cameras.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2004-2011, 2013-2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

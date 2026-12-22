@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-tagliasacchi-dblpegxffbe, dblp: "46/5514"}
+  - {id: name:daniele-panozzo-dblpehxfghj, dblp: "47/5679"}
+  - {id: name:derek-nowrouzezahrai-dblpdaxeccf, dblp: "30/4225"}
+  - {id: name:feng-han-dblpfixcabcyb, dblp: "58/2012-1"}
+  - {id: name:francis-williams-dblpbjfxiaaf, dblp: "195/8005"}
+  - {id: name:hongbo-fu-dblpbjxfhfcyb, dblp: "19/5752-1"}
+  - {id: name:jerome-parent-levesque-dblpcgcxabhj, dblp: "262/0179"}
+  - {id: name:jie-yang-dblpbcxbbjiydi, dblp: "12/1198-38"}
+  - {id: name:kwang-moo-yi-dblpdaxfaic, dblp: "30/5082"}
+  - {id: name:lin-gao-dblpjcxcideye, dblp: "92/2834-4"}
+  - {id: name:lin-li-dblphdxccfc, dblp: "73/2252"}
+  - {id: name:nick-barnes-dblpebxcjae, dblp: "41/2904"}
+  - {id: name:oliver-van-kaick-dblphcxcfda, dblp: "72/2530"}
+  - {id: name:peng-shuai-wang-dblpbhbxgibh, dblp: "171/6817"}
+  - {id: name:qi-duan-dblpigxfbff, dblp: "86/5155"}
+  - {id: name:qimin-chen-dblpchbxhfgg, dblp: "271/7566"}
+  - {id: name:raimondas-kiveris-dblpbfjxgceg, dblp: "159/6246"}
+  - {id: name:salman-h-khan-dblpdcxbbfdfyb, dblp: "32/11535-1"}
+  - {id: name:tansin-jahan-dblpchbxhdig, dblp: "271/7386"}
+  - {id: name:vincent-nguyen-dblpdaxigbe, dblp: "30/8614"}
+  - {id: name:xin-tong-dblpigxcbhgyb, dblp: "86/2176-1"}
+  - {id: name:yang-liu-dblpfbxdhbaybe, dblp: "51/3710-14"}
+  - {id: name:yanran-guan-dblpcfjxigbd, dblp: "259/8613"}
+  - {id: name:yu-jie-yuan-dblpcegxeeij, dblp: "246/4489"}
+  - {id: name:yu-kun-lai-dblpgaxejdc, dblp: "60/4932"}
+  - {id: name:zhuowen-tu-dblptxztu, dblp: "t/ZTu"}

@@ -1,0 +1,13 @@
+# SACV 2003, held with CVPR 2003
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Statistical Error Propagation in 3D Modeling From Monocular Video | Amit K. Roy-Chowdhury {Amit K. Roy-Chowdhury Dblpcxamitkroychowdhury}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+Parametric Subpixel Matchpoint Recovery with Uncertainty Estimation: A Statistical Approach | R. Matt Steele {R. Matt Steele Dblpgdxgcdb}; Christopher O. Jaynes {Christopher O. Jaynes Dblpegxbahb}
+Statistically Robust Approach to Lens Distortion Calibration with Model Selection | Moumen Taha El-Melegy {Moumen Taha El-Melegy Dblpiixdgjf}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+Statistical Models for Skin Detection | Bruno Jedynak {Bruno Jedynak Dblpjxbrunojedynak}; Huicheng Zheng {Huicheng Zheng Dblpaaxdade}; Mohamed Daoudi {Mohamed Daoudi Dblphdxcebh}
+Statistical Search for Hierarchical Linear Optimal Representations of Images | Qiang Zhang {Qiang Zhang Dblphcxdfch}; Xiuwen Liu {Xiuwen Liu Dblpijxdahhyb}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
+Higher-order Wavelet Statistics and their Application to Digital Forensics | Hany Farid {Hany Farid Dblpfaxgjjd}; Siwei Lyu {Siwei Lyu Dblpfbxeeic}
+A Study on Bayes Feature Fusion for Image Classification | Xiaojin Shi {Xiaojin Shi Dblpjcxebec}; Roberto Manduchi {Roberto Manduchi Dblpmxrobertomanduchi}
+A Statistical Assessment of Subject Factors in the PCA Recognition of Human Faces | Geof H. Givens {Geof H. Givens Dblphbxbajc}; J. Ross Beveridge {J. Ross Beveridge Dblpjhxbajb}; Bruce A. Draper {Bruce A. Draper Dblphixfehi}; David S. Bolme {David S. Bolme Dblpgbxbhe}
+Robust LDA Classification by Subsampling | Sanja Fidler {Sanja Fidler Dblpaixggah}; Ales Leonardis {Ales Leonardis Dblplxalesleonardis}

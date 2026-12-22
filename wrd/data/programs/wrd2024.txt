@@ -1,0 +1,4 @@
+# Responsible Data 2024, held with CVPR 2024
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/WRD24 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Ensuring AI Data Access Control in RDBMS: A Comprehensive Review | William Kandolo {William Kandolo Dblpeaaxfafc}

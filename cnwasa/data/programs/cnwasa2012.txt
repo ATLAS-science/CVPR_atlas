@@ -1,0 +1,13 @@
+# CNWASA 2012, held with CVPR 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Manifold-based fingerprinting for target identification | Kang-Yu Ni {Kang-Yu Ni Dblpbbhxibhj}; Terrell Nathan Mundhenk {Terrell Nathan Mundhenk Dblpiaxejfc}; Kyungnam Kim {Kyungnam Kim Dblpdbxbah}; Yuri Owechko {Yuri Owechko Dblpgdxchjc}
+Object browsing and searching in a camera network using graph models | Zefeng Ni {Zefeng Ni Dblpfaxbdhj}; Jiejun Xu {Jiejun Xu Dblpdjxhfee}; B. S. Manjunath {B. S. Manjunath Dblpmxbsmanjunath}
+Detecting and tracking all moving objects in wide-area aerial video | Thomas Pollard {Thomas Pollard Dblpfhxefhh}; Matthew Antone {Matthew Antone Dblpbbhxicjh}
+2D and 3D visualization with dual-resolution for surveillance | Shen-Chi Chen {Shen-Chi Chen Dblpiexddad}; Chung-Yi Lee {Chung-Yi Lee Dblpbbhxicji}; Chih-Wei Lin {Chih-Wei Lin Dblpeaxfhahye}; Iok-Long Chan {Iok-Long Chan Dblpbbhxicje}; Yong-Sheng Chen {Yong-Sheng Chen Dblpdcxcbee}; Sheng-Wen Shih {Sheng-Wen Shih Dblpcbxfffg}; Yi-Ping Hung {Yi-Ping Hung Dblpcbxbddb}
+Re-identify people in wide area camera network | Niki Martinel {Niki Martinel Dblpfgxbabaf}; Christian Micheloni {Christian Micheloni Dblpcixdi}
+Tracking many vehicles in wide area aerial surveillance | Jan Prokaj {Jan Prokaj Dblpfcxfgah}; Xuemei Zhao {Xuemei Zhao Dblpifxdgea}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Pixel-wise motion detection in persistent aerial video surveillance | Grace Vesom {Grace Vesom Dblpdfxfgec}
+Using scene features to improve wide-area video surveillance | Ziyan Wu {Ziyan Wu Dblpgjxhciiyb}; Richard J. Radke {Richard J. Radke Dblpcbxdfg}
+Resource-aware configuration in smart camera networks | Bernhard Rinner {Bernhard Rinner Dblpbixdcig}; Bernhard Dieber {Bernhard Dieber Dblpajxbaeha}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Xin Yao {Xin Yao Dblpcgxdgeg}

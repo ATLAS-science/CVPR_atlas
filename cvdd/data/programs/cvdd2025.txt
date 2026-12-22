@@ -1,0 +1,13 @@
+# CVDD 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/CVDD (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+LNTransformer: Lung Nodule Transformer for Sparse CT Segmentation | Hooman Ramezani {Hooman Ramezani Dblpdihxbfci}; Charlotte Vedrines {Charlotte Vedrines Dblpebbxeihj}; Dionne M. Aleman {Dionne M. Aleman Dblpfexeiad}; Daniel Létourneau {Daniel Létourneau Dblpdihxccii}
+HCS-DFC: A Diffusion Classifier for Mode of Action Prediction Using Morphological Profiles | Jakub Kosciukiewicz {Jakub Kosciukiewicz Dblpebbxeici}; Dawid Rymarczyk {Dawid Rymarczyk Dblpcedxfiii}; Bartosz Zielinski {Bartosz Zielinski Dblpbcxdeceyb}
+Revolutionizing Drug Discovery: Integrating Spatial Transcriptomics with Advanced Computer Vision Techniques | Zichao Li {Zichao Li Dblpjfxbeh}; Shiqing Qiu {Shiqing Qiu Dblpdhixgfaj}; Zong Ke {Zong Ke Dblpdjexijdg}
+Towards exploring continual learning for toxicologic pathology in pharmaceutical drug discovery | Arijit Patra {Arijit Patra Dblpcafxfjib}; Jinge Wu {Jinge Wu Dblpchbxbdcg}; Honghan Wu {Honghan Wu Dblpjjxgcff}; Anshul Thakur {Anshul Thakur Dblpbhgxcfjb}
+Drug Discovery Agent: An Automated Vision Detection System for Drug-Cell Interactions | Adib Bazgir {Adib Bazgir Dblpdjdxfadh}; Yuwen Zhang {Yuwen Zhang Dblpjaxdigi}
+Bridging Self-Supervision and Mechanism of Action Discovery in Morphological Profiling | Syed Sameed Husain {Syed Sameed Husain Dblpcaexbhaf}; Jan Bober {Jan Bober Dblpebbxejdi}; Amaia Irizar {Amaia Irizar Dblpdcaxhedj}; Miroslaw Bober {Miroslaw Bober Dblphexgcd}
+Segment AnyNeuron | Taha Razzaq {Taha Razzaq Dblpdiaxacde}; Ahmed Rashid Qazi {Ahmed Rashid Qazi Dblpdiaxacae}; Asim Iqbal {Asim Iqbal Dblpaexidci}
+Bridging Morphology and Molecular Signatures: Multi-Task Deep Learning for Multi-Omics Prediction from Histopathology | Fatemeh Dashtiahangar {Fatemeh Dashtiahangar Dblpedbxcjjh}; Jiann-Shiun Yuan {Jiann-Shiun Yuan Dblpafxjegi}
+CellRep: A Multichannel Image Representation Learning Model | Lawrence Phillips {Lawrence Phillips Dblpbhdxfigh}; Rory M. Donovan-Maiye {Rory M. Donovan-Maiye Dblpdcgxjihg}

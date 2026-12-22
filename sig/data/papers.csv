@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Generative hierarchical models for image analysis,Stuart Geman,,,sig2009.txt
+1,2009,paper,Learning a hierarchical compositional representation of multiple object classes,Ales Leonardis,,,sig2009.txt
+1,2009,paper,A bottom-up and top-down optimization framework for learning a compositional hierarchy of object classes,Sanja Fidler; Marko Boben; Ales Leonardis,,,sig2009.txt
+1,2009,paper,Is there a general structure for grammars?,David Mumford,,,sig2009.txt
+1,2009,paper,"Recursive compositional models: Representation, learning, and inference",Long Zhu; Alan L. Yuille,,,sig2009.txt
+1,2009,paper,Inference and learning with hierarchical compositional models,Iasonas Kokkinos; Alan L. Yuille,,,sig2009.txt
+1,2009,paper,Predicate logic based image grammars for complex pattern recognition,Vinay D. Shet; Maneesh Singh; Claus Bahlmann; Visvanathan Ramesh,,,sig2009.txt
+1,2009,paper,Image parsing with stochastic grammar: The Lotus Hill dataset and inference scheme,Benjamin Z. Yao; Xiong Yang; Tianfu Wu,,,sig2009.txt
+1,2009,paper,A syntax for image understanding,Narendra Ahuja,,,sig2009.txt
+1,2009,paper,Stochastic representation and recognition of high-level group activities: Describing structural uncertainties in human activities,Michael S. Ryoo; Jake K. Aggarwal,,,sig2009.txt
+1,2009,paper,Beyond one-to-one feature correspondence: The need for many-to-many matching and image abstraction,Sven J. Dickinson,,,sig2009.txt

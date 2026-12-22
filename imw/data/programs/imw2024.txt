@@ -1,0 +1,9 @@
+# IMW 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/IMW (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+DeDoDe v2: Analyzing and Improving the DeDoDe Keypoint Detector | Johan Edstedt {Johan Edstedt Dblpcijxbhce}; Georg Bökman {Georg Bökman Dblpdahxgfjg}; Zhenjun Zhao {Zhenjun Zhao Dblpfexeecd}
+Affine-based Deformable Attention and Selective Fusion for Semi-dense Matching | Hongkai Chen {Hongkai Chen Dblpdgxiejd}; Zixin Luo {Zixin Luo Dblpcbixfdgi}; Yurun Tian {Yurun Tian Dblpbhbxacjb}; Xuyang Bai {Xuyang Bai Dblpcgaxafaf}; Ziyu Wang {Ziyu Wang Dblphdxegij}; Lei Zhou {Lei Zhou Dblphcxfhejybb}; Mingmin Zhen {Mingmin Zhen Dblpbggxcheg}; Tian Fang {Tian Fang Dblpagxbhfa}; David McKinnon {David McKinnon Dblpcixhcd}; Yanghai Tsin {Yanghai Tsin Dblpbhxecch}; Long Quan {Long Quan Dblpaexfhf}
+EarthMatch: Iterative Coregistration for Fine-grained Localization of Astronaut Photography | Gabriele Moreno Berton {Gabriele Moreno Berton Dblpchgxfdad}; Gabriele Goletto {Gabriele Goletto Dblpdaixgchf}; Gabriele Trivigno {Gabriele Trivigno Dblpdbixbafj}; Alex Stoken {Alex Stoken Dblpdfexibgb}; Barbara Caputo {Barbara Caputo Dblpaexhadi}; Carlo Masone {Carlo Masone Dblpcgxidgf}
+XoFTR: Cross-modal Feature Matching Transformer | Önder Tuzcuoglu {Önder Tuzcuoglu Dblpdbexgjfj}; Aybora Köksal {Aybora Köksal Dblpccfxdede}; Bugra Sofu {Bugra Sofu Dblpdhfxbfga}; Sinan Kalkan {Sinan Kalkan Dblpgcxchbe}; A. Aydin Alatan {A. Aydin Alatan Dblpaixegdj}
+Are Deep Learning Models Pre-trained on RGB Data Good Enough for RGB-Thermal Image Retrieval? | Amulya Pendota {Amulya Pendota Dblpdigxjaga}; Sumohana S. Channappayya {Sumohana S. Channappayya Dblpejxjae}

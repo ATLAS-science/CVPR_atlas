@@ -1,0 +1,6 @@
+# IMW 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/IMW (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Perceptual Loss for Robust Unsupervised Homography Estimation | Daniel Koguciuk {Daniel Koguciuk Dblpbgfxbaah}; Elahe Arani {Elahe Arani Dblpcfaxjahf}; Bahram Zonooz {Bahram Zonooz Dblpcfaxjfhd}
+DFM: A Performance Baseline for Deep Feature Matching | Ufuk Efe {Ufuk Efe Dblpcjfxigii}; Kutalmis Gokalp Ince {Kutalmis Gokalp Ince Dblpbfixbggc}; A. Aydin Alatan {A. Aydin Alatan Dblpaixegdj}

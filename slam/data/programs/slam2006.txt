@@ -1,0 +1,18 @@
+# SLAM 2006, held with CVPR 2006
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Factor Graphs for Region-based Whole-scene Classification | Matthew R. Boutell {Matthew R. Boutell Dblpbxmatthewrboutell}; Jiebo Luo {Jiebo Luo Dblpcfxffef}; Christopher M. Brown {Christopher M. Brown Dblpjfxbfeb}
+Robust Scene Categorization by Learning Image Statistics in Context | Jan C. van Gemert {Jan C. van Gemert Dblpcfxdbfd}; Jan-Mark Geusebroek {Jan-Mark Geusebroek Dblpgixcbib}; Cor J. Veenman {Cor J. Veenman Dblpdcxged}; Cees G. M. Snoek {Cees G. M. Snoek Dblpsxceessnoek}; Arnold W. M. Smeulders {Arnold W. M. Smeulders Dblpbfxfeaa}
+ImprovingWeb-based Image Search via Content Based Clustering | Nadav Ben-Haim {Nadav Ben-Haim Dblpbhcxfaih}; Boris Babenko {Boris Babenko Dblpgfxchhj}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}
+Attribute Grammar-Based Event Recognition and Anomaly Detection | Seong-Wook Joo {Seong-Wook Joo Dblpdgxgggc}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+Emblem Detections by Tracking Facial Features | Atul Kanaujia {Atul Kanaujia Dblpdixcgii}; Yuchi Huang {Yuchi Huang Dblpjjxciaa}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+Semantic Event Detection using Conditional Random Fields | Tao Wang {Tao Wang Dblpbcxfidiyd}; Jianguo Li {Jianguo Li Dblphaxgcdhyc}; Qian Diao {Qian Diao Dblphcxegfa}; Wei Hu {Wei Hu Dblpfcxbhdyc}; Yimin Zhang {Yimin Zhang Dblpbhxgijcyc}; Carole Dulong {Carole Dulong Dblpfjxecif}
+Specifying, Interpreting and Detecting High-level, Spatio-Temporal Composite Events in Single and Multi-Camera Systems | Senem Velipasalar {Senem Velipasalar Dblpifxggdg}; Lisa M. Brown {Lisa M. Brown Dblpbxlisamgbrown}; Arun Hampapur {Arun Hampapur Dblpifxfefb}
+Object Boundary Detection in Images using a Semantic Ontology | Anthony Hoogs {Anthony Hoogs Dblpbfxfghb}; Roderic Collins {Roderic Collins Dblpjaxcjdf}
+Semantic Learning for Audio Applications: A Computer Vision Approach | Rahul Sukthankar {Rahul Sukthankar Dblpfhxdhhf}; Yan Ke {Yan Ke Dblpbdxgidg}; Derek Hoiem {Derek Hoiem Dblpaixgjei}
+Generalized Multiclass AdaBoost and Its Applications to Multimedia Classification | Wei Hao {Wei Hao Dblpcdxbigh}; Jiebo Luo {Jiebo Luo Dblpcfxffef}
+Video Annotation by Active Learning and Cluster Tuning | Guo-Jun Qi {Guo-Jun Qi Dblpebxjed}; Yan Song {Yan Song Dblpajxbdjiyb}; Xian-Sheng Hua {Xian-Sheng Hua Dblpfgxfiahyb}; Hong-Jiang Zhang {Hong-Jiang Zhang Dblpzxhongjiangzhang}; Li-Rong Dai {Li-Rong Dai Dblpeixgegcyb}
+Automatic Video Annotation by Mining Speech Transcripts | Atulya Velivelli {Atulya Velivelli Dblpadxbggg}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Audio-Visual Foreground Extraction for Event Characterization | Marco Cristani {Marco Cristani Dblpfixcibb}; Manuele Bicego {Manuele Bicego Dblpihxgdcb}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+Assessing the Filtering and Browsing Utility of Automatic Semantic Concepts for Multimedia Retrieval | Michael G. Christel {Michael G. Christel Dblpcxmgchristel}; Milind R. Naphade {Milind R. Naphade Dblpnxmilindrnaphade}; Apostol Natsev {Apostol Natsev Dblpbaxecgh}; Jelena Tesic {Jelena Tesic Dblpdgxeibe}

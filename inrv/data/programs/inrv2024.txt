@@ -1,0 +1,8 @@
+# INRV 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/INRV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Connecting NeRFs, Images, and Text | Francesco Ballerini {Francesco Ballerini Dblpdfixedjh}; Pierluigi Zama Ramirez {Pierluigi Zama Ramirez Dblpccixhiae}; Roberto Mirabella {Roberto Mirabella Dblpdhfxdfbb}; Samuele Salti {Samuele Salti Dblpdbxejf}; Luigi Di Stefano {Luigi Di Stefano Dblpaaxcacj}
+Contextualising Implicit Representations for Semantic Tasks | Theo W. Costain {Theo W. Costain Dblpcgbxjahi}; Kejie Li {Kejie Li Dblpeexdcac}; Victor Adrian Prisacariu {Victor Adrian Prisacariu Dblpdjxigbg}
+StegaNeRV: Video Steganography using Implicit Neural Representation | Monsij Biswal {Monsij Biswal Dblpcebxagcg}; Tong Shao {Tong Shao Dblpfdxccee}; Kenneth Rose {Kenneth Rose Dblpifxfhfc}; Peng Yin {Peng Yin Dblpcdxedhiyc}; Sean McCarthy {Sean McCarthy Dblpdjxjaea}
+ImplicitTerrain: a Continuous Surface Model for Terrain Data Analysis | Haoan Feng {Haoan Feng Dblpchbxhjcd}; Xin Xu {Xin Xu Dblpggxdiheycg}; Leila De Floriani {Leila De Floriani Dblpfxldfloriani}

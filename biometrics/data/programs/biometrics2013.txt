@@ -1,0 +1,25 @@
+# Biometrics 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W2 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+An Augmented Linear Discriminant Analysis Approach for Identifying Identical Twins with the Aid of Facial Asymmetry Features | Felix Juefei-Xu {Felix Juefei-Xu Dblpdfxbbbad}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+Continuous 3D Face Authentication Using RGB-D Cameras | Maurício Pamplona Segundo {Maurício Pamplona Segundo Dblpifxgcfe}; Sudeep Sarkar {Sudeep Sarkar Dblphcxdeha}; Dmitry B. Goldgof {Dmitry B. Goldgof Dblpgxdmitrybgoldgof}; Luciano Silva {Luciano Silva Dblpgjxcdab}; Olga Regina Pereira Bellon {Olga Regina Pereira Bellon Dblpcgxdijc}
+Fixation and Saccade Based Face Recognition from Single Image per Person with Various Occlusions and Expressions | Xingjie Wei {Xingjie Wei Dblpbcexhbba}; Chang-Tsun Li {Chang-Tsun Li Dblplxchangtsunli}
+Issues in Rotational (Non-)invariance and Image Preprocessing | Lalit P. Jain {Lalit P. Jain Dblpbebxbcjd}; Michael J. Wilber {Michael J. Wilber Dblpegxbbbad}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+A New Metric for Latent Fingerprint Image Preprocessing | Haiying Guan {Haiying Guan Dblpabxecbf}; Andrew M. Dienstfrey {Andrew M. Dienstfrey Dblpcigxaieh}; Mary Frances Theofanos {Mary Frances Theofanos Dblphcxcdae}
+Minutiae-Based Matching State Model for Combinations in Fingerprint Matching System | Xi Cheng {Xi Cheng Dblpibxgedi}; Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+Anti-spoofing in Action: Joint Operation with a Verification System | Ivana Chingovska {Ivana Chingovska Dblpbbjxjgcd}; André Anjos {André Anjos Dblpbbjxjfhj}; Sébastien Marcel {Sébastien Marcel Dblpdbxfaeg}
+Computationally Efficient Face Spoofing Detection with Motion Magnification | Samarth Bharadwaj {Samarth Bharadwaj Dblpiaxifcc}; Tejas I. Dhamecha {Tejas I. Dhamecha Dblpbcaxiejh}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Richa Singh {Richa Singh Dblphfxdfbc}
+Shape and Texture Based Countermeasure to Protect Face Recognition Systems against Mask Attacks | Neslihan Kose {Neslihan Kose Dblpbcbxeabh}; Jean-Luc Dugelay {Jean-Luc Dugelay Dblpjgxgecj}
+What Is a "Good" Periocular Region for Recognition? | Jonathon M. Smereka {Jonathon M. Smereka Dblpbbixbfdh}; B. V. K. Vijaya Kumar {B. V. K. Vijaya Kumar Dblphexbhjj}
+Histogram of Weighted Local Directions for Gait Recognition | Sabesan Sivapalan {Sabesan Sivapalan Dblpfjxbahhc}; Daniel Chen {Daniel Chen Dblpbcxfaiiyc}; Simon Denman {Simon Denman Dblpggxchfi}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}; Clinton Fookes {Clinton Fookes Dblpadxffcj}
+A New Protocol to Evaluate the Resistance of Template Update Systems against Zero-Effort Attacks | Romain Giot {Romain Giot Dblpehxhfii}; Christophe Rosenberger {Christophe Rosenberger Dblprxchristopherosenberger}; Bernadette Dorizzi {Bernadette Dorizzi Dblpcjxebci}
+Self-Organizing Maps for Fingerprint Image Quality Assessment | Martin Aastrup Olsen {Martin Aastrup Olsen Dblpedxiefe}; Elham Tabassi {Elham Tabassi Dblpgdxcig}; Anton Makarov {Anton Makarov Dblpbebxbchd}; Christoph Busch {Christoph Busch Dblpejxgchd}
+Quality Assessment for Fingerprints Collected by Smartphone Cameras | Guoqiang Li {Guoqiang Li Dblplxguoqianglih}; Bian Yang {Bian Yang Dblpjixbfjf}; Martin Aastrup Olsen {Martin Aastrup Olsen Dblpedxiefe}; Christoph Busch {Christoph Busch Dblpejxgchd}
+Texture Modeling for Synthetic Fingerprint Generation | Peter Johnson {Peter Johnson Dblpigxdjcdyba}; Fang Hua {Fang Hua Dblpbbixbegi}; Stephanie A. C. Schuckers {Stephanie Schuckers Dblpsxstephanieacschuckers}
+Image Set-Based Face Recognition: A Local Multi-keypoint Descriptor-Based Approach | Na Liu {Na Liu Dblpicxdifybh}; Meng-Hui Lim {Meng-Hui Lim Dblpfaxdiac}; Pong C. Yuen {Pong C. Yuen Dblpyxpongchiyuen}; Jian-Huang Lai {Jian-Huang Lai Dblphixbbbh}
+General Regression and Representation Model for Face Recognition | Jianjun Qian {Jianjun Qian Dblpadxdcij}; Jian Yang {Jian Yang Dblpyxjianyangd}
+Bacteria Foraging Fusion for Face Recognition across Age Progression | Daksha Yadav {Daksha Yadav Dblpbebxbdaa}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Richa Singh {Richa Singh Dblphfxdfbc}; Massimo Tistarelli {Massimo Tistarelli Dblpeexbajf}
+Similarity Measure Using Local Phase Features and Its Application to Biometric Recognition | Shoichiro Aoyama {Shoichiro Aoyama Dblpbcixebgg}; Koichi Ito {Koichi Ito Dblpdbxceedyb}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+Can Combining Demographics and Biometrics Improve De-duplication Performance? | Himanshu S. Bhatt {Himanshu S. Bhatt Dblpjgxifcc}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}
+On Controlling Genuine Reject Rate in Multi-stage Biometric Verification | Md. Shafaeat Hossain {Md. Shafaeat Hossain Dblpcdxhgdi}; Kiran S. Balagani {Kiran S. Balagani Dblpdjxbcd}; Vir V. Phoha {Vir V. Phoha Dblpbixfgjf}

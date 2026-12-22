@@ -1,0 +1,9 @@
+# VOCVALC 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/VOCVALC (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Online LiDAR-to-Vehicle Alignment Using Lane Markings and Traffic Signs | Yao Hu {Yao Hu Dblpebxicag}; Xinyu Du {Xinyu Du Dblphdxbfdh}; Shengbing Jiang {Shengbing Jiang Dblpfixgeac}
+DeepSmooth: Efficient and Smooth Depth Completion | Sriram Krishna {Sriram Krishna Dblpchgxfebe}; Basavaraja Shanthappa Vandrotti {Basavaraja Shanthappa Vandrotti Dblpcbcxjdjc}
+Network Specialization via Feature-level Knowledge Distillation | Gaowen Liu {Gaowen Liu Dblpbdgxbaah}; Yuzhang Shang {Yuzhang Shang Dblpdaaxieid}; Yuguang Yao {Yuguang Yao Dblpcdixjegh}; Ramana Kompella {Ramana Kompella Dblpjixcdch}
+ST-RoomNet: Learning Room Layout Estimation From Single Image Through Unsupervised Spatial Transformations | Hatem Ibrahem {Hatem Ibrahem Dblpcgbxhhdi}; Ahmed Salem {Ahmed Salem Dblpebxfagyf}; Hyun Soo Kang {Hyun Soo Kang Dblpijxgaba}
+PanopticVis: Integrated Panoptic Segmentation for Visibility Estimation at Twilight and Night | Hidetomo Sakaino {Hidetomo Sakaino Dblpgdxgf}

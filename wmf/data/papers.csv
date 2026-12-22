@@ -1,0 +1,97 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Position Determines Perspective: Investigating Perspective Distortion for Image Forensics of Faces,Bo Peng; Wei Wang; Jing Dong; Tieniu Tan,,,wmf2017.txt
+1,2017,paper,Transferable Deep-CNN Features for Detecting Digital and Print-Scanned Morphed Face Images,Ramachandra Raghavendra; Kiran B. Raja; Sushma Venkatesh; Christoph Busch,,,wmf2017.txt
+1,2017,paper,Two-Stream Neural Networks for Tampered Face Detection,Peng Zhou; Xintong Han; Vlad I. Morariu; Larry S. Davis,,,wmf2017.txt
+1,2017,paper,A Counter-Forensic Method for CNN-Based Camera Model Identification,David Guera; Yu Wang; Luca Bondi; Paolo Bestagini; Stefano Tubaro; Edward J. Delp,,,wmf2017.txt
+1,2017,paper,Camera Source Identification Using Discrete Cosine Transform Residue Features and Ensemble Classifier,Aniket Roy; Rajat Subhra Chakraborty; Venkata Udaya Sameer; Ruchira Naskar,,,wmf2017.txt
+1,2017,paper,Tampering Detection and Localization Through Clustering of Camera-Based CNN Features,Luca Bondi; Silvia Lameri; David Guera; Paolo Bestagini; Edward J. Delp; Stefano Tubaro,,,wmf2017.txt
+1,2017,paper,Localization of JPEG Double Compression Through Multi-domain Convolutional Neural Networks,Irene Amerini; Tiberio Uricchio; Lamberto Ballan; Roberto Caldelli,,,wmf2017.txt
+1,2017,paper,Detection of Metadata Tampering Through Discrepancy Between Image Content and Metadata Using Multi-task Deep Learning,Bor-Chun Chen; Pallabi Ghosh; Vlad I. Morariu; Larry S. Davis,,,wmf2017.txt
+1,2017,paper,Detection and Localization of Image Forgeries Using Resampling Features and Deep Learning,Jason Bunk; Jawadul H. Bappy; Tajuddin Manhar Mohammed; Lakshmanan Nataraj; Arjuna Flenner; B. S. Manjunath; Shivkumar Chandrasekaran; Amit K. Roy-Chowdhury; Lawrence Peterson,,,wmf2017.txt
+1,2017,paper,FORMS-Locks: A Dataset for the Evaluation of Similarity Measures for Forensic Toolmark Images,Manuel Keglevic; Robert Sablatnig,,,wmf2017.txt
+1,2017,paper,A C3D-Based Convolutional Neural Network for Frame Dropping Detection in a Single Video Shot,Chengjiang Long; Eric Smith; Arslan Basharat; Anthony Hoogs,,,wmf2017.txt
+1,2017,paper,Spotting Audio-Visual Inconsistencies (SAVI) in Manipulated Video,Robert C. Bolles; J. Brian Burns; Martin Graciarena; Andreas Kathol; Aaron Lawson; Mitchell McLaren; Thomas Mensink,,,wmf2017.txt
+2,2019,paper,A Coarse-to-fine Deep Convolutional Neural Network Framework for Frame Duplication Detection and Localization in Forged Videos,Chengjiang Long; Arslan Basharat; Anthony Hoogs,,,wmf2019.txt
+2,2019,paper,Robust Homomorphic Image Hashing,Priyanka Singh; Hany Farid,,,wmf2019.txt
+2,2019,paper,Application of DenseNet in Camera Model Identification and Post-processing Detection,Abdul Muntakim Rafi; Uday Kamal; Rakibul Hoque; Abid Abrar; Sowmitra Das; Robert Laganière; Md. Kamrul Hasan,,,wmf2019.txt
+2,2019,paper,Manipulation Data Collection and Annotation Tool for Media Forensics,Eric Robertson; Haiying Guan; Mark Kozak; Yooyoung Lee; Amy N. Yates; Andrew Delgado; Daniel Zhou; Timothée Kheyrkhah; Jeff Smith; Jonathan G. Fiscus,,,wmf2019.txt
+2,2019,paper,Protecting World Leaders Against Deep Fakes,Shruti Agarwal; Hany Farid; Yuming Gu; Mingming He; Koki Nagano; Hao Li,,,wmf2019.txt
+2,2019,paper,Exposing DeepFake Videos By Detecting Face Warping Artifacts,Yuezun Li; Siwei Lyu,,,wmf2019.txt
+2,2019,paper,CNN-based System for Speaker Independent Cell-Phone Identification from Recorded Audio,Vinay Verma; Nitin Khanna,,,wmf2019.txt
+2,2019,paper,Anomaly-Based Manipulation Detection in Satellite Images,János Horváth; David Guera; Sri Kalyan Yarlagadda; Paolo Bestagini; Fengqing Maggie Zhu; Stefano Tubaro; Edward J. Delp,,,wmf2019.txt
+2,2019,paper,SpliceRadar: A Learned Method For Blind Image Forensics,Aurobrata Ghosh; Zheng Zhong; Terrance E. Boult; Maneesh Singh,,,wmf2019.txt
+2,2019,paper,Recurrent Convolutional Strategies for Face Manipulation Detection in Videos,Ekraam Sabir; Jiaxin Cheng; Ayush Jaiswal; Wael AbdAlmageed; Iacopo Masi; Prem Natarajan,,,wmf2019.txt
+2,2019,paper,Online Signature Verification Based on Writer Specific Feature Selection and Fuzzy Similarity Measure,Chandra Sekhar Vorugunti; Prerana Mukherjee; Devanur S. Guru; Viswanath Pulabaigari,,,wmf2019.txt
+2,2019,paper,Source Generator Attribution via Inversion,Michael Albright; Scott McCloskey,,,wmf2019.txt
+2,2019,paper,Detecting AI-Synthesized Speech Using Bispectral Analysis,Ehab A. AlBadawy; Siwei Lyu; Hany Farid,,,wmf2019.txt
+2,2019,paper,JPEG Grid Detection based on the Number of DCT Zeros and its Application to Automatic and Localized Forgery Detection,Tina Nikoukhah; Jérémy Anger; Thibaud Ehret; Miguel Colom; Jean-Michel Morel; Rafael Grompone von Gioi,,,wmf2019.txt
+2,2019,paper,A Skip Connection Architecture for Localization of Image Manipulations,Ghazal Mazaheri; Niluthpol Chowdhury Mithun; Jawadul H. Bappy; Amit K. Roy-Chowdhury,,,wmf2019.txt
+2,2019,paper,Extracting camera-based fingerprints for video forensics,Davide Cozzolino; Giovanni Poggi; Luisa Verdoliva,,,wmf2019.txt
+2,2019,paper,Detecting Image Forgery Based On Color Phenomenology,Jamie Stanton; Keigo Hirakawa; Scott McCloskey,,,wmf2019.txt
+2,2019,paper,Classification of Computer Generated and Natural Images based on Efficient Deep Convolutional Recurrent Attention Model,Diangarti Bhalang Tariang; Prithviraj Senguptab; Aniket Roy; Rajat Subhra Chakraborty; Ruchira Naskar,,,wmf2019.txt
+3,2020,paper,Detecting CNN-Generated Facial Images in Real-World Scenarios,Nils Hulzebosch; Sarah Ibrahimi; Marcel Worring,,,wmf2020.txt
+3,2020,paper,PipeNet: Selective Modal Pipeline of Fusion Network for Multi-Modal Face Anti-Spoofing,Qing Yang; Xia Zhu; Jong-Kae Fwu; Yun Ye; Ganmei You; Yuan Zhu,,,wmf2020.txt
+3,2020,paper,The Role of 'Sign' and 'Direction' of Gradient on the Performance of CNN,Akshay Agarwal; Richa Singh; Mayank Vatsa,,,wmf2020.txt
+3,2020,paper,Adversarial Attack on Deep Learning-Based Splice Localization,Andras Rozsa; Terrance E. Boult; Zheng Zhong,,,wmf2020.txt
+3,2020,paper,Multi-Modal Face Anti-Spoofing Based on Central Difference Networks,Zitong Yu; Yunxiao Qin; Xiaobai Li; Zezheng Wang; Chenxu Zhao; Zhen Lei; Guoying Zhao,,,wmf2020.txt
+3,2020,paper,Fake News Detection using Higher-order User to User Mutual-attention Progression in Propagation Paths,Rahul Mishra,,,wmf2020.txt
+3,2020,paper,Towards Untrusted Social Video Verification to Combat Deepfakes via Face Geometry Consistency,Eleanor Tursman; Marilyn George; Seny Kamara; James Tompkin,,,wmf2020.txt
+3,2020,paper,OC-FakeDect: Classifying Deepfakes Using One-class Variational Autoencoder,Hasam Khalid; Simon S. Woo,,,wmf2020.txt
+3,2020,paper,Evading Deepfake-Image Detectors with White- and Black-Box Attacks,Nicholas Carlini; Hany Farid,,,wmf2020.txt
+3,2020,paper,Detecting Deep-Fake Videos from Phoneme-Viseme Mismatches,Shruti Agarwal; Hany Farid; Ohad Fried; Maneesh Agrawala,,,wmf2020.txt
+3,2020,paper,Forgery Detection in Hyperspectral Document Images using Graph Orthogonal Nonnegative Matrix Factorization,Abderrahmane Rahiche; Mohamed Cheriet,,,wmf2020.txt
+3,2020,paper,Manipulation Detection in Satellite Images Using Deep Belief Networks,János Horváth; Daniel Mas Montserrat; Hanxiang Hao; Edward J. Delp,,,wmf2020.txt
+3,2020,paper,DeepFake Detection by Analyzing Convolutional Traces,Luca Guarnera; Oliver Giudice; Sebastiano Battiato,,,wmf2020.txt
+3,2020,paper,Deepfakes Detection with Automatic Face Weighting,Daniel Mas Montserrat; Hanxiang Hao; Sri Kalyan Yarlagadda; Sriram Baireddy; Ruiting Shao; János Horváth; Emily R. Bartusiak; Justin Yang; David Guera; Fengqing Maggie Zhu; Edward J. Delp,,,wmf2020.txt
+3,2020,paper,Detecting Video Speed Manipulation,Brian C. Hosler; Matthew C. Stamm,,,wmf2020.txt
+3,2020,paper,Detecting GANs and Retouching based Digital Alterations via DAD-HCNN,Anubhav Jain; Puspita Majumdar; Richa Singh; Mayank Vatsa,,,wmf2020.txt
+4,2021,paper,Adversarial Threats to DeepFake Detection: A Practical Perspective,Paarth Neekhara; Brian Dolhansky; Joanna Bitton; Cristian Canton-Ferrer,,,wmf2021.txt
+4,2021,paper,Finding Facial Forgery Artifacts With Parts-Based Detectors,Steven Schwarcz; Rama Chellappa,,,wmf2021.txt
+4,2021,paper,Fashion-Guided Adversarial Attack on Person Segmentation,Marc Treu; Trung-Nghia Le; Huy H. Nguyen; Junichi Yamagishi; Isao Echizen,,,wmf2021.txt
+4,2021,paper,On the Feasibility of 3D Model-Based Forensic Height and Weight Estimation,Neerja Thakkar; Hany Farid,,,wmf2021.txt
+4,2021,paper,On the Robustness and Generalizability of Face Synthesis Detection Methods,Johan Sabel; Fredrik Johansson,,,wmf2021.txt
+4,2021,paper,Deep Image Comparator: Learning To Visualize Editorial Change,Alexander Black; Tu Bui; Hailin Jin; Vishy Swaminathan; John P. Collomosse,,,wmf2021.txt
+4,2021,paper,Detecting Deep-Fake Videos From Aural and Oral Dynamics,Shruti Agarwal; Hany Farid,,,wmf2021.txt
+4,2021,paper,SpoC: Spoofing Camera Fingerprints,Davide Cozzolino; Justus Thies; Andreas Rössler; Matthias Nießner; Luisa Verdoliva,,,wmf2021.txt
+4,2021,paper,FReTAL: Generalizing Deepfake Detection Using Knowledge Distillation and Representation Learning,Minha Kim; Shahroz Tariq; Simon S. Woo,,,wmf2021.txt
+4,2021,paper,Do Deepfakes Feel Emotions? A Semantic Approach to Detecting Deepfakes via Emotional Inconsistencies,Brian C. Hosler; Davide Salvi; Anthony Murray; Fabio Antonacci; Paolo Bestagini; Stefano Tubaro; Matthew C. Stamm,,,wmf2021.txt
+4,2021,paper,Expression Transfer Using Flow-Based Generative Models,Andrea Valenzuela; Carlos Segura; Ferran Diego; Vicenç Gómez,,,wmf2021.txt
+4,2021,paper,Manipulation Detection in Satellite Images Using Vision Transformer,János Horváth; Sriram Baireddy; Hanxiang Hao; Daniel Mas Montserrat; Edward J. Delp,,,wmf2021.txt
+4,2021,paper,Forensic Analysis of Video Files Using Metadata,Ziyue Xiang; János Horváth; Sriram Baireddy; Paolo Bestagini; Stefano Tubaro; Edward J. Delp,,,wmf2021.txt
+5,2022,paper,SeeTheSeams: Localized Detection of Seam Carving based Image Forgery in Satellite Imagery,Chandrakanth Gudavalli; Erik Rosten; Lakshmanan Nataraj; Shivkumar Chandrasekaran; B. S. Manjunath,,,wmf2022.txt
+5,2022,paper,CORE: Consistent Representation Learning for Face Forgery Detection,Yunsheng Ni; Depu Meng; Changqian Yu; Chengbin Quan; Dongchun Ren; Youjian Zhao,,,wmf2022.txt
+5,2022,paper,SISL: Self-Supervised Image Signature Learning for Splicing Detection & Localization,Susmit Agrawal; Prabhat Kumar; Siddharth Seth; Toufiq Parag; Maneesh Singh; R. Venkatesh Babu,,,wmf2022.txt
+5,2022,paper,ARIA: Adversarially Robust Image Attribution for Content Provenance,Maksym Andriushchenko; Xiaoyang Rebecca Li; Geoffrey Oxholm; Thomas Gittings; Tu Bui; Nicolas Flammarion; John P. Collomosse,,,wmf2022.txt
+5,2022,paper,The Reliability of Forensic Body-Shape Identification,Neerja Thakkar; Georgios Pavlakos; Hany Farid,,,wmf2022.txt
+5,2022,paper,Detecting Real-Time Deep-Fake Videos Using Active Illumination,Candice R. Gerstner; Hany Farid,,,wmf2022.txt
+5,2022,paper,On the Exploitation of Deepfake Model Recognition,Luca Guarnera; Oliver Giudice; Matthias Nießner; Sebastiano Battiato,,,wmf2022.txt
+5,2022,paper,Is synthetic voice detection research going into the right direction?,Stefano Borzì; Oliver Giudice; Filippo Stanco; Dario Allegra,,,wmf2022.txt
+5,2022,paper,GCA-Net : Utilizing Gated Context Attention for Improving Image Forgery Localization and Detection,Sowmen Das; Md. Saiful Islam; Md. Ruhul Amin,,,wmf2022.txt
+5,2022,paper,On Improving Cross-dataset Generalization of Deepfake Detectors,Aakash Varma Nadimpalli; Ajita Rattani,,,wmf2022.txt
+6,2023,paper,A Geometric and Photometric Exploration of GAN and Diffusion Synthesized Faces,Matyas Bohacek; Hany Farid,,,wmf2023.txt
+6,2023,paper,Exposing GAN-Generated Profile Photos from Compact Embeddings,Shivansh Mundra; Gonzalo J. Aniano Porcile; Smit Marvaniya; James R. Verbus; Hany Farid,,,wmf2023.txt
+6,2023,paper,AutoSplice: A Text-prompt Manipulated Image Dataset for Media Forensics,Shan Jia; Mingzhen Huang; Zhou Zhou; Yan Ju; Jialing Cai; Siwei Lyu,,,wmf2023.txt
+6,2023,paper,AI-Synthesized Voice Detection Using Neural Vocoder Artifacts,Chengzhe Sun; Shan Jia; Shuwei Hou; Siwei Lyu,,,wmf2023.txt
+6,2023,paper,EKILA: Synthetic Media Provenance and Attribution for Generative Art,Kar Balan; Shruti Agarwal; Simon Jenni; Andy Parsons; Andrew Gilbert; John P. Collomosse,,,wmf2023.txt
+6,2023,paper,Harnessing the Power of Text-image Contrastive Models for Automatic Detection of Online Misinformation,Hao Chen; Peng Zheng; Xin Wang; Shu Hu; Bin Zhu; Jinrong Hu; Xi Wu; Siwei Lyu,,,wmf2023.txt
+6,2023,paper,RoSteALS: Robust Steganography using Autoencoder Latent Space,Tu Bui; Shruti Agarwal; Ning Yu; John P. Collomosse,,,wmf2023.txt
+6,2023,paper,Audio-Visual Person-of-Interest DeepFake Detection,Davide Cozzolino; Alessandro Pianese; Matthias Nießner; Luisa Verdoliva,,,wmf2023.txt
+6,2023,paper,Open Set Classification of GAN-based Image Manipulations via a ViT-based Hybrid Architecture,Jun Wang; Omran Alamayreh; Benedetta Tondi; Mauro Barni,,,wmf2023.txt
+6,2023,paper,MTN: Forensic Analysis of MP4 Video Files Using Graph Neural Networks,Ziyue Xiang; Amit Kumar Singh Yadav; Paolo Bestagini; Stefano Tubaro; Edward J. Delp,,,wmf2023.txt
+6,2023,paper,Intriguing properties of synthetic images: from generative adversarial networks to diffusion models,Riccardo Corvi; Davide Cozzolino; Giovanni Poggi; Koki Nagano; Luisa Verdoliva,,,wmf2023.txt
+6,2023,paper,Defending Low-Bandwidth Talking Head Videoconferencing Systems From Real-Time Puppeteering Attacks,Danial Samadi Vahdati; Tai D. Nguyen; Matthew C. Stamm,,,wmf2023.txt
+6,2023,paper,Multimodaltrace: Deepfake Detection using Audiovisual Representation Learning,Muhammad Anas Raza; Khalid Mahmood Malik,,,wmf2023.txt
+7,2024,paper,Finding AI-Generated Faces in the Wild,Gonzalo J. Aniano Porcile; Jack Gindi; Shivansh Mundra; James R. Verbus; Hany Farid,,,wmf2024.txt
+7,2024,paper,An Investigation into the Impact of AI-Powered Image Enhancement on Forensic Facial Recognition,Justin Norman; Hany Farid,,,wmf2024.txt
+7,2024,paper,Lost in Translation: Lip-Sync Deepfake Detection from Audio-Video Mismatch,Matyas Bohacek; Hany Farid,,,wmf2024.txt
+7,2024,paper,Can ChatGPT Detect DeepFakes? A Study of Using Multimodal Large Language Models for Media Forensics,Shan Jia; Reilin Lyu; Kangran Zhao; Yize Chen; Zhiyuan Yan; Yan Ju; Chuanbo Hu; Xin Li; Baoyuan Wu; Siwei Lyu,,,wmf2024.txt
+7,2024,paper,E3: Ensemble of Expert Embedders for Adapting Synthetic Image Detectors to New Generators Using Limited Data,Aref Azizpour; Tai D. Nguyen; Manil Shrestha; Kaidi Xu; Edward Kim; Matthew C. Stamm,,,wmf2024.txt
+7,2024,paper,Fusion Transformer with Object Mask Guidance for Image Forgery Analysis,Dimitrios Karageorgiou; Giorgos Kordopatis-Zilos; Symeon Papadopoulos,,,wmf2024.txt
+7,2024,paper,Raising the Bar of AI-generated Image Detection with CLIP,Davide Cozzolino; Giovanni Poggi; Riccardo Corvi; Matthias Nießner; Luisa Verdoliva,,,wmf2024.txt
+7,2024,paper,StampOne: Addressing Frequency Balance in Printer-proof Steganography,Farhad Shadmand; Iurii Medvedev; Luiz Schirmer; João Marcos; Nuno Gonçalves,,,wmf2024.txt
+7,2024,paper,Building Secure and Engaging Video Communication by Using Monitor Illumination,Jun Myeong Choi; Johnathan Chi-Ho Leung; Noah Frahm; Max Christman; Gedas Bertasius; Roni Sengupta,,,wmf2024.txt
+7,2024,paper,Audio Provenance Analysis in Heterogeneous Media Sets,Milica Gerhardt; Luca Cuccovillo; Patrick Aichroth,,,wmf2024.txt
+7,2024,paper,Beyond Deepfake Images: Detecting AI-Generated Videos,Danial Samadi Vahdati; Tai D. Nguyen; Aref Azizpour; Matthew C. Stamm,,,wmf2024.txt
+7,2024,paper,Audio Transformer for Synthetic Speech Detection via Multi-Formant Analysis,Luca Cuccovillo; Milica Gerhardt; Patrick Aichroth,,,wmf2024.txt
+7,2024,paper,FairSSD: Understanding Bias in Synthetic Speech Detectors,Amit Kumar Singh Yadav; Kratika Bhagtani; Davide Salvi; Paolo Bestagini; Edward J. Delp,,,wmf2024.txt
+7,2024,paper,Beyond the Screen: Evaluating Deepfake Detectors under Moiré Pattern Effects,Razaib Tariq; Minji Heo; Simon S. Woo; Shahroz Tariq,,,wmf2024.txt

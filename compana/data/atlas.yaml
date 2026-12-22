@@ -1,0 +1,24 @@
+# Settings of the Component Analysis atlas. It has no repository of its own: it lives in
+# the folder compana/ of the CVPR atlas, and its page is docs/compana/
+# (build: ATLAS_SUB=compana). Made by tools/import_workshops.py.
+id: compana
+short: "Component Analysis"
+name: "IEEE Workshop on Component Analysis Methods for Classification, Clustering, Modeling and Estimation Problems in Computer Vision"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/compana/
+intro: >-
+  Every circle is a person who gave a paper at Component Analysis, the IEEE Workshop on Component Analysis Methods for Classification, Clustering, Modeling and Estimation Problems in Computer Vision.
+  It is about finding the few main directions in large data.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2007), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

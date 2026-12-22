@@ -1,0 +1,14 @@
+# Tensors in Image Processing 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Efficient Tensor Voting with 3D tensorial harmonics | Marco Reisert {Marco Reisert Dblpibxbjhh}; Hans Burkhardt {Hans Burkhardt Dblpdbxceg}
+Orientation distribution estimation for Q-ball imaging | Yogesh Rathi {Yogesh Rathi Dblpdhxdeie}; Oleg V. Michailovich {Oleg V. Michailovich Dblphcxcbji}; Sylvain Bouix {Sylvain Bouix Dblpaaxbjfe}; Martha Elizabeth Shenton {Martha Elizabeth Shenton Dblpgexgaef}
+Variational registration of tensor-valued images | Sebastiano Barbieri {Sebastiano Barbieri Dblpdcxigbh}; Martin Welk {Martin Welk Dblpbbxfdah}; Joachim Weickert {Joachim Weickert Dblpwxjoachimweickert}
+A methodology for quality assessment in tensor images | Emma Muñoz-Moreno {Emma Muñoz-Moreno Dblpicxhchi}; Santiago Aja-Fernández {Santiago Aja-Fernández Dblpejxfjgf}; Marcos Martín-Fernández {Marcos Martín-Fernández Dblpcjxbagd}
+A multi-resolution framework for diffusion tensor images | Luc Florack {Luc Florack Dblpeixbdah}; Laura Astola {Laura Astola Dblpfdxgegg}
+Codomain scale space and regularization for high angular resolution diffusion imaging | Luc Florack {Luc Florack Dblpeixbdah}
+Strain Rate Tensor estimation in cine cardiac MRI based on elastic image registration | Gonzalo Vegas-Sánchez-Ferrero {Gonzalo Vegas-Sánchez-Ferrero Dblphhxbhib}; Antonio Tristán-Vega {Antonio Tristán-Vega Dblpabxgedi}; Lucilio Cordero-Grande {Lucilio Cordero-Grande Dblpbaxjehi}; Pablo Casaseca-de-la-Higuera {Pablo Casaseca-de-la-Higuera Dblphaxbjfi}; Santiago Aja-Fernández {Santiago Aja-Fernández Dblpejxfjgf}; Marcos Martín-Fernández {Marcos Martín-Fernández Dblpcjxbagd}; Carlos Alberola-López {Carlos Alberola-López Dblpaxcarlosalberolalopez}
+Multi-view matching tensors from lines for general camera models | Simone Gasparini {Simone Gasparini Dblpgcxcebf}; Peter F. Sturm {Peter F. Sturm Dblpsxpeterfsturm}
+Binocular dance pose recognition and body orientation estimation via multilinear analysis | Bo Peng {Bo Peng Dblpadxfjfeyf}; Gang Qian {Gang Qian Dblpfexciag}
+Regularizing optical-flow computation using tensor theory and complex analysis | Dan Koppel {Dan Koppel Dblpedxfadc}; Chang-Ming Tsai {Chang-Ming Tsai Dblpgaxbaej}; Yuan-Fang Wang {Yuan-Fang Wang Dblpbdxgbcf}

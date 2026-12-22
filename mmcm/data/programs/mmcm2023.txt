@@ -1,0 +1,6 @@
+# MMCM 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/MMCM (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+CrisisHateMM: Multimodal Analysis of Directed and Undirected Hate Speech in Text-Embedded Images from Russia-Ukraine Conflict | Aashish Bhandari {Aashish Bhandari Dblpbffxgbdf}; Siddhant Bikram Shah {Siddhant Bikram Shah Dblpddhxdcfd}; Surendrabikram Thapa {Surendrabikram Thapa Dblpchfxhfeg}; Usman Naseem {Usman Naseem Dblpcfdxgjhc}; Mehwish Nasim {Mehwish Nasim Dblpjbxidhg}
+Prioritised Moderation for Online Advertising | Phanideep Gampa {Phanideep Gampa Dblpcedxhaib}; Akash Anil Valsangkar {Akash Anil Valsangkar Dblpcdfxdajd}; Shailesh Choubey {Shailesh Choubey Dblpdfexiibi}; Pooja A {Pooja A Dblphjxbbcae}

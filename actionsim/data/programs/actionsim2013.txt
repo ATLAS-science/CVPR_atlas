@@ -1,0 +1,8 @@
+# Action Similarity 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W1 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Critical Review of Action Recognition Benchmarks | Tal Hassner {Tal Hassner Dblpgcxg}
+Formulating Action Recognition as a Ranking Problem | Ethem F. Can {Ethem F. Can Dblpjhxbaedj}; R. Manmatha {R. Manmatha Dblpmxrmanmatha}
+Spatio-temporal Saliency for Action Similarity | Gertjan J. Burghouts {Gertjan J. Burghouts Dblpiexcagb}; S. P. van den Broek {S. P. van den Broek Dblpbdfxdbih}; Johan-Martijn ten Hove {Johan-Martijn ten Hove Dblpbdgxafgi}
+Evaluating New Variants of Motion Interchange Patterns | Yair Hanani {Yair Hanani Dblpbebxbdbg}; Noga Levy {Noga Levy Dblpbbjxbfeg}; Lior Wolf {Lior Wolf Dblpidxebad}

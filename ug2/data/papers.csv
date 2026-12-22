@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,All-in-One Underwater Image Enhancement Using Domain-Adversarial Learning,Pritish M. Uplavikar; Zhenyu Wu; Zhangyang Wang,,,ug22019.txt
+1,2019,paper,Pyramid Convolutional Network for Single Image Deraining,Jing Zhao; Jiyu Xie; Ruiqin Xiong; Siwei Ma; Tiejun Huang; Wen Gao,,,ug22019.txt
+1,2019,paper,Depth Image Quality Assessment for View Synthesis Based on Weighted Edge Similarity,Leida Li; Xi Chen; Yu Zhou; Jinjian Wu; Guangming Shi,,,ug22019.txt
+1,2019,paper,Density-Adaptive Sampling for Heterogeneous Point Cloud Object Segmentation in Autonomous Vehicle Applications,Hasan Asy'ari Arief; Mansur Arief; Manoj Bhat; Ulf Geir Indahl; Håvard Tveite; Ding Zhao,,,ug22019.txt
+1,2019,paper,Preselection Based Subjective Preference Evaluation for the Quality of Underwater Images,Miao Yang; Yixiang Du; Yue Huang; Hantao Liu; Zhiqiang Wei; Jintong Hu; Ke Hu; Zhibin Sheng,,,ug22019.txt
+2,2020,paper,Focus Longer to See Better: Recursively Refined Attention for Fine-Grained Image Classification,Prateek Shroff; Tianlong Chen; Yunchao Wei; Zhangyang Wang,,,ug22020.txt
+2,2020,paper,Color-Constrained Dehazing Model,Shengdong Zhang; Yue Wu; Yuanjie Zhao; Zuomin Cheng; Wenqi Ren,,,ug22020.txt
+2,2020,paper,VDFlow: Joint Learning for Optical Flow and Video Deblurring,Yanyang Yan; Qingbo Wu; Bo Xu; Jingang Zhang; Wenqi Ren,,,ug22020.txt
+2,2020,paper,A Point Light Source Interference Removal Method for Image Dehazing,Yanyang Yan; Shengdong Zhang; Mingye Ju; Wenqi Ren; Rui Wang; Yuanfang Guo,,,ug22020.txt
+3,2021,paper,DarkLight Networks for Action Recognition in the Dark,Rui Chen; Jiajun Chen; Zixi Liang; Huaien Gao; Shan Lin,,,ug22021.txt
+3,2021,paper,Delta Sampling R-BERT for Limited Data and Low-Light Action Recognition,Sanchit Hira; Ritwik Das; Abhinav Modi; Daniil Pakhomov,,,ug22021.txt
+3,2021,paper,Dissecting the High-Frequency Bias in Convolutional Neural Networks,Antonio A. Abello; Roberto Hirata; Zhangyang Wang,,,ug22021.txt
+3,2021,paper,Multi-Scale Hourglass Hierarchical Fusion Network for Single Image Deraining,Xiang Chen; Yufeng Huang; Lei Xu,,,ug22021.txt
+3,2021,paper,Two-Stage Network for Single Image Super-Resolution,Yuzhuo Han; Xiaobiao Du; Zhi Yang,,,ug22021.txt
+3,2021,paper,Expectation-Maximization Attention Cross Residual Network for Single Image Super-Resolution,Xiaobiao Du; Jie Niu; Chongjin Liu,,,ug22021.txt
+3,2021,paper,VRHI: Visibility Restoration for Hazy Images Using a Haze Density Model,Mingye Ju; Chuheng Chen; Juping Liu; Kai Chen; Dengyin Zhang,,,ug22021.txt
+3,2021,paper,E2VTS: Energy-Efficient Video Text Spotting From Unmanned Aerial Vehicles,Zhenyu Hu; Pengcheng Pi; Zhenyu Wu; Yunhe Xue; Jiayi Shen; Jianchao Tan; Xiangru Lian; Zhangyang Wang; Ji Liu,,,ug22021.txt
+3,2021,paper,CE-PeopleSeg: Real-Time People Segmentation With 10% CPU Usage for Video Conference,Ziyu Jiang; Zhenhua He; Xueqin Huang; Zibin Yang; Pearl Tan,,,ug22021.txt
+4,2022,paper,Domain Adaptable Normalization for Semi-Supervised Action Recognition in the Dark,Zixi Liang; Jiajun Chen; Rui Chen; Bingbing Zheng; Mingyue Zhou; Huaien Gao; Shan Lin,,,ug22022.txt
+4,2022,paper,Z-Domain Entropy Adaptable Flex for Semi-supervised Action Recognition in the Dark,Zhi Chen; Zijun Fan; Yongjie Li; Huaien Gao; Shan Lin,,,ug22022.txt
+4,2022,paper,TARDet: Two-stage Anchor-free Rotating Object Detector in Aerial Images,Longgang Dai; Hongming Chen; Yufeng Li; Caihua Kong; Zhentao Fan; Jiyang Lu; Xiang Chen,,,ug22022.txt
+4,2022,paper,Deep Scale-space Mining Network for Single Image Deraining,Pengpeng Li; Jiyu Jin; Guiyue Jin; Lei Fan; Xiao Gao; Tianyu Song; Xiang Chen,,,ug22022.txt
+4,2022,paper,Locating Urban Trees near Electric Wires using Google Street View Photos: A New Dataset and A Semi-Supervised Learning Approach in the Wild,Artur André Almeida de Macedo Oliveira; Zhangyang Wang; Roberto Hirata,,,ug22022.txt
+4,2022,paper,Contrastive Learning-based Robust Object Detection under Smoky Conditions,Wei Wu; Hao Chang; Yonghua Zheng; Zhu Li; Zhiwen Chen; Ziheng Zhang,,,ug22022.txt
+4,2022,paper,"Detecting, Tracking and Counting Motorcycle Rider Traffic Violations on Unconstrained Roads",Aman Goyal; Dev Agarwal; Anbumani Subramanian; C. V. Jawahar; Ravi Kiran Sarvadevabhatla; Rohit Saluja,,,ug22022.txt
+5,2023,paper,MM-BSN: Self-Supervised Image Denoising for Real-World with Multi-Mask based on Blind-Spot Network,Dan Zhang; Fangfang Zhou; Yuwen Jiang; Zhengming Fu,,,ug22023.txt
+5,2023,paper,Dilated Convolutional Transformer for High-Quality Image Deraining,Yufeng Li; Jiyang Lu; Hongming Chen; Xianhao Wu; Xiang Chen,,,ug22023.txt
+5,2023,paper,Temporally Averaged Regression for Semi-Supervised Low-Light Image Enhancement,Sunhyeok Lee; Donggon Jang; Dae-Shik Kim,,,ug22023.txt
+5,2023,paper,Learning to See in Nighttime Driving Scenes with Inter-frequency Priors,Zhentao Fan; Xianhao Wu; Xiang Chen; Yufeng Li,,,ug22023.txt
+5,2023,paper,FLIGHT Mode On: A Feather-Light Network for Low-Light Image Enhancement,Mustafa Ozcan; Hamza Ergezer; Mustafa Ayazoglu,,,ug22023.txt
+5,2023,paper,NeRT: Implicit Neural Representations for Unsupervised Atmospheric Turbulence Mitigation,Weiyun Jiang; Vivek Boominathan; Ashok Veeraraghavan,,,ug22023.txt
+6,2024,paper,UAV-Rain1k: A Benchmark for Raindrop Removal from UAV Aerial Imagery,Wenhui Chang; Hongming Chen; Xin He; Xiang Chen; Liangduo Shen,,,ug22024.txt
+6,2024,paper,Feature Corrective Transfer Learning: End-to-End Solutions to Object Detection in Non-Ideal Visual Conditions,Chuheng Wei; Guoyuan Wu; Matthew J. Barth,,,ug22024.txt
+6,2024,paper,Source-Free Domain Adaptation of Weakly-Supervised Object Localization Models for Histology,Alexis Guichemerre; Soufiane Belharbi; Tsiry Mayet; Shakeeb Murtaza; Pourya Shamsolmoali; Luke McCaffrey; Eric Granger,,,ug22024.txt
+6,2024,paper,Mobile Aware Denoiser Network (MADNet) for Quad Bayer Images,Pavan C. Madhusudana; Jing Li; Zeeshan Nadir; Hamid R. Sheikh; Seok-Jun Lee,,,ug22024.txt

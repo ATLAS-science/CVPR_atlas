@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,A Probabilistic Model of the Bitcoin Blockchain,Marc Jourdan; Sebastien Blandin; Laura Wynter; Pralhad Deshpande,,,bcmcvai2019.txt
+1,2019,paper,ARCHANGEL: Tamper-Proofing Video Archives Using Temporal Content Hashes on the Blockchain,Tu Bui; Daniel Cooper; John P. Collomosse; Mark Bell; Alex Green; John Sheridan; Jez Higgins; Arindra Das; Jared Keller; Olivier Thereaux; Alan Brown,,,bcmcvai2019.txt
+1,2019,paper,Exploiting Computation Power of Blockchain for Biomedical Image Segmentation,Boyang Li; Changhao Chenli; Xiaowei Xu; Taeho Jung; Yiyu Shi,,,bcmcvai2019.txt
+1,2019,paper,Robot Workspace Monitoring Using a Blockchain-Based 3D Vision Approach,Vasco Lopes; Nuno Pereira; Luís A. Alexandre,,,bcmcvai2019.txt
+1,2019,paper,DeepRing: Protecting Deep Neural Network With Blockchain,Akhil Goel; Akshay Agarwal; Mayank Vatsa; Richa Singh; Nalini K. Ratha,,,bcmcvai2019.txt
+1,2019,paper,Biometric Template Storage With Blockchain: A First Look Into Cost and Performance Tradeoffs,Oscar Delgado-Mohatar; Julian Fiérrez; Ruben Tolosana; Rubén Vera-Rodríguez,,,bcmcvai2019.txt
+1,2019,paper,Incentive-Based Ledger Protocols for Solving Machine Learning Tasks and Optimization Problems via Competitions,David Amar; Lior Zilpa,,,bcmcvai2019.txt
+1,2019,paper,SelfIs: Self-Sovereign Biometric IDs,Luis Angel D. Bathen; German H. Flores; Gabor Madl; Divyesh Jadav; Andreas Arvanitis; Krishna Santhanam; Connie Zeng; Alan Gordon,,,bcmcvai2019.txt
+1,2019,paper,Blockchain Enabled AI Marketplace: The Price You Pay for Trust,Kanthi K. Sarpatwar; Venkata Sitaramagiridharganesh Ganapavarapu; Karthikeyan Shanmugam; Akond Rahman; Roman Vaculín,,,bcmcvai2019.txt

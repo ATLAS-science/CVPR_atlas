@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Online facade reconstruction from dominant frequencies in structured point clouds,Sam Friedman; Ioannis Stamos,,,pcp2012.txt
+1,2012,paper,Road network extraction from airborne LiDAR data using scene context,Jiaping Zhao; Suya You,,,pcp2012.txt
+1,2012,paper,Detection of windows in point clouds of urban scenes,Agis Mesolongitis; Ioannis Stamos,,,pcp2012.txt
+1,2012,paper,Shape matching of repeatable interest segments in 3D point clouds,Joseph Lam; Michael A. Greenspan,,,pcp2012.txt
+1,2012,paper,Automatic registration of mobile LiDAR and spherical panoramas,Ruisheng Wang; Frank P. Ferrie; Jane MacFarlane,,,pcp2012.txt
+1,2012,paper,Point cloud matching based on 3D self-similarity,Jing Huang; Suya You,,,pcp2012.txt
+1,2012,paper,Simultaneous image segmentation and 3D plane fitting for RGB-D sensors - An iterative framework,Li Guan; Ting Yu; Peter H. Tu; Ser-Nam Lim,,,pcp2012.txt
+1,2012,paper,3D landmark model discovery from a registered set of organic shapes,Clement Creusot; Nick E. Pears; Jim Austin,,,pcp2012.txt
+1,2012,paper,Filling large holes in LiDAR data by inpainting depth gradients,David Doria; Richard J. Radke,,,pcp2012.txt
+1,2012,paper,Similarity based filtering of point clouds,Julie Digne,,,pcp2012.txt
+1,2012,paper,PCL and ParaView - Connecting the dots,Pat Marion; Roland Kwitt; Brad Davis; Michael Gschwandtner,,,pcp2012.txt

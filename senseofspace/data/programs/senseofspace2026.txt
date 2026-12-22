@@ -1,0 +1,8 @@
+# Sense of Space 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/SenseOfSpace (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+One-shot Adaptation of Humanoid Whole-body Motion with Walking Priors | Hao Huang {Hao Huang Dblpaexfgbgyd}; Geeta Chandra Raju Bethala {Geeta Chandra Raju Bethala Dblpdihxbidj}; Shuaihang Yuan {Shuaihang Yuan Dblpcfhxdhah}; Congcong Wen {Congcong Wen Dblpcbixegdi}; Mengyu Wang {Mengyu Wang Dblpbhjxidbjyb}; Anthony Tzes {Anthony Tzes Dblpbbxgdh}; Yi Fang {Yi Fang Dblpjgxdgbyg}
+PULSE: Privileged Knowledge Transfer from Rich to Deployable Sensors for Embodied Multi-Sensory Learning | Zihan Zhao; Kaushik Pendiyala {Kaushik Pendiyala Dblpeejxgdhe}; Masood Mortazavi {Masood Mortazavi Dblphhxchei}; Ning Yan
+Reconstructing Objects along Hand Interaction Timelines in Egocentric Video | Zhifan Zhu {Zhifan Zhu Dblphcxiiiyb}; Siddhant Bansal {Siddhant Bansal Dblpcehxajge}; Shashank Tripathi {Shashank Tripathi Dblpbjbxhiab}; Dima Damen {Dima Damen Dblpjfxdgbi}
+Breaking Sensor-Text Alignment: Cross-Modal Attack on Contrastive Multimodal Human Activity Recognition | Malithi Mithsara Wanniarachchi Kankanamge; Ning Yang; Ahmed Imteaj {Ahmed Imteaj Dblpcfexbdgc}; Abdur R. Shahid {Abdur R. Shahid Dblpcicxggge}
+UniTac: Whole-Robot Touch Sensing Without Tactile Sensors | Wanjia Fu {Wanjia Fu Dblpdjexhhfc}; Hongyu Li {Hongyu Li Dblphcxcgdjyd}; Ivy He {Ivy He Dblpebcxifaf}; Stefanie Tellex {Stefanie Tellex Dblpfaxdbej}; Srinath Sridhar {Srinath Sridhar Dblphixbegdyc}

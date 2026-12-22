@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,The benefits and challenges of collecting richer object annotations,Ian Endres; Ali Farhadi; Derek Hoiem; David A. Forsyth,,,acvhl2010.txt
+1,2010,paper,The HPU,James E. Davis; Joan Arderiu; Hungyu Henry Lin; Zeb Nevins; Sebastian Schuon; Orazio Gallo; Ming-Hsuan Yang,,,acvhl2010.txt
+1,2010,paper,Hands by hand: Crowd-sourced motion tracking for gesture annotation,Ian Spiro; Geoffrey Taylor; George Williams; Christoph Bregler,,,acvhl2010.txt
+1,2010,paper,Online crowdsourcing: Rating annotators and obtaining cost-effective labels,Peter Welinder; Pietro Perona,,,acvhl2010.txt
+1,2010,paper,Interactive semantic camera coverage determination using 3D floorplans,Ish Rishabh; Ramesh C. Jain,,,acvhl2010.txt
+1,2010,paper,Indoor-outdoor classification with human accuracies: Image or edge gist?,Christina Pavlopoulou; Stella X. Yu,,,acvhl2010.txt

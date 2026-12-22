@@ -1,0 +1,10 @@
+# AUTOPILOT 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/AUTOPILOT (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Probing the Reliability of Driving VLMs: From Inconsistent Responses to Grounded Temporal Reasoning | Chun-Peng Chang {Chun-Peng Chang Dblpdhcxaeag}; Chen-Yu Wang {Chen-Yu Wang Dblpjixbacbc}; Holger Caesar {Holger Caesar Dblpbcfxhega}; Alain Pagani {Alain Pagani Dblpfjxdfea}
+OmniSieve: Query-Guided Adaptive Token Allocation for Efficient Multi-View Vision-Language Reasoning | Preetam Chhimpa; Indrajit Ghosh {Indrajit Ghosh Dblpbghxhgii}
+Automingo: Seeing the Unseen - Vision-Language Edge Case Dataset for Detection and Analysis of Autonomous Driving | Vaclav Divis {Vaclav Divis Dblpchfxfddi}; Íñigo Barcelo Álvarez; Alejandro Farinas Nubla; Enrique Sanchez; Antonio Hernandez-Ros Briales; Ondřej Valach {Ondřej Valach Dblpebcxfjgb}; Ivan Gruber {Ivan Gruber Dblpbiexdech}; Marek Hrúz {Marek Hrúz Dblpeixibgc}
+TopoMaskV3: 3D Mask Head with Dense Offset and Height Predictions for Road Topology Understanding | Muhammet Esat Kalfaoglu {Muhammet Esat Kalfaoglu Dblpcehxihji}; Halil Ibrahim Öztürk {Halil Ibrahim Öztürk Dblpcigxjeaa}; Ozsel Kilinc {Ozsel Kilinc Dblpbhhxbhhh}; Alptekin Temizel {Alptekin Temizel Dblpdixcbbe}
+ACCIDENT: A Benchmark Dataset for Vehicle Accident Detection from Traffic Surveillance Videos | Lukas Picek {Lukas Picek Dblpccexbjjb}; Michal Čermák {Michal Čermák Dblpbcgxbibc}; Marek Hanzl {Marek Hanzl Dblpdfjxabhg}; Vojtěch Čermák {Vojtěch Čermák Dblpdaexcjjc}
+Drive Like Humans, Plan Like Machines: An Explicit Sense and Safety Aware Autonomous Driving Framework | Xia Wang; Ziyan An {Ziyan An Dblpdbexfhah}; Yuhang Zhang; Meiyi Ma {Meiyi Ma Dblpegxbbaai}; Daniel B. Work {Daniel B. Work Dblpbfxdgce}; Jonathan Sprinkle {Jonathan Sprinkle Dblpjexceih}
+Spatial-aware Vision Language Model for Autonomous Driving | Weijie Wei {Weijie Wei Dblpbhjxfdbi}; Zhipeng Luo {Zhipeng Luo Dblpbcaxhffe}; Feng Ling; Venice Erin Liong {Venice Erin Liong Dblpbfhxhgge}

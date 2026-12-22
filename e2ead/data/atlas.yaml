@@ -1,0 +1,24 @@
+# Settings of the E2EAD atlas. It has no repository of its own: it lives in
+# the folder e2ead/ of the CVPR atlas, and its page is docs/e2ead/
+# (build: ATLAS_SUB=e2ead). Made by tools/import_workshops.py.
+id: e2ead
+short: "E2EAD"
+name: "Workshop on End-to-End Autonomous Driving: Perception, Prediction, Planning and Simulation"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/e2ead/
+intro: >-
+  Every circle is a person who gave a paper at E2EAD, the Workshop on End-to-End Autonomous Driving: Perception, Prediction, Planning and Simulation.
+  It is about one neural network that drives the whole car.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2023), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

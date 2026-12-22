@@ -1,0 +1,7 @@
+# Gesture Recognition 2011, held with CVPR 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Advances in phonetics-based sub-unit modeling for transcription alignment and sign language recognition | Vassilis Pitsikalis {Vassilis Pitsikalis Dblpdbxhafb}; Stavros Theodorakis {Stavros Theodorakis Dblpgdxiaff}; Christian Vogler {Christian Vogler Dblpfhxcibi}; Petros Maragos {Petros Maragos Dblpccxeaad}
+Recognizing expressions from face and body gesture by temporal normalized motion and appearance features | Shizhi Chen {Shizhi Chen Dblpfbxjgag}; Yingli Tian {Yingli Tian Dblpfexicfa}; Qingshan Liu {Qingshan Liu Dblpjfxbceh}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+Segmentation-robust representations, matching, and modeling for sign language | Sudeep Sarkar {Sudeep Sarkar Dblphcxdeha}; Barbara L. Loeding {Barbara L. Loeding Dblpjjxjge}; Ruiduo Yang {Ruiduo Yang Dblpjcxbhhd}; Sunita Nayak {Sunita Nayak Dblpfhxccij}; Ayush Parashar {Ayush Parashar Dblpgexdbee}

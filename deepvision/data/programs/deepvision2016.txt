@@ -1,0 +1,11 @@
+# DeepVision 2016, held with CVPR 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W12 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Joint Learning of Convolutional Neural Networks and Temporally Constrained Metrics for Tracklet Association | Bing Wang {Bing Wang Dblpagxbjajyd}; Li Wang {Li Wang Dblpfixgibayfh}; Bing Shuai {Bing Shuai Dblpbbixdghg}; Zhen Zuo {Zhen Zuo Dblpgdxgjea}; Ting Liu {Ting Liu Dblpfcxfbfayj}; Kap Luk Chan {Kap Luk Chan Dblpabxbcbf}; Gang Wang {Gang Wang Dblphbxecjcybc}
+Faster R-CNN Features for Instance Search | Amaia Salvador {Amaia Salvador Dblpbgbxihig}; Xavier Giró-i-Nieto {Xavier Giró-i-Nieto Dblpbcxhcaf}; Ferran Marqués {Ferran Marqués Dblpecxcief}; Shin'ichi Satoh {Shin'ichi Satoh Dblpfaxcja}
+Deep End2End Voxel2Voxel Prediction | Du Tran {Du Tran Dblpdexgeii}; Lubomir D. Bourdev {Lubomir D. Bourdev Dblpfcxfeg}; Rob Fergus {Rob Fergus Dblphhxdhgd}; Lorenzo Torresani {Lorenzo Torresani Dblphfxcife}; Manohar Paluri {Manohar Paluri Dblpbbgxihjd}
+Adversarial Diversity and Hard Positive Generation | Andras Rozsa {Andras Rozsa Dblpbgjxjbbc}; Ethan M. Rudd {Ethan M. Rudd Dblpbehxched}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Learning by Tracking: Siamese CNN for Robust Target Association | Laura Leal-Taixé {Laura Leal-Taixé Dblpehxieid}; Cristian Canton-Ferrer {Cristian Canton-Ferrer Dblpedxjfa}; Konrad Schindler {Konrad Schindler Dblphdxeii}
+ReSeg: A Recurrent Neural Network-Based Model for Semantic Segmentation | Francesco Visin {Francesco Visin Dblpbgdxbjhj}; Adriana Romero {Adriana Romero Dblpfexbahhb}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}; Matteo Matteucci {Matteo Matteucci Dblpbjxccaa}; Marco Ciccone {Marco Ciccone Dblpbjbxjdhf}; Kyle Kastner {Kyle Kastner Dblpbgdxbied}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Aaron C. Courville {Aaron C. Courville Dblpfgxbgii}
+Rich Image Captioning in the Wild | Kenneth Tran {Kenneth Tran Dblpbdhxiccb}; Xiaodong He {Xiaodong He Dblpadxdjcdyb}; Lei Zhang {Lei Zhang Dblpzxleizhang}; Jian Sun {Jian Sun Dblpgixejecyb}

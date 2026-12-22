@@ -1,0 +1,16 @@
+# DIAR 2003, held with CVPR 2003
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Indirect Symbolic Correlation Approach to Unsegmented Text Recognition | George Nagy {George Nagy Dblpacxdccg}; Sharad C. Seth {Sharad C. Seth Dblpbfxddhc}; Shashank K. Mehta {Shashank K. Mehta Dblpjgxebfj}; Yu Lin {Yu Lin Dblphexcfhh}
+Background Line Detection with A Stochastic Model | Yefeng Zheng {Yefeng Zheng Dblpeexgfba}; Huiping Li {Huiping Li Dblpagxfehbyb}; David S. Doermann {David S. Doermann Dblpiixgjcb}
+Text Processing Method for E-learning Videos | Jun Sun {Jun Sun Dblpsxjunsune}; Yukata Katsuyama {Yukata Katsuyama Dblpbhixffab}; Satoshi Naoi {Satoshi Naoi Dblpebxbhih}
+Information Retrieval Based on OCR Errors in Scanned Documents | Youssef Fataicha {Youssef Fataicha Dblpihxcjdh}; Mohamed Cheriet {Mohamed Cheriet Dblpgjxedbh}; Jian Yun Nie {Jian Yun Nie Dblpnxjianyunnie}; Ching Y. Suen {Ching Y. Suen Dblpsxchingysuen}
+Automatic reference linking in distributed digital libraries | K. Dennis {K. Dennis Dblpbhixffbc}; Gerhard O. Michler {Gerhard O. Michler Dblpgcxfjdb}; Gerhard Schneider {Gerhard Schneider Dblpfhxecec}; M. Suzuki {M. Suzuki Dblpahxbggd}
+A Web-based System for Retrieving Document Images from Digital Library | Li Zhang {Li Zhang Dblpijxfjjcyf}; Yue Lu {Yue Lu Dblphexgejdyb}; Chew Lim Tan {Chew Lim Tan Dblptxchewlimtan}
+Handwritten Amharic Bank Check Recognition Using Hidden Markov Random Field | Worku Alemu {Worku Alemu Dblpbhixfejj}; Siegfried Fuchs {Siegfried Fuchs Dblpgjxfige}
+Salient Features and Hypothesis Testing: evaluating a novel approach for segmentation and address block location | David Menoti {David Menoti Dblpbaxcide}; Díbio Leandro Borges {Díbio Leandro Borges Dblpghxfbic}; Alceu de Souza Britto Jr. {Alceu de Souza Britto Jr. Dblpjixfbab}
+Using Corner Feature Correspondences to Rank Word Images by Similarity | Jamie L. Rothfeder {Jamie L. Rothfeder Dblpejxecai}; Shaolei Feng {Shaolei Feng Dblpegxbbff}; Toni M. Rath {Toni M. Rath Dblpbcxdchd}
+Word Extraction Using Area Voronoi Diagram | Zhe Wang {Zhe Wang Dblphfxdbfi}; Yue Lu {Yue Lu Dblphexgejdyb}; Chew Lim Tan {Chew Lim Tan Dblptxchewlimtan}
+A visual and interactive tool for optimizing lexical postcorrection of OCR results | Christian M. Strohmaier {Christian M. Strohmaier Dblpjbxbcbj}; Christoph Ringlstetter {Christoph Ringlstetter Dblpdgxbdee}; Klaus U. Schulz {Klaus U. Schulz Dblpsxkuschulz}; Stoyan Mihov {Stoyan Mihov Dblpghxgeei}
+Tools for Developing OCRs for Indian Scripts | M. N. S. S. K. Pavan Kumar {M. N. S. S. K. Pavan Kumar Dblpcdxeidd}; S. S. Ravi Kiran {S. S. Ravi Kiran Dblpcdxbdfb}; Abhishek Nayani {Abhishek Nayani Dblpbhixffaj}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}; P. J. Narayanan {P. J. Narayanan Dblpnxpjnarayanan}

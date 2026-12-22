@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,MOSAIC: Multimodal OA Staging with Adaptive Interpretable Clinical Constraints for Evidence-Grounded Knee MRI Grading,Basit Ali; Sheheryar Khan; Rizwan Qureshi; Muhammad Asim; Mehmood Nawaz; Basim Azam,,,medreasoner2026.txt
+1,2026,paper,To Agree or To Be Right? The Grounding-Sycophancy Tradeoff in Medical Vision-Language Models,OFM Riaz Rahman Aranya; Kevin Desai,,,medreasoner2026.txt
+1,2026,paper,"GIV-CXR: Densely Grounded, Visually Interpretable Chest X-ray Question Answering Dataset",Sreevaatsav Bavana; Adit Rushil Potta; Sai Amrit Patnaik; Nidhi Goyal,,,medreasoner2026.txt
+1,2026,paper,Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification,Jayanie Bogahawatte; Sachith Seneviratne; Saman Halgamuge,,,medreasoner2026.txt
+1,2026,paper,From Perception to Reasoning: Image-Grounded Knowledge Graphs for Topology-Aware Medical Analysis in Abdominal CT,Udiptaman Das; Krishnasai Atmakuri; Duy Ho; Yugyung Lee,,,medreasoner2026.txt
+1,2026,paper,When the Right Answer Is Missing: Probing Hallucination in Medical Reasoning Models via NOTA Evaluation,Alperen Demirci; Ezel Bayraktar; Bora Dere; Erkut Erdem; Aykut Erdem,,,medreasoner2026.txt
+1,2026,paper,Leveraging Image Editing Foundation Models for Data-Efficient Ct Metal Artifact Reduction,Ahmet Rasim Emirdagi; Suleyman Aslan; Misra Yavuz; Gorkay Aydemir; Yunus Bilge Kurt; Nasrin Rahimi; Burak Can Biner; Mustafa Akin Yilmaz,,,medreasoner2026.txt
+1,2026,paper,Pre-Training and Fine-Tuning Effects on Out-of-Distribution Detection in Dermatology with Vision Foundation Models,Ignazio Gallo; Leonardo Sgroi; Mattia Gatti; Silvia Corchs,,,medreasoner2026.txt
+1,2026,paper,Guideline2Graph: Profile-Aware Multimodal Parsing for Executable Clinical Decision Graphs,Onur Selim Kilic; Yeti Z. Gurbuz; Cem O. Yaldiz; Afra Nawar; Etrit Haxholli; Oğul Can; Eli Waxman,,,medreasoner2026.txt
+1,2026,paper,BSMAD:Bridging Semantic and Structural Manifolds for Robust Cross-Modality Medical Anomaly Detection,Shih-Chih Lin; Jenq-Neng Hwang; Shang-Hong Lai,,,medreasoner2026.txt
+1,2026,paper,Consistent but Dangerous: Per-Sample Safety Classification Reveals False Reliability in Medical Vision-Language Models,Binesh Sadanandan; Vahid Behzadan,,,medreasoner2026.txt
+1,2026,paper,BiomedAP: A Vision-Informed Dual-Anchor Framework with Gated Cross-Modal Fusion for Robust Medical Vision-Language Adaptation,Huanyang Tong; Kai Liu; Fangjun Kuang; Huiling Chen,,,medreasoner2026.txt

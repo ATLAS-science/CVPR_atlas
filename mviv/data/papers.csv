@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,Fast and Robust Background Updating for Real-time Traffic Surveillance and Monitoring,Suchendra M. Bhandarkar; Xingzhi Luo,,,mviv2005.txt
+1,2005,paper,Fast Object Hypotheses Generation Using 3D Position and 3D Motion,Thao Dang; Christian Hoffmann,,,mviv2005.txt
+1,2005,paper,An Occupant Classification System Eigen Shapes or Knowledge-Based Features,S. Burak Goktuk; Abbas Rafii,,,mviv2005.txt
+1,2005,paper,A Bayesian Approach to Background Modeling,Oncel Tuzel; Fatih Murat Porikli; Peter Meer,,,mviv2005.txt
+1,2005,paper,Lane Change Intent Analysis Using Robust Operators and Sparse Bayesian Learning,Joel C. McCall; Mohan M. Trivedi; David P. Wipf; Bhaskar D. Rao,,,mviv2005.txt
+1,2005,paper,"A marking-based, Flexible approach to intersection detection",Christian Duchow,,,mviv2005.txt
+1,2005,paper,Dynamic Panoramic Surround Map: Motivation and Omni Video Based Approach,Tarak Gandhi; Mohan M. Trivedi,,,mviv2005.txt
+1,2005,paper,"Stereo-Based Object Detection, Classi?cation, and Quantitative Evaluation with Automotive Applications",Peng Chang; David J. Hirvonen; Theodore Camus; Ben Southall,,,mviv2005.txt
+1,2005,paper,Towards a Practical Stereo Vision Sensor,Mayank Bansal; Aastha Jain; Theodore Camus; Aveek Das,,,mviv2005.txt
+1,2005,paper,Overtaking Vehicle Detection Using Dynamic and Quasi-Static Background Modeling,Junxian Wang; George Bebis; Ronald Miller,,,mviv2005.txt
+1,2005,paper,Obstacle Detection with Stereo Vision for Off-Road Vehicle Navigation,Alberto Broggi; Claudio Caraffi; Rean Isabella Fedriga; Paolo Grisleri,,,mviv2005.txt
+1,2005,paper,On-Vehicle and Aerial Texture Analysis for Vision-Based Desert Road Following,Christopher Rasmussen; Thommen Korah,,,mviv2005.txt
+1,2005,paper,Error-metrics for Camera Ego-motion Estimation,Juhua Zhu; Ying Zhu; Visvanathan Ramesh,,,mviv2005.txt

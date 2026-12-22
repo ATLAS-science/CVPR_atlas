@@ -1,0 +1,11 @@
+# FGVC 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/FGVC11 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Towards Learning Image Similarity from General Triplet Labels | Radu Dondera {Radu Dondera Dblpdfxggbb}
+Coarse or Fine? Recognising Action End States without Labels | Davide Moltisanti {Davide Moltisanti Dblpbggxegai}; Hakan Bilen {Hakan Bilen Dblpjhxcjjd}; Laura Sevilla-Lara {Laura Sevilla-Lara Dblpbbhxeifd}; Frank Keller {Frank Keller Dblpdaxeihc}
+Leveraging Large Language Models for Multimodal Search | Oriol Barbany {Oriol Barbany Dblpcdixjfci}; Michael Huang {Michael Huang Dblpihxghfj}; Xinliang Zhu {Xinliang Zhu Dblpbgaxjjgi}; Arnab Dhua {Arnab Dhua Dblpjgxchga}
+ConceptHash: Interpretable Fine-Grained Hashing via Concept Discovery | Kam Woh Ng {Kam Woh Ng Dblpcdexiggd}; Xiatian Zhu {Xiatian Zhu Dblpbcixhjdf}; Yi-Zhe Song {Yi-Zhe Song Dblpjixbgie}; Tao Xiang {Tao Xiang Dblpccxeegayc}
+Making use of unlabeled data: Comparing strategies for marine animal detection in long-tailed datasets using self-supervised and semi-supervised pre-training | Tarun Sharma {Tarun Sharma Dblpcixgbag}; Danelle E. Cline {Danelle E. Cline Dblpbdbxhbea}; Duane Edgington {Duane Edgington Dblpaexdgbd}
+HyperLeaf2024 - A Hyperspectral Imaging Dataset for Classification and Regression of Wheat Leaves | William Michael Laprade {William Michael Laprade Dblpdadxhidc}; Pawel Tomasz Pieta {Pawel Tomasz Pieta Dblpdjexiagb}; Svetlana Kutuzova {Svetlana Kutuzova Dblpcidxfgjf}; Jesper Cairo Westergaard {Jesper Cairo Westergaard Dblphexhada}; Mads Nielsen {Mads Nielsen Dblpiaxbhfe}; Svend Christensen {Svend Christensen Dblpbfaxcegf}; Anders Bjorholm Dahl {Anders Bjorholm Dahl Dblpaaxfgdc}
+Monitoring Social Insect Activity with Minimal Human Supervision | Tarun Sharma {Tarun Sharma Dblpcixgbag}; Julian Morgan Wagner {Julian Morgan Wagner Dblpdfexehde}; Sara Beery {Sara Beery Dblpbjbxcged}; William B. Dickson {William B. Dickson Dblpjjxhhdd}; Michael H. Dickinson {Michael H. Dickinson Dblpicxhee}; Joseph Parker {Joseph Parker Dblpcjixaijf}

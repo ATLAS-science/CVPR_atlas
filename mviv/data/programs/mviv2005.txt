@@ -1,0 +1,17 @@
+# MVIV 2005, held with CVPR 2005
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fast and Robust Background Updating for Real-time Traffic Surveillance and Monitoring | Suchendra M. Bhandarkar {Suchendra M. Bhandarkar Dblpbxsuchendrambhandarkar}; Xingzhi Luo {Xingzhi Luo Dblphbxcfic}
+Fast Object Hypotheses Generation Using 3D Position and 3D Motion | Thao Dang {Thao Dang Dblpaexcbyb}; Christian Hoffmann {Christian Hoffmann Dblpccxghhbye}
+An Occupant Classification System Eigen Shapes or Knowledge-Based Features | S. Burak Goktuk {S. Burak Goktuk Dblpbhcxhiec}; Abbas Rafii {Abbas Rafii Dblpabxgfhj}
+A Bayesian Approach to Background Modeling | Oncel Tuzel {Oncel Tuzel Dblphdxcjed}; Fatih Murat Porikli {Fatih Murat Porikli Dblppxfatihmuratporikli}; Peter Meer {Peter Meer Dblpgaxgcja}
+Lane Change Intent Analysis Using Robust Operators and Sparse Bayesian Learning | Joel C. McCall {Joel C. McCall Dblphjxcdgd}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}; David P. Wipf {David P. Wipf Dblpibxgecb}; Bhaskar D. Rao {Bhaskar D. Rao Dblpdcxbeia}
+A marking-based, Flexible approach to intersection detection | Christian Duchow {Christian Duchow Dblpgbxefah}
+Dynamic Panoramic Surround Map: Motivation and Omni Video Based Approach | Tarak Gandhi {Tarak Gandhi Dblpfcxijj}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}
+Stereo-Based Object Detection, Classi?cation, and Quantitative Evaluation with Automotive Applications | Peng Chang {Peng Chang Dblpffxb}; David J. Hirvonen {David J. Hirvonen Dblpejxghei}; Theodore Camus {Theodore Camus Dblpjexjbia}; Ben Southall {Ben Southall Dblpggxfbbi}
+Towards a Practical Stereo Vision Sensor | Mayank Bansal {Mayank Bansal Dblpaixgeja}; Aastha Jain {Aastha Jain Dblpggxdcfh}; Theodore Camus {Theodore Camus Dblpjexjbia}; Aveek Das {Aveek Das Dblpcbxhgfj}
+Overtaking Vehicle Detection Using Dynamic and Quasi-Static Background Modeling | Junxian Wang {Junxian Wang Dblpebxdcba}; George Bebis {George Bebis Dblpdixgcab}; Ronald Miller {Ronald Miller Dblpabxdjhb}
+Obstacle Detection with Stereo Vision for Off-Road Vehicle Navigation | Alberto Broggi {Alberto Broggi Dblpdjxgbaa}; Claudio Caraffi {Claudio Caraffi Dblpcgxbbjd}; Rean Isabella Fedriga {Rean Isabella Fedriga Dblphhxbjhf}; Paolo Grisleri {Paolo Grisleri Dblpajxghff}
+On-Vehicle and Aerial Texture Analysis for Vision-Based Desert Road Following | Christopher Rasmussen {Christopher Rasmussen Dblphfxehaa}; Thommen Korah {Thommen Korah Dblpijxbgie}
+Error-metrics for Camera Ego-motion Estimation | Juhua Zhu {Juhua Zhu Dblpaexggfb}; Ying Zhu {Ying Zhu Dblpabxcaicyg}; Visvanathan Ramesh {Visvanathan Ramesh Dblpabxejag}

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Overview of the 1st International Workshop on Interactive Video Search and Exploration,Luca Rossetto; George Awad; Werner Bailer; Cathal Gurrin; Björn Þór Jónsson; Jakub Lokoc; Stevan Rudinac; Klaus Schoeffmann,,,ivise2025.txt
+1,2025,paper,CadenceRAG: Context-Aware and Dependency-Enhanced Retrieval Augmented Generation for Holistic Video Understanding,Heng Liu; Siru Jiang; Fangyun Duan; Yongzhe Lyu; Xiusong Wang; Hanlin Ge; Chao Liang,,,ivise2025.txt
+1,2025,paper,VRAG: Retrieval-Augmented Video Question Answering for Long-Form Videos,Bao Tran Gia; Khiem Le; Tien Do; Tien-Dung Mai; Thanh Duc Ngo; Duy-Dinh Le; Shin'ichi Satoh,,,ivise2025.txt
+1,2025,paper,Toward Automation in Text-based Video Retrieval with LLM Assistance,Khanh-An C. Quan; Qui Ngoc Nguyen; Duc-Tuan Luu,,,ivise2025.txt
+1,2025,paper,A Lightweight Moment Retrieval System with Global Re-Ranking and Robust Adaptive Bidirectional Temporal Search,Tinh-Anh Nguyen-Nhu; Huu-Loc Tran; Nguyen-Khang Le; Minh-Nhat Nguyen; Tien-Huy Nguyen; Hoang-Long Nguyen-Huu; Huu-Phong Phan-Nguyen; Huy-Thach Pham; Quan Nguyen; Hoang M. Le; Quang-Vinh Dinh,,,ivise2025.txt
+1,2025,paper,Towards Efficient and Robust Moment Retrieval System: A Unified Framework for Multi-Granularity Models and Temporal Reranking,Huu-Loc Tran; Tinh-Anh Nguyen-Nhu; Huu-Phong Phan-Nguyen; Tien-Huy Nguyen; Nhat-Minh Nguyen-Dich; Anh Dao; Huy-Duc Do; Quan Nguyen; Hoang M. Le; Quang-Vinh Dinh,,,ivise2025.txt
+1,2025,paper,An LLM Framework for Long-form Video Retrieval and Audio-Visual Question Answering Using Qwen2/2.5,Damianos Galanopoulos; Andreas Goulas; Antonios Leventakis; Ioannis Patras; Vasileios Mezaris,,,ivise2025.txt
+1,2025,paper,"Can Relevance Feedback, Conversational Search and Foundation Models Work Together for Interactive Video Search and Exploration?",Ujjwal Sharma; Omar Shahbaz Khan; Stevan Rudinac; Björn Þór Jónsson,,,ivise2025.txt
+1,2025,paper,AI-based Video Content Understanding for Automatic and Interactive Multimedia Retrieval,Klaus Schoeffmann; Mario Leopold,,,ivise2025.txt

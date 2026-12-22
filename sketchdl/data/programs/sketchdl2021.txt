@@ -1,0 +1,9 @@
+# SketchDL 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/SketchDL (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Engineering Sketch Generation for Computer-Aided Design | Karl D. D. Willis {Karl D. D. Willis Dblpicxbcb}; Pradeep Kumar Jayaraman {Pradeep Kumar Jayaraman Dblpbfdxccji}; Joseph G. Lambourne {Joseph G. Lambourne Dblpchgxabdc}; Hang Chu {Hang Chu Dblpgexbaeeg}; Yewen Pu {Yewen Pu Dblpfdxbadcc}
+Compact and Effective Representations for Sketch-Based Image Retrieval | Pablo Torres {Pablo Torres Dblpciaxfhig}; José M. Saavedra {José M. Saavedra Dblphbxieie}
+Im2Vec: Synthesizing Vector Graphics Without Vector Supervision | Pradyumna Reddy {Pradyumna Reddy Dblpbeixigjj}
+Sketch-QNet: A Quadruplet ConvNet for Color Sketch-Based Image Retrieval | Anibal Fuentes {Anibal Fuentes Dblpcjaxjdgg}; José M. Saavedra {José M. Saavedra Dblphbxieie}
+On Training Sketch Recognizers for New Domains | Kemal Tugrul Yesilbek {Kemal Tugrul Yesilbek Dblpbghxggib}; T. Metin Sezgin {T. Metin Sezgin Dblpjdxjfjc}

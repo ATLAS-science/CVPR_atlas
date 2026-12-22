@@ -1,0 +1,57 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,ODSmoothGrad: Generating Saliency Maps for Object Detectors,Chul Gwon; Steven C. Howell,,,xai4cv2023.txt
+1,2023,paper,Sanity checks for patch visualisation in prototype-based image classification,Romain Xu-Darme; Georges Quénot; Zakaria Chihani; Marie-Christine Rousset,,,xai4cv2023.txt
+1,2023,paper,The Manifold Hypothesis for Gradient-Based Explanations,Sebastian Bordt; Uddeshya Upadhyay; Zeynep Akata; Ulrike von Luxburg,,,xai4cv2023.txt
+1,2023,paper,Hierarchical Explanations for Video Action Recognition,Sadaf Gulshad; Teng Long; Nanne van Noord,,,xai4cv2023.txt
+1,2023,paper,A Confusion Matrix for Evaluating Feature Attribution Methods,Anna Arias-Duart; Ettore Mariotti; Dario Garcia-Gasulla; Jose Maria Alonso-Moral,,,xai4cv2023.txt
+1,2023,paper,Robustness of Visual Explanations to Common Data Augmentation Methods,Lenka Tetková; Lars Kai Hansen,,,xai4cv2023.txt
+1,2023,paper,Localized Shortcut Removal,Nicolas M. Müller; Jochen Jacobs; Jennifer Williams; Konstantin Böttinger,,,xai4cv2023.txt
+1,2023,paper,Towards Evaluating Explanations of Vision Transformers for Medical Imaging,Piotr Komorowski; Hubert Baniecki; Przemyslaw Biecek,,,xai4cv2023.txt
+1,2023,paper,Seg-XRes-CAM: Explaining Spatially Local Regions in Image Segmentation,Syed Nouman Hasany; Caroline Petitjean; Fabrice Mériaudeau,,,xai4cv2023.txt
+1,2023,paper,Analyzing Results of Depth Estimation Models with Monocular Criteria,Jonas Theiner; Nils Nommensen; Jim Rhotert; Matthias Springstein; Eric Müller-Budack; Ralph Ewerth,,,xai4cv2023.txt
+1,2023,paper,Text2Concept: Concept Activation Vectors Directly from Text,Mazda Moayeri; Keivan Rezaei; Maziar Sanjabi; Soheil Feizi,,,xai4cv2023.txt
+1,2023,paper,CAVLI - Using image associations to produce local concept-based explanations,Pushkar Shukla; Sushil Bharati; Matthew Turk,,,xai4cv2023.txt
+1,2023,paper,Vision DiffMask: Faithful Interpretation of Vision Transformers with Differentiable Patch Masking,Angelos Nalmpantis; Apostolos Panagiotopoulos; John Gkountouras; Konstantinos Papakostas; Wilker Aziz,,,xai4cv2023.txt
+1,2023,paper,Ante-Hoc Generation of Task-Agnostic Interpretation Maps,Akash Guna R. T.; Raul Benitez; O. K. Sikha,,,xai4cv2023.txt
+1,2023,paper,Disentangling Neuron Representations with Concept Vectors,Laura O'Mahony; Vincent Andrearczyk; Henning Müller; Mara Graziani,,,xai4cv2023.txt
+1,2023,paper,"Shared Interest...Sometimes: Understanding the Alignment between Human Perception, Vision Architectures, and Saliency Map Techniques",Katelyn Morrison; Ankita Mehra; Adam Perer,,,xai4cv2023.txt
+1,2023,paper,ZEBRA: Explaining rare cases through outlying interpretable concepts,Pedro Madeira; André V. Carreiro; Alex Gaudio; Luís Rosado; Filipe Soares; Asim Smailagic,,,xai4cv2023.txt
+2,2024,paper,Spatial Sensitive Grad-CAM++: Improved Visual Explanation for Object Detectors via Weighted Combination of Gradient Map,Toshinori Yamauchi,,,xai4cv2024.txt
+2,2024,paper,Allowing Humans to Interactively Guide Machines Where to Look Does Not Always Improve Human-AI Team's Classification Accuracy,Giang Nguyen; Mohammad Reza Taesiri; Sunnie S. Y. Kim; Anh Nguyen,,,xai4cv2024.txt
+2,2024,paper,Exploring Explainability in Video Action Recognition,Avinab Saha; Shashank Gupta; Sravan Kumar Ankireddy; Karl Chahine; Joydeep Ghosh,,,xai4cv2024.txt
+2,2024,paper,LVLM-Intrepret: An Interpretability Tool for Large Vision-Language Models,Gabriela Ben Melech Stan; Estelle Aflalo; Raanan Yehezkel Rohekar; Anahita Bhiwandiwalla; Shao-Yen Tseng; Matthew Lyle Olson; Yaniv Gurwicz; Chenfei Wu; Nan Duan; Vasudev Lal,,,xai4cv2024.txt
+2,2024,paper,Interactive Visual Feature Search,Devon Ulrich; Ruth Fong,,,xai4cv2024.txt
+2,2024,paper,Explaining Models Relating Objects and Privacy,Alessio Xompero; Myriam Bontonou; Jean-Michel Arbona; Emmanouil Benetos; Andrea Cavallaro,,,xai4cv2024.txt
+2,2024,paper,Recent Trends Challenges and Limitations of Explainable AI in Remote Sensing,Adrian Höhl; Ivica Obadic; Miguel-Ángel Fernández-Torres; Dario Oliveira; Xiao Xiang Zhu,,,xai4cv2024.txt
+2,2024,paper,CA-Stream: Attention-based Pooling for Interpretable Image Recognition,Felipe Torres; Hanwei Zhang; Ronan Sicre; Stéphane Ayache; Yannis Avrithis,,,xai4cv2024.txt
+2,2024,paper,PURE: Turning Polysemantic Neurons Into Pure Features by Identifying Relevant Circuits,Maximilian Dreyer; Erblina Purelku; Johanna Vielhaben; Wojciech Samek; Sebastian Lapuschkin,,,xai4cv2024.txt
+2,2024,paper,Semantic Approach to Quantifying the Consistency of Diffusion Model Image Generation,Brinnae Bent,,,xai4cv2024.txt
+2,2024,paper,Quantifying Explainability with Multi-Scale Gaussian Mixture Models,Anthony Rhodes; Yali Bian; Ilke Demir,,,xai4cv2024.txt
+2,2024,paper,ReciproCAM: Lightweight Gradient-free Class Activation Map for Post-hoc Explanations,Seok-Yong Byun; Wonju Lee,,,xai4cv2024.txt
+2,2024,paper,SUNY: A Visual Interpretation Framework for Convolutional Neural Networks from a Necessary and Sufficient Perspective,Xiwei Xuan; Ziquan Deng; Hsuan-Tien Lin; Zhaodan Kong; Kwan-Liu Ma,,,xai4cv2024.txt
+3,2025,paper,Disentangling Visual Transformers: Patch-level Interpretability for Image Classification,Guillaume Jeanneret; Loïc Simon; Frédéric Jurie,,,xai4cv2025.txt
+3,2025,paper,PCBEAR: Pose Concept Bottleneck for Explainable Action Recognition,Jongseo Lee; Wooil Lee; Gyeong-Moon Park; Seong Tae Kim; Jinwoo Choi,,,xai4cv2025.txt
+3,2025,paper,ScoreCAM++: Gated Score-Weighted Visual Explanations for CNNs,Soham Mitra; Atri Sukul; Swalpa Kumar Roy; Pravendra Singh; Vinay Kumar Verma,,,xai4cv2025.txt
+3,2025,paper,How does the Machine Perceive Depth for Indoor Single Images with CNN?,Yihong Wu; Yuwen Heng; Mahesan Niranjan; Hansung Kim,,,xai4cv2025.txt
+3,2025,paper,Towards Synthetic Concept Activation Vectors via Generative Models,Riccardo Campi; Santiago Borrego; Antonio De Santis; Matteo Bianchi; Andrea Tocchetti; Marco Brambilla,,,xai4cv2025.txt
+3,2025,paper,X-Edit: Detecting and Localizing Edits in Images Altered by Text-Guided Diffusion Models,Valentina Bazyleva; Nicolò Bonettini; Gaurav Bharaj,,,xai4cv2025.txt
+3,2025,paper,PoseGuru: Landmarks for Explainable Pose Correction using Exemplar-Guided Algorithmic Recourse,Bhat Dittakavi; Bharathi Callepalli; Swarnim Maheshwari; Vineeth Balasubramanian,,,xai4cv2025.txt
+3,2025,paper,ExaM: Unsupervised Concept-Based Representation Learning to Better Explain Models in Vision Tasks,Maguelonne Heritier; Djebril Mekhazni; Cédric Leblond-Ménard; Benoit Godbout; Nathan Guilbaud; Mahdi Alehdaghi; Eric Granger,,,xai4cv2025.txt
+3,2025,paper,Visually Interpretable Subtask Reasoning for Visual Question Answering,Yu Cheng; Arushi Goel; Hakan Bilen,,,xai4cv2025.txt
+3,2025,paper,gMINT: Gradiant-based Membership Inference Test applied to Image Models,Daniel DeAlcala; Aythami Morales; Julian Fierrez; Gonzalo Mancera; Ruben Tolosana,,,xai4cv2025.txt
+3,2025,paper,Explaining 3D Point Cloud Semantic Segmentation Models Through Adversarial Attacks,Jorge Francisco Ciprián-Sánchez; Josafat-Mattias Burmeister; Rico Richter; Jürgen Döllner,,,xai4cv2025.txt
+3,2025,paper,Rel-SA: Alzheimer's Disease Detection using Relevance-augmented Self Attention by Inducing Domain Priors in Vision Transformers,Madhumitha Venkatesh; Sunayna Padhye; Shanawaj S. Madarkar; Susmit Agrawal; Konda Reddy Mopuri,,,xai4cv2025.txt
+4,2026,paper,Multi-Granularity Concept Whitening for Neural Network Interpretability,Russell Barton; Viet Hung Le; Yunhong Shan; Alexander Katopodis; Jon Donnelly; Eric Chen; Chaofan Chen; Cynthia Rudin,,,xai4cv2026.txt
+4,2026,paper,Activation-Based Concept Extraction for Explainability in Image Classification,Matteo Bianchi; Riccardo Campi; Antonio De Santis; Sara Merengo; Marco Brambilla,,,xai4cv2026.txt
+4,2026,paper,Faces in Focus: Evaluating Generalizability and Transferability of Facial Recognition Explainability Techniques for CNN-based Models,Pawel Borsukiewicz; El-hacen Diallo; Abdoul Aziz Bonkoungou; Wendkuuni C Ouedraogo; Jacques Klein; Charles Beumier; Tegawendé F. Bissyande,,,xai4cv2026.txt
+4,2026,paper,Can Cross-Layer Transcoders Replace Vision Transformer Activations? An Interpretable Perspective on Vision,Gerasimos Chatzoudis; Konstantinos D. Polyzos; Zhuowei Li; Difei Gu; Gemma E. Moran; Hao Wang; Dimitris N. Metaxas,,,xai4cv2026.txt
+4,2026,paper,GLEaN: A Text-to-image Bias Detection Approach for Public Comprehension,Bochu Ding; Brinnae Bent; Augustus Wendell,,,xai4cv2026.txt
+4,2026,paper,A Benchmark Study on the Reliability of Explainability Methods,Ibna Kowsar; Shahbaz Rezaei; Fanyu Meng; Xin Liu,,,xai4cv2026.txt
+4,2026,paper,From Attribution to Action: A Human-Centered Application of Activation Steering,Tobias Labarta; Maximilian Dreyer; Katharina Weitz; Wojciech Samek; Sebastian Lapuschkin,,,xai4cv2026.txt
+4,2026,paper,Investigating Anisotropy in Visual Grounding under Controlled Counterfactual Perturbations,Gabriele Lombardo; Luigi Maiorana; Liliana Lo Presti; Marco La Cascia,,,xai4cv2026.txt
+4,2026,paper,A Mechanistic Analysis of Training-Time Image Protection in Diffusion Models,Michael Martin; Garrick Chan; Kwan-Liu Ma,,,xai4cv2026.txt
+4,2026,paper,Feature Attribution Stability Suite: How Stable Are Post-Hoc Attributions?,Kamalasankari Subramaniakuppusamy; Jugal Gajjar,,,xai4cv2026.txt
+4,2026,paper,How does My Model Fail? Automatic Identification and Interpretation of Physical Plausibility Failure Modes with Matryoshka Transcoders,Yiming Tang; Abhijeet Sinha; Dianbo Liu,,,xai4cv2026.txt
+4,2026,paper,Why Fake? Unveiling the Semantic Vocabulary of Deepfake Detectors,Vazgken Vanian; Alexandros Doumanoglou; Dimitris Zarpalas,,,xai4cv2026.txt
+4,2026,paper,FAME: Feature Activation Map Explanation on Image Classification and Face Recognition,Xinyi Zhang; Manuel Günther,,,xai4cv2026.txt
+4,2026,paper,DINO-QPM: Adapting Visual Foundation Models for Globally Interpretable Image Classification,Robert Zimmermann; Thomas Norrenbrock; Bodo Rosenhahn,,,xai4cv2026.txt

@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Active Adversarial Domain Adaptation,Jong-Chyi Su; Yi-Hsuan Tsai; Kihyuk Sohn; Buyu Liu; Subhransu Maji; Manmohan Chandraker,,,urdvl2019.txt
+1,2019,paper,Learn To Be Uncertain: Leveraging Uncertain Labels In Chest X-rays With Bayesian Neural Networks,Hao-Yu Yang; Junling Yang; Yue Pan; Kunlin Cao; Qi Song; Feng Gao; Youbing Yin,,,urdvl2019.txt
+1,2019,paper,Modeling assumptions and evaluation schemes: On the assessment of deep latent variable models,Judith Bütepage; Petra Poklukar; Danica Kragic,,,urdvl2019.txt
+1,2019,paper,On the Sensitivity of Adversarial Robustness to Input Data Distributions,Gavin Weiguang Ding; Kry Yik Chau Lui; Xiaomeng Jin; Luyu Wang; Ruitong Huang,,,urdvl2019.txt
+1,2019,paper,Empirical Study of MC-Dropout in Various Astronomical Observing Conditions,Noble Kennamer; Alexander Ihler; David Kirkby,,,urdvl2019.txt
+1,2019,paper,Multi-Task Learning based on Separable Formulation of Depth Estimation and its Uncertainty,Akari Asai; Daiki Ikami; Kiyoharu Aizawa,,,urdvl2019.txt
+1,2019,paper,Automated Label Noise Identification for Facial Attribute Recognition,Jeremy Speth; Emily M. Hand,,,urdvl2019.txt
+1,2019,paper,Incremental Learning with Unlabeled Data in the Wild,Kibok Lee; Kimin Lee; Jinwoo Shin; Honglak Lee,,,urdvl2019.txt
+1,2019,paper,Uncertainty Based Detection and Relabeling of Noisy Image Labels,Jan M. Köhler; Maximilian Autenrieth; William H. Beluch,,,urdvl2019.txt
+1,2019,paper,Measuring Calibration in Deep Learning,Jeremy Nixon; Michael W. Dusenberry; Linchuan Zhang; Ghassen Jerfel; Dustin Tran,,,urdvl2019.txt
+1,2019,paper,Benchmarking Sampling-based Probabilistic Object Detectors,Dimity Miller; Niko Sünderhauf; Haoyang Zhang; David Hall; Feras Dayoub,,,urdvl2019.txt
+1,2019,paper,f-VAEGAN-D2: A Feature Generating Framework for Any-Shot Learning,Yongqin Xian; Saurabh Sharma; Bernt Schiele; Zeynep Akata,,,urdvl2019.txt
+1,2019,paper,Structured Aleatoric Uncertainty in Human Pose Estimation,Nitesh B. Gundavarapu; Divyansh Srivastava; Rahul Mitra; Abhishek Sharma; Arjun Jain,,,urdvl2019.txt
+1,2019,paper,Generalized Zero-Shot Learning via Aligned Variational Autoencoders,Edgar Schönfeld; Sayna Ebrahimi; Samarth Sinha; Trevor Darrell; Zeynep Akata,,,urdvl2019.txt
+1,2019,paper,Why ReLU networks yield high-confidence predictions far away from the training data and how to mitigate the problem,Matthias Hein; Maksym Andriushchenko; Julian Bitterwolf,,,urdvl2019.txt
+1,2019,paper,Uncertainty-Guided Continual Learning in Bayesian Neural Networks - Extended Abstract,Sayna Ebrahimi; Mohamed Elhoseiny; Trevor Darrell; Marcus Rohrbach,,,urdvl2019.txt
+1,2019,paper,Iterative Self-Learning: Semi-Supervised Improvement to Dataset Volumes and Model Accuracy,Robert Dupre; Jiri Fajtl; Vasileios Argyriou; Paolo Remagnino,,,urdvl2019.txt
+1,2019,paper,Deep Probabilistic Regression of Elements of SO(3) using Quaternion Averaging and Uncertainty Injection,Valentin Peretroukhin; Brandon Wagstaff; Jonathan Kelly,,,urdvl2019.txt
+1,2019,paper,Improving Deep Network Robustness to Unknown Inputs with Objectosphere,Akshay Raj Dhamija; Manuel Günther; Terrance E. Boult,,,urdvl2019.txt
+1,2019,paper,Learning Conditional Error Model for Simulated Time-Series Data,Ashish Shrivastava; Oncel Tuzel,,,urdvl2019.txt
+1,2019,paper,SANE: Exploring Adversarial Robustness With Stochastically Activated Network Ensembles,Ibrahim Ben Daya; Mohammad Javad Shafiee; Michelle Karg; Christian Scharfenberger; Alexander Wong,,,urdvl2019.txt
+1,2019,paper,Unsupervised Domain Adaptation via Calibrating Uncertainties,Ligong Han; Yang Zou; Ruijiang Gao; Lezi Wang; Dimitris N. Metaxas,,,urdvl2019.txt
+1,2019,paper,Uncertainty aware audiovisual activity recognition using deep Bayesian variational inference,Mahesh Subedar; Ranganath Krishnan; Paulo Lopez-Meyer; Omesh Tickoo; Jonathan Huang,,,urdvl2019.txt
+1,2019,paper,GAN Data Augmentation Through Active Learning Inspired Sample Acquisition,Christopher Nielsen; Michal M. Okoniewski,,,urdvl2019.txt

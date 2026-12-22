@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,FineGrasp: Towards Robust Grasping for Delicate Objects,Yun Du; Mengao Zhao; Tianwei Lin; Yiwei Jin; Chaodong Huang; Zhizhong Su,,,gigabrain2026.txt
+1,2026,paper,ProDrive: Proactive Planning for Autonomous Driving via Ego-Environment Co-Evolution,Chuyao Fu; Shengzhe Gan; Zhuoli Ouyang; Yuhan Rui; Xiaowei Chi; Sirui Han; Jiankun Wang; Hong Zhang,,,gigabrain2026.txt
+1,2026,paper,CrossZero: Zero-Shot of Unseen Embodiment Manipulation via Object-Centric Hierarchical Diffusion Models,Yiheng Ge; Yongqi Yan; Mishuo Han; Changxian LI; Zizhong Ding; Jiaxiang Li; Fan Yang; Tianshuo Yang; Tong Shen; Changle Ouyang; Weijie Shen; Weiliang Deng; Shuhao Liu; Tian Qi; Yao Mu,,,gigabrain2026.txt
+1,2026,paper,RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation,Feng Jiang; Yang Chen; Kyle Xu; Yuchen Liu; Haifeng Wang; Zhenhao Shen; Jasper Lu; Shengze Huang; Yuanfei Wang; Chen Xie; Ruihai Wu,,,gigabrain2026.txt
+1,2026,paper,Table30 V2: Evaluating Generalized Models by Real Robots at Scale,Yunchao Ma; Ze Chen; Erjin Zhou; Ziming Liu; Haowei Zhang; Kai Liu; Haoqiang Fan,,,gigabrain2026.txt
+1,2026,paper,ARM: Advantage Reward Modeling for Long-Horizon Manipulation,Yiming Mao; Zixi Yu; Weixin Mao; Yinhao Li; Qirui Hu; Zihan Lan; Minzhao Zhu; Hua Chen,,,gigabrain2026.txt
+1,2026,paper,WA-RL: World-Action Model Reinforcement Learning with Reconstruction Rewards and Online Video SFT,Zezhong Qian; Xiaowei Chi; Yu Qi; Haozhan Li; Zhi Yang Chen; Shanghang Zhang,,,gigabrain2026.txt
+1,2026,paper,EchoArena: Learning World Models for Reliable VLA Policy Evaluation,Yu-Kai Wang; Kevin Zhang; Xiaowei Chi; Tianxing Chen; Siqiao Huang; Chuyao Fu; Tiecheng Guo; Peidong Jia; Yan Qin; Kuangzhi Ge; Siyuan Qian; Weishi Mi; Zezhong Qian; Jiajun Li; Qingpo Wuwu; Xiaozhu Ju; Jian Tang; Shanghang Zhang,,,gigabrain2026.txt
+1,2026,paper,Kinema4D: Kinematic 4D World Modeling for Spatiotemporal Embodied Simulation,Mutian Xu; Tianbao Zhang; Tianqi Liu; Zhaoxi Chen; Xiaoguang Han; Ziwei Liu,,,gigabrain2026.txt
+1,2026,paper,"Realtime-VLA V2: Learning to Run VLAs Fast, Smooth, and Accurate",Chen Yang; Yucheng Hu; Yunchao Ma; Yunhuan Yang; Jing Tan; Haoqiang Fan,,,gigabrain2026.txt
+1,2026,paper,"A Latent-Centric Perspective on World Models for Autonomous Driving: Taxonomy, Evaluation, and Challenges",Rongxiang Zeng; Yongqi Dong; Zhida Shao,,,gigabrain2026.txt
+1,2026,paper,LiteMVS: Efficient Multi-View Stereo with Foundation Distillation and Expert Aggregation,Tianbao Zhang; Zeyu Liu; Shuyu Wu; Fanxing Li; Zhaoxin Fan; wenjun wu; Danping Zou,,,gigabrain2026.txt

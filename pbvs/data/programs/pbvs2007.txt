@@ -1,0 +1,21 @@
+# PBVS 2007, held with CVPR 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Thermal Imaging of the Superficial Temporal Artery: An Arterial Pulse Recovery Model | Sergey Y. Chekmenev {Sergey Y. Chekmenev Dblpfexbeha}; Aly A. Farag {Aly A. Farag Dblpffxgeba}; Edward A. Essock {Edward A. Essock Dblpegxchfg}
+Thermal-Visible Video Fusion for Moving Target Tracking and Pedestrian Classification | Alex Leykin {Alex Leykin Dblpifxchbb}; Yang Ran {Yang Ran Dblpagxcice}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}
+Non-linear IR Scene Prediction for Range Video Surveillance | Mehmet Celenk {Mehmet Celenk Dblpjixcbai}; James Graham {James Graham Dblpadxdhjg}; Kai-Jen Cheng {Kai-Jen Cheng Dblphaxcjed}
+A Bayesian algorithm for tracking multiple moving objects in outdoor surveillance video | Manjunath Narayana {Manjunath Narayana Dblpgfxfab}; Donna Haverkamp {Donna Haverkamp Dblpdhxceeb}
+Moving Object Detection on a Runway Prior to Landing Using an Onboard Infrared Camera | Cheng-Hua Pai {Cheng-Hua Pai Dblpebxecbj}; Yuping Lin {Yuping Lin Dblpicxejge}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}; Ray Rida Hamza {Ray Rida Hamza Dblpfexghhg}
+Detector adaptation by maximising agreement between independent data sources | Ciarán Ó Conaire {Ciarán Ó Conaire Dblpjixeghh}; Noel E. O'Connor {Noel E. O'Connor Dblpabxceih}; Alan F. Smeaton {Alan F. Smeaton Dblpsxalanfsmeaton}
+Object of Interest segmentation and Tracking by Using Feature Selection and Active Contours | Mohand Saïd Allili {Mohand Saïd Allili Dblpdaxiih}; Djemel Ziou {Djemel Ziou Dblphhxdabb}
+Application of the Reeb Graph Technique to Vehicle Occupant's Head Detection in Low-resolution Range Images | Pandu Ranga Rao Devarakota {Pandu Ranga Rao Devarakota Dblpbfxfehe}; Marta Castillo-Franco {Marta Castillo-Franco Dblpdixgeie}; Romuald Ginhoux {Romuald Ginhoux Dblpghxdfeb}; Bruno Mirbach {Bruno Mirbach Dblpbfxdidj}; Björn E. Ottersten {Björn E. Ottersten Dblpefxcjad}
+Generative Graphical Models for Maneuvering Object Tracking and Dynamics Analysis | Xin Fan {Xin Fan Dblpihxdacb}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfe}
+Pedestrian Detection in Infrared Images based on Local Shape Features | Li Zhang {Li Zhang Dblpijxfjjc}; Bo Wu {Bo Wu Dblpehxgfdeyb}; Ram Nevatia {Ram Nevatia Dblpnxramakantnevatia}
+Robust Occlusion Handling in Object Tracking | Jiyan Pan {Jiyan Pan Dblpebxceg}; Bo Hu {Bo Hu Dblpaexcdiayc}
+A New Method for Object Tracking Based on Regions Instead of Contours | Nicolás Amézquita Gómez {Nicolás Amézquita Gómez Dblpbcxdeii}; René Alquézar {René Alquézar Dblpccxbgdb}; Francesc Serratosa {Francesc Serratosa Dblpccxbihe}
+Target Tracking with Online Feature Selection in FLIR Imagery | Vijay Venkataraman {Vijay Venkataraman Dblpdjxddbc}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfe}; Xin Fan {Xin Fan Dblpihxdacb}
+Extraction of surface normal and index of refraction using a pair of passive infrared polarimetric sensors | Firooz Sadjadi {Firooz Sadjadi Dblpgixbecc}; Farzad Sadjadi {Farzad Sadjadi Dblpbfxbahc}
+Modulation Domain Template Tracking | Chuong T. Nguyen {Chuong T. Nguyen Dblpdfxbgdc}; Joseph P. Havlicek {Joseph P. Havlicek Dblphxjosephphavlicek}; Mark B. Yeary {Mark B. Yeary Dblpddxdhje}
+Learning Object Material Categories via Pairwise Discriminant Analysis | Zhouyu Fu {Zhouyu Fu Dblpgdxdbgb}; Antonio Robles-Kelly {Antonio Robles-Kelly Dblpahxdhje}
+Part-based Face Recognition Using Near Infrared Images | Ke Pan {Ke Pan Dblpjfxfcfh}; Shengcai Liao {Shengcai Liao Dblpbgxidbd}; Zhijian Zhang {Zhijian Zhang Dblpgcxbibg}; Stan Z. Li {Stan Z. Li Dblplxstanzli}; Peiren Zhang {Peiren Zhang Dblpgfxgeha}

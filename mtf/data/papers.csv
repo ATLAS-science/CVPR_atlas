@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Automatic Recognition of Food Ingestion Environment from the AIM-2 Wearable Sensor,Yuning Huang; Mohamed Abul Hassan; Jiangpeng He; Janine A. Higgins; Megan A. McCrory; Heather A. Eicher-Miller; J. Graham Thomas; Edward Sazonov; Fengqing Zhu,,,mtf2024.txt
+1,2024,paper,Learning to Classify New Foods Incrementally Via Compressed Exemplars,Justin Yang; Zhihao Duan; Jiangpeng He; Fengqing Zhu,,,mtf2024.txt
+1,2024,paper,MP-PolarMask: A Faster and Finer Instance Segmentation for Concave Images,Ke-Lei Wang; Pin-Hsuan Chou; Young-Ching Chou; Chia-Jen Liu; Cheng-Kuan Lin; Yu-Chee Tseng,,,mtf2024.txt
+1,2024,paper,Segment Anything in Food Images,Saeed S. Alahmari; Michael Gardner; Tawfiq Salem,,,mtf2024.txt
+1,2024,paper,Shape-Preserving Generation of Food Images for Automatic Dietary Assessment,Guangzong Chen; Zhi-Hong Mao; Mingui Sun; Kangni Liu; Wenyan Jia,,,mtf2024.txt
+1,2024,paper,A Generative Exploration of Cuisine Transfer,Philip Wootaek Shin; Ajay Narayanan Sridhar; Jack Sampson; Vijaykrishnan Narayanan,,,mtf2024.txt
+1,2024,paper,Food Portion Estimation via 3D Object Scaling,Gautham Vinod; Jiangpeng He; Zeman Shao; Fengqing Zhu,,,mtf2024.txt
+1,2024,paper,LOFI: LOng-tailed FIne-Grained Network for Food Recognition,Jesús M. Rodríguez-de-Vera; Imanol G. Estepa; Marc Bolaños; Bhalaji Nagarajan; Petia Radeva,,,mtf2024.txt
+1,2024,paper,How Much You Ate? Food Portion Estimation on Spoons,Aaryam Sharma; Chris Czarnecki; Yuhao Chen; Pengcheng Xi; Linlin Xu; Alexander Wong,,,mtf2024.txt
+2,2025,paper,Synthetic Data Augmentation using Pre-trained Diffusion Models for Long-tailed Food Image Classification,GaYeon Koh; Hyun-Jic Oh; Jeonghyun Noh; Won-Ki Jeong,,,mtf2025.txt
+2,2025,paper,Extra-Lightweight AI-Based Privacy Preserving Framework for Egocentric Wearable Cameras,Long Li; Fengqing Zhu; Heather A. Eicher-Miller; J. Graham Thomas; Yuning Huang; Edward Sazonov,,,mtf2025.txt
+2,2025,paper,Privacy Preserving Ordinal-Meta Learning with VLMs for Fine-Grained Fruit Quality Prediction,Riddhi Jain; Manasi Patwardhan; Aayush Mishra; Parijat Deshpande; Beena Rai,,,mtf2025.txt
+2,2025,paper,Food Degradation Analysis Using Multimodal Fuzzy Clustering,Julio J. Valdés; Stephie Liu; Shawn Yang; Yuhao Chen; Alexander Wong; Pengcheng Xi,,,mtf2025.txt
+2,2025,paper,Are Vision-Language Models Ready for Dietary Assessment? Exploring the Next Frontier in AI-Powered Food Image Recognition,Sergio Romero-Tapiador; Ruben Tolosana; Blanca Lacruz-Pleguezuelos; Laura Judith Marcos-Zambrano; Guadalupe X. Bazán; Isabel Espinosa-Salinas; Julian Fierrez; Javier Ortega-Garcia; Enrique Carrillo de Santa Pau; Aythami Morales,,,mtf2025.txt
+2,2025,paper,Stochastic-based Patch Filtering for Few-Shot Learning,Javier Ródenas Cumplido; Eduardo Aguilar; Petia Radeva,,,mtf2025.txt
+2,2025,paper,VolTex: Food Volume Estimation using Text-Guided Segmentation and Neural Surface Reconstruction,Ahmad AlMughrabi; Umair Haroon; Ricardo Marques; Petia Radeva,,,mtf2025.txt
+2,2025,paper,FoodVideoQA: A Novel Baseline Framework for Dietary Monitoring,Krish Shah; Siddharth Viswanath; Pengcheng Xi; Alexander Wong; Yuhao Chen,,,mtf2025.txt
+2,2025,paper,SAMJAM: Zero-Shot Video Scene Graph Generation for Egocentric Kitchen Videos,Joshua Li; Fernando Jose Pena Cantu; Emily Yu; Alexander Wong; Yuchen Cui; Yuhao Chen,,,mtf2025.txt
+2,2025,paper,Agro-Net: A Convolution-Attention Fusion based hyperspectral model for agro-food quality assessment,Ocean Monjur; Md. Toukir Ahmed; Md Wadud Ahmed; Mohammed Kamruzzaman,,,mtf2025.txt
+2,2025,paper,Decomposing Food Images for Better Nutrition Analysis: A Nutritionist-Inspired Two-Step Multimodal LLM Approach,Pitikorn Khlaisamniang; Kun Kerdthaisong; Supasate Vorathammathorn; Nutchanon Yongsatianchot; Hirunkul Phimsiri; Amrest Chinkamol; Teermade Thitseesaeng; Kanyakorn Veerakanjana; Kaisorn Kachai; Piyalitt Ittichaiwong; Tossaporn Saengja,,,mtf2025.txt
+3,2026,paper,VolETA++: A Fully Automatic Depth-Free Radiance-Field Framework for Food 3D Reconstruction and Volume Estimation,Ahmad AlMughrabi; Ricardo Marques; Petia Radeva,,,mtf2026.txt
+3,2026,paper,An Agentic Vision-Language Pipeline for Interactive Nutritional Estimation from Food Images,Gayatri Bhatambarekar; Abhijit Sarkar,,,mtf2026.txt
+3,2026,paper,DateVar-30: A Large-Scale Benchmark and Multi-Stream Vision Transformer Architecture for Fine-Grained Date Variety Classification,Khaled Waleed Dawoud; Muhammad Haris Khan,,,mtf2026.txt
+3,2026,paper,MetaFood Training-Free Cultural Generalization in Food Recognition via Knowledge-Grounded Prompt Expansion,Janos Horvath,,,mtf2026.txt
+3,2026,paper,"FoodSense: A Multisensory Food Dataset and Benchmark for Predicting Taste, Smell, Texture, and Sound from Images",Sabab Ishraq; Aarushi Aarushi; Juncai Jiang; Chen Chen,,,mtf2026.txt
+3,2026,paper,Evaluating the Feasibility of Inferring Dietary Behavior Change Receptivity from Egocentric Images of Eating Environment,Long Li; Yuning Huang; Heather A. Eicher-Miller; J. Graham Thomas; Fengqing Zhu; Edward Sazonov,,,mtf2026.txt
+3,2026,paper,GroceryWild500: Benchmarking Novel View Synthesis in Realistic Grocery Store Scenes,Shreyas M Muragodmath; Michael Elgin; Shivanand Venkanna Sheshappanavar,,,mtf2026.txt
+3,2026,paper,MyoVision: A Mobile Research Tool and NEATBoost-Attention Ensemble Framework for Real Time Chicken Breast Myopathy Detection,Chaitanya Pallerla; Siavash Mahmoudi; Dongyi Wang,,,mtf2026.txt
+3,2026,paper,MozzaVID: Mozzarella Volumetric Image Dataset,Pawel Tomasz Pieta; Peter Winkel Rasmussen; Anders Bjorholm Dahl; Jeppe Revall Frisvad; Siavash Arjomand Bigdeli; Carsten Gundlach; Anders Nymark Christensen,,,mtf2026.txt
+3,2026,paper,Latent Space Reinforcement Learning for Inverse Material Estimation in Food Fracture Simulation,Adrian Ramlal; Yuhao Chen; John S. Zelek,,,mtf2026.txt
+3,2026,paper,Food Type and State Recognition with VLMs Using Different Prompting Strategies,Yicheng Shi; Saeed S. Alahmari; Tawfiq Salem,,,mtf2026.txt
+3,2026,paper,DietDelta: A Vision-Language Approach for Dietary Assessment via Before-and-After Images,Gautham Vinod; Siddeshwar Raghavan; Bruce Coburn; Fengqing Zhu,,,mtf2026.txt
+3,2026,paper,EgoCal: Combining Egocentric Data with Vision-Language Fusion for Real-time Dietary Tracking,Gautham Vinod; Siddeshwar Raghavan; Bruce Coburn; Wei-Lun Chu; Jinge Ma; Fengqing Zhu,,,mtf2026.txt
+3,2026,paper,Not Your Stereo-Typical Estimator: Combining Vision and Language for Volume Perception,Gautham Vinod; Bruce Coburn; Siddeshwar Raghavan; Fengqing Zhu,,,mtf2026.txt
+3,2026,paper,Edge-Aware Self-Attention in Vision Transformers for Food Image Segmentation,Chenfan Wang; Quan Sun; Tianwei Hao,,,mtf2026.txt
+3,2026,paper,KitchenTwin: Semantically and Geometrically Grounded 3D Kitchen Digital Twins,Quanyun Wu; Kyle Gao; Daniel Long; David A Clausi; Jonathan Li; Yuhao Chen,,,mtf2026.txt
+3,2026,paper,V-Nutri: Dish-Level Nutrition Estimation from Egocentric Cooking Videos,Chengkun Yue; Chuanzhi Xu; Jiangpeng He,,,mtf2026.txt
+3,2026,paper,HSIFoodInspection: A Comprehensive Hyperspectral Dataset for Industrial Food Anomaly Detection,Chi Zhang; Jungkwon Kim; Jihun Kim; Jeonghyeon Park; Kwangsun Yoo; Seok-Joo Byun,,,mtf2026.txt
+3,2026,paper,Dual-Imbalance Continual Learning for Real-World Food Recognition,Xiaoyan Zhang; Jiangpeng He,,,mtf2026.txt

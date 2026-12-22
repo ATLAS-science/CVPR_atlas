@@ -1,0 +1,9 @@
+# MAI 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/MobileAI (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+PhoneDepth: A Dataset for Monocular Depth Estimation on Mobile Devices | Fausto Tapia Benavides {Fausto Tapia Benavides Dblpdchxddhi}; Andrey Ignatov {Andrey Ignatov Dblpbjjxccje}; Radu Timofte {Radu Timofte Dblpcexigbg}
+An Efficient Hybrid Model for Low-light Image Enhancement in Mobile Devices | Zhicheng Fu {Zhicheng Fu Dblpbccxcgbd}; Miao Song {Miao Song Dblpsxmiaosonge}; Chao Ma {Chao Ma Dblphjxbffc}; Joe Nasti {Joe Nasti Dblpdchxdfhc}; Vivek Tyagi {Vivek Tyagi Dblpjjxcfia}; Grant Lloyd {Grant Lloyd Dblpdchxdcia}; Wei Tang {Wei Tang Dblpfixbihe}
+SMM-Conv: Scalar Matrix Multiplication with Zero Packing for Accelerated Convolution | Ofir Amir {Ofir Amir Dblphjxdjab}; Gil Ben-Artzi {Gil Ben-Artzi Dblpaexddad}
+Update Compression for Deep Neural Networks on the Edge | Bo Chen {Bo Chen Dblpijxfgbfyj}; Ali Bakhshi {Ali Bakhshi Dblpbicxiidh}; Gustavo Batista {Gustavo Batista Dblpifxbgej}; Brian Wai-Him Ng {Brian Wai-Him Ng Dblpdgxfhge}; Tat-Jun Chin {Tat-Jun Chin Dblpjfxcadg}
+RenderSR: A Lightweight Super-Resolution Model for Mobile Gaming Upscaling | TingxingTim Dong {TingxingTim Dong Dblpdchxdefb}; Hao Yan {Hao Yan Dblphhxgdba}; Mayank Parasar {Mayank Parasar Dblpbjexdabh}; Raun Krisch {Raun Krisch Dblpdchxdfjg}

@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,T2LM: Long-Term 3D Human Motion Generation from Multiple Sentences,Taeryung Lee; Fabien Baradel; Thomas Lucas; Kyoung Mu Lee; Grégory Rogez,,,humogen2024.txt
+1,2024,paper,Speech2UnifiedExpressions: Synchronous Synthesis of Co-Speech Affective Face and Body Expressions from Affordable Inputs,Uttaran Bhattacharya; Aniket Bera; Dinesh Manocha,,,humogen2024.txt
+1,2024,paper,Exploring Text-to-Motion Generation with Human Preference,Jenny Sheng; Matthieu Lin; Andrew Zhao; Kevin Pruvost; Yu-Hui Wen; Yangguang Li; Gao Huang; Yong-Jin Liu,,,humogen2024.txt
+1,2024,paper,Two-Person Interaction Augmentation with Skeleton Priors,Baiyi Li; Edmond S. L. Ho; Hubert P. H. Shum; He Wang,,,humogen2024.txt
+1,2024,paper,Multi-Track Timeline Control for Text-Driven 3D Human Motion Generation,Mathis Petrovich; Or Litany; Umar Iqbal; Michael J. Black; Gül Varol; Xue Bin Peng; Davis Rempe,,,humogen2024.txt
+1,2024,paper,DiffTED: One-shot Audio-driven TED Talk Video Generation with Diffusion-based Co-speech Gestures,Steven Hogue; Chenxu Zhang; Hamza Daruger; Yapeng Tian; Xiaohu Guo,,,humogen2024.txt
+1,2024,paper,A Cross-Dataset Study for Text-based 3D Human Motion Retrieval,Léore Bensabath; Mathis Petrovich; Gül Varol,,,humogen2024.txt
+1,2024,paper,in2IN: Leveraging individual Information to Generate Human INteractions,Pablo Ruiz-Ponce; Germán Barquero; Cristina Palmero; Sergio Escalera; José García Rodríguez,,,humogen2024.txt
+1,2024,paper,Fake it to make it: Using synthetic data to remedy the data shortage in joint multi-modal speech-and-gesture synthesis,Shivam Mehta; Anna Deichler; Jim O'Regan; Birger Moëll; Jonas Beskow; Gustav Eje Henter; Simon Alexanderson,,,humogen2024.txt
+2,2025,paper,Dyadic Mamba: Long-term Dyadic Human Motion Synthesis,Julian Tanke; Takashi Shibuya; Kengo Uchida; Koichi Saito; Yuki Mitsufuji,,,humogen2025.txt
+2,2025,paper,HOI-Diff: Text-Driven Synthesis of 3D Human-Object Interactions using Diffusion Models,Xiaogang Peng; Yiming Xie; Zizhao Wu; Varun Jampani; Deqing Sun; Huaizu Jiang,,,humogen2025.txt
+2,2025,paper,MDMP: Multi-modal Diffusion for supervised Motion Predictions with uncertainty,Leo Bringer; Joey Wilson; Kira Barton; Maani Ghaffari,,,humogen2025.txt
+2,2025,paper,SILK: Smooth InterpoLation frameworK for motion in-betweening,Elly Akhoundi; Hung Yu Ling; Anup Anand Deshmukh; Judith Bütepage,,,humogen2025.txt
+2,2025,paper,MoLA: Motion Generation and Editing with Latent Diffusion Enhanced by Adversarial Training,Kengo Uchida; Takashi Shibuya; Yuhta Takida; Naoki Murata; Julian Tanke; Shusuke Takahashi; Yuki Mitsufuji,,,humogen2025.txt
+2,2025,paper,Goal-Driven Human Motion Synthesis in Diverse Task,Inwoo Hwang; Jinseok Bae; Donggeun Lim; Young Min Kim,,,humogen2025.txt
+2,2025,paper,MoCLIP Motion-Aware Fine-Tuning and Distillation of CLIP for Human Motion Generation,Gabriel Maldonado; Armin Danesh Pazho; Ghazal Alinezhad Noghre; Vinit Katariya; Hamed Tabkhi,,,humogen2025.txt
+3,2026,paper,FEEL: Emotion-Enriched Text-to-Motion Generation Using Small-Scale Emotion Motion Data,Youngjae Choi; Hyunseo Koh; Heewon Kim,,,humogen2026.txt
+3,2026,paper,FineMoLA: Towards Fine-Grained Motion-Language Alignment from Clip-Level Supervision,Tongyan Wang; Zhengyuan Li; Muhan Lin; Shengyang Luo; Yifan Shen; Aniket Bera; Baijian Yang; Yingjie Victor Chen,,,humogen2026.txt
+3,2026,paper,TokenDance: Token-to-Token Music-to-Dance Generation with Bidirectional Mamba,Ziyue Yang; Kaixing Yang; Xulong Tang,,,humogen2026.txt
+3,2026,paper,GIRAF: Towards Generalizable Human Interactions with Articulated Objects,Xiaohan Zhang; Sebastian Starke; Alexander Winkler; Federica Bogo; Samir Aroudj; Yuting Ye,,,humogen2026.txt

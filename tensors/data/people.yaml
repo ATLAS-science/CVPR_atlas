@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:antonio-tristan-vega-dblpabxgedi, dblp: "01/6438"}
+  - {id: name:bo-peng-dblpadxfjfeyf, dblp: "03/5954-5"}
+  - {id: name:carlos-alberola-lopez-dblpaxcarlosalberolalopez, dblp: "a/CarlosAlberolaLopez"}
+  - {id: name:chang-ming-tsai-dblpgaxbaej, dblp: "60/1049"}
+  - {id: name:dan-koppel-dblpedxfadc, dblp: "43/5032"}
+  - {id: name:emma-munoz-moreno-dblpicxhchi, dblp: "82/7278"}
+  - {id: name:gang-qian-dblpfexciag, dblp: "54/2806"}
+  - {id: name:gonzalo-vegas-sanchez-ferrero-dblphhxbhib, dblp: "77/1781"}
+  - {id: name:hans-burkhardt-dblpdbxceg, dblp: "31/246"}
+  - {id: name:joachim-weickert-dblpwxjoachimweickert, dblp: "w/JoachimWeickert"}
+  - {id: name:laura-astola-dblpfdxgegg, dblp: "53/6466"}
+  - {id: name:luc-florack-dblpeixbdah, dblp: "48/1307"}
+  - {id: name:lucilio-cordero-grande-dblpbaxjehi, dblp: "10/9478"}
+  - {id: name:marco-reisert-dblpibxbjhh, dblp: "81/1977"}
+  - {id: name:marcos-martin-fernandez-dblpcjxbagd, dblp: "29/1063"}
+  - {id: name:martha-elizabeth-shenton-dblpgexgaef, dblp: "64/6045"}
+  - {id: name:martin-welk-dblpbbxfdah, dblp: "11/5307"}
+  - {id: name:oleg-v-michailovich-dblphcxcbji, dblp: "72/2198"}
+  - {id: name:pablo-casaseca-de-la-higuera-dblphaxbjfi, dblp: "70/1958"}
+  - {id: name:peter-f-sturm-dblpsxpeterfsturm, dblp: "s/PeterFSturm"}
+  - {id: name:santiago-aja-fernandez-dblpejxfjgf, dblp: "49/5965"}
+  - {id: name:sebastiano-barbieri-dblpdcxigbh, dblp: "32/8617"}
+  - {id: name:simone-gasparini-dblpgcxcebf, dblp: "62/2415"}
+  - {id: name:sylvain-bouix-dblpaaxbjfe, dblp: "00/1954"}
+  - {id: name:yogesh-rathi-dblpdhxdeie, dblp: "37/3484"}
+  - {id: name:yuan-fang-wang-dblpbdxgbcf, dblp: "13/6125"}

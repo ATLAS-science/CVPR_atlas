@@ -1,0 +1,12 @@
+# 3DCINE 2006, held with CVPR 2006
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Historical Perspectives on 4D Virtualized Reality | Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}; P. J. Narayanan {P. J. Narayanan Dblpnxpjnarayanan}
+Model-Driven Video-Based Rendering for Vehicles | Ismail Oner Sebe {Ismail Oner Sebe Dblpiixgcgi}; Suya You {Suya You Dblpjixdefb}; Ulrich Neumann {Ulrich Neumann Dblpfcxeijh}
+Synchronous Image Acquisition based on Network Synchronization | Georgios C. Litos {Georgios C. Litos Dblpaaxdii}; Xenophon Zabulis {Xenophon Zabulis Dblphfxeied}; Georgios A. Triantafyllidis {Georgios A. Triantafyllidis Dblpidxbjgi}
+Cinematized Reality: Cinematographic 3D Video System for Daily Life Using Multiple Outer/Inner Cameras | Hansung Kim {Hansung Kim Dblpeexeihbyb}; Ryuuki Sakamoto {Ryuuki Sakamoto Dblpfgxbigg}; Kiyoshi Kogure {Kiyoshi Kogure Dblpibxbibe}; Itaru Kitahara {Itaru Kitahara Dblpifxchcg}
+Content-Based Dynamic 3D Mosaics | Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Hao Tang {Hao Tang Dblpahxfhfbybb}
+Space-Sampling Method for 3D Cinemas | Takanori Senoh {Takanori Senoh Dblpadxbchf}; Terumasa Aoki {Terumasa Aoki Dblpcexdibf}; Hiroshi Yasuda {Hiroshi Yasuda Dblpddxehg}; Takuyo Kogure {Takuyo Kogure Dblpadxceeb}
+Towards Robust and Physically Plausible Shaded Stereoscopic Segmentation | Dejun Wang {Dejun Wang Dblpiexbhfe}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}; Emmanuel Prados {Emmanuel Prados Dblpcgxgbgd}
+FTV (Free Viewpoint Television) for 3D Scene Reproduction and Creation | Masayuki Tanimoto {Masayuki Tanimoto Dblpjcxccfb}

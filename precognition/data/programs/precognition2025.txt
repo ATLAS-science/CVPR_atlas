@@ -1,0 +1,9 @@
+# Precognition 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/Precognition (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+SRVP: Strong Recollection Video Prediction Model Using Attention-Based Spatiotemporal Correlation Fusion | Yuseon Kim {Yuseon Kim Dblpdgbxghfe}; Kyongseok Park {Kyongseok Park Dblpbdfxcejh}
+PRIMEDrive-CoT: A Precognitive Chain-of-Thought Framework for Uncertainty-Aware Object Interaction in Driving Scene Scenario | Sriram Mandalika {Sriram Mandalika Dblpdifxbdcb}; Lalitha V {Lalitha V Dblpbfhxdidd}; Athira Nambiar {Athira Nambiar Dblpdcxjhgh}
+BIMA: Bijective Maximum Likelihood Learning Approach to Hallucination Prediction and Mitigation in Large Vision-Language Models | Huu-Thien Tran {Huu-Thien Tran Dblpeaaxejji}; Thanh-Dat Truong {Thanh-Dat Truong Dblpcbdxfhhb}; Khoa Luu {Khoa Luu Dblpedxiajc}
+IGL-DT: Iterative Global-Local Feature Learning with Dual-Teacher Semantic Segmentation Framework under Limited Annotation Scheme | Quan Tran {Quan Tran Dblpcixijda}; Hoang-Thien Nguyen {Hoang-Thien Nguyen Dblpdigxjfbd}; Thanh-Huy Nguyen {Thanh-Huy Nguyen Dblpdadxijbd}; Gia-Van To {Gia-Van To Dblpeafxciab}; Tien-Huy Nguyen {Tien-Huy Nguyen Dblpcibxghcc}; Quan Nguyen {Quan Nguyen Dblpfixddag}
+HDC: Hierarchical Distillation for Multi-level Noisy Consistency in Semi-Supervised Fetal Ultrasound Segmentation | Tran Quoc Khanh Le {Tran Quoc Khanh Le Dblpeafxdhec}; Nguyen Lan Vi Vu {Nguyen Lan Vi Vu Dblpeafxdcdb}; Ha-Hieu Pham {Ha-Hieu Pham Dblpeafxcidj}; Xuan-Loc Huynh {Xuan-Loc Huynh Dblpeafxdjde}; Tien-Huy Nguyen {Tien-Huy Nguyen Dblpcibxghcc}; Minh Huu Nhat Le {Minh Huu Nhat Le Dblpdicxhfgj}; Quan Nguyen {Quan Nguyen Dblpfixddag}; Hien D. Nguyen {Hien D. Nguyen Dblpbbixdbigyc}

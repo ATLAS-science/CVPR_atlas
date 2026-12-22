@@ -1,0 +1,7 @@
+# AUVi 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/AUVi (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Less Is More: Pursuing the Visual Turing Test With the Kuleshov Effect | Gustavo Olague {Gustavo Olague Dblpffxehja}; Matthieu Olague {Matthieu Olague Dblpdaaxhcfb}; Angel R. Jacobo-Lopez {Angel R. Jacobo-Lopez Dblpdaaxhgjh}; Gerardo Ibarra-Vázquez {Gerardo Ibarra-Vázquez Dblpchgxabgf}
+Improving Parkinson Detection Using Dynamic Features From Evoked Expressions in Video | Luis Felipe Gomez-Gomez {Luis Felipe Gomez-Gomez Dblpcibxghcd}; Aythami Morales {Aythami Morales Dblpjbxhecb}; Juan Rafael Orozco-Arroyave {Juan Rafael Orozco-Arroyave Dblpfjxbadgj}; Roberto Daza {Roberto Daza Dblpbjcxehci}; Julian Fiérrez {Julian Fiérrez Dblpjhxedda}
+Micro-Expression Recognition Based on Facial Graph Representation Learning and Facial Action Unit Fusion | Ling Lei {Ling Lei Dblphixibjjyd}; Tong Chen {Tong Chen Dblpccxbfbcyi}; Shigang Li {Shigang Li Dblpcexgbhiyb}; Jianfeng Li {Jianfeng Li Dblpbaxdieeyd}

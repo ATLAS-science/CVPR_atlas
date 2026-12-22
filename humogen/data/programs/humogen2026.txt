@@ -1,0 +1,7 @@
+# HuMoGen 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/HuMoGen (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+FEEL: Emotion-Enriched Text-to-Motion Generation Using Small-Scale Emotion Motion Data | Youngjae Choi {Youngjae Choi Dblpbgcxjafb}; Hyunseo Koh {Hyunseo Koh Dblpdaexedgj}; Heewon Kim {Heewon Kim Dblpjhxjiia}
+FineMoLA: Towards Fine-Grained Motion-Language Alignment from Clip-Level Supervision | Tongyan Wang {Tongyan Wang Dblpddbxgbde}; Zhengyuan Li {Zhengyuan Li Dblpbdfxjhjh}; Muhan Lin {Muhan Lin Dblpdijxjhjf}; Shengyang Luo {Shengyang Luo Dblpdedxcieb}; Yifan Shen {Yifan Shen Dblpfjxhjfa}; Aniket Bera {Aniket Bera Dblpjdxbbehg}; Baijian Yang {Baijian Yang Dblpbiexdffg}; Yingjie Victor Chen {Yingjie Victor Chen Dblpbcxfdfj}
+TokenDance: Token-to-Token Music-to-Dance Generation with Bidirectional Mamba | Ziyue Yang {Ziyue Yang Dblpcaaxcida}; Kaixing Yang {Kaixing Yang Dblpddgxhdci}; Xulong Tang {Xulong Tang Dblpggxbajfg}
+GIRAF: Towards Generalizable Human Interactions with Articulated Objects | Xiaohan Zhang {Xiaohan Zhang Dblpjgxgafd}; Sebastian Starke {Sebastian Starke Dblpbhixhgbg}; Alexander Winkler {Alexander Winkler Dblpbgbxjihb}; Federica Bogo {Federica Bogo Dblpbdcxcbeg}; Samir Aroudj {Samir Aroudj Dblpcajxfjcg}; Yuting Ye {Yuting Ye Dblpegxffea}

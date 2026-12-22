@@ -1,0 +1,15 @@
+# Beyond Patches 2007, held with CVPR 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Using Multiple Patches for 3D Object Recognition | Andrea Salgian {Andrea Salgian Dblpsxandreasalgian}
+Extraction of 3D Transform and Scale Invariant Patches from Range Scans | Erdem Akagündüz {Erdem Akagündüz Dblpcgxfacf}; Ilkay Ulusoy {Ilkay Ulusoy Dblpgexegif}
+Invariant Features of Local Texturesa rotation invariant local texture descriptor | Pranam Janney {Pranam Janney Dblpdbxbcjj}; Zhenghua Yu {Zhenghua Yu Dblpggxgdcb}
+The effective resolution of correlation filters applied to natural scenes | Michel Vidal-Naquet {Michel Vidal-Naquet Dblpcixhgf}; Manabu Tanifuji {Manabu Tanifuji Dblpiaxeafh}
+Modelling Objects using Distribution and Topology of Multiscale Region Pairs | Himanshu Arora {Himanshu Arora Dblpiixbabe}; Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}
+Unsupervised Learning of Hierarchical Semantics of Objects (hSOs) | Devi Parikh {Devi Parikh Dblpgexcbcb}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+Adaptive Patch Features for Object Class Recognition with Learned Hierarchical Models | Fabien Scalzo {Fabien Scalzo Dblpebxfbgc}; Justus H. Piater {Justus H. Piater Dblppxjustushpiater}
+Complex Salient Regions for Computer Vision Problems | Sergio Escalera {Sergio Escalera Dblphhxffch}; Petia Radeva {Petia Radeva Dblprxpetiaradeva}; Oriol Pujol {Oriol Pujol Dblpaaxgabe}
+Patch-based Image Correlation with Rapid Filtering | Guodong Guo {Guodong Guo Dblpjcxefca}; Charles R. Dyer {Charles R. Dyer Dblpdxcharlesrdyer}
+Toward A Discriminative Codebook: Codeword Selection across Multi-resolution | Lei Wang {Lei Wang Dblpwxleiwangb}
+Scene Classification Using Bag-of-Regions Representations | Demir Gokalp {Demir Gokalp Dblpbexeebf}; Selim Aksoy {Selim Aksoy Dblpdaxgahj}

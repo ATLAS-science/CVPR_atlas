@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Learning CLIP Guided Visual-Text Fusion Transformer for Video-based Pedestrian Attribute Recognition,Jun Zhu; Jiandong Jin; Zihan Yang; Xiaohao Wu; Xiao Wang,,,nfvlr2023.txt
+1,2023,paper,Causalainer: Causal Explainer for Automatic Video Summarization,Jia-Hong Huang; Chao-Han Huck Yang; Pin-Yu Chen; Min-Hung Chen; Marcel Worring,,,nfvlr2023.txt
+1,2023,paper,Is Multimodal Vision Supervision Beneficial to Language?,Avinash Madasu; Vasudev Lal,,,nfvlr2023.txt
+1,2023,paper,Abstract Visual Reasoning Enabled by Language,Giacomo Camposampiero; Loïc Houmard; Benjamin Estermann; Joël Mathys; Roger Wattenhofer,,,nfvlr2023.txt

@@ -1,0 +1,7 @@
+# AERO-HPR 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/AERO-HPR (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Quantifying Operational Drivers of Multimodal Biometric Verification in Aerial Surveillance | Alina Peluso {Alina Peluso Dblpchbxieii}; David Bolme {David Bolme Dblpecfxbbbd}; Gavin Glenn {Gavin Glenn Dblpdjixcabj}; Jairus Hines {Jairus Hines Dblpdjixbhed}; Nicholas Burchfield; Andrew Duncan {Andrew Duncan Dblpbiixiage}; Youngrock Yoon {Youngrock Yoon Dblpggxgejj}; Joel Brogan {Joel Brogan Dblpbiixfjbc}; Deniz Aykac {Deniz Aykac Dblpdgxcic}; Ryan Shivers {Ryan Shivers Dblpcejxjedf}; Gavin Jager {Gavin Jager Dblpcfjxcheh}; Gio Pascascio; Leanne Thompson {Leanne Thompson Dblpeixbcag}; Scott Dolvin {Scott Dolvin Dblpddcxbgcc}; David Cornett
+Scale-Aware Vision-Language Adaptation for Extreme Far-Distance Video Person Re-identification | Ashwat Rajbhandari {Ashwat Rajbhandari Dblpecgxhdea}; Bharatesh Chakravarthi {Bharatesh Chakravarthi Dblpdfgxdaac}
+SAFE-Net: Scale-Aware Feature Enhancement for Aerial Person Detection in Flood Disaster Imagery | Arun Kumar Sivapuram {Arun Kumar Sivapuram Dblpdeexefdc}; Prashanth Komuravelli; Janipireddy Ganesh Mouli; Rama Krishna Sai Gorthi
+Enhancing Aerial Pedestrian Detection via High-Resolution P2 Feature Integration in YOLOv12 | Sukesh Babu V S; Rahul Raman {Rahul Raman Dblpbcgxhfdd}; Sambit Bakshi {Sambit Bakshi Dblpijxjffd}

@@ -1,0 +1,12 @@
+# ReGen4D 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/ReGen4D (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Object-Aware 4D Human Motion Generation | Shurui Gui {Shurui Gui Dblpchcxaghe}; Deep Patel {Deep Patel Dblpebdxggci}; Xiner Li {Xiner Li Dblpcghxgefj}; Martin Renqiang Min {Martin Renqiang Min Dblpcjxhaei}
+Any4D: Unified Feed-Forward Metric 4D Reconstruction | Jay Karhade {Jay Karhade Dblpcibxhddc}; Nikhil Keetha {Nikhil Keetha Dblpcgbxdgdh}; Yuchen Zhang {Yuchen Zhang Dblpajxfggb}; Tanisha Gupta {Tanisha Gupta Dblpcehxdejh}; Akash Sharma {Akash Sharma Dblpccgxjddd}; Sebastian Scherer {Sebastian Scherer Dblpeixdfaf}; Deva Ramanan {Deva Ramanan Dblpejxeii}
+SeasonScapes: Learning Large-scale Re-lightable 3D Landscapes with Seasonal Variation from Sparse Webcams | Timo Kleger {Timo Kleger Dblpedhxdcgf}; Qi Ma {Qi Ma Dblpdexfcci}; Deheng Zhang {Deheng Zhang Dblpdebxajjh}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Danda Pani Paudel {Danda Pani Paudel Dblpbfbxiidg}
+Reshoot-Anything: A Self-Supervised Model for In-the-Wild Video Reshooting | Avinash Paliwal {Avinash Paliwal Dblpcfjxcihd}; Adithya Iyer {Adithya Iyer Dblpdhbxbaha}; Shivin Yadav {Shivin Yadav Dblpcbbxhabb}; Muhammad Afridi {Muhammad Afridi Dblpedfxhbji}; Midhun Harikumar {Midhun Harikumar Dblpdeaxeage}
+A Dataset and Evaluation for Complex 4D Markerless Human Motion Capture | Yeeun Park {Yeeun Park Dblpedfxcjcc}; Miqdad Naduthodi {Miqdad Naduthodi Dblpedfxchbb}; Suryansh Kumar {Suryansh Kumar Dblpbcexchid}
+BulletGen: Improving 4D Reconstruction with Bullet-Time Generation | Denis Rozumny {Denis Rozumny Dblpedcxjfed}; Jonathon Luiten {Jonathon Luiten Dblpcbbxhjjc}; Numair Khan {Numair Khan Dblpbhdxfahc}; Johannes Schönberger {Johannes Schönberger Dblpbegxdchi}; Peter Kontschieder {Peter Kontschieder Dblpjdxiagg}
+SimScene: Automated Photorealistic Scene Reconstruction for Geographically Scalable Physical AI | Sourang Sri hari; Dibyendusekhar Goswami {Dibyendusekhar Goswami Dblpcbxhcaf}; Abhishek Shinde {Abhishek Shinde Dblpdbcxgbeg}; Mayank Gupta; Anuj Gupta
+Portals: Persistent, Editable 4D Spatial World Models on Edge Devices | James A. Tunick; Ryan Brant {Ryan Brant Dblpbddxhdhh}; Jacob D. Pennock; Justin Kasowski {Justin Kasowski Dblpcigxbbbi}
+3D Gaussian Splatting for Efficient Retrospective Dynamic Scene Novel View Synthesis | Yunxiao Zhang; Suryansh Kumar

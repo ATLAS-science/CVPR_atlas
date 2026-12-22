@@ -1,0 +1,59 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andreas-goulas-dblpdaaxhgih, dblp: "300/7687"}
+  - {id: name:anh-dao-dblpdhfxbjgb, dblp: "375/1961"}
+  - {id: name:antonios-leventakis-dblpdhcxjebh, dblp: "372/9417"}
+  - {id: name:bao-tran-gia-dblpdgcxfage, dblp: "362/5064"}
+  - {id: name:bjorn-or-jonsson-dblpjxbjorntorjonssonb, dblp: "j/BjornTorJonsson1"}
+  - {id: name:cathal-gurrin-dblpeaxfaga, dblp: "40/5060"}
+  - {id: name:chao-liang-dblpbaxdahc, dblp: "10/3072"}
+  - {id: name:damianos-galanopoulos-dblpecxbbeec, dblp: "42/11442"}
+  - {id: name:duc-tuan-luu-dblpcebxbigd, dblp: "241/1863"}
+  - {id: name:duy-dinh-le-dblpeixegid, dblp: "48/4683"}
+  - {id: name:fangyun-duan-dblpebbxeibc, dblp: "411/4812"}
+  - {id: name:george-awad-dblpdbxbfga, dblp: "31/1560"}
+  - {id: name:hanlin-ge-dblpebbxeihd, dblp: "411/4873"}
+  - {id: name:heng-liu-dblpfjxdcga, dblp: "59/3260"}
+  - {id: name:hoang-long-nguyen-huu-dblpdhcxjdcf, dblp: "372/9325"}
+  - {id: name:hoang-m-le-dblpbaxbgdeyb, dblp: "10/1634-1"}
+  - {id: name:huu-loc-tran-dblpdhcxjcag, dblp: "372/9206"}
+  - {id: name:huu-phong-phan-nguyen-dblpdihxgiae, dblp: "387/6804"}
+  - {id: name:huy-duc-do-dblpeafxecgh, dblp: "405/4267"}
+  - {id: name:huy-thach-pham-dblpeafxcjdj, dblp: "405/2939"}
+  - {id: name:ioannis-patras-dblpbixbffg, dblp: "18/1556"}
+  - {id: name:jakub-lokoc-dblpaaxbgej, dblp: "00/1649"}
+  - {id: name:khanh-an-c-quan-dblpcdcxbgaf, dblp: "232/1605"}
+  - {id: name:khiem-le-dblpbdexabjeyb, dblp: "134/0194-1"}
+  - {id: name:klaus-schoeffmann-dblpdixfffh, dblp: "38/5557"}
+  - {id: name:luca-rossetto-dblpbfgxbgcd, dblp: "156/1623"}
+  - {id: name:mario-leopold-dblpdjfxbgjh, dblp: "395/1697"}
+  - {id: name:minh-nhat-nguyen-dblpdbaxbccg, dblp: "310/1226"}
+  - {id: name:nguyen-khang-le-dblpcecxefhe, dblp: "242/4574"}
+  - {id: name:nhat-minh-nguyen-dich-dblpeafxcjdb, dblp: "405/2931"}
+  - {id: name:omar-shahbaz-khan-dblpcdjxgaag, dblp: "239/6006"}
+  - {id: name:quan-nguyen-dblpfixddag, dblp: "58/3306"}
+  - {id: name:quang-vinh-dinh-dblpdfexefeb, dblp: "354/4541"}
+  - {id: name:qui-ngoc-nguyen-dblpdhgxaeef, dblp: "376/0445"}
+  - {id: name:shin-ichi-satoh-dblpfaxcja, dblp: "50/290"}
+  - {id: name:siru-jiang-dblpebbxeigh, dblp: "411/4867"}
+  - {id: name:stevan-rudinac-dblpjcxhgcj, dblp: "92/7629"}
+  - {id: name:thanh-duc-ngo-dblpgfxdfgf, dblp: "65/3565"}
+  - {id: name:tien-do-dblpbcgxccfg, dblp: "126/2256"}
+  - {id: name:tien-dung-mai-dblpbghxbagh, dblp: "167/1067"}
+  - {id: name:tien-huy-nguyen-dblpcibxghcc, dblp: "281/6722"}
+  - {id: name:tinh-anh-nguyen-nhu-dblpeafxcjei, dblp: "405/2948"}
+  - {id: name:ujjwal-sharma-dblpcfbxdgfbyb, dblp: "251/3651-1"}
+  - {id: name:vasileios-mezaris-dblpiaxgcbg, dblp: "80/6216"}
+  - {id: name:werner-bailer-dblpfixdheg, dblp: "58/3746"}
+  - {id: name:xiusong-wang-dblpebbxejbh, dblp: "411/4917"}
+  - {id: name:yongzhe-lyu-dblpebbxeidg, dblp: "411/4836"}

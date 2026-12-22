@@ -1,0 +1,31 @@
+# CLIC 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_CLIC_2019 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Extended End-to-End optimized Image Compression Method based on a Context-Adaptive Entropy Model | Jooyoung Lee {Jooyoung Lee Dblpbaxbageye}; Seunghyun Cho {Seunghyun Cho Dblphhxhaa}; Seyoon Jeong {Seyoon Jeong Dblpaexeggb}; Hyoungjin Kwon {Hyoungjin Kwon Dblpbcaxjbdb}; Hyunsuk Ko {Hyunsuk Ko Dblpjhxjbee}; Hui Yong Kim {Hui Yong Kim Dblpfjxiiec}; Jin Soo Choi {Jin Soo Choi Dblpfhxejbf}
+End-to-End Learned ROI Image Compression | Hiroaki Akutsu {Hiroaki Akutsu Dblpbgbxibab}; Takahiro Naruko {Takahiro Naruko Dblpbegxdfeg}
+Learning-Based Image Compression using Convolutional Autoencoder and Wavelet Decomposition | Pinar Akyazi {Pinar Akyazi Dblpijxihbg}; Touradj Ebrahimi {Touradj Ebrahimi Dblphcxgjgf}
+A Compression Objective and a Cycle Loss for Neural Image Compression | Çaglar Aytekin {Çaglar Aytekin Dblpbgxiied}; Francesco Cricri {Francesco Cricri Dblpjfxhibe}; Antti Hallapuro {Antti Hallapuro Dblpjdxcgga}; Jani Lainema {Jani Lainema Dblpijxgibb}; Emre Aksu {Emre Aksu Dblpbjcxbeia}; Miska M. Hannuksela {Miska M. Hannuksela Dblpecxbcbf}
+Efficient Learning Based Sub-pixel Image Compression | Chunlei Cai {Chunlei Cai Dblpbjcxieha}; Guo Lu {Guo Lu Dblphgxhiaf}; Qiang Hu {Qiang Hu Dblpjdxfgcjyd}; Li Chen {Li Chen Dblpcxlichencb}; Zhiyong Gao {Zhiyong Gao Dblpgexcjbg}
+Content Adaptive Optimization for Neural Image Compression | Joaquim Campos {Joaquim Campos Dblpcecxhjha}; Simon Meierhans {Simon Meierhans Dblpccaxdici}; Abdelaziz Djelouah {Abdelaziz Djelouah Dblpbbjxbehd}; Christopher Schroers {Christopher Schroers Dblpbbhxfjab}
+Description of Challenge Proposal by NCTU: An Autoencoder-based Image Compressor with Principle Component Analysis and Soft-Bit Rate Estimation | Chih-Peng Chang {Chih-Peng Chang Dblpcdaxccih}; David Alexandre {David Alexandre Dblpcdaxcbcf}; Wen-Hsiao Peng {Wen-Hsiao Peng Dblpgcxcdie}; Hsueh-Ming Hang {Hsueh-Ming Hang Dblpjbxdbba}
+Learning Patterns of Latent Residual for Improving Video Compression | Yen-Chung Chen {Yen-Chung Chen Dblpdbxiici}; Keng-Jui Chang {Keng-Jui Chang Dblpbcgxcddg}; Yi-Hsuan Tsai {Yi-Hsuan Tsai Dblpbecxcjce}; Wei-Chen Chiu {Wei-Chen Chiu Dblpbeixjebd}
+Deep Residual Learning for Image Compression | Zhengxue Cheng {Zhengxue Cheng Dblpbhjxbabi}; Heming Sun {Heming Sun Dblpbbjxabjb}; Masaru Takeuchi {Masaru Takeuchi Dblpfixfeg}; Jiro Katto {Jiro Katto Dblpffxdccg}
+Low Bit-rate Image Compression based on Post-processing with Grouped Residual Dense Network | Seunghyun Cho {Seunghyun Cho Dblphhxhaa}
+Learned Prior Information for Image Compression | Huang Ching Chun {Huang Ching Chun Dblpcfaxfgdi}; Phat Nguyen {Phat Nguyen Dblpccfxiccj}; Chen-Tung Lai {Chen-Tung Lai Dblpcfaxffac}
+Decoder Side Color Image Quality Enhancement using a Wavelet Transform based 3-stage Convolutional Neural Network | Kai Cui {Kai Cui Dblphfxhchiyd}; Eckehard G. Steinbach {Eckehard G. Steinbach Dblpsxeckehardgsteinbach}
+Discriminative Quantization for Fast Similarity Search | Sepehr Eghbali {Sepehr Eghbali Dblpbcaxihjg}; Ladan Tahvildari {Ladan Tahvildari Dblpcdxfdbd}
+An Image Coder With CNN Optimizations | Jianhua Hu {Jianhua Hu Dblpfdxcjfh}
+Compressing Weight-updates for Image Artifacts Removal Neural Networks | Yat Hong Lam {Yat Hong Lam Dblpcebxfbgi}; Alireza Zare {Alireza Zare Dblpbeexfhfe}; Çaglar Aytekin {Çaglar Aytekin Dblpbgxiied}; Francesco Cricri {Francesco Cricri Dblpjfxhibe}; Jani Lainema {Jani Lainema Dblpijxgibb}; Emre Aksu {Emre Aksu Dblpbjcxbeia}; Miska M. Hannuksela {Miska M. Hannuksela Dblpecxbcbf}
+Learned Image Compression with Residual Coding | Wei-Cheng Lee {Wei-Cheng Lee Dblpebxiefa}; David Alexandre {David Alexandre Dblpcdaxcbcf}; Chih-Peng Chang {Chih-Peng Chang Dblpcdaxccih}; Wen-Hsiao Peng {Wen-Hsiao Peng Dblpgcxcdie}; Cheng-Yen Yang {Cheng-Yen Yang Dblpadxbaedd}; Hsueh-Ming Hang {Hsueh-Ming Hang Dblpjbxdbba}
+A Better Color Space Conversion Based on Learned Variances For Image Compression | Ming Li {Ming Li Dblpbibxcicb}
+VimicroABCnet: An Image Coder Combining A Better Color Space Conversion Algorithm and A Post Enhancing Network | Ming Li {Ming Li Dblpbibxcicb}
+Practical Stacked Non-local Attention Modules for Image Compression | Haojie Liu {Haojie Liu Dblpbfxbajfi}; Tong Chen {Tong Chen Dblpccxbfbcye}; Qiu Shen {Qiu Shen Dblpifxibbg}; Zhan Ma {Zhan Ma Dblpajxcjejyb}
+Learned Image Restoration for VVC Intra Coding | Ming Lu {Ming Lu Dblpbfxfjjhyd}; Tong Chen {Tong Chen Dblpccxbfbcye}; Haojie Liu {Haojie Liu Dblpbfxbajfi}; Zhan Ma {Zhan Ma Dblpajxcjejyb}
+A Hybrid Approach Between Adversarial Generative Networks and Actor-Critic Policy Gradient for Low Rate High-Resolution Image Compression | Nicolò Savioli {Nicolò Savioli Dblpccdxeajh}
+Joint learned and traditional image compression for transparent coding | Timmy Wang {Timmy Wang Dblpcfaxfhca}
+RDO-based Secondary Prediction Scheme for Image Compression | Hongkui Wang {Hongkui Wang Dblpbjaxedjf}; Junhui Liang {Junhui Liang Dblpcfaxfehi}; Yamei Chen {Yamei Chen Dblpccjxdafe}; Hailang Yang {Hailang Yang Dblpcfaxfegd}; Shengwei Wang {Shengwei Wang Dblpjgxccad}; Li Yu {Li Yu Dblphaxfjbdyd}; Ning Wang {Ning Wang Dblpegxcaafybaj}; Zhengang Li {Zhengang Li Dblpcdixaded}
+Variational Autoencoder based Image Compression with Pyramidal Features and Context Entropy Model | Sihan Wen {Sihan Wen Dblpcfaxfhaj}
+Attention Based Image Compression Post-Processing Convlutional Neural Network | Yuyang Xue {Yuyang Xue Dblpcebxjigf}
+Multi-scale and Context-adaptive Entropy Model for Image Compression | Jing Zhou {Jing Zhou Dblpabxcdfg}
+End-to-end Optimized Image Compression with Attention Mechanism | Lei Zhou {Lei Zhou Dblphcxfhej}; Zhenhong Sun {Zhenhong Sun Dblpcfaxfhfa}; Xiangji Wu {Xiangji Wu Dblpcfaxffdj}; Junmin Wu {Junmin Wu Dblpjdxfagc}

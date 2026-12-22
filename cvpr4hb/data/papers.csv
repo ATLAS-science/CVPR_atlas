@@ -1,0 +1,53 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Technique for automatic emotion recognition by body gesture analysis,Donald Glowinski; Antonio Camurri; Gualtiero Volpe; Nele Dael; Klaus R. Scherer,,,cvpr4hb2008.txt
+1,2008,paper,Principal appearance and motion from boosted spatiotemporal descriptors,Guoying Zhao; Matti Pietikäinen,,,cvpr4hb2008.txt
+1,2008,paper,B-spline polynomial descriptors for human activity recognition,Antonios Oikonomopoulos; Maja Pantic; Ioannis Patras,,,cvpr4hb2008.txt
+1,2008,paper,Distributed segmentation and classification of human actions using a wearable motion sensor network,Allen Y. Yang; Sameer Iyengar; Shankar Sastry; Ruzena Bajcsy; Philip Kuryloski; Roozbeh Jafari,,,cvpr4hb2008.txt
+1,2008,paper,HO2: A new feature for multi-agent event detection and recognition,Hui Cheng; Changjiang Yang; Feng Han; Harpreet S. Sawhney,,,cvpr4hb2008.txt
+1,2008,paper,Associating audio-visual activity cues in a dominance estimation framework,Hayley Hung; Yan Huang; Chuohao Yeo; Daniel Gatica-Perez,,,cvpr4hb2008.txt
+1,2008,paper,"Towards fast, view-invariant human action recognition",Srikanth Cherla; Kaustubh Kulkarni; Amit A. Kale; V. Ramasubramanian,,,cvpr4hb2008.txt
+1,2008,paper,Multimodal real-time focus of attention estimation in SmartRooms,Cristian Canton-Ferrer; Carlos Segura; Montse Pardàs; Josep R. Casas; Javier Hernando,,,cvpr4hb2008.txt
+1,2008,paper,The American Sign Language Lexicon Video Dataset,Vassilis Athitsos; Carol Neidle; Stan Sclaroff; Joan P. Nash; Alexandra Stefan; Quan Yuan; Ashwin Thangali,,,cvpr4hb2008.txt
+1,2008,paper,Automatic facial expression recognition for intelligent tutoring systems,Jacob Whitehill; Marian Stewart Bartlett; Javier R. Movellan,,,cvpr4hb2008.txt
+1,2008,paper,Speaker detection using the timing structure of lip motion and sound,Yu Horii; Hiroaki Kawashima; Takashi Matsuyama,,,cvpr4hb2008.txt
+1,2008,paper,Remote and head-motion-free gaze tracking for real environments with automated head-eye model calibrations,Hirotake Yamazoe; Akira Utsumi; Tomoko Yonezawa; Shinji Abe,,,cvpr4hb2008.txt
+2,2009,paper,Use of Active Appearance Models for analysis and synthesis of naturally occurring behavior,Jeffrey F. Cohn,,,cvpr4hb2009.txt
+2,2009,paper,Robust facial action recognition from real-time 3D streams,Filareti Tsalakanidou; Sotiris Malassiotis,,,cvpr4hb2009.txt
+2,2009,paper,Automatically detecting action units from faces of pain: Comparing shape and appearance features,Patrick Lucey; Jeffrey F. Cohn; Simon Lucey; Sridha Sridharan; Kenneth M. Prkachin,,,cvpr4hb2009.txt
+2,2009,paper,Physiological modelling for improved reliability in silhouette-driven gradient-based hand tracking,Paris Kaimakis; Joan Lasenby,,,cvpr4hb2009.txt
+2,2009,paper,An implicit spatiotemporal shape model for human activity localization and recognition,Antonios Oikonomopoulos; Ioannis Patras; Maja Pantic,,,cvpr4hb2009.txt
+2,2009,paper,Modeling and exploiting the spatio-temporal facial action dependencies for robust spontaneous facial expression recognition,Yan Tong; Jixu Chen; Qiang Ji,,,cvpr4hb2009.txt
+2,2009,paper,Social Signal Processing: Understanding social interactions through nonverbal behavior analysis,Alessandro Vinciarelli; Hugues Salamin; Maja Pantic,,,cvpr4hb2009.txt
+2,2009,paper,Automatic recognition of fingerspelled words in British Sign Language,Stephan Liwicki; Mark Everingham,,,cvpr4hb2009.txt
+2,2009,paper,Action recognition via local descriptors and holistic features,Xinghua Sun; Ming-yu Chen; Alexander G. Hauptmann,,,cvpr4hb2009.txt
+2,2009,paper,Fusion by optimal dynamic mixtures of proposal distributions,Tony X. Han; Huazhong Ning; Thomas S. Huang,,,cvpr4hb2009.txt
+2,2009,paper,A framework for automated measurement of the intensity of non-posed Facial Action Units,Mohammad H. Mahoor; Steven Cadavid; Daniel S. Messinger; Jeffrey F. Cohn,,,cvpr4hb2009.txt
+2,2009,paper,Audiovisual event detection towards scene understanding,Cristian Canton-Ferrer; Taras Butko; Carlos Segura; Xavier Giró; Climent Nadeu; Javier Hernando; Josep R. Casas,,,cvpr4hb2009.txt
+2,2009,paper,An alignment based similarity measure for hand detection in cluttered sign language video,Ashwin Thangali; Stan Sclaroff,,,cvpr4hb2009.txt
+2,2009,paper,Dominance detection in face-to-face conversations,Sergio Escalera; R. M. Martinez; Jordi Vitrià; Petia Radeva; María Teresa Anguera,,,cvpr4hb2009.txt
+2,2009,paper,Auditory dialog analysis and understanding by generative modelling of interactional dynamics,Marco Cristani; Anna Pesarin; Carlo Drioli; Alessandro Tavano; Alessandro Perina; Vittorio Murino,,,cvpr4hb2009.txt
+2,2009,paper,Multi-modal laughter recognition in video conversations,Sergio Escalera; Eloi Puertas; Petia Radeva; Oriol Pujol,,,cvpr4hb2009.txt
+2,2009,paper,Head pose estimation using Spectral Regression Discriminant Analysis,Caifeng Shan; Wei Chen,,,cvpr4hb2009.txt
+3,2010,paper,Annotation and taxonomy of gestures in lecture videos,John R. Zhang; Kuangye Guo; Cipta Herwana; John R. Kender,,,cvpr4hb2010.txt
+3,2010,paper,Action recognition based on a bag of 3D points,Wanqing Li; Zhengyou Zhang; Zicheng Liu,,,cvpr4hb2010.txt
+3,2010,paper,Human activity recognition in video using a hierarchical probabilistic latent model,Jun Yin; Yan Meng,,,cvpr4hb2010.txt
+3,2010,paper,Attention estimation by simultaneous observation of viewer and view,Anup Doshi; Mohan M. Trivedi,,,cvpr4hb2010.txt
+3,2010,paper,Facial expression invariant head pose normalization using Gaussian Process Regression,Ognjen Rudovic; Ioannis Patras; Maja Pantic,,,cvpr4hb2010.txt
+3,2010,paper,Capturing appearance variation in active appearance models,Laurens van der Maaten; Emile A. Hendriks,,,cvpr4hb2010.txt
+3,2010,paper,Facial expression recognition using Gabor motion energy filters,Tingfan Wu; Marian Stewart Bartlett; Javier R. Movellan,,,cvpr4hb2010.txt
+3,2010,paper,A novel approach to American Sign Language (ASL) phrase verification using reversed signing,Zahoor Zafrulla; Helene Brashear; Harley Hamilton; Thad Starner,,,cvpr4hb2010.txt
+3,2010,paper,Hierarchical preference learning for light control from user feedback,Amir Hossein Khalili; Chen Wu; Hamid K. Aghajan,,,cvpr4hb2010.txt
+3,2010,paper,Automatic segmentation of video to aid the study of faucet usability for older adults,Jasper Snoek; Babak Taati; Yulia Eskin; Alex Mihailidis,,,cvpr4hb2010.txt
+3,2010,paper,Facial action unit detection: 3D versus 2D modality,Arman Savran; Bülent Sankur; M. Taha Bilge,,,cvpr4hb2010.txt
+3,2010,paper,Facial expressions as feedback cue in human-robot interaction - a comparison between human and automatic recognition performances,Christian Lang; Sven Wachsmuth; Heiko Wersing; Marc Hanheide,,,cvpr4hb2010.txt
+3,2010,paper,Learning spatial weighting via quadratic programming for facial expression analysis,Chia-Te Liao; Hui-Ju Chuang; Chih-Hsueh Duan; Shang-Hong Lai,,,cvpr4hb2010.txt
+3,2010,paper,The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression,Patrick Lucey; Jeffrey F. Cohn; Takeo Kanade; Jason M. Saragih; Zara Ambadar; Iain A. Matthews,,,cvpr4hb2010.txt
+4,2011,paper,A common framework for real-time emotion recognition and facial action unit detection,Tobias Gehrig; Hazim Kemal Ekenel,,,cvpr4hb2011.txt
+4,2011,paper,Deciphering the face,A. M. Martinez,,,cvpr4hb2011.txt
+4,2011,paper,Facial behaviometrics: The case of facial deformation in spontaneous smile/laughter,Stefanos Zafeiriou; Maja Pantic,,,cvpr4hb2011.txt
+4,2011,paper,Designing frameworks for automatic affect prediction and classification in dimensional space,Mihalis A. Nicolaou; Hatice Gunes; Maja Pantic,,,cvpr4hb2011.txt
+4,2011,paper,Towards an Optimal Affect-Sensitive Instructional System of cognitive skills,Jacob Whitehill; Zewelanji Serpell; Aysha Foster; Yi-Ching Lin; B. Pearson; Marian Stewart Bartlett; Javier R. Movellan,,,cvpr4hb2011.txt
+4,2011,paper,Sparse representations of image gradient orientations for visual recognition and tracking,Georgios Tzimiropoulos; Stefanos Zafeiriou; Maja Pantic,,,cvpr4hb2011.txt
+4,2011,paper,Localizing actions through sequential 2D video projections,Hakan Boyraz; Marshall F. Tappen; Rahul Sukthankar,,,cvpr4hb2011.txt
+4,2011,paper,Automatic visual mimicry expression analysis in interpersonal interaction,Xiaofan Sun; Khiet P. Truong; Anton Nijholt; Maja Pantic,,,cvpr4hb2011.txt
+4,2011,paper,Learning human behaviour patterns in work environments,Chih-Wei Chen; Asier Aztiria; Hamid K. Aghajan,,,cvpr4hb2011.txt

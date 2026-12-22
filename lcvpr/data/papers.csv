@@ -1,0 +1,37 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Coevolutionary Computation for Synthesis of Recognition Systems,Krzysztof Krawiec; Bir Bhanu,,,lcvpr2003.txt
+1,2003,paper,MDL-based Genetic Programming for Object Detection,Yingqiang Lin; Bir Bhanu,,,lcvpr2003.txt
+1,2003,paper,Learning Visual Feature Detectors for Obstacle Avoidance using Genetic Programming,Andrew J. Marek; William D. Smart; Martin C. Martin,,,lcvpr2003.txt
+1,2003,paper,Iterative Relief,Bruce A. Draper; Carol Kaito; José Bins,,,lcvpr2003.txt
+1,2003,paper,Kernel Pooled Local Subspaces for Classification,Peng Zhang; Jing Peng; Carlotta Domeniconi,,,lcvpr2003.txt
+1,2003,paper,Robust Fusion of Uncertain Information,Haifeng Chen; Peter Meer,,,lcvpr2003.txt
+1,2003,paper,An Integrated Learning Framework for Recognition Based on Images,Xiuwen Liu; Anuj Srivastava,,,lcvpr2003.txt
+1,2003,paper,Carving Prior Manifolds Using Inequalities,Martin Eriksson; Stefan Carlsson,,,lcvpr2003.txt
+1,2003,paper,Two Sequential Stages Classifier for Multispectral Data,Refaat M. Mohamed; Aly A. Farag,,,lcvpr2003.txt
+2,2004,paper,Learning Chance Probability Functions for Shape Retrieval or Classification,Boaz J. Super,,,lcvpr2004.txt
+2,2004,paper,On Labeling Noise and Outliers for Robust Concept Learning for Image Databases,Anlei Dong; Bir Bhanu,,,lcvpr2004.txt
+2,2004,paper,Learning with the Optimized Data-Dependent Kernel,Huilin Xiong; M. N. S. Swamy; M. Omair Ahmad,,,lcvpr2004.txt
+2,2004,paper,Learning From a Small Number of Training Examples by Exploiting Object Categories,Kobi Levi; Michael Fink; Yair Weiss,,,lcvpr2004.txt
+2,2004,paper,Optimal Subclass Discovery for Discriminant Analysis,Manli Zhu; Aleix M. Martinez,,,lcvpr2004.txt
+2,2004,paper,Efficient Regularized Least Squares Classification,Peng Zhang; Jing Peng,,,lcvpr2004.txt
+2,2004,paper,Kernel Optimal Component Analysis,Qiang Zhang; Xiuwen Liu,,,lcvpr2004.txt
+2,2004,paper,On-line Learning of Motion Patterns using an Expert Learning Framework,Sanjit Jhala; Suresh K. Lodha,,,lcvpr2004.txt
+2,2004,paper,Learning to Detect Scene Text Using a Higher-Order MRF with Belief Propagation,Dong-Qing Zhang; Shih-Fu Chang,,,lcvpr2004.txt
+2,2004,paper,Integrating Algebraic Functions of Views with Indexing and Learning for 3D Object Recognition,Wenjing Li; George Bebis; Nikolaos G. Bourbakis,,,lcvpr2004.txt
+2,2004,paper,Forestry Scene Geometry Estimation Via Statistical Learning,Li Cheng; Terry Caelli,,,lcvpr2004.txt
+2,2004,paper,A Generalized Temporal Context Model for Semantic Scene Classification,Matthew R. Boutell; Jiebo Luo,,,lcvpr2004.txt
+2,2004,paper,AdaTree: Boosting a Weak Classifier into a Decision Tree,Etienne Grossmann,,,lcvpr2004.txt
+2,2004,paper,Learning a Synchronous MAP for Improved Face Recognition,Penio S. Penev,,,lcvpr2004.txt
+2,2004,paper,Slightly Supervised Learning of Part-Based Appearance Models,Lexing Xie; Patrick Pérez,,,lcvpr2004.txt
+3,2005,paper,Topological Mapping from Image Sequences,Jane Mulligan; Gregory Z. Grudic,,,lcvpr2005.txt
+3,2005,paper,Statistical Learning of Visual Feature Hierarchies,Fabien Scalzo; Justus H. Piater,,,lcvpr2005.txt
+3,2005,paper,Boosting nearest neighbor classifiers for multiclass recognition,Vassilis Athitsos; Stan Sclaroff,,,lcvpr2005.txt
+3,2005,paper,Discriminant Analysis: A Least Squares Approximation View,Peng Zhang; Jing Peng; Norbert Riedel,,,lcvpr2005.txt
+3,2005,paper,Combining Local and Global Image Features for Object Class Recognition,Dimitri A. Lisin; Marwan A. Mattar; Matthew B. Blaschko; Erik G. Learned-Miller; Mark C. Benfield,,,lcvpr2005.txt
+3,2005,paper,Task-Driven Learning of Spatial Combinations of Visual Features,Sébastien Jodogne; Fabien Scalzo; Justus H. Piater,,,lcvpr2005.txt
+3,2005,paper,Fast Selection of Linear Features in Image Data,Feng Wu; Haim Schweitzer,,,lcvpr2005.txt
+3,2005,paper,Articulated Pose Estimation in a Learned Smooth Space of Feasible Solutions,Tai-Peng Tian; Rui Li; Stan Sclaroff,,,lcvpr2005.txt
+3,2005,paper,Semi-Supervised Face Detection,Nicu Sebe; Ira Cohen; Thomas S. Huang; Theo Gevers,,,lcvpr2005.txt
+3,2005,paper,A Local Region-based Approach to Gender Classi.cation From Face Images,Chiraz BenAbdelkader; Paul A. Griffin,,,lcvpr2005.txt
+3,2005,paper,MML-Based Approach for High-Dimensional Unsupervised Learning Using the Generalized Dirichlet Mixture,Nizar Bouguila; Djemel Ziou,,,lcvpr2005.txt
+3,2005,paper,Unsupervised Segmentation of Multi-Modal Images by a Precise Approximation of Individual Modes with Linear Combinations of Discrete Gaussians,Ayman El-Baz; Refaat M. Mohamed; Aly A. Farag; Georgy L. Gimel'farb,,,lcvpr2005.txt

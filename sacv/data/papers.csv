@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Statistical Error Propagation in 3D Modeling From Monocular Video,Amit K. Roy-Chowdhury; Rama Chellappa,,,sacv2003.txt
+1,2003,paper,Parametric Subpixel Matchpoint Recovery with Uncertainty Estimation: A Statistical Approach,R. Matt Steele; Christopher O. Jaynes,,,sacv2003.txt
+1,2003,paper,Statistically Robust Approach to Lens Distortion Calibration with Model Selection,Moumen Taha El-Melegy; Aly A. Farag,,,sacv2003.txt
+1,2003,paper,Statistical Models for Skin Detection,Bruno Jedynak; Huicheng Zheng; Mohamed Daoudi,,,sacv2003.txt
+1,2003,paper,Statistical Search for Hierarchical Linear Optimal Representations of Images,Qiang Zhang; Xiuwen Liu; Anuj Srivastava,,,sacv2003.txt
+1,2003,paper,Higher-order Wavelet Statistics and their Application to Digital Forensics,Hany Farid; Siwei Lyu,,,sacv2003.txt
+1,2003,paper,A Study on Bayes Feature Fusion for Image Classification,Xiaojin Shi; Roberto Manduchi,,,sacv2003.txt
+1,2003,paper,A Statistical Assessment of Subject Factors in the PCA Recognition of Human Faces,Geof H. Givens; J. Ross Beveridge; Bruce A. Draper; David S. Bolme,,,sacv2003.txt
+1,2003,paper,Robust LDA Classification by Subsampling,Sanja Fidler; Ales Leonardis,,,sacv2003.txt

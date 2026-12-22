@@ -1,0 +1,30 @@
+# Biometrics 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Complex spectral minutiae representation for fingerprint recognition | Haiyun Xu {Haiyun Xu Dblpiexhfgc}; Raymond N. J. Veldhuis {Raymond N. J. Veldhuis Dblpjixfhcg}
+On the utility of extended fingerprint features: A study on pores | Qijun Zhao {Qijun Zhao Dblpcgxfgj}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}
+Human hand identification with 3D hand pose variations | Vivek Kanhangad {Vivek Kanhangad Dblphdxcbja}; Ajay Kumar {Ajay Kumar Dblpifxeghayb}; David Zhang {David Zhang Dblpzxdavidzhang}
+Similarity of iris texture between identical twins | Karen Hollingsworth {Karen Hollingsworth Dblpbaxfbgb}; Kevin W. Bowyer {Kevin W. Bowyer Dblpbxkevinwbowyer}; Patrick J. Flynn {Patrick J. Flynn Dblpefxcddi}
+Block based texture analysis for iris classification and matching | Arun Ross {Arun Ross Dblprxarunross}; Manisha Sam Sunder {Manisha Sam Sunder Dblpejxigbg}
+Group-specific score normalization for biometric systems | Norman Poh {Norman Poh Dblpcaxfedf}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}; Ajita Rattani {Ajita Rattani Dblpecxdidc}; Massimo Tistarelli {Massimo Tistarelli Dblpeexbajf}
+QPLC: A novel multimodal biometric score fusion method | Jayanta Basak {Jayanta Basak Dblpebxcaga}; Kiran Kate {Kiran Kate Dblpbcxidcb}; Vivek Tyagi {Vivek Tyagi Dblpjjxcfia}; Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}
+Improving biometric identification through quality-based face and fingerprint biometric fusion | Yan Tong {Yan Tong Dblpcaxcbeg}; Frederick W. Wheeler {Frederick W. Wheeler Dblpfgxjcb}; Xiaoming Liu {Xiaoming Liu Dblplxxiaomingliuaaac}
+Redundancy and diversity measure inspired biometrics fusion | V. Ramakrishnan {V. Ramakrishnan Dblpcaxfehb}; Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}
+Scenario-based score fusion for face recognition at a distance | Pedro Tome {Pedro Tome Dblpbgxdj}; Julian Fiérrez {Julian Fiérrez Dblpjhxedda}; Fernando Alonso-Fernandez {Fernando Alonso-Fernandez Dblphdxfcgh}; Javier Ortega-Garcia {Javier Ortega-Garcia Dblpjfxijd}
+Quantifying how lighting and focus affect face recognition performance | J. Ross Beveridge {J. Ross Beveridge Dblpjhxbajb}; David S. Bolme {David S. Bolme Dblpgbxbhe}; Bruce A. Draper {Bruce A. Draper Dblphixfehi}; Geof H. Givens {Geof H. Givens Dblphbxbajc}; Yui Man Lui {Yui Man Lui Dblphfxhj}; P. Jonathon Phillips {P. Jonathon Phillips Dblpigxbfga}
+FACE-GRAB: Face recognition with General Region Assigned to Binary operator | Archana Sapkota {Archana Sapkota Dblpbbixbech}; Brian C. Parks {Brian C. Parks Dblpeaxiehb}; Walter J. Scheirer {Walter J. Scheirer Dblpiaxejaa}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Ordinary preserving manifold analysis for human age estimation | Jiwen Lu {Jiwen Lu Dblpajxgdfa}; Yap-Peng Tan {Yap-Peng Tan Dblpjdxeehc}
+Boosting dense SIFT descriptors and shape contexts of face images for gender recognition | Jian-Gang Wang {Jian-Gang Wang Dblpeaxfdadyb}; Jun Li {Jun Li Dblplxjunlif}; Wei-Yun Yau {Wei-Yun Yau Dblpbfxgibj}; Eric Sung {Eric Sung Dblpgdxcefc}
+Spectral Regression based age determination | Khoa Luu {Khoa Luu Dblpedxiajc}; Tien Dai Bui {Tien Dai Bui Dblpbxtiendbui}; Ching Y. Suen {Ching Y. Suen Dblpsxchingysuen}; Karl Ricanek {Karl Ricanek Dblpdjxgaj}
+Ethnicity classification based on gait using multi-view fusion | De Zhang {De Zhang Dblpejxfhah}; Yunhong Wang {Yunhong Wang Dblpjfxgcfb}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+Spatio-temporal alignment and hyperspherical radon transform for 3D gait recognition in multi-view environments | Cristian Canton-Ferrer {Cristian Canton-Ferrer Dblpedxjfa}; Josep R. Casas {Josep R. Casas Dblpdfxgejg}; Montse Pardàs {Montse Pardàs Dblpfbxfbbh}
+Occlusion detection for ICAO compliant facial photographs | Markus Storer {Markus Storer Dblpfjxfbab}; Martin Urschler {Martin Urschler Dblpgixdaj}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Learning from summaries of videos: Applying batch mode active learning to face-based biometrics | Shayok Chakraborty {Shayok Chakraborty Dblphaxjai}; Vineeth N. Balasubramanian {Vineeth N. Balasubramanian Dblpiixegjb}; Sethuraman Panchanathan {Sethuraman Panchanathan Dblpdbxgfjb}
+Obtaining cryptographic keys using feature level fusion of iris and face biometrics for secure user authentication | Sanjay Ganesh Kanade {Sanjay Ganesh Kanade Dblpdexbabcb}; Dijana Petrovska-Delacrétaz {Dijana Petrovska-Delacrétaz Dblpiixdgid}; Bernadette Dorizzi {Bernadette Dorizzi Dblpcjxebci}
+Handling high dimensionality in biometric classification with multiple quality measures using Locality Preserving Projection | Krzysztof Kryszczuk {Krzysztof Kryszczuk Dblpfgxddhe}; Norman Poh {Norman Poh Dblpcaxfedf}
+Illumination invariant representation for privacy preserving face identification | Boaz Moskovich {Boaz Moskovich Dblpijxidab}; Margarita Osadchy {Margarita Osadchy Dblpjgxcgai}
+Periocular region appearance cues for biometric identification | Damon L. Woodard {Damon L. Woodard Dblpdfxghbh}; Shrinivas J. Pundlik {Shrinivas J. Pundlik Dblphgxchdh}; Jamie R. Lyle {Jamie R. Lyle Dblpbbxbadcg}; Philip E. Miller {Philip E. Miller Dblpcaxiaai}
+Respiratory rate estimation via simultaneously tracking and segmentation | Lin Yaying {Lin Yaying Dblpbhcxdaic}; Jianchao Yao {Jianchao Yao Dblpdaxhah}; Yap-Peng Tan {Yap-Peng Tan Dblpjdxeehc}
+HERO: Human Ear Recognition against Occlusions | Maria De Marsico {Maria De Marsico Dblphfxhaab}; Michele Nappi {Michele Nappi Dblpdfxciii}; Daniel Riccio {Daniel Riccio Dblpafxgffe}
+Multilinear projection for face recognition via canonical decomposition | M. Alex O. Vasilescu {M. Alex O. Vasilescu Dblpbfxejge}

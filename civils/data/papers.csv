@@ -1,0 +1,3 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Shape-Net: Room Layout Estimation from Panoramic Images Robust to Occlusion using Knowledge Distillation with 3D Shapes as Additional Inputs,Mizuki Tabata; Kana Kurata; Junichiro Tamamatsu,,,civils2023.txt
+1,2023,paper,U2RLE: Uncertainty-Guided 2-Stage Room Layout Estimation,Pooya Fayyazsanavi; Zhiqiang Wan; Will Hutchcroft; Ivaylo Boyadzhiev; Yuguang Li; Jana Kosecka; Sing Bing Kang,,,civils2023.txt

@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrien-bartoli-dblpfixcage, dblp: "58/2064"}
+  - {id: name:anthony-j-yezzi-dblpyxajyezzi, dblp: "y/AJYezzi"}
+  - {id: name:benjamin-deutsch-dblpifxgdjh, dblp: "85/6397"}
+  - {id: name:elli-angelopoulou-dblpeixfggg, dblp: "48/5666"}
+  - {id: name:guoliang-fan-dblpdgjxfgfe, dblp: "369/5654"}
+  - {id: name:hamed-pirsiavash-dblpahxgdea, dblp: "07/6340"}
+  - {id: name:heinrich-niemann-dblpnxheinrichniemann, dblp: "n/HeinrichNiemann"}
+  - {id: name:hicham-sekkati-dblpdixccib, dblp: "38/2281"}
+  - {id: name:jan-cech-dblphexceda, dblp: "74/2430"}
+  - {id: name:jeremy-d-jackson-dblpfbxbeja, dblp: "51/1490"}
+  - {id: name:ju-yong-chang-dblpjdxcced, dblp: "93/2243"}
+  - {id: name:kazunori-okada-dblpidxefih, dblp: "83/4587"}
+  - {id: name:kyoung-mu-lee-dblpbhxeacj, dblp: "17/4029"}
+  - {id: name:mathieu-perriollat-dblpaexehhg, dblp: "04/4776"}
+  - {id: name:nick-barnes-dblpebxcjae, dblp: "41/2904"}
+  - {id: name:paulette-lieby-dblphaxgehj, dblp: "70/6479"}
+  - {id: name:pengdong-xiao-dblphhxcfch, dblp: "77/2527"}
+  - {id: name:radim-sara-dblpfaxcchf, dblp: "50/2275"}
+  - {id: name:sang-uk-lee-dblplxsanguklee, dblp: "l/SangUkLee"}
+  - {id: name:shahriar-negahdaripour-dblpcexceid, dblp: "24/2483"}
+  - {id: name:stefan-wenhardt-dblpcbxbgjj, dblp: "21/1699"}
+  - {id: name:stefano-soatto-dblpaixbcgc, dblp: "08/1262"}
+  - {id: name:thitiporn-chanwimaluang-dblpeixeibh, dblp: "48/4817"}
+  - {id: name:tiberio-s-caetano-dblpfixgigh, dblp: "58/6867"}
+  - {id: name:xiaolei-huang-dblpcjdxijhe, dblp: "293/8974"}
+  - {id: name:yves-jean-dblpghxid, dblp: "67/83"}

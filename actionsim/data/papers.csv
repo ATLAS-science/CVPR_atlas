@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,A Critical Review of Action Recognition Benchmarks,Tal Hassner,,,actionsim2013.txt
+1,2013,paper,Formulating Action Recognition as a Ranking Problem,Ethem F. Can; R. Manmatha,,,actionsim2013.txt
+1,2013,paper,Spatio-temporal Saliency for Action Similarity,Gertjan J. Burghouts; S. P. van den Broek; Johan-Martijn ten Hove,,,actionsim2013.txt
+1,2013,paper,Evaluating New Variants of Motion Interchange Patterns,Yair Hanani; Noga Levy; Lior Wolf,,,actionsim2013.txt

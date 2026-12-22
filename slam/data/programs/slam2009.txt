@@ -1,0 +1,6 @@
+# SLAM 2009, held with CVPR 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Human action recognition with extremities as semantic posture representation | Elden Yu {Elden Yu Dblpafxfaih}; Jake K. Aggarwal {J. K. Aggarwal Dblpaxjakekaggarwal}
+Incremental on-line semantic indexing for image retrieval in dynamic databases | S. Karthik {S. Karthik Dblpfaxfeja}; Chandrika Pulla {Chandrika Pulla Dblpgfxhfed}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}

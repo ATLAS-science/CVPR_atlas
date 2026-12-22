@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Adaptive Differential Filters for Fast and Communication-Efficient Federated Learning,Daniel Becking; Heiner Kirchhoffer; Gerhard Tech; Paul Haase; Karsten Müller; Heiko Schwarz; Wojciech Samek,,,fedvision2022.txt
+1,2022,paper,Communication-Efficient Federated Data Augmentation on Non-IID Data,Hui Wen; Yue Wu; Jingjing Li; Hancong Duan,,,fedvision2022.txt
+1,2022,paper,Does Federated Dropout actually work?,Gary Cheng; Zachary Charles; Zachary Garrett; Keith Rush,,,fedvision2022.txt
+1,2022,paper,MPAF: Model Poisoning Attacks to Federated Learning based on Fake Clients,Xiaoyu Cao; Neil Zhenqiang Gong,,,fedvision2022.txt
+2,2023,paper,OpenFed: A Comprehensive and Versatile Open-Source Federated Learning Framework,Dengsheng Chen; Vince Junkai Tan; Zhilin Lu; Enhua Wu; Jie Hu,,,fedvision2023.txt
+2,2023,paper,Federated Learning in Non-IID Settings Aided by Differentially Private Synthetic Data,Huancheng Chen; Haris Vikalo,,,fedvision2023.txt
+2,2023,paper,Many-Task Federated Learning: A New Problem Setting and A Simple Baseline,Ruisi Cai; Xiaohan Chen; Shiwei Liu; Jayanth Srinivasa; Myungjin Lee; Ramana Kompella; Zhangyang Wang,,,fedvision2023.txt
+2,2023,paper,Mixed Quantization Enabled Federated Learning to Tackle Gradient Inversion Attacks,Pretom Roy Ovi; Emon Dey; Nirmalya Roy; Aryya Gangopadhyay,,,fedvision2023.txt
+2,2023,paper,Asynchronous Federated Continual Learning,Donald Shenaj; Marco Toldo; Alberto Rigon; Pietro Zanuttigh,,,fedvision2023.txt
+2,2023,paper,TimelyFL: Heterogeneity-aware Asynchronous Federated Learning with Adaptive Partial Training,Tuo Zhang; Lei Gao; Sunwoo Lee; Mi Zhang; Salman Avestimehr,,,fedvision2023.txt
+3,2024,paper,FedProK: Trustworthy Federated Class-Incremental Learning via Prototypical Feature Knowledge Transfer,Xin Gao; Xin Yang; Hao Yu; Yan Kang; Tianrui Li,,,fedvision2024.txt
+3,2024,paper,Collaborative Visual Place Recognition through Federated Learning,Mattia Dutto; Gabriele Moreno Berton; Debora Caldarola; Eros Fanì; Gabriele Trivigno; Carlo Masone,,,fedvision2024.txt
+3,2024,paper,On the Efficiency of Privacy Attacks in Federated Learning,Nawrin Tabassum; Ka-Ho Chow; Xuyu Wang; Wenbin Zhang; Yanzhao Wu,,,fedvision2024.txt
+3,2024,paper,Federated Hyperparameter Optimization through Reward-Based Strategies: Challenges and Insights,Krishna Kanth Nakka; Ahmed Frikha; Ricardo Mendes; Xue Jiang; Xuebing Zhou,,,fedvision2024.txt
+4,2025,paper,GPT-FL: Generative Pre-trained Model-Assisted Federated Learning,Tuo Zhang; Tiantian Feng; Samiul Alam; Dimitrios Dimitriadis; Sunwoo Lee; Mi Zhang; Shrikanth S. Narayanan; Salman Avestimehr,,,fedvision2025.txt
+4,2025,paper,FedSECA: Sign Election and Coordinate-wise Aggregation of Gradients for Byzantine Tolerant Federated Learning,Joseph Geo Benjamin; Mothilal Asokan; Mohammad Yaqub; Karthik Nandakumar,,,fedvision2025.txt
+4,2025,paper,FedCAPR: Federated Camera-Aware Unsupervised Person Re-Identification with Identity-Distributed Equalization for Decentralized Data Clustering,Yu-Syuan Tseng; Tzu-Chin Hsu; Chih-Ting Liu; Shao-Yi Chien,,,fedvision2025.txt
+4,2025,paper,"Forget Less, Learn More: Contrastive-Based Federated Class Incremental Learning with a Low-Dimensional Projection Layer",Ensieh Khazaei; Dimitrios Hatzinakos,,,fedvision2025.txt
+4,2025,paper,FedAlign: Federated Domain Generalization with Cross-Client Feature Alignment,Sunny Gupta; Vinay Sutar; Varunav Singh; Amit Sethi,,,fedvision2025.txt
+4,2025,paper,FedDG-MoE: Test-Time Mixture-of-Experts Fusion for Federated Domain Generalization,Ahmed Radwan; Mahmoud Soliman; Omar Abdelaziz; Mohamed S. Shehata,,,fedvision2025.txt
+4,2025,paper,FedCIAL: Federated Color-Invariant Adversarial Learning for Enhancing Fairness and Performance in Skin Lesion Classification,Rahmat Izwan Heroza; John Q. Gan; Haider Raza,,,fedvision2025.txt
+4,2025,paper,Sporadic Federated Learning Approach in Quantum Environment to Tackle Quantum Noise,Ratun Rahman; Atit Pokharel; Dinh C. Nguyen,,,fedvision2025.txt
+5,2026,paper,DART: A Server-side Plug-in for Resource-efficient Robust Federated Learning,Omar Bekdache; Naresh Shanbhag,,,fedvision2026.txt
+5,2026,paper,DALSE: Drift-Aware Latent State Estimation for Robust Federated Learning under Dynamic Participation,Ching-Hwa Chang; Ming-Lun Lee; Cheng-Kuan Lin; Yu-Chee Tseng,,,fedvision2026.txt
+5,2026,paper,DynaMu: Loss-Guided Adaptive Proximal Regularization for Federated Learning,Armaan Hajarizadeh; Suyash Gupta,,,fedvision2026.txt
+5,2026,paper,FedPoisonTTP: A Threat Model and Poisoning Attack for Federated Test-Time Personalization,Md. Akil Raihan Iftee; Syed Md. Ahnaf Hasan; Amin Ahsan Ali; A K M Mahbubur Rahman; Sajib Mistry; Aneesh Krishna,,,fedvision2026.txt
+5,2026,paper,FedSIR: Spectral Client Identification and Relabeling for Federated Learning with Noisy Labels,Sina Gholami; Abudlmoneam Ali; Tania Haghighi; Ahmed Arafa; Minhaj Nur Alam,,,fedvision2026.txt
+5,2026,paper,UniFed-LoRA: Exploiting Semantic Task Correlation for Heterogeneous Multimodal Federated Fine-Tuning,Usevalad Milasheuski; Charles Lu; Pradyumna Chari; Monica Nicoli; Stefano Savazzi; Ramesh Raskar,,,fedvision2026.txt
+5,2026,paper,SCOPE: Shared Content Orchestration of Parameter-Efficient Experts for Federated Domain Generalization,Mahmoud Soliman; Ahmed Radwan; Omar Abdelaziz; Mohamed S. Shehata,,,fedvision2026.txt
+5,2026,paper,Data-Free Contribution Estimation in Federated Learning using Gradient von Neumann Entropy,Asim Ukaye; Mubarak Abdu-Aguye; Nurbek Tastan; Karthik Nandakumar,,,fedvision2026.txt
+5,2026,paper,Conditional Imputation for Within-Modality Missingness in Multi-Modal Federated Learning,Wugeng Zheng; Ziwen Kan; Katie Wang; Chen Chen; Song Wang,,,fedvision2026.txt

@@ -1,0 +1,10 @@
+# MEIS 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/MEIS (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Diverse Yet Consistent: Context-Guided Diffusion with Energy-Based Joint Refinement for Multi-Agent Motion Prediction | Lei Chu {Lei Chu Dblpbgixcihf}; Yuhuan zhao {Yuhuan zhao Dblpbcaxieei}
+HeckNav: Interpretable Heuristic Knowledge Navigation via Bayesian Probabilistic Inference | Xianshun Jiang {Xianshun Jiang Dblpecexaceh}; Yao Xiong {Yao Xiong Dblpbbhxjfia}; Xiangbo Gao {Xiangbo Gao Dblpdcgxccba}; Yanjia Huang; Zhengzhong Tu {Zhengzhong Tu Dblpcbixbehd}
+Bridging the Pretrain-to-Real Gap: Alignment Challenges in Deploying Generalist VLA Models for Additive Manufacturing | Zhugang Liu {Zhugang Liu Dblpeejxgihh}; Kaichuang Zhang {Kaichuang Zhang Dblpdhjxcijg}; Qi Lu; Efren Saenz {Efren Saenz Dblpeejxheff}; Martha Asare {Martha Asare Dblpedjxjebi}; Maxim Ermolinsky {Maxim Ermolinsky Dblpeejxggca}; Jose Hernandez; Jinghao Yang {Jinghao Yang Dblpcbgxgibj}
+CoSA-3D: Vision-Only Automatic 3D Annotation for Cooperative Perception | Chenyang Lu {Chenyang Lu Dblpecexeijh}; Jiahao Wang {Jiahao Wang Dblpecaxgaga}; Mingda Yu {Mingda Yu Dblpedjxcajf}; Dianqiao Lei {Dianqiao Lei Dblpebhxjcdb}; Shaobing Xu {Shaobing Xu Dblpbeixhdch}; Jianqiang Wang {Jianqiang Wang Dblpcexefaf}
+Fine-Tuning Large Language Models for Cooperative Tactical Deconfliction of Small Unmanned Aerial Systems | Iman Sharifi {Iman Sharifi Dblpbgixdbbi}; Alex Zongo {Alex Zongo Dblpeddxcfce}; Peng Wei {Peng Wei Dblpcexebde}
+Mitigating Multi-Module Errors for Reliable Navigation in Dynamic Environments via Online Trajectory Refinement | Qi Yin {Qi Yin Dblpiexhbja}; Yangming Shi {Yangming Shi Dblpcecxihje}
+Multi-Agent Video Prediction: Self-Correcting Conditional Frames for Dynamic Scene Forecasting | Qixin Zhang {Qixin Zhang Dblpbehxifbf}; Ajay Kumar Gurumadaiah {Ajay Kumar Gurumadaiah Dblpebaxgegd}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}

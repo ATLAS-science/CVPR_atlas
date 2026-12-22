@@ -1,0 +1,18 @@
+# Deep Learning for Robotic Vision 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W5 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning Robot Activities from First-Person Human Videos Using Convolutional Future Regression | Jangwon Lee {Jangwon Lee Dblpfcxejbfyc}; Michael S. Ryoo {Michael S. Ryoo Dblprxmichaelsryoo}
+End-to-End Driving in a Realistic Racing Game with Deep Reinforcement Learning | Etienne Perot {Etienne Perot Dblpbjcxbdbi}; Maximilian Jaritz {Maximilian Jaritz Dblpcafxdjhh}; Marin Toromanoff {Marin Toromanoff Dblpcafxdjbg}; Raoul de Charette {Raoul de Charette Dblpdaxhhej}
+Automated Risk Assessment for Scene Understanding and Domestic Robots Using RGB-D Data and 2.5D CNNs at a Patch Level | Rob Dupre {Rob Dupre Dblpbebxbcjb}; Georgios Tzimiropoulos {Georgios Tzimiropoulos Dblpadxdchd}; Vasileios Argyriou {Vasileios Argyriou Dblpdcxeih}
+Semantic Instance Segmentation for Autonomous Driving | Bert De Brabandere {Bert De Brabandere Dblpbhhxijjc}; Davy Neven {Davy Neven Dblpcafxcicb}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Real-Time Hand Grasp Recognition Using Weakly Supervised Two-Stage Convolutional Neural Networks for Understanding Manipulation Actions | Ji Woong Kim {Ji Woong Kim Dblpehxhcde}; Sujeong You {Sujeong You Dblpcdxjihe}; Sang Hoon Ji {Sang Hoon Ji Dblpcfxgide}; Hong Seok Kim {Hong Seok Kim Dblpbggxieie}
+Finding Anomalies with Generative Adversarial Networks for a Patrolbot | Wallace E. Lawson {Wallace E. Lawson Dblpcjxcjbh}; Esube Bekele {Esube Bekele Dblpbjaxdafi}; Keith Sullivan {Keith Sullivan Dblpfaxgibi}
+Time-Contrastive Networks: Self-Supervised Learning from Multi-view Observation | Pierre Sermanet {Pierre Sermanet Dblpcixgefh}; Corey Lynch {Corey Lynch Dblpbffxdbeb}; Jasmine Hsu {Jasmine Hsu Dblpbecxifdh}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Curiosity-Driven Exploration by Self-Supervised Prediction | Deepak Pathak {Deepak Pathak Dblpbffxjiga}; Pulkit Agrawal {Pulkit Agrawal Dblpbejxcghcyb}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+Leveraging Deep Reinforcement Learning for Reaching Robotic Tasks | Kapil D. Katyal {Kapil D. Katyal Dblpdfxbafbb}; I-Jeng Wang {I-Jeng Wang Dblpgixfcji}; Philippe Burlina {Philippe Burlina Dblpabxjj}
+Hand Movement Prediction Based Collision-Free Human-Robot Interaction | Yiwei Wang {Yiwei Wang Dblpfaxfiijyc}; Xin Ye {Xin Ye Dblpgjxdjjc}; Yezhou Yang {Yezhou Yang Dblphixheff}; Wenlong Zhang {Wenlong Zhang Dblpgdxhacd}
+3D Pose Regression Using Convolutional Neural Networks | Siddharth Mahendran {Siddharth Mahendran Dblpaaxbacge}; Haider Ali {Haider Ali Dblpahxefieyc}; René Vidal {René Vidal Dblpvxrenevidal}
+Tuning Modular Networks with Weighted Losses for Hand-Eye Coordination | Fangyi Zhang {Fangyi Zhang Dblpbaxiejg}; Jürgen Leitner {Jürgen Leitner Dblpjfxhgch}; Michael Milford {Michael Milford Dblpabxeach}; Peter I. Corke {Peter I. Corke Dblphfxdfce}
+Episode-Based Active Learning with Bayesian Neural Networks | Feras Dayoub {Feras Dayoub Dblpjixjhi}; Niko Sünderhauf {Niko Sünderhauf Dblpfbxehbb}; Peter I. Corke {Peter I. Corke Dblphfxdfce}
+Detecting and Grouping Identical Objects for Region Proposal and Classification | Wim Abbeloos {Wim Abbeloos Dblpbdgxafch}; Sergio Caccamo {Sergio Caccamo Dblpbdjxfhdg}; Esra Ataer Cansizoglu {Esra Ataer Cansizoglu Dblpigxhbhi}; Yuichi Taguchi {Yuichi Taguchi Dblpjjxfcih}; Chen Feng {Chen Feng Dblpabxbgbyc}; Teng-Yok Lee {Teng-Yok Lee Dblpfjxhfch}

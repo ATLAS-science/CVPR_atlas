@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,TAP into the Patch Tokens: Leveraging Vision Foundation Model Features for AI-Generated Image Detection,Ahmed Abdullah; Nikolas Ebert; Oliver Wasenmüller,,,safeforensics2026.txt
+1,2026,paper,AWPD: Frequency Shield Network for Agnostic Watermark Presence Detection,Xiang Ao; Yilin Du; Zidan Wang; MengRu Chen; Siyang Lu,,,safeforensics2026.txt
+1,2026,paper,AI-generated Image Detection: Passive or Watermark?,Moyang Guo; Yuepeng Hu; Zhengyuan Jiang; Zeyu Li; Amir Sadovnik; Arka Daw; Neil Zhenqiang Gong,,,safeforensics2026.txt
+1,2026,paper,HIDE: Detecting Diffusion-Based Inpainting via Latent h-Space Representation,Seunghwan Ji; Geonho Son; Simon S. Woo,,,safeforensics2026.txt
+1,2026,paper,The Purification Paradox: Dissecting and Exploiting Generative Vulnerability Bands in Diffusion Trajectories,Dhammadip Kamble; Anil Kumar Sao; Raghavendra Ramachandra,,,safeforensics2026.txt
+1,2026,paper,DiFA: Dictionary-guided Feature Attacks for Transferable Adversarial Perturbations,Fatima Khalid; Muhammad Hanif; Karl Mason; Usman Haider,,,safeforensics2026.txt
+1,2026,paper,EMO-BOOST: Emotion-Augmented Audio-Visual Features for Improved Generalization in Deepfake Detection,Aritra Marik; Marcel Klemt; Anna Rohrbach,,,safeforensics2026.txt
+1,2026,paper,MorphoMod: Visible Watermark Removal with Morphological Dilation,Preston K. Robinette; Dung Thuy Nguyen; Taylor T. Johnson,,,safeforensics2026.txt
+1,2026,paper,Perceptually-Guided Adversarial Interpretability of Pruned AIGC Image Quality Assessment Models,Tushar Shinde,,,safeforensics2026.txt
+1,2026,paper,A Hybrid CLIP-Diffusion Architecture for Transparent Deepfake Detection and Explainability Evaluation,Andreas Specker; Manjunatha Veerappa; Thomas Golda; Nadia Burkart; Dominik Alveen; Anna Wilhelm,,,safeforensics2026.txt
+1,2026,paper,FRAME: Forensic Routing and Adaptive Multi-path Evidence Fusion for Image Manipulation Detection,Kaixiang Zhao; Tianrun Yu; Aoxu Zhang; Junhao Su; Porter Jenkins; Amanda Hughes,,,safeforensics2026.txt

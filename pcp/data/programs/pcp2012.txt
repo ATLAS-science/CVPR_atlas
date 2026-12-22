@@ -1,0 +1,15 @@
+# Point Cloud Processing 2012, held with CVPR 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Online facade reconstruction from dominant frequencies in structured point clouds | Sam Friedman {Sam Friedman Dblpeixjjeb}; Ioannis Stamos {Ioannis Stamos Dblpedxbjaf}
+Road network extraction from airborne LiDAR data using scene context | Jiaping Zhao {Jiaping Zhao Dblpdaxbbced}; Suya You {Suya You Dblpjixdefb}
+Detection of windows in point clouds of urban scenes | Agis Mesolongitis {Agis Mesolongitis Dblpbbhxicih}; Ioannis Stamos {Ioannis Stamos Dblpedxbjaf}
+Shape matching of repeatable interest segments in 3D point clouds | Joseph Lam {Joseph Lam Dblpcgxbejg}; Michael A. Greenspan {Michael A. Greenspan Dblpgxmichaelagreenspan}
+Automatic registration of mobile LiDAR and spherical panoramas | Ruisheng Wang {Ruisheng Wang Dblpecxfcbb}; Frank P. Ferrie {Frank P. Ferrie Dblpfhxehab}; Jane MacFarlane {Jane MacFarlane Dblphgxbhii}
+Point cloud matching based on 3D self-similarity | Jing Huang {Jing Huang Dblpbexeideyca}; Suya You {Suya You Dblpjixdefb}
+Simultaneous image segmentation and 3D plane fitting for RGB-D sensors - An iterative framework | Li Guan {Li Guan Dblpidxjdh}; Ting Yu {Ting Yu Dblpyxtingyuyd}; Peter H. Tu {Peter H. Tu Dblpjhxcebg}; Ser-Nam Lim {Ser-Nam Lim Dblpaexggdd}
+3D landmark model discovery from a registered set of organic shapes | Clement Creusot {Clement Creusot Dblpfbxjjeb}; Nick E. Pears {Nick E. Pears Dblppxnickepears}; Jim Austin {Jim Austin Dblpaxjimaustin}
+Filling large holes in LiDAR data by inpainting depth gradients | David Doria {David Doria Dblpbbhxibfd}; Richard J. Radke {Richard J. Radke Dblpcbxdfg}
+Similarity based filtering of point clouds | Julie Digne {Julie Digne Dblpbbxigji}
+PCL and ParaView - Connecting the dots | Pat Marion {Pat Marion Dblpbbhxicic}; Roland Kwitt {Roland Kwitt Dblpgaxebea}; Brad Davis {Brad Davis Dblpgjxcbch}; Michael Gschwandtner {Michael Gschwandtner Dblpbbxgchb}

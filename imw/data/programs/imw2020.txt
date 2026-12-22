@@ -1,0 +1,6 @@
+# IMW 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w61 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Two-stage Discriminative Re-ranking for Large-scale Landmark Retrieval | Shuhei Yokoo {Shuhei Yokoo Dblpcecxjafj}; Kohei Ozaki {Kohei Ozaki Dblpbfhxccdi}; Edgar Simo-Serra {Edgar Simo-Serra Dblpbbhxeibd}; Satoshi Iizuka {Satoshi Iizuka Dblpbcxjggd}
+Match or No Match: Keypoint Filtering based on Matching Probability | Alexandra I. Papadaki {Alexandra I. Papadaki Dblpcaaxaage}; Ronny Hänsch {Ronny Hänsch Dblpdgxijfh}

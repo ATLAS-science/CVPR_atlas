@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,CACP: Context-Aware Copy-Paste to Enrich Image Content for Data Augmentation,Qiushi Guo; Shaoxiang Wang; Chun-Peng Chang; Jason R. Rambach,,,nexd2025.txt
+1,2025,paper,Prototype-Guided Diffusion for Digital Pathology: Achieving Foundation Model Performance with Minimal Clinical Data,Ekaterina Redekop; Mara Pleasure; Vedrana Ivezic; Zichen Wang; Kimberly Flores; Anthony Sisk; William Speier; Corey W. Arnold,,,nexd2025.txt
+1,2025,paper,Why We Feel: Breaking Boundaries in Emotional Reasoning with Multimodal Large Language Models,Yuxiang Lin; Jingdong Sun; Zhi-Qi Cheng; Jue Wang; Haomin Liang; Zebang Cheng; Yifei Dong; Jun-Yan He; Xiaojiang Peng; Xian-Sheng Hua,,,nexd2025.txt
+2,2026,paper,XD-MAP: Cross-Modal Domain Adaptation via Semantic Parametric Maps for Scalable Training Data Generation,Frank Bieder; Hendrik Königshof; Haohao Hu; Fabian Immel; Yinzhe Shen; Jan-Hendrik Pauls; Christoph Stiller,,,nexd2026.txt
+2,2026,paper,Data Warmup: Complexity-Aware Curricula for Efficient Diffusion Training,Jinhong Lin; Pan Wang; Zitong Zhan; Lin Zhang; Pedro Morgado,,,nexd2026.txt
+2,2026,paper,Iterative Definition Refinement for Zero-Shot Classification via LLM-Based Semantic Prototype Optimization,Naeem Rehmat; Muhammad Saad Saeed; Ijaz Ul Haq; Khalid Malik,,,nexd2026.txt
+2,2026,paper,CADLoop: An Equivariant-Aware Skill-Grounded Loop for CAD Data Curation,Haozhe Zhang; Miaomiao Chen; Kaichen Liu,,,nexd2026.txt

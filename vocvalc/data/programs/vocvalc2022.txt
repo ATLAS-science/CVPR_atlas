@@ -1,0 +1,8 @@
+# VOCVALC 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/VOCVALC (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Coupling Vision and Proprioception for Navigation of Legged Robots | Zipeng Fu {Zipeng Fu Dblpcefxbfae}; Ashish Kumar {Ashish Kumar Dblpdexfdhiyh}; Ananye Agarwal {Ananye Agarwal Dblpcjexeibc}; Haozhi Qi {Haozhi Qi Dblpbjaxhiac}; Jitendra Malik {Jitendra Malik Dblpfixcjee}; Deepak Pathak {Deepak Pathak Dblpbffxjiga}
+Revisiting the Receptive Field of Conv-GRU in DROID-SLAM | Antyanta Bangunharcana {Antyanta Bangunharcana Dblpchexbgba}; Soohyun Kim {Soohyun Kim Dblpddxecfiyb}; Kyung-Soo Kim {Kyung-Soo Kim Dblpaixgayb}
+Parallel Generative Adversarial Network for Third-person to First-person Image Generation | Gaowen Liu {Gaowen Liu Dblpbdgxbaah}; Hugo Latapie {Hugo Latapie Dblpbicxbjdf}; Özkan Kiliç {Özkan Kiliç Dblpbeixccbc}; Adam Lawrence {Adam Lawrence Dblpcbbxaaie}
+Exploring Motion Information for Distractor Suppression in Visual Tracking | Kaiwen Liu {Kaiwen Liu Dblpcdbxecgc}; Jin Gao {Jin Gao Dblpbdxbgfd}; Haowei Liu {Haowei Liu Dblphexjcch}; Liang Li {Liang Li Dblpbexbdjfyg}; Bing Li {Bing Li Dblpbdxcgjcyb}; Weiming Hu {Weiming Hu Dblpebxgiceye}

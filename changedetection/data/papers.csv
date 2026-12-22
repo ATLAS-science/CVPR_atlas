@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Changedetection.net: A new change detection benchmark dataset,Nil Goyette; Pierre-Marc Jodoin; Fatih Murat Porikli; Janusz Konrad; Prakash Ishwar,,,changedetection2012.txt
+1,2012,paper,Evaluation report of integrated background modeling based on spatio-temporal features,Yosuke Nonaka; Atsushi Shimada; Hajime Nagahara; Rin-Ichiro Taniguchi,,,changedetection2012.txt
+1,2012,paper,Learning a background model for change detection,Ashutosh Morde; Xiang Ma; Sadiye Guler,,,changedetection2012.txt
+1,2012,paper,The SOBS algorithm: What are the limits?,Lucia Maddalena; Alfredo Petrosino,,,changedetection2012.txt
+1,2012,paper,Improving foreground segmentations with probabilistic superpixel Markov random fields,Alexander Schick; Martin Bäuml; Rainer Stiefelhagen,,,changedetection2012.txt
+1,2012,paper,Background subtraction: Experiments and improvements for ViBe,Marc Van Droogenbroeck; O. Paquot,,,changedetection2012.txt
+1,2012,paper,Background segmentation with feedback: The Pixel-Based Adaptive Segmenter,Martin Hofmann; Philipp Tiefenbacher; Gerhard Rigoll,,,changedetection2012.txt
+2,2014,paper,CDnet 2014: An Expanded Change Detection Benchmark Dataset,Yi Wang; Pierre-Marc Jodoin; Fatih Murat Porikli; Janusz Konrad; Yannick Benezeth; Prakash Ishwar,,,changedetection2014.txt
+2,2014,paper,A Fast Self-Tuning Background Subtraction Algorithm,Bin Wang; Piotr Dudek,,,changedetection2014.txt
+2,2014,paper,Spectral-360: A Physics-Based Technique for Change Detection,Mohamed H. Sedky; Mansour Moniri; Claude C. Chibelushi,,,changedetection2014.txt
+2,2014,paper,Change Detection with Weightless Neural Networks,Massimo De Gregorio; Maurizio Giordano,,,changedetection2014.txt
+2,2014,paper,Flexible Background Subtraction with Self-Balanced Local Sensitivity,Pierre-Luc St-Charles; Guillaume-Alexandre Bilodeau; Robert Bergevin,,,changedetection2014.txt
+2,2014,paper,Static and Moving Object Detection Using Flux Tensor with Split Gaussian Models,Rui Wang; Filiz Bunyak; Guna Seetharaman; Kannappan Palaniappan,,,changedetection2014.txt

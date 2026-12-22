@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Lonely but attractive: Sparse color salient points for object retrieval and categorization,Julian Stöttinger; Allan Hanbury; Theo Gevers; Nicu Sebe,,,wfd2009.txt
+1,2009,paper,SUSurE: Speeded Up Surround Extrema feature detector and descriptor for realtime applications,Mosalam Ebrahimi; Walterio W. Mayol-Cuevas,,,wfd2009.txt
+1,2009,paper,Robust feature matching in 2.3µs,Simon Taylor; Edward Rosten; Tom Drummond,,,wfd2009.txt
+1,2009,paper,Fast features for time constrained object detection,Gary Overett; Lars Petersson,,,wfd2009.txt
+1,2009,paper,HALF-SIFT: High-Accurate Localized Features for SIFT,Kai Cordes; Oliver Müller; Bodo Rosenhahn; Jörn Ostermann,,,wfd2009.txt
+1,2009,paper,Incremental Bayesian learning of feature points from natural images,Miika Toivanen; Jouko Lampinen,,,wfd2009.txt

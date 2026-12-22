@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,3D Human Pose Estimation From Multi Person Stereo 360 Scenes,Matthew Shere; Hansung Kim; Adrian Hilton,,,dynavis2019.txt
+1,2019,paper,Live Reconstruction of Large-Scale Dynamic Outdoor Worlds,Ondrej Miksik; Vibhav Vineet,,,dynavis2019.txt
+2,2020,paper,"The ""Vertigo Effect"" on Your Smartphone: Dolly Zoom via Single Shot View Synthesis",Yangwen Liang; Rohit Ranade; Shuangquan Wang; Dongwoon Bai; Jungwon Lee,,,dynavis2020.txt
+2,2020,paper,Bilinear Parameterization For Differentiable Rank-Regularization,Marcus Valtonen Örnhag; Carl Olsson; Anders Heyden,,,dynavis2020.txt
+2,2020,paper,Semi-supervised 3D Face Representation Learning from Unconstrained Photo Collections,Zhongpai Gao; Juyong Zhang; Yudong Guo; Chao Ma; Guangtao Zhai; Xiaokang Yang,,,dynavis2020.txt
+3,2021,paper,Dynamic Appearance Modelling From Minimal Cameras,Lewis Bridgeman; Jean-Yves Guillemaut; Adrian Hilton,,,dynavis2021.txt
+3,2021,paper,Consistent 3D Human Shape From Repeatable Action,Keisuke Shibata; Sangeun Lee; Shohei Nobuhara; Ko Nishino,,,dynavis2021.txt
+3,2021,paper,Temporal Consistency Loss for High Resolution Textured and Clothed 3D Human Reconstruction From Monocular Video,Akin Caliskan; Armin Mustafa; Adrian Hilton,,,dynavis2021.txt
+3,2021,paper,Super-Resolution Appearance Transfer for 4D Human Performances,Marco Pesavento; Marco Volino; Adrian Hilton,,,dynavis2021.txt
+4,2023,paper,CAMM: Building Category-Agnostic and Animatable 3D Models from Monocular Videos,Tianshu Kuai; Akash Karthikeyan; Yash Kant; Ashkan Mirzaei; Igor Gilitschenski,,,dynavis2023.txt
+4,2023,paper,Unbiased 4D: Monocular 4D Reconstruction with a Neural Deformation Model,Erik C. M. Johnson; Marc Habermann; Soshi Shimada; Vladislav Golyanik; Christian Theobalt,,,dynavis2023.txt
+4,2023,paper,Robust Monocular 3D Human Motion with Lasso-Based Differential Kinematics,Abed Malti,,,dynavis2023.txt
+4,2023,paper,CAT-NeRF: Constancy-Aware Tx2Former for Dynamic Body Modeling,Haidong Zhu; Zhaoheng Zheng; Wanrong Zheng; Ram Nevatia,,,dynavis2023.txt

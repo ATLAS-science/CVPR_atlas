@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,VoronoiNet : General Functional Approximators with Local Support,Francis Williams; Jérôme Parent-Lévesque; Derek Nowrouzezahrai; Daniele Panozzo; Kwang Moo Yi; Andrea Tagliasacchi,,,l3dgm2020.txt
+1,2020,paper,Deep Octree-based CNNs with Output-Guided Skip Connections for 3D Shape and Scene Completion,Peng-Shuai Wang; Yang Liu; Xin Tong,,,l3dgm2020.txt
+1,2020,paper,Generalized Autoencoder for Volumetric Shape Generation,Yanran Guan; Tansin Jahan; Oliver van Kaick,,,l3dgm2020.txt
+1,2020,paper,Topology-Aware Single-Image 3D Shape Reconstruction,Qimin Chen; Vincent Nguyen; Feng Han; Raimondas Kiveris; Zhuowen Tu,,,l3dgm2020.txt
+1,2020,paper,Geometry to the Rescue: 3D Instance Reconstruction from a Cluttered Scene,Lin Li; Salman H. Khan; Nick Barnes,,,l3dgm2020.txt
+1,2020,paper,Mesh Variational Autoencoders with Edge Contraction Pooling,Yu-Jie Yuan; Yu-Kun Lai; Jie Yang; Qi Duan; Hongbo Fu; Lin Gao,,,l3dgm2020.txt

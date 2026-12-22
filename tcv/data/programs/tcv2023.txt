@@ -1,0 +1,12 @@
+# TCV 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/TCV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning unbiased classifiers from biased data with meta-learning | Ruggero Ragonesi {Ruggero Ragonesi Dblpcfgxbhdi}; Pietro Morerio {Pietro Morerio Dblpbbjxifcd}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+The Casual Conversations v2 Dataset : A diverse, large benchmark for measuring fairness and robustness in audio/vision/speech models | Bilal Porgali {Bilal Porgali Dblpdddxajfa}; Vítor Albiero {Vítor Albiero Dblpcacxeibg}; Jordan Ryda {Jordan Ryda Dblpdecxchff}; Cristian Canton-Ferrer {Cristian Canton-Ferrer Dblpedxjfa}; Caner Hazirbas {Caner Hazirbas Dblpbgbxhijb}
+Schrödinger's Camera: First Steps Towards a Quantum-Based Privacy Preserving Camera | Hannah Kirkland {Hannah Kirkland Dblpdecxhhhi}; Sanjeev J. Koppal {Sanjeev J. Koppal Dblpigxfebc}
+Robustness Against Gradient based Attacks through Cost Effective Network Fine-Tuning | Akshay Agarwal {Akshay Agarwal Dblpbfcxdghcyb}; Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}
+Gradient Attention Balance Network: Mitigating Face Recognition Racial Bias via Gradient Attention | Linzhi Huang {Linzhi Huang Dblpbdjxbehi}; Mei Wang {Mei Wang Dblpgfxddgh}; Jiahao Liang {Jiahao Liang Dblpcdbxdedb}; Weihong Deng {Weihong Deng Dblpdjxcdc}; Hongzhi Shi {Hongzhi Shi Dblpbihxdacj}; Dongchao Wen {Dongchao Wen Dblpcdaxcdff}; Yingjie Zhang {Yingjie Zhang Dblpaexdhg}; Jian Zhao {Jian Zhao Dblphaxcjdc}
+Estimating and Maximizing Mutual Information for Knowledge Distillation | Aman Shrivastava {Aman Shrivastava Dblpcehxaiji}; Yanjun Qi {Yanjun Qi Dblpibxdiei}; Vicente Ordonez {Vicente Ordonez Dblphexhfie}
+Synthetic Sample Selection for Generalized Zero-Shot Learning | Shreyank N. Gowda {Shreyank N. Gowda Dblpbjbxbfjd}
+MMRNet: Improving Reliability for Multimodal Object Detection and Segmentation for Bin Picking via Multimodal Redundancy | Yuhao Chen {Yuhao Chen Dblpdexbabjfyb}; Hayden Gunraj {Hayden Gunraj Dblpcgbxchdf}; E. Zhixuan Zeng {E. Zhixuan Zeng Dblpdajxjbbb}; Robbie Meyer {Robbie Meyer Dblpddexbaaj}; Maximilian Gilles {Maximilian Gilles Dblpdajxicga}; Alexander Wong {Alexander Wong Dblpfcxeeab}

@@ -1,0 +1,16 @@
+# LCVPR 2005, held with CVPR 2005
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Topological Mapping from Image Sequences | Jane Mulligan {Jane Mulligan Dblpcexdjjh}; Gregory Z. Grudic {Gregory Z. Grudic Dblpgxgregoryzgrudic}
+Statistical Learning of Visual Feature Hierarchies | Fabien Scalzo {Fabien Scalzo Dblpebxfbgc}; Justus H. Piater {Justus H. Piater Dblppxjustushpiater}
+Boosting nearest neighbor classifiers for multiclass recognition | Vassilis Athitsos {Vassilis Athitsos Dblpbaxcbc}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}
+Discriminant Analysis: A Least Squares Approximation View | Peng Zhang {Peng Zhang Dblpcbxbaeiybg}; Jing Peng {Jing Peng Dblpafxedddyb}; Norbert Riedel {Norbert Riedel Dblpjgxdfc}
+Combining Local and Global Image Features for Object Class Recognition | Dimitri A. Lisin {Dimitri A. Lisin Dblpagxhfjb}; Marwan A. Mattar {Marwan A. Mattar Dblpidxedfa}; Matthew B. Blaschko {Matthew B. Blaschko Dblpbcxfcdd}; Erik G. Learned-Miller {Erik G. Learned-Miller Dblplxerikglearnedmiller}; Mark C. Benfield {Mark C. Benfield Dblpbhcxhhhe}
+Task-Driven Learning of Spatial Combinations of Visual Features | Sébastien Jodogne {Sébastien Jodogne Dblpiexcjhh}; Fabien Scalzo {Fabien Scalzo Dblpebxfbgc}; Justus H. Piater {Justus H. Piater Dblppxjustushpiater}
+Fast Selection of Linear Features in Image Data | Feng Wu {Feng Wu Dblpcfxdjhc}; Haim Schweitzer {Haim Schweitzer Dblpsxhaimschweitzer}
+Articulated Pose Estimation in a Learned Smooth Space of Feasible Solutions | Tai-Peng Tian {Tai-Peng Tian Dblpdgxdjde}; Rui Li {Rui Li Dblpjgxecicyfd}; Stan Sclaroff {Stan Sclaroff Dblpsxstansclaroff}
+Semi-Supervised Face Detection | Nicu Sebe {Nicu Sebe Dblpcaxdfbj}; Ira Cohen {Ira Cohen Dblpjbxfaab}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}; Theo Gevers {Theo Gevers Dblpbcxggaa}
+A Local Region-based Approach to Gender Classi.cation From Face Images | Chiraz BenAbdelkader {Chiraz BenAbdelkader Dblpfgxfeaj}; Paul A. Griffin {Paul A. Griffin Dblpebxgcbj}
+MML-Based Approach for High-Dimensional Unsupervised Learning Using the Generalized Dirichlet Mixture | Nizar Bouguila {Nizar Bouguila Dblpedxccae}; Djemel Ziou {Djemel Ziou Dblphhxdabb}
+Unsupervised Segmentation of Multi-Modal Images by a Precise Approximation of Individual Modes with Linear Combinations of Discrete Gaussians | Ayman El-Baz {Ayman El-Baz Dblphfxcgb}; Refaat M. Mohamed {Refaat M. Mohamed Dblpgdxface}; Aly A. Farag {Aly A. Farag Dblpffxgeba}; Georgy L. Gimel'farb {Georgy L. Gimel'farb Dblpcgxchca}

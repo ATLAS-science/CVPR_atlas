@@ -1,0 +1,4 @@
+# ScaleBot 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/ScaleBot (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Toward Motion Diverse Community Datasets for VLA-Based Robot Learning | Arshia Eslami {Arshia Eslami Dblpdgixjjcg}; Hasti Zanganeh {Hasti Zanganeh Dblpedixgffb}; Mahsa Ardakani {Mahsa Ardakani Dblpdidxacag}; Matthew Grenier {Matthew Grenier Dblpbdxjgi}; Jeremy Lewis {Jeremy Lewis Dblpbcexadde}; Ramtin Zand {Ramtin Zand Dblpbggxdafh}

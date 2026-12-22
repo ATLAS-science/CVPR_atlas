@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Towards Recovery of 3D Chromosome Structure,Sabarish V. Babu; Pao-Chuan Liao; Min C. Shin; Leonid V. Tsap,,,anm2004.txt
+1,2004,paper,Object-Based Visual 3D Tracking of Articulated Objects via Kinematic Sets,Andrew I. Comport; Éric Marchand; François Chaumette,,,anm2004.txt
+1,2004,paper,Integrating Region and Boundary Information for Improved Spatial Coherencein Object Tracking,Desmond Chung; W. James MacLean; Sven J. Dickinson,,,anm2004.txt
+1,2004,paper,Non-Rigid Motion Estimation and Spatio-Temporal Realignment in FMRI,Peter R. Bannister; J. Michael Brady; Mark Jenkinson,,,anm2004.txt
+1,2004,paper,Estimating the Positions and Postures of Non-Rigid Objects Lacking Sufficient Features based on the Stick and Ellipse Model,Norimichi Ukita; Toshihiro Kitajima; Masatsugu Kidode,,,anm2004.txt
+1,2004,paper,Efficient Appearance-Based Tracking,José Miguel Buenaposada; Enrique Muñoz; Luis Baumela,,,anm2004.txt
+1,2004,paper,Stochastic Meta-Descent for Tracking Articulated Structures,Matthieu Bray; Esther Koller-Meier; Nicol N. Schraudolph; Luc Van Gool,,,anm2004.txt
+1,2004,paper,Non-Rigid Structure from Motion using non-Parametric Tracking and Non-Linear Optimization,Alessio Del Bue; Fabrizio Smeraldi; Lourdes Agapito,,,anm2004.txt
+1,2004,paper,Gender Recognition from Walking Movements using Adaptive Three-Mode PCA,James W. Davis; Hui Gao,,,anm2004.txt
+1,2004,paper,Differential Structure in non-Linear Image Embedding Functions,Robert Pless,,,anm2004.txt
+1,2004,paper,Model-Based Multi-Object Segmentation via Distribution Matching,Daniel Freedman; Richard J. Radke; Tao Zhang; Yongwon Jeong; George T. Y. Chen,,,anm2004.txt
+1,2004,paper,Semantic-level Understanding of Human Actions and Interactions using Event Hierarchy,Sangho Park; J. K. Aggarwal,,,anm2004.txt
+1,2004,paper,Fusion of a Multiple Hypotheses Color Model and Deformable Contours for Figure Ground Segmentation in Dynamic Environments,Francesc Moreno-Noguer; Alberto Sanfeliu; Dimitris Samaras,,,anm2004.txt
+1,2004,paper,Simultaneous Pose Estimation and Camera Calibration from Multiple Views,Tomás Izo; W. Eric L. Grimson,,,anm2004.txt
+1,2004,paper,Silhouette Lookup for Automatic Pose Tracking,Nicholas R. Howe,,,anm2004.txt
+1,2004,paper,A New Joint Clustering and Diffeomorphism Estimation Algorithm for Non-Rigid Shape Matching,Hongyu Guo; Anand Rangarajan; Sarang C. Joshi; Laurent Younes,,,anm2004.txt
+1,2004,paper,3D Human Limb Detection using Space Carving and Multi-View Eigen Models,Sidharth Bhatia; Leonid Sigal; Michael Isard; Michael J. Black,,,anm2004.txt
+1,2004,paper,Human Gait Recognition,Rong Zhang; Christian Vogler; Dimitris N. Metaxas,,,anm2004.txt
+1,2004,paper,Outlier Rejection in Deformable Model Tracking,Siome Goldenstein; Christian Vogler; Jorge Stolfi; Vladimir Pavlovic; Dimitris N. Metaxas,,,anm2004.txt
+1,2004,paper,Articulated Motion Modeling for Activity Analysis,Jiang Gao; Robert T. Collins; Alexander G. Hauptmann; Howard D. Wactlar,,,anm2004.txt
+1,2004,paper,"Significance of Elastic Properties in Physics-Based Nonrigid Motion Modeling, A Numerical Sensitivity Analysis",Yong Zhang; Dmitry B. Goldgof; Sudeep Sarkar,,,anm2004.txt
+1,2004,paper,A Hierarchical Framework For High Resolution Facial Expression Tracking,Xiaolei Huang; Song Zhang; Yang Wang; Dimitris N. Metaxas; Dimitris Samaras,,,anm2004.txt
+1,2004,paper,Spline-based Motion Recovery for 3D Surfaces Using Nonrigid Shape Properties,Min Li; Chandra Kambhamettu; Maureen Stone,,,anm2004.txt
+1,2004,paper,Discontinuous Non-Rigid Motion Analysis of Sea Ice using C-Band Synthetic Aperture Radar Satellite Imagery,Mani Thomas; Cathleen A. Geiger; Chandra Kambhamettu,,,anm2004.txt
+1,2004,paper,Non-rigid motion estimation using the robust tensor method,Kannappan Palaniappan; Hai S. Jiang; Tobias I. Baskin,,,anm2004.txt

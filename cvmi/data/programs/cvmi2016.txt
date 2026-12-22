@@ -1,0 +1,16 @@
+# CVMI 2016, held with CVPR 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W27 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Spatially Aware Dictionary Learning and Coding for Fossil Pollen Identification | Shu Kong {Shu Kong Dblpcgxbbbeb}; Surangi Punyasena {Surangi Punyasena Dblpbiaxfjga}; Charless C. Fowlkes {Charless C. Fowlkes Dblpjaxebfh}
+Multi-view Multi-modal Feature Embedding for Endomicroscopy Mosaic Classification | Yun Gu {Yun Gu Dblpfexbahic}; Jie Yang {Jie Yang Dblpbcxbbjiyc}; Guang-Zhong Yang {Guang-Zhong Yang Dblpbexdgjd}
+Neuron Segmentation Based on CNN with Semi-Supervised Regularization | Kun Xu {Kun Xu Dblpcjxgjeiye}; Hang Su {Hang Su Dblpcgxfdhbyg}; Jun Zhu {Jun Zhu Dblpfaxcgeeyb}; Ji-Song Guan {Ji-Song Guan Dblpbjbxjecc}; Bo Zhang {Bo Zhang Dblpdgxccfjyba}
+3D Structure Modeling of Dense Capillaries by Multi-objects Tracking | Ryoma Bise {Ryoma Bise Dblpbcxjcce}; Imari Sato {Imari Sato Dblpjcxbaba}; Kentaro Kajiya {Kentaro Kajiya Dblpbjbxjdia}; Toyonobu Yamashita {Toyonobu Yamashita Dblpdhxhce}
+Analysing the Structure of Collagen Fibres in SBFSEM Images | Yassar Almutairi {Yassar Almutairi Dblpbghxjgic}; Timothy F. Cootes {Timothy F. Cootes Dblpccxejfj}; Karl Kadler {Karl Kadler Dblpbghxjhaj}
+Cluster Sensing Superpixel and Grouping | Rui Li {Rui Li Dblpjgxecicyfe}; Lu Fang {Lu Fang Dblpddxibbgyb}
+3D Convolutional Networks-Based Mitotic Event Detection in Time-Lapse Phase Contrast Microscopy Image Sequences of Stem Cell Populations | Weizhi Nie {Weizhi Nie Dblpbbjxiccd}; Wenhui Li {Wenhui Li Dblpjfxccbcyb}; Anan Liu {Anan Liu Dblpibxfhgf}; Tong Hao {Tong Hao Dblpifxihba}; Yuting Su {Yuting Su Dblpbaxhaddyb}
+Segmentation of Overlapping Cervical Cells in Microscopic Images with Superpixel Partitioning and Cell-Wise Contour Refinement | Hansang Lee {Hansang Lee Dblpbcjxeabi}; Junmo Kim {Junmo Kim Dblpeaxceayc}
+Unsupervised Segmentation of Cervical Cell Images Using Gaussian Mixture Model | Srikanth Ragothaman {Srikanth Ragothaman Dblpbjbxjdjb}; Sridharakumar Narasimhan {Sridharakumar Narasimhan Dblpfjxeeei}; Madivala G. Basavaraj {Madivala G. Basavaraj Dblpbjbxjdjf}; Rajan Dewar {Rajan Dewar Dblpbjbxjebg}
+ICORD: Intelligent Collection of Redundant Data - A Dynamic System for Crowdsourcing Cell Segmentations Accurately and Efficiently | Mehrnoosh Sameki {Mehrnoosh Sameki Dblpbfjxbccf}; Danna Gurari {Danna Gurari Dblpbbixjgjj}; Margrit Betke {Margrit Betke Dblpbxmargritbetke}
+Four Dimensional Image Registration for Intravital Microscopy | Chichen Fu {Chichen Fu Dblpbjbxjdja}; Neeraj Gadgil {Neeraj Gadgil Dblpbcgxedic}; Khalid K. Tahboub {Khalid K. Tahboub Dblpbfixjihd}; Paul Salama {Paul Salama Dblpsxpaulsalama}; Kenneth W. Dunn {Kenneth W. Dunn Dblpbbhxadaf}; Edward J. Delp {Edward J. Delp Dblpdxedwardjdelp}
+Methodology for Increasing the Measurement Accuracy of Image Features | Michael Majurski {Michael Majurski Dblpbfhxbgcb}; Joe Chalfoun {Joe Chalfoun Dblpabxbgj}; Steven P. Lund {Steven P. Lund Dblpbjbxjdji}; Peter Bajcsy {Peter Bajcsy Dblpeaxbcfa}; Mary Brady {Mary Brady Dblpdaxhfjh}

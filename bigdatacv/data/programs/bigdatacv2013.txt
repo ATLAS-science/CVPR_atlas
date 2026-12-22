@@ -1,0 +1,14 @@
+# BDCV 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W9 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Large Scale Medical Image Search via Unsupervised PCA Hashing | Xiang Yu {Xiang Yu Dblpbjxcefdyc}; Shaoting Zhang {Shaoting Zhang Dblpfdxdije}; Bo Liu {Bo Liu Dblpfixcghayf}; Lin Zhong {Lin Zhong Dblpchxcffcyc}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}
+Big Data Scalability Issues in WAAS | Jan Prokaj {Jan Prokaj Dblpfcxfgah}; Xuemei Zhao {Xuemei Zhao Dblpifxdgea}; Jongmoo Choi {Jongmoo Choi Dblpgbxeehg}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Iterative Reconstruction of Large Scenes Using Heterogeneous Feature Tracking | M. V. Rohith {M. V. Rohith Dblpiixbhgi}; Stephen Rhein {Stephen Rhein Dblpbebxbdac}; Guoyu Lu {Guoyu Lu Dblpbcaxijgcyb}; Scott Sorensen {Scott Sorensen Dblpbebxbchc}; Andrew R. Mahoney {Andrew R. Mahoney Dblpbebxbchg}; Hajo Eicken {Hajo Eicken Dblpbcjxjbfh}; G. Carleton Ray {G. Carleton Ray Dblpbebxbcih}; Chandra Kambhamettu {Chandra Kambhamettu Dblpehxehhd}
+Learning Regularized, Query-Dependent Bilinear Similarities for Large Scale Image Retrieval | Zhanghui Kuang {Zhanghui Kuang Dblpfdxbhah}; Jian Sun {Jian Sun Dblpgixejec}; Kwan-Yee Kenneth Wong {Kwan-Yee Kenneth Wong Dblpwxkwanyeekennethwong}
+Lost But Found? Harnessing the Internet for Photometric Completion | Pratyush Sahay {Pratyush Sahay Dblpbcgxaijj}; A. N. Rajagopalan {A. N. Rajagopalan Dblphdxdehd}
+Duplicate Discovery on 2 Billion Internet Images | Xin-Jing Wang {Xin-Jing Wang Dblpaaxfgcf}; Lei Zhang {Lei Zhang Dblpzxleizhang}; Ce Liu {Ce Liu Dblpgbxdjdhyb}
+Efficient Category Mining by Leveraging Instance Retrieval | Abhinav Goel {Abhinav Goel Dblpbcexcjbe}; Mayank Juneja {Mayank Juneja Dblpbcxbaief}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}
+Peak Valley Edge Patterns: A New Descriptor for Biomedical Image Indexing and Retrieval | Subrahmanyam Murala {Subrahmanyam Murala Dblpgbxbaiej}; Q. M. Jonathan Wu {Q. M. Jonathan Wu Dblpwxqmjonathanwu}
+Decoupling Sparse Coding with Fusion of Fisher Vectors and Scalable SVMs for Large-Scale Visual Recognition | Zhengping Ji {Zhengping Ji Dblpcexhcd}
+Exploiting Unlabeled Ages for Aging Pattern Analysis on a Large Database | Chao Zhang {Chao Zhang Dblpjexdabj}; Guodong Guo {Guodong Guo Dblpjcxefca}

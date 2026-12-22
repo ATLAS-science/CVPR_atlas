@@ -1,0 +1,5 @@
+# 3D from a Single Image 2015, held with CVPR 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W7 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3D object class detection in the wild | Bojan Pepik {Bojan Pepik Dblpbbhxehid}; Michael Stark {Michael Stark Dblpigxeajgyd}; Peter V. Gehler {Peter V. Gehler Dblphixbfac}; Tobias Ritschel {Tobias Ritschel Dblpicxcaa}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}

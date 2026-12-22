@@ -1,0 +1,67 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,MobileHumanPose: Toward Real-Time 3D Human Pose Estimation in Mobile Devices,Sangbum Choi; Seokeon Choi; Changick Kim,,,mai2021.txt
+1,2021,paper,AsymmNet: Towards Ultralight Convolution Neural Networks Using Asymmetrical Bottlenecks,Haojin Yang; Zhen Shen; Yucheng Zhao,,,mai2021.txt
+1,2021,paper,RSCA: Real-Time Segmentation-Based Context-Aware Scene Text Detection,Jiachen Li; Yuan Lin; Rongrong Liu; Chiu Man Ho; Humphrey Shi,,,mai2021.txt
+1,2021,paper,DeepShift: Towards Multiplication-Less Neural Networks,Mostafa Elhoushi; Zihao Chen; Farhan Shafiq; Ye Henry Tian; Joey Yiwei Li,,,mai2021.txt
+1,2021,paper,Real-Time Analogue Gauge Transcription on Mobile Phone,Ben Howells; James Charles; Roberto Cipolla,,,mai2021.txt
+1,2021,paper,Pseudo-IoU: Improving Label Assignment in Anchor-Free Object Detection,Jiachen Li; Bowen Cheng; Rogério Feris; Jinjun Xiong; Thomas S. Huang; Wen-Mei Hwu; Humphrey Shi,,,mai2021.txt
+1,2021,paper,Low Bandwidth Video-Chat Compression Using Deep Generative Models,Maxime Oquab; Pierre Stock; Daniel Haziza; Tao Xu; Peizhao Zhang; Onur Celebi; Yana Hasson; Patrick Labatut; Bobo Bose-Kolanu; Thibault Peyronel; Camille Couprie,,,mai2021.txt
+1,2021,paper,Stacked Deep Multi-Scale Hierarchical Network for Fast Bokeh Effect Rendering From a Single Image,Saikat Dutta; Sourya Dipta Das; Nisarg A. Shah; Anil Kumar Tiwari,,,mai2021.txt
+1,2021,paper,Layer Importance Estimation With Imprinting for Neural Network Quantization,Hongyang Liu; Sara Elkerdawy; Nilanjan Ray; Mostafa Elhoushi,,,mai2021.txt
+1,2021,paper,Computer Vision-Based Assistance System for the Visually Impaired Using Mobile Edge Artificial Intelligence,Jagadish K. Mahendran; Daniel T. Barry; Anita K. Nivedha; Suchendra M. Bhandarkar,,,mai2021.txt
+1,2021,paper,Real-Time Monocular Depth Estimation With Sparse Supervision on Mobile,Mehmet Kerim Yücel; Valia Dimaridou; Anastasios Drosou; Albert Saà-Garriga,,,mai2021.txt
+1,2021,paper,Filtering Empty Camera Trap Images in Embedded Systems,Fagner Cunha; Eulanda M. dos Santos; Raimundo S. Barreto; Juan Gabriel Colonna,,,mai2021.txt
+1,2021,paper,Do All MobileNets Quantize Poorly? Gaining Insights Into the Effect of Quantization on Depthwise Separable Convolutional Networks Through the Eyes of Multi-Scale Distributional Dynamics,Stone Yun; Alexander Wong,,,mai2021.txt
+1,2021,paper,Knowledge Distillation for Fast and Accurate Monocular Depth Estimation on Mobile Devices,Yiran Wang; Xingyi Li; Min Shi; Ke Xian; Zhiguo Cao,,,mai2021.txt
+1,2021,paper,A Simple Baseline for Fast and Accurate Depth Estimation on Mobile Devices,Ziyu Zhang; Yicheng Wang; Zilong Huang; Guozhong Luo; Gang Yu; Bin Fu,,,mai2021.txt
+1,2021,paper,Extremely Lightweight Quantization Robust Real-Time Single-Image Super Resolution for Mobile Devices,Mustafa Ayazoglu,,,mai2021.txt
+1,2021,paper,EVSRNet: Efficient Video Super-Resolution With Neural Architecture Search,Shaoli Liu; Chengjian Zheng; Kaidi Lu; Gao Si; Ning Wang; Bofei Wang; Diankai Zhang; Xiaofeng Zhang; Tianyu Xu,,,mai2021.txt
+1,2021,paper,CSAnet: High Speed Channel Spatial Attention Network for Mobile ISP,Ming-Chun Hsyu; Chih-Wei Liu; Chao-Hung Chen; Chao-Wei Chen; Wen-Chia Tsai,,,mai2021.txt
+1,2021,paper,Anchor-Based Plain Net for Mobile Image Super-Resolution,Zongcai Du; Jie Liu; Jie Tang; Gangshan Wu,,,mai2021.txt
+1,2021,paper,"Learned Smartphone ISP on Mobile NPUs With Deep Learning, Mobile AI 2021 Challenge: Report",Andrey Ignatov; Cheng-Ming Chiang; Hsien-Kai Kuo; Anastasia Sycheva; Radu Timofte,,,mai2021.txt
+1,2021,paper,"Fast Camera Image Denoising on Mobile GPUs With Deep Learning, Mobile AI 2021 Challenge: Report",Andrey Ignatov; Kim Byeoung-su; Radu Timofte; Angeline Pouget,,,mai2021.txt
+1,2021,paper,"Real-Time Quantized Image Super-Resolution on Mobile NPUs, Mobile AI 2021 Challenge: Report",Andrey Ignatov; Radu Timofte; Maurizio Denna; Abdel Younes,,,mai2021.txt
+1,2021,paper,"Real-Time Video Super-Resolution on Smartphones With Deep Learning, Mobile AI 2021 Challenge: Report",Andrey Ignatov; Andrés Romero; Heewon Kim; Radu Timofte,,,mai2021.txt
+1,2021,paper,"Fast and Accurate Single-Image Depth Estimation on Mobile Devices, Mobile AI 2021 Challenge: Report",Andrey Ignatov; Grigory Malivenko; David Plowman; Samarth Shukla; Radu Timofte,,,mai2021.txt
+1,2021,paper,"Fast and Accurate Quantized Camera Scene Detection on Smartphones, Mobile AI 2021 Challenge: Report",Andrey Ignatov; Grigory Malivenko; Radu Timofte,,,mai2021.txt
+1,2021,paper,Fast and Accurate Camera Scene Detection on Smartphones,Angeline Pouget; Sidharth Ramesh; Maximilian Giang; Ramithan Chandrapalan; Toni Tanner; Moritz Prussing; Radu Timofte; Andrey Ignatov,,,mai2021.txt
+2,2022,paper,PhoneDepth: A Dataset for Monocular Depth Estimation on Mobile Devices,Fausto Tapia Benavides; Andrey Ignatov; Radu Timofte,,,mai2022.txt
+2,2022,paper,An Efficient Hybrid Model for Low-light Image Enhancement in Mobile Devices,Zhicheng Fu; Miao Song; Chao Ma; Joe Nasti; Vivek Tyagi; Grant Lloyd; Wei Tang,,,mai2022.txt
+2,2022,paper,SMM-Conv: Scalar Matrix Multiplication with Zero Packing for Accelerated Convolution,Ofir Amir; Gil Ben-Artzi,,,mai2022.txt
+2,2022,paper,Update Compression for Deep Neural Networks on the Edge,Bo Chen; Ali Bakhshi; Gustavo Batista; Brian Wai-Him Ng; Tat-Jun Chin,,,mai2022.txt
+2,2022,paper,RenderSR: A Lightweight Super-Resolution Model for Mobile Gaming Upscaling,TingxingTim Dong; Hao Yan; Mayank Parasar; Raun Krisch,,,mai2022.txt
+3,2023,paper,VideoMatt: A Simple Baseline for Accessible Real-Time Video Matting,Jiachen Li; Marianna Ohanyan; Vidit Goel; Shant Navasardyan; Yunchao Wei; Humphrey Shi,,,mai2023.txt
+3,2023,paper,QuickSRNet: Plain Single-Image Super-Resolution Architecture for Faster Inference on Mobile Platforms,Guillaume Berger; Manik Dhingra; Antoine Mercier; Yashesh Savani; Sunny Panchal; Fatih Porikli,,,mai2023.txt
+3,2023,paper,Real-time Segmenting Human Portrait at Anywhere,Ruifeng Yuan; Yuhao Cheng; Yiqiang Yan; Haiyan Liu,,,mai2023.txt
+3,2023,paper,High-efficiency Device-Cloud Collaborative Transformer Model,Penghao Jiang; Ke Xin; Chunxi Li; Yinsi Zhou,,,mai2023.txt
+3,2023,paper,MobileViG: Graph-Based Sparse Attention for Mobile Vision Applications,Mustafa Munir; William Avery; Radu Marculescu,,,mai2023.txt
+3,2023,paper,DIFT: Dynamic Iterative Field Transforms for Memory Efficient Optical Flow,Risheek Garrepalli; Jisoo Jeong; Rajeswaran C. Ravindran; Jamie Menjay Lin; Fatih Porikli,,,mai2023.txt
+4,2024,paper,Scaling Graph Convolutions for Mobile Vision,William Avery; Mustafa Munir; Radu Marculescu,,,mai2024.txt
+4,2024,paper,End-to-End Neural Network Compression via l1/l2 Regularized Latency Surrogates,Anshul Nasery; Hardik Shah; Arun Sai Suggala; Prateek Jain,,,mai2024.txt
+4,2024,paper,CoDISP: Exploring Compressed Domain Camera ISP with RGB-guided Encoder,Molin Zhang; Soumendu Majee; Chengyu Wang; Seok-Jun Lee; Hamid R. Sheikh,,,mai2024.txt
+4,2024,paper,Efficient Skeleton-Based Action Recognition for Real-Time Embedded Systems,Nadhira Noor; Fabianaugie Jametoni; Jinbeom Kim; Hyunsu Hong; In Kyu Park,,,mai2024.txt
+5,2025,paper,ActNAS : Generating Efficient YOLO Models using Activation NAS,Sudhakar Sah; Ravish Kumar; Darshan C. Ganji; Ehsan Saboori,,,mai2025.txt
+5,2025,paper,Robust 6DoF Pose Estimation Against Depth Noise and a Comprehensive Evaluation on a Mobile Dataset,Zixun Huang; Keling Yao; Zhihao Zhao; Chuanyu Pan; Allen Y. Yang,,,mai2025.txt
+5,2025,paper,"RepFC: Universal Structural Reparametrization Block for High Performance, Lightweight Deep Neural Networks",Shambhavi Balamuthu Sampath; Judeson Anthony Fernando; Moritz Thoma; Nael Fasfous; Lukas Frickenstein; Pierpaolo Morì; Manoj Rohit Vemparala; Alexander Frickenstein; Ulf Schlichtmann; Walter Stechele,,,mai2025.txt
+5,2025,paper,PETAH: Parameter Efficient Task Adaptation for Hybrid Transformers,Maximilian Augustin; Syed Shakib Sarwar; Mostafa Elhoushi; Yuecheng Li; Sai Qian Zhang; Barbara De Salvo,,,mai2025.txt
+5,2025,paper,Learned Lightweight Smartphone ISP with Unpaired Data,Andrei Arhire; Radu Timofte,,,mai2025.txt
+5,2025,paper,Cycle Training with Semi-Supervised Domain Adaptation: Bridging Accuracy and Efficiency for Real-Time Mobile Scene Detection,Huu-Phong Phan-Nguyen; Anh Dao; Tien-Huy Nguyen; Tuan Quang; Huu-Loc Tran; Tinh-Anh Nguyen-Nhu; Huy-Thach Pham; Quan Nguyen; Hoang M. Le; Quang-Vinh Dinh,,,mai2025.txt
+5,2025,paper,FLAR-SVD: Fast and Latency-Aware Singular Value Decomposition for Model Compression,Moritz Thoma; Jorge Villasante; Emad Aghajanzadeh; Shambhavi Balamuthu Sampath; Pierpaolo Morì; Maximilian Groetzinger; Daniil Dylkin; Manoj Rohit Vemparala; Nael Fasfous; Alexander Frickenstein; Daniel Mueller-Gritschneder; Ulf Schlichtmann,,,mai2025.txt
+5,2025,paper,"Quantized Image Super-Resolution on Mobile NPUs, Mobile AI 2025 Challenge: Report",Andrey Ignatov; Georgy Perevozchikov; Radu Timofte; Zhiyu Zhang; Tianxiao Gao; Yukun Yang; Shiai Zhu; Shihao Wang; Kihwan Yoon; Ganzorig Gankhuyag; Hyeon-Cheol Moon; Taehyun Jeong; Yumi Kim; Suhyeon Lee; Jaehun Baek; Jinwoo Jeong; Eunjun Park; Jun Lee; Heejun Lee; Sungjei Kim; Dafeng Zhang; Yong Yang; Heo Myeong Cheol; Yonghyun Park; Jooho Jeong; Wontae Kim; Kanghwan Lee; Diankai Zhang; Biao Wu; Chengjian Zheng; Shaoli Liu; Si Gao; Ning Wang; Mingshen Wang; Zhao Zhang; Suiyi Zhao; Jinhan Guan; Bo Wang; Yan Luo,,,mai2025.txt
+5,2025,paper,"RGB Photo Enhancement on Mobile GPUs, Mobile AI 2025 Challenge: Report",Andrey Ignatov; Georgy Perevozchikov; Radu Timofte; Wu Pan; Song Wang; Dong Zhang; Zhao Ran; Xiaochen Li; Shichang Ju; Diankai Zhang; Biao Wu; Shaoli Liu; Si Gao; Chengjian Zheng; Ning Wang; Yi Feng; Cailu Wan; Xiangji Wu; Hailong Yan; Ao Li; Xiangtao Zhang; Zhe Liu; Ce Zhu; Le Zhang; Jinjie Zhou; Yang Lu; Feng Duo; Runhua Deng; Xuanyu Chen; Shuhui Xie; Guojie Xiao; Zhifeng Wang; Long Peng; Aiwen Jiang,,,mai2025.txt
+5,2025,paper,"Learned Smartphone ISP on Mobile GPUs, Mobile AI 2025 Challenge: Report",Andrey Ignatov; Georgy Perevozchikov; Radu Timofte; Cheng Li; Lian Liu; Jun Cao; Heng Sun; Wu Pan; Song Wang; Keqiang Yu; Shuo Liu; Hongqin He; Zhenhao Dong; Jianke Chen; Dejun Hao; Tingniao Wang; Xiaoqing Zhou; Dong Zhang; Chunxia Zhang; Jianguang He; Hailong Yan; Ao Li; Xiangtao Zhang; Zhe Liu; Ce Zhu; Le Zhang; Andrei Arhire; Junpyo Seo; Fen Xie; Xiuzhi Fang; Chen Wu; Zhangsheng Wang; Pengbo Zhang; Jiazi Huang,,,mai2025.txt
+5,2025,paper,CDVS: Compressed Domain On Device Memory Efficient 8K Video SlowMo,Jing Li; Chengyu Wang; Hamid R. Sheikh; Seok-Jun Lee,,,mai2025.txt
+5,2025,paper,Compressed Domain Multiframe Processing,Chengyu Wang; Jing Li; Saurabh Kumar; Seok-Jun Lee; Hamid R. Sheikh,,,mai2025.txt
+6,2026,paper,FastSHADE: Fast Self-augmented Hierarchical Asymmetric Denoising for Efficient Inference on Mobile Devices,Nikolay Falaleev,,,mai2026.txt
+6,2026,paper,Slimmable ConvNeXt: Width-Adaptive Inference for Efficient Multi-Device Deployment,Janek Haberer; Jon Eike Wilhelm; Olaf Landsiedel,,,mai2026.txt
+6,2026,paper,Real Image Denoising with Knowledge Distillation for High-Performance Mobile NPUs,Faraz Kayani; Sarmad Kayani; Asad Ahmed; Radu Timofte; Dmitry Ignatov,,,mai2026.txt
+6,2026,paper,EdgeDiT: Hardware-Aware Diffusion Transformers for Efficient On-Device Image Generation,Sravanth Kodavanti; Manjunath Arveti; Sowmya Vajrala; Srinivas Soumitri Miriyala; Vikram N R,,,mai2026.txt
+6,2026,paper,MobileAgeNet: Lightweight Facial Age Estimation for Mobile Deployment,Arun Kumar; Aswathy Baiju; Radu Timofte; Dmitry Ignatov,,,mai2026.txt
+6,2026,paper,RealisMobile: High-Fidelity Image Generation and Inference Acceleration System for Mobile Devices using Realistic Vision,Fan Li; Xiaotong Luo; Yuan Gao; Wenjun Zeng,,,mai2026.txt
+6,2026,paper,Accelerating On-Device LLM Inference via Activation-guided FFN Distillation on Raspberry Pi,HyeonCheol Moon; SungHyeon Bae; Jinwoo Jeong,,,mai2026.txt
+6,2026,paper,Efficient INT8 Single-Image Super-Resolution via Deployment-Aware Quantization and Teacher-Guided Training,Pham Phuong Nam Nguyen; Nam Tien Le; Thi Kim Trang Vo; Nhu Tinh Anh Nguyen,,,mai2026.txt
+6,2026,paper,Bridging the Training-Deployment Gap: Gated Encoding and Multi-Scale Refinement for Efficient Quantization-Aware Image Enhancement,Dat To Thanh; Nghia Nguyen Trong; Hoang Vo; Hieu Bui-Minh; Tinh-Anh Nguyen-Nhu,,,mai2026.txt
+6,2026,paper,Quantization with Unified Adaptive Distillation to enable multi-LoRA Based One-For-All Generative Vision Models on Edge,Sowmya Vajrala; Aakash Parmar; Prasanna R; Sravanth Kodavanti; Manjunath Arveti; Srinivas Soumitri Miriyala; Ashok Senapati,,,mai2026.txt
+6,2026,paper,RGB is (Almost) All You Need: Estimating Soil Parameters Using TerraMind,Agata M. Wijata; Bogdan Ruszczak; Adriana Niepala; Lukasz Tulczyjew; Agata Sage; Nicolas Longepe; Jakub Nalepa,,,mai2026.txt
+6,2026,paper,LiteBokeh: Compact Model for Real-time Bokeh Rendering,Biao Wu; Yaowei Guo; Si Gao; Shaoli Liu; Chengjian Zheng; Diankai Zhang; Ning Wang,,,mai2026.txt
+6,2026,paper,ZCLIP: Generalization-Aware Compression and Geometry-Preserving Continual Learning for Vision-Language Models on Edge Devices,Kaiqi Zhao; Yitao Chen,,,mai2026.txt

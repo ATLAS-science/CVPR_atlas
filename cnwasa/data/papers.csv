@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Event driven software architecture for multi-camera and distributed surveillance research systems,Roberto Vezzani; Rita Cucchiara,,,cnwasa2010.txt
+1,2010,paper,Traffic analysis with low frame rate camera networks,Tae Eun Choe; Mun Wai Lee; Niels Haering,,,cnwasa2010.txt
+1,2010,paper,Multiple instance learning from multiple cameras,Peter M. Roth; Christian Leistner; Armin Berger; Horst Bischof,,,cnwasa2010.txt
+1,2010,paper,"Design and implementation of a wide area, large-scale camera network",Thomas Kuo; Zefeng Ni; Carter De Leo; B. S. Manjunath,,,cnwasa2010.txt
+1,2010,paper,Distributed calibration of pan-tilt camera network using multi-layered belief propagation,Ayesha Choudhary; Gaurav Sharma; Santanu Chaudhury; Subhashis Banerjee,,,cnwasa2010.txt
+1,2010,paper,Rapidly Deployable Video Analysis Sensor units for wide area surveillance,Zeeshan Rasheed; Geoffrey Taylor; Li Yu; Mun Wai Lee; TeaEun Choe; Feng Guo; Asaad Hakeem; Krishnan Ramnath; M. Smith; Atul Kanaujia; D. Eubanks; Niels Haering,,,cnwasa2010.txt
+2,2011,paper,Tracking through scattered occlusion,Haggai Abramson; Shai Avidan,,,cnwasa2011.txt
+2,2011,paper,Learning multi-view correspondences from temporal coincidences,Christian Conrad; Alvaro Guevara; Rudolf Mester,,,cnwasa2011.txt
+2,2011,paper,Prioritized data transmission in airborne camera networks for wide area surveillance and image mosaicking,Daniel Wischounig-Strucl; M. Quartisch; Bernhard Rinner,,,cnwasa2011.txt
+2,2011,paper,Real-time airport security checkpoint surveillance using a camera network,Ziyan Wu; Richard J. Radke,,,cnwasa2011.txt
+2,2011,paper,A reasoning engine for intruders' localization in wide open areas using a network of cameras and RFIDs,Rita Cucchiara; Michele Fornaciari; Razia Haider; Federica Mandreoli; Riccardo Martoglia; Andrea Prati; Simona Sassatelli,,,cnwasa2011.txt
+2,2011,paper,Late fusion for person detection in camera networks,Martin Hofmann; Martin Kiechle; Gerhard Rigoll,,,cnwasa2011.txt
+2,2011,paper,Multimodal complex event detection framework for wide area surveillance,Himaanshu Gupta; Li Yu; Asaad Hakeem; Tae Eun Choe; Niels Haering; Michael E. Locasto,,,cnwasa2011.txt
+2,2011,paper,Person re-identification in multi-camera networks,Kai Jüngling; Christoph Bodensteiner; Michael Arens,,,cnwasa2011.txt
+2,2011,paper,Robust camera calibration tool for video surveillance camera in urban environment,Sung Chun Lee; Ramakant Nevatia,,,cnwasa2011.txt
+2,2011,paper,Leveraging social network information to recognize people,Mert Dikmen; Thomas S. Huang,,,cnwasa2011.txt
+3,2012,paper,Manifold-based fingerprinting for target identification,Kang-Yu Ni; Terrell Nathan Mundhenk; Kyungnam Kim; Yuri Owechko,,,cnwasa2012.txt
+3,2012,paper,Object browsing and searching in a camera network using graph models,Zefeng Ni; Jiejun Xu; B. S. Manjunath,,,cnwasa2012.txt
+3,2012,paper,Detecting and tracking all moving objects in wide-area aerial video,Thomas Pollard; Matthew Antone,,,cnwasa2012.txt
+3,2012,paper,2D and 3D visualization with dual-resolution for surveillance,Shen-Chi Chen; Chung-Yi Lee; Chih-Wei Lin; Iok-Long Chan; Yong-Sheng Chen; Sheng-Wen Shih; Yi-Ping Hung,,,cnwasa2012.txt
+3,2012,paper,Re-identify people in wide area camera network,Niki Martinel; Christian Micheloni,,,cnwasa2012.txt
+3,2012,paper,Tracking many vehicles in wide area aerial surveillance,Jan Prokaj; Xuemei Zhao; Gérard G. Medioni,,,cnwasa2012.txt
+3,2012,paper,Pixel-wise motion detection in persistent aerial video surveillance,Grace Vesom,,,cnwasa2012.txt
+3,2012,paper,Using scene features to improve wide-area video surveillance,Ziyan Wu; Richard J. Radke,,,cnwasa2012.txt
+3,2012,paper,Resource-aware configuration in smart camera networks,Bernhard Rinner; Bernhard Dieber; Lukas Esterle; Peter R. Lewis; Xin Yao,,,cnwasa2012.txt
+4,2013,paper,Exploring Structural Information and Fusing Multiple Features for Person Re-identification,Yang Hu; Shengcai Liao; Zhen Lei; Dong Yi; Stan Z. Li,,,cnwasa2013.txt
+4,2013,paper,Grouping Crowd-Sourced Mobile Videos for Cross-Camera Tracking,Nathan Frey; Matthew Antone,,,cnwasa2013.txt
+4,2013,paper,A Temporal Scheme for Fast Learning of Image-Patch Correspondences in Realistic Multi-camera Setups,Jens Eisenbach; Christian Conrad; Rudolf Mester,,,cnwasa2013.txt
+4,2013,paper,Target Trajectory Prediction in PTZ Camera Networks,Vahab Akbarzadeh; Christian Gagné; Marc Parizeau,,,cnwasa2013.txt
+4,2013,paper,Tracking in Wide Area Motion Imagery Using Phase Vector Fields,Varun Santhaseelan; Vijayan K. Asari,,,cnwasa2013.txt
+4,2013,paper,Tracking People across Multiple Non-overlapping RGB-D Sensors,Emilio J. Almazan; Graeme A. Jones,,,cnwasa2013.txt

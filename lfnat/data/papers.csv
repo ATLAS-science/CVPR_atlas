@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Linearizing the Plenoptic Space,Gregoire Nieto; Frederic Devernay; James L. Crowley,,,lfnat2017.txt
+1,2017,paper,Full BRDF Reconstruction Using CNNs from Partial Photometric Stereo-Light Field Data,Doris Antensteiner; Svorad Stolc,,,lfnat2017.txt
+1,2017,paper,Surface Normal Reconstruction from Specular Information in Light Field Data,Marcel Gutsche; Hendrik Schilling; Maximilian Diebold; Christoph Garbe,,,lfnat2017.txt
+1,2017,paper,Dataset and Pipeline for Multi-view Light-Field Video,Neus Sabater; Guillaume Boisson; Benoît Vandame; Paul Kerbiriou; Frederic Babon; Matthieu Hog; Remy Gendrot; Tristan Langlois; Olivier Bureller; Arno Schubert; Valerie Allié,,,lfnat2017.txt
+1,2017,paper,Light Field Convergency: Implicit Photometric Consistency on Transparent Surface,Yuta Ideguchi; Yuki Uranishi; Shunsuke Yoshimoto; Yoshihiro Kuroda; Osamu Oshiro,,,lfnat2017.txt
+1,2017,paper,Optimizing the Lens Selection Process for Multi-focus Plenoptic Cameras and Numerical Evaluation,Luca Palmieri; Reinhard Koch,,,lfnat2017.txt
+1,2017,paper,Underwater Image Dehazing with a Light Field Camera,Katherine A. Skinner; Matthew Johnson-Roberson,,,lfnat2017.txt
+1,2017,paper,Richardson-Lucy Deblurring for Moving Light Field Cameras,Donald G. Dansereau; Anders P. Eriksson; Jürgen Leitner,,,lfnat2017.txt
+1,2017,paper,A Taxonomy and Evaluation of Dense Light Field Depth Estimation Algorithms,Ole Johannsen; Katrin Honauer; Bastian Goldluecke; Anna Alperovich; Federica Battisti; Yunsu Bok; Michele Brizzi; Marco Carli; Gyeongmin Choe; Maximilian Diebold; Marcel Gutsche; Hae-Gon Jeon; In So Kweon; Jaesik Park; Jinsun Park; Hendrik Schilling; Hao Sheng; Lipeng Si; Michael Strecke; Antonin Sulc; Yu-Wing Tai; Qing Wang; Ting-Chun Wang; Sven Wanner; Zhang Xiong; Jingyi Yu; Shuo Zhang; Hao Zhu,,,lfnat2017.txt
+2,2023,paper,Light Field Synthesis from a Monocular Image using Variable LDI,Junhyeong Bak; In Kyu Park,,,lfnat2023.txt
+2,2023,paper,Toward Real-World Light Field Super-Resolution,Zeyu Xiao; Ruisheng Gao; Yutong Liu; Yueyi Zhang; Zhiwei Xiong,,,lfnat2023.txt
+2,2023,paper,Disentangling Local and Global Information for Light Field Depth Estimation,Xueting Yang; Junli Deng; Rongshan Chen; Ruixuan Cong; Wei Ke; Hao Sheng,,,lfnat2023.txt
+2,2023,paper,CNT-NeRF: Carbon Nanotube Forest Depth Layer Decomposition in SEM Imagery using Generative Adversarial Networks,Nguyen P. Nguyen; Ramakrishna Surya; Prasad Calyam; Kannappan Palaniappan; Matthew R. Maschmann; Filiz Bunyak,,,lfnat2023.txt
+2,2023,paper,EPI-Guided Cost Construction Network for Light Field Disparity Estimation,Tun Wang; Rongshan Chen; Ruixuan Cong; Da Yang; Zhenglong Cui; Fangping Li; Hao Sheng,,,lfnat2023.txt
+2,2023,paper,A Data-Driven Approach based on Dynamic Mode Decomposition for Efficient Encoding of Dynamic Light Fields,Joshitha Ravishankar; Sally Khaidem; Mansi Sharma,,,lfnat2023.txt
+2,2023,paper,Multi-view Semantic Information Guidance for Light Field Image Segmentation,Yiming Li; Ruixuan Cong; Sizhe Wang; Mingyuan Zhao; Yang Zhang; Fangping Li; Hao Sheng,,,lfnat2023.txt
+2,2023,paper,Implicit Epipolar Geometric Function based Light Field Continuous Angular Representation,Lin Zhong; Bangcheng Zong; Qiming Wang; Junle Yu; Wenhui Zhou,,,lfnat2023.txt
+2,2023,paper,LFNAT 2023 Challenge on Light Field Depth Estimation: Methods and Results,Hao Sheng; Yebin Liu; Jingyi Yu; Gaochang Wu; Wei Xiong; Ruixuan Cong; Rongshan Chen; Longzhao Guo; Yanlin Xie; Shuo Zhang; Song Chang; Youfang Lin; Wentao Chao; Xuechun Wang; Guanghui Wang; Fuqing Duan; Tun Wang; Da Yang; Zhenglong Cui; Sizhe Wang; Mingyuan Zhao; Qiong Wang; Qianyu Chen; Zhengyu Liang; Yingqian Wang; Jungang Yang; Xueting Yang; Junli Deng,,,lfnat2023.txt

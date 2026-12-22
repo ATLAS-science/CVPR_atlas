@@ -1,0 +1,81 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,"Face Recognition: Too Bias, or Not Too Bias?",Joseph P. Robinson; Gennady Livitz; Yann Henon; Can Qin; Yun Fu; Samson Timoner,,,tcv2020.txt
+1,2020,paper,SAM: The Sensitivity of Attribution Methods to Hyperparameters,Naman Bansal; Chirag Agarwal; Anh Nguyen,,,tcv2020.txt
+1,2020,paper,Revisiting the Evaluation of Uncertainty Estimation and Its Application to Explore Model Complexity-Uncertainty Trade-Off,Yukun Ding; Jinglan Liu; Jinjun Xiong; Yiyu Shi,,,tcv2020.txt
+1,2020,paper,An Analytical Framework for Trusted Machine Learning and Computer Vision Running with Blockchain,Tao Wang; Maggie Du; Xinmin Wu; Taiping He,,,tcv2020.txt
+1,2020,paper,Identity Preserve Transform: Understand What Activity Classification Models Have Learnt,Jialing Lyu; Weichao Qiu; Alan L. Yuille,,,tcv2020.txt
+1,2020,paper,Interpreting Interpretations: Organizing Attribution Methods by Criteria,Zifan Wang; Piotr Mardziel; Anupam Datta; Matt Fredrikson,,,tcv2020.txt
+1,2020,paper,Explaining Failure: Investigation of Surprise and Expectation in CNNs,Thomas Hartley; Kirill A. Sidorov; Christopher Willis; A. David Marshall,,,tcv2020.txt
+1,2020,paper,Enhancing Facial Data Diversity with Style-based Face Aging,Markos Georgopoulos; James Oldfield; Mihalis A. Nicolaou; Yannis Panagakis; Maja Pantic,,,tcv2020.txt
+1,2020,paper,Imparting Fairness to Pre-Trained Biased Representations,Bashir Sadeghi; Vishnu Naresh Boddeti,,,tcv2020.txt
+1,2020,paper,Exploring Racial Bias within Face Recognition via per-subject Adversarially-Enabled Data Augmentation,Seyma Yucer; Samet Akçay; Noura Al Moubayed; Toby P. Breckon,,,tcv2020.txt
+1,2020,paper,Minimizing Supervision in Multi-label Categorization,Rajat; Munender Varshney; Pravendra Singh; Vinay P. Namboodiri,,,tcv2020.txt
+1,2020,paper,DNDNet: Reconfiguring CNN for Adversarial Robustness,Akhil Goel; Akshay Agarwal; Mayank Vatsa; Richa Singh; Nalini K. Ratha,,,tcv2020.txt
+1,2020,paper,Score-CAM: Score-Weighted Visual Explanations for Convolutional Neural Networks,Haofan Wang; Zifan Wang; Mengnan Du; Fan Yang; Zijian Zhang; Sirui Ding; Piotr Mardziel; Xia Hu,,,tcv2020.txt
+1,2020,paper,On Privacy Preserving Anonymization of Finger-selfies,Aakarsh Malhotra; Saheb Chhabra; Mayank Vatsa; Richa Singh,,,tcv2020.txt
+1,2020,paper,Bias in Multimodal AI: Testbed for Fair Automatic Recruitment,Alejandro Peña; Ignacio Serna; Aythami Morales; Julian Fiérrez,,,tcv2020.txt
+1,2020,paper,Plug-And-Pipeline: Efficient Regularization for Single-Step Adversarial Training,Vivek B. S.; Ambareesh Revanur; Naveen Venkat; R. Venkatesh Babu,,,tcv2020.txt
+1,2020,paper,Attribute Aware Filter-Drop for Bias-Invariant Classification,Shruti Nagpal; Maneet Singh; Richa Singh; Mayank Vatsa,,,tcv2020.txt
+1,2020,paper,Privacy Enhanced Decision Tree Inference,Kanthi K. Sarpatwar; Nalini K. Ratha; Karthik Nandakumar; Karthikeyan Shanmugam; James T. Rayfield; Sharath Pankanti; Roman Vaculín,,,tcv2020.txt
+2,2021,paper,X-MAN: Explaining Multiple Sources of Anomalies in Video,Stanislaw Szymanowicz; James Charles; Roberto Cipolla,,,tcv2021.txt
+2,2021,paper,Explainable Deep Classification Models for Domain Generalization,Andrea Zunino; Sarah Adel Bargal; Riccardo Volpi; Mehrnoosh Sameki; Jianming Zhang; Stan Sclaroff; Vittorio Murino; Kate Saenko,,,tcv2021.txt
+2,2021,paper,Renofeation: A Simple Transfer Learning Method for Improved Adversarial Robustness,Ting-Wu Chin; Cha Zhang; Diana Marculescu,,,tcv2021.txt
+2,2021,paper,An Adversarial Approach for Explaining the Predictions of Deep Neural Networks,Arash Rahnama; Andrew Tseng,,,tcv2021.txt
+2,2021,paper,Estimating (and Fixing) the Effect of Face Obfuscation in Video Recognition,Matteo Tomei; Lorenzo Baraldi; Simone Bronzin; Rita Cucchiara,,,tcv2021.txt
+2,2021,paper,A Theoretical-Empirical Approach to Estimating Sample Complexity of DNNs,Devansh Bisla; Apoorva Nandini Saridena; Anna Choromanska,,,tcv2021.txt
+2,2021,paper,InfoScrub: Towards Attribute Privacy by Targeted Obfuscation,Hui-Po Wang; Tribhuvanesh Orekondy; Mario Fritz,,,tcv2021.txt
+2,2021,paper,Sample-Free White-Box Out-of-Distribution Detection for Deep Learning,Jean-Michel Begon; Pierre Geurts,,,tcv2021.txt
+2,2021,paper,MLCapsule: Guarded Offline Deployment of Machine Learning as a Service,Lucjan Hanzlik; Yang Zhang; Kathrin Grosse; Ahmed Salem; Maximilian Augustin; Michael Backes; Mario Fritz,,,tcv2021.txt
+2,2021,paper,Towards Fair Federated Learning With Zero-Shot Data Augmentation,Weituo Hao; Mostafa El-Khamy; Jungwon Lee; Jianyi Zhang; Kevin J. Liang; Changyou Chen; Lawrence Carin,,,tcv2021.txt
+2,2021,paper,A Mathematical Analysis of Learning Loss for Active Learning in Regression,Megh Shukla; Shuaib Ahmed,,,tcv2021.txt
+2,2021,paper,A Watermarking-Based Framework for Protecting Deep Image Classifiers Against Adversarial Attacks,Chen Sun; En-Hui Yang,,,tcv2021.txt
+3,2022,paper,OPAD: An Optimized Policy-based Active Learning Framework for Document Content Analysis,Sumit Shekhar; Bhanu Prakash Reddy Guda; Ashutosh Chaubey; Ishan Jindal; Avneet Jain,,,tcv2022.txt
+3,2022,paper,Class-wise Thresholding for Robust Out-of-Distribution Detection,Matteo Guarrera; Baihong Jin; Tung-Wei Lin; Maria A. Zuluaga; Yuxin Chen; Alberto L. Sangiovanni-Vincentelli,,,tcv2022.txt
+3,2022,paper,Doppelgänger Saliency: Towards More Ethical Person Re-Identification,Brandon Richard Webster; Brian Hu; Keith Fieldhouse; Anthony Hoogs,,,tcv2022.txt
+3,2022,paper,DeSI: Deepfake Source Identifier for Social Media,Kartik Narayan; Harsh Agarwal; Surbhi Mittal; Kartik Thakral; Suman Kundu; Mayank Vatsa; Richa Singh,,,tcv2022.txt
+3,2022,paper,Visual Domain Bridge: A source-free domain adaptation for cross-domain few-shot learning,Moslem Yazdanpanah; Parham Moradi,,,tcv2022.txt
+3,2022,paper,Pyramidal Attention for Saliency Detection,Tanveer Hussain; Abbas Anwar; Saeed Anwar; Lars Petersson; Sung Wook Baik,,,tcv2022.txt
+3,2022,paper,Is Neuron Coverage Needed to Make Person Detection More Robust?,Svetlana Pavlitskaya; Siyar Yikmis; J. Marius Zöllner,,,tcv2022.txt
+3,2022,paper,Epistemic Uncertainty-Weighted Loss for Visual Bias Mitigation,Rebecca S. Stone; Nishant Ravikumar; Andrew J. Bulpitt; David C. Hogg,,,tcv2022.txt
+3,2022,paper,Color Invariant Skin Segmentation,Han Xu; Abhijit Sarkar; A. Lynn Abbott,,,tcv2022.txt
+3,2022,paper,Segmenting across places: The need for fair transfer learning with satellite imagery,Miao Zhang; Harvineet Singh; Lazarus Chok; Rumi Chunara,,,tcv2022.txt
+3,2022,paper,An Examination of Bias of Facial Analysis based BMI Prediction Models,Hera Siddiqui; Ajita Rattani; Karl Ricanek; Twyla J. Hill,,,tcv2022.txt
+3,2022,paper,medXGAN: Visual Explanations for Medical Classifiers through a Generative Latent Space,Amil Dravid; Florian Schiffers; Boqing Gong; Aggelos K. Katsaggelos,,,tcv2022.txt
+4,2023,paper,Learning unbiased classifiers from biased data with meta-learning,Ruggero Ragonesi; Pietro Morerio; Vittorio Murino,,,tcv2023.txt
+4,2023,paper,"The Casual Conversations v2 Dataset : A diverse, large benchmark for measuring fairness and robustness in audio/vision/speech models",Bilal Porgali; Vítor Albiero; Jordan Ryda; Cristian Canton-Ferrer; Caner Hazirbas,,,tcv2023.txt
+4,2023,paper,Schrödinger's Camera: First Steps Towards a Quantum-Based Privacy Preserving Camera,Hannah Kirkland; Sanjeev J. Koppal,,,tcv2023.txt
+4,2023,paper,Robustness Against Gradient based Attacks through Cost Effective Network Fine-Tuning,Akshay Agarwal; Nalini K. Ratha; Richa Singh; Mayank Vatsa,,,tcv2023.txt
+4,2023,paper,Gradient Attention Balance Network: Mitigating Face Recognition Racial Bias via Gradient Attention,Linzhi Huang; Mei Wang; Jiahao Liang; Weihong Deng; Hongzhi Shi; Dongchao Wen; Yingjie Zhang; Jian Zhao,,,tcv2023.txt
+4,2023,paper,Estimating and Maximizing Mutual Information for Knowledge Distillation,Aman Shrivastava; Yanjun Qi; Vicente Ordonez,,,tcv2023.txt
+4,2023,paper,Synthetic Sample Selection for Generalized Zero-Shot Learning,Shreyank N. Gowda,,,tcv2023.txt
+4,2023,paper,MMRNet: Improving Reliability for Multimodal Object Detection and Segmentation for Bin Picking via Multimodal Redundancy,Yuhao Chen; Hayden Gunraj; E. Zhixuan Zeng; Robbie Meyer; Maximilian Gilles; Alexander Wong,,,tcv2023.txt
+5,2024,paper,Towards Explainable Visual Vessel Recognition Using Fine-Grained Classification and Image Retrieval,Heiko Karus; Friedhelm Schwenker; Michael Munz; Michael Teutsch,,,tcv2024.txt
+5,2024,paper,Towards Efficient Machine Unlearning with Data Augmentation: Guided Loss-Increasing (GLI) to Prevent the Catastrophic Model Utility Drop,Dasol Choi; Soora Choi; Eunsun Lee; Jinwoo Seo; Dongbin Na,,,tcv2024.txt
+5,2024,paper,Enforcing Conditional Independence for Fair Representation Learning and Causal Image Generation,Jensen Hwa; Qingyu Zhao; Aditya Lahiri; Adnan Masood; Babak Salimi; Ehsan Adeli,,,tcv2024.txt
+5,2024,paper,Improving the Robustness of 3D Human Pose Estimation: A Benchmark Dataset and Learning from Noisy Input,Trung-Hieu Hoang; Mona Zehni; Huy Phan; Duc Minh Vo; Minh N. Do,,,tcv2024.txt
+5,2024,paper,DIA: Diffusion based Inverse Network Attack on Collaborative Inference,Dake Chen; Shiduo Li; Yuke Zhang; Chenghao Li; Souvik Kundu; Peter A. Beerel,,,tcv2024.txt
+5,2024,paper,ReweightOOD: Loss Reweighting for Distance-based OOD Detection,Sudarshan Regmi; Bibek Panthi; Yifei Ming; Prashnna K. Gyawali; Danail Stoyanov; Binod Bhattarai,,,tcv2024.txt
+5,2024,paper,Our Deep CNN Face Matchers Have Developed Achromatopsia,Aman Bhatta; Domingo Mery; Haiyu Wu; Joyce Annan; Michael C. King; Kevin W. Bowyer,,,tcv2024.txt
+5,2024,paper,T2FNorm: Train-time Feature Normalization for OOD Detection in Image Classification,Sudarshan Regmi; Bibek Panthi; Sakar Dotel; Prashnna K. Gyawali; Danail Stoyanov; Binod Bhattarai,,,tcv2024.txt
+5,2024,paper,Fractals as Pre-training Datasets for Anomaly Detection and Localization,Cynthia Ifeyinwa Ugwu; Sofia Casarin; Oswald Lanz,,,tcv2024.txt
+5,2024,paper,Test-time Assessment of a Model's Performance on Unseen Domains via Optimal Transport,Akshay Mehra; Yunbei Zhang; Jihun Hamm,,,tcv2024.txt
+5,2024,paper,Robust and Explainable Fine-Grained Visual Classification with Transfer Learning: A Dual-Carriageway Framework,Zheming Zuo; Joseph Smith; Jonathan Stonehouse; Boguslaw Obara,,,tcv2024.txt
+5,2024,paper,Practical Region-level Attack against Segment Anything Models,Yifan Shen; Zhengyuan Li; Gang Wang,,,tcv2024.txt
+5,2024,paper,SkipPLUS: Skip the First Few Layers to Better Explain Vision Transformers,Faridoun Mehri; Mohsen Fayyaz; Mahdieh Soleymani Baghshah; Mohammad Taher Pilehvar,,,tcv2024.txt
+5,2024,paper,AR-CP: Uncertainty-Aware Perception in Adverse Conditions with Conformal Prediction and Augmented Reality For Assisted Driving,Achref Doula; Max Mühlhäuser; Alejandro Sánchez Guinea,,,tcv2024.txt
+5,2024,paper,Fast-NTK: Parameter-Efficient Unlearning for Large-Scale Models,Guihong Li; Hsiang Hsu; Chun-Fu Richard Chen; Radu Marculescu,,,tcv2024.txt
+5,2024,paper,Mitigating Bias Using Model-Agnostic Data Attribution,Sander De Coninck; Sam Leroux; Pieter Simoens,,,tcv2024.txt
+5,2024,paper,RLNet: Robust Linearized Networks for Efficient Private Inference,Sreetama Sarkar; Souvik Kundu; Peter A. Beerel,,,tcv2024.txt
+5,2024,paper,Data-free Defense of Black Box Models Against Adversarial Attacks,Gaurav Kumar Nayak; Inder Khatri; Ruchit Rawal; Anirban Chakraborty,,,tcv2024.txt
+6,2025,paper,Towards Trustworthy Autonomous Vehicles with Vision-Language Models Under Targeted and Untargeted Adversarial Attacks,Awal Ahmed Fime; Md. Zarif Hossain; Saika Zaman; Abdur Rahman Bin Shahid; Ahmed Imteaj,,,tcv2025.txt
+6,2025,paper,Classification Drives Geographic Bias in Street Scene Segmentation,Rahul Nair; Bhanu Tokas; Gabriel Tseng; Esther Rolf; Hannah Kerner,,,tcv2025.txt
+6,2025,paper,Bridging Detection and Re-identification: Evaluating Trustworthiness and Error Propagation in Face Recognition Pipelines,Kuan Yew Leong; Jaeseung Han,,,tcv2025.txt
+6,2025,paper,EigenLoRAx: Recycling Adapters to Find Principal Subspaces for Resource-Efficient Adaptation and Inference,Prakhar Kaushik; Ankit Vaidya; Shravan Chaudhari; Alan L. Yuille,,,tcv2025.txt
+6,2025,paper,Intriguing Properties of Robust Classification,Bernd Prach; Christoph H. Lampert,,,tcv2025.txt
+6,2025,paper,A Large-Scale Analysis on Contextual Self-Supervised Video Representation Learning,Akash Kumar; Ashlesha Kumar; Vibhav Vineet; Yogesh S. Rawat,,,tcv2025.txt
+6,2025,paper,Is Temporal Prompting All We Need For Limited Labeled Action Recognition?,Shreyank N. Gowda; Boyan Gao; Xiao Gu; Xiao-Bo Jin,,,tcv2025.txt
+6,2025,paper,Optimising Vision Transformer Performance on Limited Datasets: A Multi-Gradient Approach,Mohsin Ali; Haider Raza; John Q. Gan; Muhammad Haris,,,tcv2025.txt
+6,2025,paper,Defending Against Transfer-Based Adversarial Attacks Using SVD-Driven Feature Evolution,Xinlei Liu; Tao Hu; Peng Yi; Qingtao Pan; Hailong Ma; Yiming Jiang; Baolin Li,,,tcv2025.txt
+6,2025,paper,Coordinated Robustness Evaluation Framework for Vision-Language Models,Ashwin Ramesh Babu; Sajad Mousavi; Vineet Gundecha; Sahand Ghorbanpour; Avisek Naug; Antonio Guillen; Ricardo Luna; Soumyendu Sarkar,,,tcv2025.txt
+6,2025,paper,ProtoPatchNet: An Interpretable Patch-Based Prototypical Network,Mohana Singh; Vivek B. S.; Jayavardhana Gubbi; R. Venkatesh Babu,,,tcv2025.txt
+6,2025,paper,Balancing Privacy and Action Performance: A Penalty-Driven Approach to Image Anonymization,Nazia Aslam; Kamal Nasrollahi,,,tcv2025.txt
