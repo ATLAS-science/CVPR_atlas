@@ -1,0 +1,11 @@
+# Vision Meets Cognition 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W1 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+What Will I Do Next? The Intention from Motion Experiment | Andrea Zunino {Andrea Zunino Dblpbhgxbace}; Jacopo Cavazza {Jacopo Cavazza Dblpbhjxcbdj}; Atesh Koul {Atesh Koul Dblpbiaxfeeb}; Andrea Cavallo {Andrea Cavallo Dblpjexbbcda}; Cristina Becchio {Cristina Becchio Dblpbaxicgh}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+The Role of Synchronic Causal Conditions in Visual Knowledge Learning | Seng-Beng Ho {Seng-Beng Ho Dblpjdxjdic}
+Joint 3D Human Motion Capture and Physical Analysis from Monocular Videos | Petrissa Zell {Petrissa Zell Dblpbgjxbcbj}; Bastian Wandt {Bastian Wandt Dblpbgjxjbdf}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}
+Attention-Based Natural Language Person Retrieval | Tao Zhou {Tao Zhou Dblpjixeefa}; Muhao Chen {Muhao Chen Dblpbhdxcgai}; Jie Yu {Jie Yu Dblphexdedh}; Demetri Terzopoulos {Demetri Terzopoulos Dblpifxehdi}
+AcFR: Active Face Recognition Using Convolutional Neural Networks | Masaki Nakada {Masaki Nakada Dblpbgbxidcj}; Han Wang {Han Wang Dblpghxbhhb}; Demetri Terzopoulos {Demetri Terzopoulos Dblpifxehdi}
+Automated Layout Synthesis and Visualization from Images of Interior or Exterior Spaces | Tomer Weiss {Tomer Weiss Dblpcafxdjgj}; Masaki Nakada {Masaki Nakada Dblpbgbxidcj}; Demetri Terzopoulos {Demetri Terzopoulos Dblpifxehdi}
+Inferring Hidden Statuses and Actions in Video by Causal Reasoning | Amy Sue Fire {Amy Sue Fire Dblpbdixfgbd}; Song-Chun Zhu {Song-Chun Zhu Dblpbaxbadbd}

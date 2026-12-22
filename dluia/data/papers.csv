@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Exploring the Utility of Self-Supervised Pretraining Strategies for the Detection of Absent Lung Sliding in M-Mode Lung Ultrasound,Blake VanBerlo; Brian Li; Alexander Wong; Jesse Hoey; Robert Arntfield,,,dluia2023.txt
+1,2023,paper,Self-Supervised Learning for Accurate Liver View Classification in Ultrasound Images with Minimal Labeled Data,Abder-Rahman Ali; Anthony E. Samir; Peng Guo,,,dluia2023.txt
+1,2023,paper,A deep learning-based approach to increase efficiency in the acquisition of ultrasonic non-destructive testing datasets,Nick Luiken; Matteo Ravasi,,,dluia2023.txt
+1,2023,paper,Deep Learning Video Classification of Lung Ultrasound Features Associated with Pneumonia,Daniel E. Shea; Sourabh Kulhare; Rachel Millin; Zohreh Laverriere; Courosh Mehanian; Charles B. Delahunt; Dipayan Banik; Xinliang Zheng; Meihua Zhu; Ye Ji; Travis Ostbye; Martha-Marie S. Mehanian; Atinuke Uwajeh; Adeseye M. Akinsete; Fen Wang; Matthew P. Horning,,,dluia2023.txt
+1,2023,paper,Image Inpainting with Hypergraphs for Resolution Improvement in Scanning Acoustic Microscopy,Ayush Somani; Pragyan Banerjee; Krishna Agarwal; Manu Rastogi; Dilip K. Prasad; Anowarul Habib,,,dluia2023.txt

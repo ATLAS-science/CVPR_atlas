@@ -1,0 +1,14 @@
+# CNWASA 2011, held with CVPR 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Tracking through scattered occlusion | Haggai Abramson {Haggai Abramson Dblpdbaxfhcb}; Shai Avidan {Shai Avidan Dblpacxgbh}
+Learning multi-view correspondences from temporal coincidences | Christian Conrad {Christian Conrad Dblpfgxchei}; Alvaro Guevara {Alvaro Guevara Dblpdbxjfjg}; Rudolf Mester {Rudolf Mester Dblpaexchch}
+Prioritized data transmission in airborne camera networks for wide area surveillance and image mosaicking | Daniel Wischounig-Strucl {Daniel Wischounig-Strucl Dblpbjxihcg}; M. Quartisch {M. Quartisch Dblpbhcxcced}; Bernhard Rinner {Bernhard Rinner Dblpbixdcig}
+Real-time airport security checkpoint surveillance using a camera network | Ziyan Wu {Ziyan Wu Dblpgjxhciiyb}; Richard J. Radke {Richard J. Radke Dblpcbxdfg}
+A reasoning engine for intruders' localization in wide open areas using a network of cameras and RFIDs | Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}; Michele Fornaciari {Michele Fornaciari Dblpafxjgig}; Razia Haider {Razia Haider Dblpfixfjeg}; Federica Mandreoli {Federica Mandreoli Dblpbjxehjh}; Riccardo Martoglia {Riccardo Martoglia Dblpmxriccardomartoglia}; Andrea Prati {Andrea Prati Dblppxandreaprati}; Simona Sassatelli {Simona Sassatelli Dblpefxjcc}
+Late fusion for person detection in camera networks | Martin Hofmann {Martin Hofmann Dblphxmartinhofmannbb}; Martin Kiechle {Martin Kiechle Dblpgcxbbefe}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}
+Multimodal complex event detection framework for wide area surveillance | Himaanshu Gupta {Himaanshu Gupta Dblpfdxfgcg}; Li Yu {Li Yu Dblphaxfjbd}; Asaad Hakeem {Asaad Hakeem Dblpddxfcbh}; Tae Eun Choe {Tae Eun Choe Dblpehxefij}; Niels Haering {Niels Haering Dblpicxfafa}; Michael E. Locasto {Michael E. Locasto Dblplxmichaelelocasto}
+Person re-identification in multi-camera networks | Kai Jüngling {Kai Jüngling Dblpddxiiee}; Christoph Bodensteiner {Christoph Bodensteiner Dblpahxbcgb}; Michael Arens {Michael Arens Dblpgjxfdjb}
+Robust camera calibration tool for video surveillance camera in urban environment | Sung Chun Lee {Sung Chun Lee Dblpadxbbjj}; Ramakant Nevatia {Ramakant Nevatia Dblpnxramakantnevatia}
+Leveraging social network information to recognize people | Mert Dikmen {Mert Dikmen Dblpigxhacb}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}

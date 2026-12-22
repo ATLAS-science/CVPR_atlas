@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,"Human pose estimation from a single view point, real-time range sensor",Matheen Siddiqui; Gérard G. Medioni,,,cvcg2010.txt
+1,2010,paper,Fast and robust CAMShift tracking,D. Exner; Erich Bruns; Daniel Kurz; Anselm Grundhöfer; Oliver Bimber,,,cvcg2010.txt
+1,2010,paper,Automatic seamless video mosaic from webcams using LSF techniques,Kondela Solo Emmanuel; Dong Jun Huang,,,cvcg2010.txt
+1,2010,paper,FlowGames,Jakob Santner; Manuel Werlberger; Thomas Mauthner; Wolfgang Paier; Horst Bischof,,,cvcg2010.txt
+1,2010,paper,Sparse representations for facial expressions recognition via l1 optimization,Stefanos Zafeiriou; Maria Petrou,,,cvcg2010.txt
+1,2010,paper,Real-Time 3D multi-person tracking using Monte Carlo Surface Sampling,Cristian Canton-Ferrer; Josep R. Casas; Montse Pardàs,,,cvcg2010.txt
+1,2010,paper,Image quality assessment using a rotated Gaussian discrimination function,Bobby Geary; Christos Grecos,,,cvcg2010.txt
+1,2010,paper,Automatic change detection in an indoor environment,Hussein Al-Khateeb; Maria Petrou,,,cvcg2010.txt
+1,2010,paper,Dense photometric stereo reconstruction on many core GPUs,Andreas Varnavas; Vasileios Argyriou; Jeffrey Ng; Anil A. Bharath,,,cvcg2010.txt
+1,2010,paper,Immersive and perceptual human-computer interaction using computer vision techniques,Jinchang Ren; Theodore Vlachos; Vasileios Argyriou,,,cvcg2010.txt
+1,2010,paper,Action recognition by employing combined directional motion history and energy images,Md. Atiqur Rahman Ahad; Joo Kooi Tan; Hyoungseop Kim; Seiji Ishikawa,,,cvcg2010.txt
+2,2011,paper,Analysis of patterns of motor behavior in gamers with down syndrome,Jeremy Svendsen; Alexandra Branzan Albu; Naznin Virji-Babul,,,cvcg2011.txt
+2,2011,paper,Wii Remote calibration using the sensor bar,Alparslan Yildiz; Abdullah Akay; Yusuf Sinan Akgül,,,cvcg2011.txt
+2,2011,paper,"Using eye gaze, head pose, and facial expression for personalized non-player character interaction",Michael Reale; Peng Liu; Lijun Yin,,,cvcg2011.txt
+2,2011,paper,Approximate partitioning of observations in hierarchical particle filter body tracking,Adolfo López-Mendez; Marcel Alcoverro; Montse Pardàs; Josep R. Casas,,,cvcg2011.txt
+3,2012,paper,Gamesourcing to acquire labeled human pose estimation data,Richard Souvenir; Ayman Hajja; Scott Spurlock,,,cvcg2012.txt
+3,2012,paper,G3D: A gaming action dataset and real time action recognition evaluation framework,Victoria Bloom; Dimitrios Makris; Vasileios Argyriou,,,cvcg2012.txt
+3,2012,paper,Computer vision based assessment of hand-eye coordination in young gamers: A baseline approach,Jeremy Svendsen; Trevor Beugeling; Alexandra Branzan Albu,,,cvcg2012.txt
+3,2012,paper,Reinforcement learning based visual attention with application to face detection,Benjamin Goodrich; Itamar Arel,,,cvcg2012.txt

@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Collective Activity Detection Using Hinge-loss Markov Random Fields,Ben London; Sameh Khamis; Stephen H. Bach; Bert Huang; Lise Getoor; Larry S. Davis,,,splui2013.txt
+1,2013,paper,Accelerated Training of Linear Object Detectors,Charles Dubout; François Fleuret,,,splui2013.txt
+1,2013,paper,Hierarchical Feature Pooling with Structure Learning: A New Method for Pedestrian Detection,Xiaoyu Wang; Liangliang Cao; Rogério Schmidt Feris; Ankur Datta; Tony X. Han,,,splui2013.txt

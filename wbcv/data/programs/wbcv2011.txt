@@ -1,0 +1,14 @@
+# WBCV 2011, held with CVPR 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fast, recurrent, attentional modulation improves saliency representation and scene recognition | Xun Shi {Xun Shi Dblpaixigfc}; Neil D. B. Bruce {Neil D. B. Bruce Dblpaaxfiei}; John K. Tsotsos {John K. Tsotsos Dblptxjohnktsotsos}
+3D Saliency maps | Fiora Pirri {Fiora Pirri Dblppxfiorapirri}; Matia Pizzoli {Matia Pizzoli Dblpijxheeg}; Daniele Rigato {Daniele Rigato Dblpdccxgefe}; Redjan Shabani {Redjan Shabani Dblpdccxgfhj}
+Automatic initialization and tracking using attentional mechanisms | Vijay Mahadevan {Vijay Mahadevan Dblpedxcdcb}; Nuno Vasconcelos {Nuno Vasconcelos Dblphixeiag}
+A unified CSF-based framework for edge detection and edge visibility | K. Joulan {K. Joulan Dblpbhcxccei}; Nicolas Hautière {Nicolas Hautière Dblphxhautiere}; Roland Brémond {Roland Brémond Dblpghxfecb}
+Biologically plausible detection of amorphous objects in the wild | Sunhyoung Han {Sunhyoung Han Dblphgxecj}; Nuno Vasconcelos {Nuno Vasconcelos Dblphixeiag}
+Spatio-chromatic decorrelation by shift-invariant filtering | Matthew A. Brown {Matthew A. Brown Dblpjdxjjii}; Sabine Süsstrunk {Sabine Süsstrunk Dblpsxssusstrunk}; Pascal Fua {Pascal Fua Dblpfxpfua}
+Scaling up biologically-inspired computer vision: A case study in unconstrained face recognition on facebook | Nicolas Pinto {Nicolas Pinto Dblpajxhfii}; Zak Stone {Zak Stone Dblpbccxebci}; Todd E. Zickler {Todd E. Zickler Dblpddxcchj}; David D. Cox {David D. Cox Dblpeixhgfj}
+Subspace analysis of arbitrarily many linear filter responses with an application to face tracking | Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Georgios Tzimiropoulos {Georgios Tzimiropoulos Dblpadxdchd}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Action spotting exploiting the frequency domain | Irene Kotsia {Irene Kotsia Dblpjdxbcbh}; Vasileios Argyriou {Vasileios Argyriou Dblpdcxeih}
+Biologically inspired template matching using scene context | Changxin Gao {Changxin Gao Dblpjjxhegd}; Nong Sang {Nong Sang Dblpbaxbfef}

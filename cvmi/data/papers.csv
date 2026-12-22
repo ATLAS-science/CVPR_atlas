@@ -1,0 +1,124 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Spatially Aware Dictionary Learning and Coding for Fossil Pollen Identification,Shu Kong; Surangi Punyasena; Charless C. Fowlkes,,,cvmi2016.txt
+1,2016,paper,Multi-view Multi-modal Feature Embedding for Endomicroscopy Mosaic Classification,Yun Gu; Jie Yang; Guang-Zhong Yang,,,cvmi2016.txt
+1,2016,paper,Neuron Segmentation Based on CNN with Semi-Supervised Regularization,Kun Xu; Hang Su; Jun Zhu; Ji-Song Guan; Bo Zhang,,,cvmi2016.txt
+1,2016,paper,3D Structure Modeling of Dense Capillaries by Multi-objects Tracking,Ryoma Bise; Imari Sato; Kentaro Kajiya; Toyonobu Yamashita,,,cvmi2016.txt
+1,2016,paper,Analysing the Structure of Collagen Fibres in SBFSEM Images,Yassar Almutairi; Timothy F. Cootes; Karl Kadler,,,cvmi2016.txt
+1,2016,paper,Cluster Sensing Superpixel and Grouping,Rui Li; Lu Fang,,,cvmi2016.txt
+1,2016,paper,3D Convolutional Networks-Based Mitotic Event Detection in Time-Lapse Phase Contrast Microscopy Image Sequences of Stem Cell Populations,Weizhi Nie; Wenhui Li; Anan Liu; Tong Hao; Yuting Su,,,cvmi2016.txt
+1,2016,paper,Segmentation of Overlapping Cervical Cells in Microscopic Images with Superpixel Partitioning and Cell-Wise Contour Refinement,Hansang Lee; Junmo Kim,,,cvmi2016.txt
+1,2016,paper,Unsupervised Segmentation of Cervical Cell Images Using Gaussian Mixture Model,Srikanth Ragothaman; Sridharakumar Narasimhan; Madivala G. Basavaraj; Rajan Dewar,,,cvmi2016.txt
+1,2016,paper,ICORD: Intelligent Collection of Redundant Data - A Dynamic System for Crowdsourcing Cell Segmentations Accurately and Efficiently,Mehrnoosh Sameki; Danna Gurari; Margrit Betke,,,cvmi2016.txt
+1,2016,paper,Four Dimensional Image Registration for Intravital Microscopy,Chichen Fu; Neeraj Gadgil; Khalid K. Tahboub; Paul Salama; Kenneth W. Dunn; Edward J. Delp,,,cvmi2016.txt
+1,2016,paper,Methodology for Increasing the Measurement Accuracy of Image Features,Michael Majurski; Joe Chalfoun; Steven P. Lund; Peter Bajcsy; Mary Brady,,,cvmi2016.txt
+2,2017,paper,CNN Based Yeast Cell Segmentation in Multi-modal Fluorescent Microscopy Data,Ali Selman Aydin; Abhinandan Dubey; Daniel Dovrat; Amir Aharoni; Roy Shilkrot,,,cvmi2017.txt
+2,2017,paper,Classification and Retrieval of Digital Pathology Scans: A New Dataset,Morteza Babaie; Shivam Kalra; Aditya Sriram; Christopher Mitcheltree; Shujin Zhu; Amin Khatami; Shahryar Rahnamayan; Hamid R. Tizhoosh,,,cvmi2017.txt
+2,2017,paper,Breast Cancer Histopathological Image Classification: Is Magnification Important?,Vibha Gupta; Arnav Bhavsar,,,cvmi2017.txt
+2,2017,paper,Delineation of Skin Strata in Reflectance Confocal Microscopy Images with Recurrent Convolutional Networks,Alican Bozkurt; Trevor Gale; Kivanç Köse; Christi Alessi-Fox; Dana H. Brooks; Milind Rajadhyaksha; Jennifer G. Dy,,,cvmi2017.txt
+2,2017,paper,Crowdsourcing for Chromosome Segmentation and Deep Classification,Monika Sharma; Oindrila Saha; Anand Sriraman; Ramya Hebbalaguppe; Lovekesh Vig; Shirish Karande,,,cvmi2017.txt
+2,2017,paper,Generative Adversarial Learning for Reducing Manual Annotation in Semantic Segmentation on Large Scale Miscroscopy Images: Automated Vessel Segmentation in Retinal Fundus Image as Test Case,Avisek Lahiri; Kumar Ayush; Prabir Kumar Biswas; Pabitra Mitra,,,cvmi2017.txt
+2,2017,paper,Microscopic Blood Smear Segmentation and Classification Using Deep Contour Aware CNN and Extreme Machine Learning,Muhammad Imran Razzak; Saeeda Naz,,,cvmi2017.txt
+2,2017,paper,Applying Faster R-CNN for Object Detection on Malaria Images,Jane Hung; Anne E. Carpenter,,,cvmi2017.txt
+2,2017,paper,An Early Experience Toward Developing Computer Aided Diagnosis for Gram-Stained Smears Images,Johanna Carvajal; Daniel F. Smith; Kun Zhao; Arnold Wiliem; Paul Finucane; Peter Hobson; Anthony Jennings; Rodney McDougall; Brian C. Lovell,,,cvmi2017.txt
+2,2017,paper,Looking Under the Hood: Deep Neural Network Visualization to Interpret Whole-Slide Image Analysis Outcomes for Colorectal Polyps,Bruno Korbar; Andrea M. Olofson; Allen P. Miraflor; Catherine M. Nicka; Matthew A. Suriawinata; Lorenzo Torresani; Arief A. Suriawinata; Saeed Hassanpour,,,cvmi2017.txt
+2,2017,paper,High-Magnification Multi-views Based Classification of Breast Fine Needle Aspiration Cytology Cell Samples Using Fusion of Decisions from Deep Convolutional Networks,Hrushikesh Garud; Sri Phani Krishna Karri; Debdoot Sheet; Jyotirmoy Chatterjee; Manjunatha Mahadevappa; Ajoy Kumar Ray; Arindam Ghosh; Ashok K. Maity,,,cvmi2017.txt
+2,2017,paper,Nuclei Segmentation of Fluorescence Microscopy Images Using Three Dimensional Convolutional Neural Networks,David Joon Ho; Chichen Fu; Paul Salama; Kenneth W. Dunn; Edward J. Delp,,,cvmi2017.txt
+2,2017,paper,DeepXScope: Segmenting Microscopy Images with a Deep Neural Network,Philip Saponaro; Wayne Treible; Abhishek Kolagunda; Timothy Chaya; Jeffrey Caplan; Chandra Kambhamettu; Randall Wisser,,,cvmi2017.txt
+2,2017,paper,Transferring Microscopy Image Modalities with Conditional Generative Adversarial Networks,Liang Han; Zhaozheng Yin,,,cvmi2017.txt
+2,2017,paper,Fast Neural Cell Detection Using Light-Weight SSD Neural Network,Jingru Yi; Pengxiang Wu; Daniel J. Hoeppner; Dimitris N. Metaxas,,,cvmi2017.txt
+2,2017,paper,A Level Set Method for Gland Segmentation,Chen Wang; Hong Bu; Ji Bao; Chunming Li,,,cvmi2017.txt
+3,2018,paper,Cell Image Segmentation by Integrating Multiple CNNs,Yuki Hiramatsu; Kazuhiro Hotta; Ayako Imanishi; Michiyuki Matsuda; Kenta Terai,,,cvmi2018.txt
+3,2018,paper,Large Kernel Refine Fusion Net for Neuron Membrane Segmentation,Dongnan Liu; Donghao Zhang; Yang Song; Chaoyi Zhang; Heng Huang; Mei Chen; Weidong Cai,,,cvmi2018.txt
+3,2018,paper,Three Dimensional Fluorescence Microscopy Image Synthesis and Segmentation,Chichen Fu; Soonam Lee; David Joon Ho; Shuo Han; Paul Salama; Kenneth W. Dunn; Edward J. Delp,,,cvmi2018.txt
+3,2018,paper,Improved Extraction of Objects From Urine Microscopy Images With Unsupervised Thresholding and Supervised U-Net Techniques,Abdul Aziz; Harshit Pande; Bharath Cheluvaraju; Tathagato Rai Dastidar,,,cvmi2018.txt
+3,2018,paper,Multilayer Encoder-Decoder Network for 3D Nuclear Segmentation in Spheroid Models of Human Mammary Epithelial Cell Lines,Mina Khoshdeli; Garrett Winkelmaier; Bahram Parvin,,,cvmi2018.txt
+3,2018,paper,Resolution-Enhanced Lensless Color Shadow Imaging Microscopy Based on Large Field-of-View Submicron-Pixel Imaging Sensors,Cheng Yang; Haowen Ma; Xu Cao; Xia Hua; Xiaofeng Bu; Limin Zhang; Tao Yue; Feng Yan,,,cvmi2018.txt
+3,2018,paper,Sequential Modeling of Deep Features for Breast Cancer Histopathological Image Classification,Vibha Gupta; Arnav Bhavsar,,,cvmi2018.txt
+3,2018,paper,Comparison of Deep Transfer Learning Strategies for Digital Pathology,Romain Mormont; Pierre Geurts; Raphaël Marée,,,cvmi2018.txt
+3,2018,paper,3D Cell Nuclear Morphology: Microscopy Imaging Dataset and Voxel-Based Morphometry Classification Results,Alexandr A. Kalinin; Ari Allyn-Feuer; Alexander S. Ade; Gordon-Victor Fon; Walter Meixner; David Dilworth; Jeffrey R. de Wet; Gerald A. Higgins; Gen Zheng; Amy Creekmore; John W. Wiley; James E. Verdone; Robert W. Veltri; Kenneth J. Pienta; Donald S. Coffey; Brian D. Athey; Ivo D. Dinov,,,cvmi2018.txt
+3,2018,paper,FastSME: Faster and Smoother Manifold Extraction From 3D Stack,Sreetama Basu; Elton Rexhepaj; Nathalie Spassky; Auguste Genovesio; Rasmus Reinhold Paulsen; A. S. M. Shihavuddin,,,cvmi2018.txt
+3,2018,paper,Localization and Tracking in 4D Fluorescence Microscopy Imagery,Shahira Abousamra; Shai Adar; Natalie Elia; Roy Shilkrot,,,cvmi2018.txt
+3,2018,paper,Estimation of Sperm Concentration and Total Motility From Microscopic Videos of Human Semen Samples,Karan Dewan; Tathagato Rai Dastidar; Maroof Ahmad,,,cvmi2018.txt
+4,2019,paper,Red Blood Cell Image Generation for Data Augmentation Using Conditional Generative Adversarial Networks,Oleksandr Bailo; DongShik Ham; Young Min Shin,,,cvmi2019.txt
+4,2019,paper,Automated Focus Distance Estimation for Digital Microscopy Using Deep Convolutional Neural Networks,Tathagato Rai Dastidar,,,cvmi2019.txt
+4,2019,paper,Online Neural Cell Tracking Using Blob-Seed Segmentation and Optical Flow,Jingru Yi; Pengxiang Wu; Qiaoying Huang; Hui Qu; Daniel J. Hoeppner; Dimitris N. Metaxas,,,cvmi2019.txt
+4,2019,paper,Cell Image Segmentation by Integrating Pix2pixs for Each Class,Hiroki Tsuda; Kazuhiro Hotta,,,cvmi2019.txt
+4,2019,paper,Automatic Classification of Whole Slide Pap Smear Images Using CNN With PCA Based Feature Interpretation,Kranthi Kiran G. V.; G. Meghana Reddy,,,cvmi2019.txt
+4,2019,paper,Deep Metric Learning for Identification of Mitotic Patterns of HEp-2 Cell Images,Krati Gupta; Daksh Thapar; Arnav Bhavsar; Anil Kumar Sao,,,cvmi2019.txt
+4,2019,paper,Multi-Object Portion Tracking in 4D Fluorescence Microscopy Imagery With Deep Feature Maps,Yang Jiao; Mo Weng; Mei Yang,,,cvmi2019.txt
+4,2019,paper,Enhanced Rotation-Equivariant U-Net for Nuclear Segmentation,Benjamin Chidester; That-Vinh Ton; Minh-Triet Tran; Jian Ma; Minh N. Do,,,cvmi2019.txt
+4,2019,paper,Multiscale Kernels for Enhanced U-Shaped Network to Improve 3D Neuron Tracing,Heng Wang; Donghao Zhang; Yang Song; Siqi Liu; Heng Huang; Mei Chen; Hanchuan Peng; Weidong Cai,,,cvmi2019.txt
+4,2019,paper,"Cell Image Segmentation Using Generative Adversarial Networks, Transfer Learning, and Augmentations",Michael Majurski; Petru Manescu; Sarala Padi; Nicholas Schaub; Nathan Hotaling; Carl Simon Jr; Peter Bajcsy,,,cvmi2019.txt
+4,2019,paper,Partially-Independent Framework for Breast Cancer Histopathological Image Classification,Vibha Gupta; Arnav Bhavsar,,,cvmi2019.txt
+4,2019,paper,Identification of Tuberculosis Bacilli in ZN-Stained Sputum Smear Images: A Deep Learning Approach,Moumen T. El-Melegy; Doaa Mohamed; Tarek ElMelegy; Mostafa Abdelrahman,,,cvmi2019.txt
+5,2020,paper,Analyzing U-Net Robustness for Single Cell Nucleus Segmentation from Phase Contrast Images,Chenyi Ling; Michael Halter; Anne L. Plant; Michael Majurski; Jeffrey Stinson; Joe Chalfoun,,,cvmi2020.txt
+5,2020,paper,Celeganser: Automated Analysis of Nematode Morphology and Age,Linfeng Wang; Shu Kong; Zachary Pincus; Charless C. Fowlkes,,,cvmi2020.txt
+5,2020,paper,Estimation of Orientation and Camera Parameters from Cryo-Electron Microscopy Images with Variational Autoencoders and Generative Adversarial Networks,Nina Miolane; Frédéric Poitevin; Yee-Ting Li; Susan P. Holmes,,,cvmi2020.txt
+5,2020,paper,WISH: efficient 3D biological shape classification through Willmore flow and Spherical Harmonics decomposition,Marco Agus; Enrico Gobbetti; Giovanni Pintore; Corrado Calì; Jens Schneider,,,cvmi2020.txt
+5,2020,paper,Feedback U-net for Cell Image Segmentation,Eisuke Shibuya; Kazuhiro Hotta,,,cvmi2020.txt
+5,2020,paper,Multi-object Graph-based Segmentation with Non-overlapping Surfaces,Patrick M. Jensen; Anders Bjorholm Dahl; Vedrana Andersen Dahl,,,cvmi2020.txt
+5,2020,paper,Self-Supervised Feature Extraction for 3D Axon Segmentation,Tzofi Klinghoffer; Peter Morales; Young-Gyun Park; Nicholas Evans; Kwanghun Chung; Laura J. Brattain,,,cvmi2020.txt
+5,2020,paper,Detection and Classification of Pollen Grain Microscope Images,Sebastiano Battiato; Alessandro Ortis; Francesca Trenta; Lorenzo Ascari; Mara Politi; Consolata Siniscalco,,,cvmi2020.txt
+5,2020,paper,CTMC: Cell Tracking with Mitosis Detection Dataset Challenge,Samreen Anjum; Danna Gurari,,,cvmi2020.txt
+5,2020,paper,A web-based intelligence platform for diagnosis of malaria in thick blood smear images: a case for a developing country,Rose Nakasi; Jeremy Francis Tusubira; Aminah Zawedde; Ali Mansourian; Ernest Mwebaze,,,cvmi2020.txt
+5,2020,paper,A Topological Nomenclature for 3D Shape Analysis in Connectomics,Abhimanyu Talwar; Zudi Lin; Donglai Wei; Yuesong Wu; Bowen Zheng; Jinglin Zhao; Won-Dong Jang; Xueying Wang; Jeff Lichtman; Hanspeter Pfister,,,cvmi2020.txt
+5,2020,paper,Representation Learning of Histopathology Images using Graph Neural Networks,Mohammed Adnan; Shivam Kalra; Hamid R. Tizhoosh,,,cvmi2020.txt
+5,2020,paper,A topological encoding convolutional neural network for segmentation of 3D multiphoton images of brain vasculature using persistent homology,Mohammad Haft-Javaherian; Martin Villiger; Chris B. Schaffer; Nozomi Nishimura; Polina Golland; Brett E. Bouma,,,cvmi2020.txt
+5,2020,paper,Rapid Training Data Creation by Synthesizing Medical Images for Classification and Localization,Abhishek Kushwaha; Sarthak Gupta; Anish Bhanushali; Tathagato Rai Dastidar,,,cvmi2020.txt
+5,2020,paper,Content-based Propagation of User Markings for Interactive Segmentation of Patterned Images,Vedrana Andersen Dahl; Monica Jane Emerson; Camilla Himmelstrup Trinderup; Anders Bjorholm Dahl,,,cvmi2020.txt
+6,2021,paper,Hierarchical Spatial Pyramid Network for Cervical Precancerous Segmentation by Reconstructing Deep Segmentation Networks,Zhu Meng; Zhicheng Zhao; Fei Su; Limei Guo,,,cvmi2021.txt
+6,2021,paper,3D Fiber Segmentation With Deep Center Regression and Geometric Clustering,Camilo Aguilar; Mary L. Comer; Imad Hanhan; Ronald Agyei; Michael D. Sangid,,,cvmi2021.txt
+6,2021,paper,RCNN-SliceNet: A Slice and Cluster Approach for Nuclei Centroid Detection in Three-Dimensional Fluorescence Microscopy Images,Liming Wu; Shuo Han; Alain Chen; Paul Salama; Kenneth W. Dunn; Edward J. Delp,,,cvmi2021.txt
+6,2021,paper,Learning Melanocytic Proliferation Segmentation in Histopathology Images From Imperfect Annotations,Kechun Liu; Mojgan Mokhtari; Beibin Li; Shima Nofallah; Caitlin J. May; Oliver Chang; Stevan Knezevich; Joann G. Elmore; Linda G. Shapiro,,,cvmi2021.txt
+6,2021,paper,A Joint Spatial and Magnification Based Attention Framework for Large Scale Histopathology Classification,Jingwei Zhang; Ke Ma; John S. Van Arnam; Rajarsi Gupta; Joel H. Saltz; Maria Vakalopoulou; Dimitris Samaras,,,cvmi2021.txt
+6,2021,paper,Unsupervised Detection of Cancerous Regions in Histology Imagery Using Image-to-Image Translation,Dejan Stepec; Danijel Skocaj,,,cvmi2021.txt
+6,2021,paper,X-Net With Different Loss Functions for Cell Image Segmentation,Haruki Fujii; Hayato Tanaka; Momoko Ikeuchi; Kazuhiro Hotta,,,cvmi2021.txt
+6,2021,paper,Quantifying Variability in Microscopy Image Analyses for COVID-19 Drug Discovery,Mylene Simon; Sunny Yu; Jayapriya Nagarajan; Peter Bajcsy; Nicholas Schaub; Mohamed Ouladi; Sudharsan Prativadi; Nathan Hotaling,,,cvmi2021.txt
+7,2022,paper,BCI: Breast Cancer Immunohistochemical Image Generation through Pyramid Pix2pix,Shengjie Liu; Chuang Zhu; Feng Xu; Xinyu Jia; Zhongyue Shi; Mulan Jin,,,cvmi2022.txt
+7,2022,paper,Cell Selection-based Data Reduction Pipeline for Whole Slide Image Analysis of Acute Myeloid Leukemia,Jacqueline Kockwelp; Sebastian Thiele; Pascal Kockwelp; Jannis Bartsch; Christoph Schliemann; Linus Angenendt; Benjamin Risse,,,cvmi2022.txt
+7,2022,paper,Multi stain graph fusion for multimodal integration in pathology,Chaitanya Dwivedi; Shima Nofallah; Maryam Pouryahya; Janani Iyer; Kenneth Leidal; Chuhan Chung; Timothy Watkins; Andrew Billin; Robert Myers; John Abel; Ali Behrooz,,,cvmi2022.txt
+7,2022,paper,Fourier Image Transformer,Tim-Oliver Buchholz; Florian Jug,,,cvmi2022.txt
+7,2022,paper,Multi-Class Cell Detection Using Modified Self-Attention,Tatsuhiko Sugimoto; Hiroaki Ito; Yuki Teramoto; Akihiko Yoshizawa; Ryoma Bise,,,cvmi2022.txt
+7,2022,paper,Blood Vessel Segmentation from Low-Contrast and Wide-Field Optical Microscopic Images of Cranial Window by Attention-Gate-Based Network,Yunheng Wu; Masahiro Oda; Yuichiro Hayashi; Takanori Takebe; Shogo Nagata; Cheng Wang; Kensaku Mori,,,cvmi2022.txt
+7,2022,paper,Self-Supervised Voxel-Level Representation Rediscovers Subcellular Structures in Volume Electron Microscopy,Hongqing Han; Mariia Dmitrieva; Alexander Sauer; Ka Ho Tam; Jens Rittscher,,,cvmi2022.txt
+7,2022,paper,An Ensemble Learning and Slice Fusion Strategy for Three-Dimensional Nuclei Instance Segmentation,Liming Wu; Alain Chen; Paul Salama; Kenneth W. Dunn; Edward J. Delp,,,cvmi2022.txt
+8,2023,paper,Theia: Bleed-Through Estimation with Convolutional Neural Networks,Najib Ishaq; Nathan Hotaling; Nicholas Schaub,,,cvmi2023.txt
+8,2023,paper,New Bayesian Focal Loss Targeting Aleatoric Uncertainty Estimate: Pollen Image Recognition,Natalia Khanzhina; Maxim Kashirin; Andrey Filchenkov,,,cvmi2023.txt
+8,2023,paper,A Super-Resolution Training Paradigm Based on Low-Resolution Data Only to Surpass the Technical Limits of STEM and STM Microscopy,Björn Möller; Jan Pirklbauer; Marvin Klingner; Peer Kasten; Markus Etzkorn; Tim J. Seifert; Uta Schlickum; Tim Fingscheidt,,,cvmi2023.txt
+8,2023,paper,Learning to Correct Sloppy Annotations in Electron Microscopy Volumes,Minghao Chen; Mukesh Bangalore Renuka; Lu Mi; Jeff Lichtman; Nir Shavit; Yaron Meirovitch,,,cvmi2023.txt
+8,2023,paper,RxRx1: A Dataset for Evaluating Experimental Batch Correction Methods,Maciej Sypetkowski; Morteza Rezanejad; Saber Saberian; Oren Kraus; John Urbanik; James Taylor; Ben Mabey; Mason Victors; Jason Yosinski; Alborz Rezazadeh Sereshkeh; Imran S. Haque; Berton Earnshaw,,,cvmi2023.txt
+8,2023,paper,One-shot and Partially-Supervised Cell Image Segmentation Using Small Visual Prompt,Sota Kato; Kazuhiro Hotta,,,cvmi2023.txt
+8,2023,paper,Giga-SSL: Self-Supervised Learning for Gigapixel Images,Tristan Lazard; Marvin Lerousseau; Etienne Decencière; Thomas Walter,,,cvmi2023.txt
+8,2023,paper,An Ensemble Method with Edge Awareness for Abnormally Shaped Nuclei Segmentation,Yue Han; Yang Lei; Viktor Shkolnikov; Daisy Xin; Alicia Auduong; Steven Barcelo; Jan P. Allebach; Edward J. Delp,,,cvmi2023.txt
+8,2023,paper,Out of Distribution Generalization via Interventional Style Transfer in Single-Cell Microscopy,Wolfgang M. Pernice; Michael Doron; Alex Quach; Aditya Pratapa; Sultan Kenjeyev; Nicholas De Veaux; Michio Hirano; Juan C. Caicedo,,,cvmi2023.txt
+8,2023,paper,Fast Local Thickness,Vedrana Andersen Dahl; Anders Bjorholm Dahl,,,cvmi2023.txt
+9,2024,paper,Unsupervised Microscopy Video Denoising,Mary Damilola Aiyetigbo; Alexander Korte; Ethan Anderson; Reda Chalhoub; Peter Kalivas; Feng Luo; Nianyi Li,,,cvmi2024.txt
+9,2024,paper,Discovering interpretable models of scientific image data with deep learning,Christopher J. Soelistyo; Alan R. Lowe,,,cvmi2024.txt
+9,2024,paper,Vim4Path: Self-Supervised Vision Mamba for Histopathology Images,Ali Nasiri-Sarvi; Vincent Quoc-Huy Trinh; Hassan Rivaz; Mahdi S. Hosseini,,,cvmi2024.txt
+9,2024,paper,Refining Biologically Inconsistent Segmentation Masks with Masked Autoencoders,Alexander Sauer; Yuan Tian; Joerg Bewersdorf; Jens Rittscher,,,cvmi2024.txt
+9,2024,paper,Histopathological Image Classification with Cell Morphology Aware Deep Neural Networks,Andrey Ignatov; Josephine Yates; Valentina Boeva,,,cvmi2024.txt
+9,2024,paper,NOISe: Nuclei-Aware Osteoclast Instance Segmentation for Mouse-to-Human Domain Transfer,Sai Kumar Reddy Manne; Brendan Martin; Tyler Roy; Ryan Neilson; Rebecca Peters; Meghana Chillara; Christine W. Lary; Katherine J. Motyl; Michael Wan,,,cvmi2024.txt
+9,2024,paper,Low-Resolution-Only Microscopy Super-Resolution Models Generalizing to Non-Periodicities at Atomic Scale,Björn Möller; Zhengyang Li; Markus Etzkorn; Tim Fingscheidt,,,cvmi2024.txt
+9,2024,paper,Uncertainty Estimation for Tumor Prediction with Unlabeled Data,Juyoung Yun; Shahira Abousamra; Chen Li; Rajarsi Gupta; Tahsin M. Kurç; Dimitris Samaras; Alison L. Van Dyke; Joel H. Saltz; Chao Chen,,,cvmi2024.txt
+9,2024,paper,Triage of 3D pathology data via 2.5D multiple-instance learning to guide pathologist assessments,Gan Gao; Andrew H. Song; Fiona Wang; David Brenes; Rui Wang; Sarah S. L. Chow; Kevin W. Bishop; Lawrence D. True; Faisal Mahmood; Jonathan T. C. Liu,,,cvmi2024.txt
+9,2024,paper,Super-resolution of biomedical volumes with 2D supervision,Cheng Jiang; Alexander Gedeon; Yiwei Lyu; Eric Landgraf; Yufeng Zhang; Xinhai Hou; Akhil Kondepudi; Asadur Chowdury; Honglak Lee; Todd C. Hollon,,,cvmi2024.txt
+9,2024,paper,Weakly Supervised Set-Consistency Learning Improves Morphological Profiling of Single-Cell Images,Heming Yao; Phil Hanslovsky; Jan-Christian Huetter; Burkhard Hoeckendorf; David Richmond,,,cvmi2024.txt
+9,2024,paper,Grad-CAMO: Learning Interpretable Single-Cell Morphological Profiles from 3D Cell Painting Images,Vivek Gopalakrishnan; Jingzhe Ma; Zhiyong Xie,,,cvmi2024.txt
+9,2024,paper,Gene-Level Representation Learning via Interventional Style Transfer in Optical Pooled Screening,Mahtab Bigverdi; Burkhard Hoeckendorf; Heming Yao; Phil Hanslovsky; Romain Lopez; David Richmond,,,cvmi2024.txt
+10,2025,paper,Fast Sphericity and Roundness approximation in 2D and 3D using Local Thickness,Pawel Tomasz Pieta; Peter Winkel Rasmussen; Anders Bjorholm Dahl; Anders Nymark Christensen,,,cvmi2025.txt
+10,2025,paper,SAM4EM: Efficient memory-based two stage prompt-free segment anything model adapter for complex 3D neuroscience electron microscopy stacks,Uzair Shah; Marco Agus; Daniya Boges; Vanessa Chiappini; Mahmood Alzubaidi; Jens Schneider; Markus Hadwiger; Pierre J. Magistretti; Mowafa S. Househ; Corrado Calì,,,cvmi2025.txt
+10,2025,paper,Prompt-Tuning SAM: From Generalist to Specialist with only 2048 Parameters and 16 Training Images,Tristan Piater; Björn Barz; Alexander Freytag,,,cvmi2025.txt
+10,2025,paper,A Novel 3D Decoder with Weighted and Learnable Triple Attention for 3D Microscopy Image Segmentation,Siyavash Shabani; Sahar A. Mohammed; Bahram Parvin,,,cvmi2025.txt
+10,2025,paper,Generalizable Unsupervised Microscopy Video Denoising via Weighted SpatioTemporal Sampling,Mary Damilola Aiyetigbo; Wanqi Yuan; Feng Luo; Xin Li; Tong Ye; Nianyi Li,,,cvmi2025.txt
+10,2025,paper,Zero-Shot Denoising for Fluorescence Lifetime Imaging Microscopy with Intensity-Guided Learning,Hao Chen; Julian Najera; Dagmawit Geresu; Meenal Datta; Cody J. Smith; Scott S. Howard,,,cvmi2025.txt
+10,2025,paper,Low-Frame-Rate Cell Tracking: Unmet Needs and Future Directions,Mina Gachloo; Akhila Nangineedi; Mahsa Partovi; Fardifa Fathmiul Alam; Tzu-Yu Chu; James Schvaneveldt; Xiaoming Lu; Tirthankar Biswas; Marc R. Birtwistle; Federico Iuricich,,,cvmi2025.txt
+10,2025,paper,IAUNet: Instance-Aware U-Net,Yaroslav Prytula; Illia Tsiporenko; Ali Zeynalli; Dmytro Fishman,,,cvmi2025.txt
+10,2025,paper,CytoFM: The first cytology foundation model,Vedrana Ivezic; Ashwath Radhachandran; Ekaterina Redekop; Shreeram S. Athreya; Dongwoo Lee; Vivek Sant; Corey W. Arnold; William Speier,,,cvmi2025.txt
+10,2025,paper,Beyond Neurofibrillary Tangles: Explainable AI for Microscopic Tauopathy Classification in Immunofluorescence Imaging,Jesus Dassaef López-Barrios; Miguel Angel Ontiveros-Torres; Jose Antonio Cantoral-Ceballos,,,cvmi2025.txt
+11,2026,paper,Sampling-Aware 3D Spatial Analysis in Multiplexed Imaging,Ido Harlev; Tamar Oukhanov; Raz Ben Uri; Leeat Keren; Shai Bagon,,,cvmi2026.txt
+11,2026,paper,Cross-Modal Knowledge Distillation from Spatial Transcriptomics to Histology,Arbel Hizmi; Artemii Bakulin; Shai Bagon; Nir Yosef,,,cvmi2026.txt
+11,2026,paper,Is Realism Enough? Evaluating Generative Models in Cell Microscopy,Duway Nicolas Lesmes-Leon; Fabian Schmeisser; Gillian Lovell; Andreas Dengel; Sheraz Ahmed,,,cvmi2026.txt
+11,2026,paper,Bridging Foundation Models and ASTM Metallurgical Standards for Automated Grain Size Estimation from Microscopy Images,Abdul Mueez; Shruti Vyas,,,cvmi2026.txt
+11,2026,paper,Multimodal for Cervical Cancer Histopathology Classification and Automated Diagnostic Report Generation,Rose Nakasi; Cosmas Wamozo; Solomon Nsumba; Benjamin Rukundo; Tonny Okecha; Byron Mubiru,,,cvmi2026.txt
+11,2026,paper,Physics-Informed Spectral Reconstruction for Low-SNR Raman Spectroscopy with Peak-Preserving Constraints,Tanvi Ranga; Davoud Adinehloo; Nalini Ratha; Varun Chandola,,,cvmi2026.txt
+11,2026,paper,Automated Membrane Detection and Subtraction for Structure Determination of Membrane Proteins in Cryogenic Electron Microscopy,Anna Starynska; Christopher J.F. Cameron; Frederick J. Sigworth; Hemant D. Tagare,,,cvmi2026.txt

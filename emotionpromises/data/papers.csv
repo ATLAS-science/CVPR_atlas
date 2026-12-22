@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Challenges in Recognizing Spontaneous and Intentionally Expressed Reactions to Positive and Negative Images,Jennifer Healey; Haoliang Wang; Niyati Chhaya,,,emotionpromises2020.txt
+1,2020,paper,Discriminant Distribution-Agnostic Loss for Facial Expression Recognition in the Wild,Amir Hossein Farzaneh; Xiaojun Qi,,,emotionpromises2020.txt
+1,2020,paper,Predicting Sentiments in Image Advertisements using Semantic Relations among Sentiment Labels,Stephen Pilli; Manasi Patwardhan; Niranjan Pedanekar; Shirish Karande,,,emotionpromises2020.txt
+1,2020,paper,Facial Action Unit Recognition in the Wild with Multi-Task CNN Self-Training for the EmotioNet Challenge,Philipp Werner; Frerk Saxen; Ayoub Al-Hamadi,,,emotionpromises2020.txt
+1,2020,paper,TAL EmotioNet Challenge 2020 Rethinking the Model Chosen Problem in Multi-Task Learning,Pengcheng Wang; Zihao Wang; Zhilong Ji; Xiao Liu; Songfan Yang; Zhongqin Wu,,,emotionpromises2020.txt
+1,2020,paper,Multiple Transfer Learning and Multi-label Balanced Training Strategies for Facial AU Detection In the Wild,Sijie Ji; Kai Wang; Xiaojiang Peng; Jianfei Yang; Zhaoyang Zeng; Yu Qiao,,,emotionpromises2020.txt

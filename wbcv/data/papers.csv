@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,"Fast, recurrent, attentional modulation improves saliency representation and scene recognition",Xun Shi; Neil D. B. Bruce; John K. Tsotsos,,,wbcv2011.txt
+1,2011,paper,3D Saliency maps,Fiora Pirri; Matia Pizzoli; Daniele Rigato; Redjan Shabani,,,wbcv2011.txt
+1,2011,paper,Automatic initialization and tracking using attentional mechanisms,Vijay Mahadevan; Nuno Vasconcelos,,,wbcv2011.txt
+1,2011,paper,A unified CSF-based framework for edge detection and edge visibility,K. Joulan; Nicolas Hautière; Roland Brémond,,,wbcv2011.txt
+1,2011,paper,Biologically plausible detection of amorphous objects in the wild,Sunhyoung Han; Nuno Vasconcelos,,,wbcv2011.txt
+1,2011,paper,Spatio-chromatic decorrelation by shift-invariant filtering,Matthew A. Brown; Sabine Süsstrunk; Pascal Fua,,,wbcv2011.txt
+1,2011,paper,Scaling up biologically-inspired computer vision: A case study in unconstrained face recognition on facebook,Nicolas Pinto; Zak Stone; Todd E. Zickler; David D. Cox,,,wbcv2011.txt
+1,2011,paper,Subspace analysis of arbitrarily many linear filter responses with an application to face tracking,Stefanos Zafeiriou; Georgios Tzimiropoulos; Maja Pantic,,,wbcv2011.txt
+1,2011,paper,Action spotting exploiting the frequency domain,Irene Kotsia; Vasileios Argyriou,,,wbcv2011.txt
+1,2011,paper,Biologically inspired template matching using scene context,Changxin Gao; Nong Sang,,,wbcv2011.txt

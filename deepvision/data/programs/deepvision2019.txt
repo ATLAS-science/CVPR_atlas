@@ -1,0 +1,18 @@
+# DeepVision 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Deep_Vision_Workshop (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Convolutional Neural Networks on Randomized Data | Cristian Ivan {Cristian Ivan Dblpcebxhbdh}
+Semi-Supervised Robust Deep Neural Networks for Multi-Label Classification | Hakan Cevikalp {Hakan Cevikalp Dblpbexgcba}; Burak Benligiray {Burak Benligiray Dblpbbjxjfai}; Ömer Nezih Gerek {Ömer Nezih Gerek Dblpeixegeb}; Hasan Saribas {Hasan Saribas Dblpccfxdcgd}
+Joint Learning of Neural Networks via Iterative Reweighted Least Squares | Zaiwei Zhang {Zaiwei Zhang Dblpbigxeecb}; Xiangru Huang {Xiangru Huang Dblpbdexeahb}; Qixing Huang {Qixing Huang Dblpicxceb}; Xiao Zhang {Xiao Zhang Dblpejxeehi}; Yuan Li {Yuan Li Dblpigxgbjg}
+Enhancing Salient Object Segmentation Through Attention | Anuj Pahuja {Anuj Pahuja Dblpbgixihef}; Avishek Majumder {Avishek Majumder Dblpcbixiiiayb}; Anirban Chakraborty {Anirban Chakraborty Dblphdxccigyb}; R. Venkatesh Babu {R. Venkatesh Babu Dblpcaxgcij}
+Deep Robust Single Image Depth Estimation Neural Network Using Scene Understanding | Haoyu Ren {Haoyu Ren Dblpfdxigbg}; Mostafa El-Khamy {Mostafa El-Khamy Dblpaaxedad}; Jungwon Lee {Jungwon Lee Dblpihxdib}
+Maximally Compact and Separated Features with Regular Polytope Networks | Federico Pernici {Federico Pernici Dblphjxcbbe}; Matteo Bruni {Matteo Bruni Dblpbiixbcbj}; Claudio Baecchi {Claudio Baecchi Dblpbffxdbca}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}
+Normal Estimation for Accurate 3D Mesh Reconstruction with Point Cloud Model Incorporating Spatial Structure | Taisuke Hashimoto {Taisuke Hashimoto Dblpcbhxffbi}; Masaki Saito {Masaki Saito Dblpijxgfbj}
+A Nonlinear, Noise-aware, Quasi-clustering Approach to Learning Deep CNNs from Noisy Labels | Ishan Jindal {Ishan Jindal Dblpbfjxbigg}; Matthew S. Nokleby {Matthew S. Nokleby Dblpggxddhi}; Daniel Pressel {Daniel Pressel Dblpcdixaedc}
+Global Sum Pooling: A Generalization Trick for Object Counting with Small Datasets of Large Images | Shubhra Aich {Shubhra Aich Dblpbgixdigb}; Ian Stavness {Ian Stavness Dblpggxfaig}
+Style Augmentation: Data Augmentation via Style Randomization | Philip T. G. Jackson {Philip T. G. Jackson Dblpbhaxagch}; Amir Atapour Abarghouei {Amir Atapour Abarghouei Dblpgcxiibb}; Stephen Bonner {Stephen Bonner Dblpbhdxjdgc}; Toby P. Breckon {Toby P. Breckon Dblpedxdadb}; Boguslaw Obara {Boguslaw Obara Dblpcbxddcd}
+Budget-aware Semi-Supervised Semantic and Instance Segmentation | Miriam Bellver {Miriam Bellver Dblpbjaxhcee}; Amaia Salvador {Amaia Salvador Dblpbgbxihig}; Jordi Torres {Jordi Torres Dblpjexghfb}; Xavier Giró-i-Nieto {Xavier Giró-i-Nieto Dblpbcxhcaf}
+SANE: Towards Improved Prediction Robustness via Stochastically Activated Network Ensembles | Ibrahim Ben Daya {Ibrahim Ben Daya Dblpbhcxjeha}; Mohammad Javad Shafiee {Mohammad Javad Shafiee Dblpdbxiiec}; Michelle Karg {Michelle Karg Dblphdxhcff}
+Unsupervised Learning of Paired Style Statistics for Unpaired Image Translation | Saeid Motiian {Saeid Motiian Dblpbdfxgfed}; Quinn Jones {Quinn Jones Dblpbeexejdf}; Stanislav Pidhorskyi {Stanislav Pidhorskyi Dblpcbixgfbh}; Gianfranco Doretto {Gianfranco Doretto Dblpgbxdifh}
+Automatic Labeling of Data for Transfer Learning | Parijat Dube {Parijat Dube Dblphhxchh}; Bishwaranjan Bhattacharjee {Bishwaranjan Bhattacharjee Dblpbjxcjba}; Siyu Huo {Siyu Huo Dblpbggxggeb}; Patrick Watson {Patrick Watson Dblpcabxhjfi}; Brian M. Belgodere {Brian M. Belgodere Dblpbdjxccdh}

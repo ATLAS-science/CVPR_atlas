@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Human Action Adverb Recognition: ADHA Dataset and a Three-Stream Hybrid Model,Bo Pang; Kaiwen Zha; Cewu Lu,,,vusad2018.txt
+1,2018,paper,Pay Attention to Virality: Understanding Popularity of Social Media Videos With the Attention Mechanism,Adam Bielski; Tomasz Trzcinski,,,vusad2018.txt
+1,2018,paper,Learning Fashion by Simulated Human Supervision,Eli Alshan; Sharon Alpert; Assaf Neuberger; Nathaniel Bubis; Eduard Oks,,,vusad2018.txt
+1,2018,paper,Finding Your Lookalike: Measuring Face Similarity Rather Than Face Identity,Amir Sadovnik; Wassim Gharbi; Thanh Vu; Andrew C. Gallagher,,,vusad2018.txt
+1,2018,paper,Behavior and Personality Analysis in a Nonsocial Context Dataset,Dario Dotti; Mirela Popa; Stylianos Asteriadis,,,vusad2018.txt
+1,2018,paper,Ambiance in Social Media Venues: Visual Cue Interpretation by Machines and Crowds,Gülcan Can; Yassir Benkhedda; Daniel Gatica-Perez,,,vusad2018.txt
+1,2018,paper,"From Apparent to Real Age: Gender, Age, Ethnic, Makeup, and Expression Bias Analysis in Real Age Estimation",Albert Clapés; Ozan Bilici; Dariia Temirova; Egils Avots; Gholamreza Anbarjafari; Sergio Escalera,,,vusad2018.txt
+2,2019,paper,FashionAI: A Hierarchical Dataset for Fashion Understanding,Xingxing Zou; Xiangheng Kong; Waikeung Wong; Congde Wang; Yuguang Liu; Yang Cao,,,vusad2019.txt
+2,2019,paper,Ten-Million-Order Human Database for World-Wide Fashion Culture Analysis,Hirokatsu Kataoka; Yutaka Satoh; Kaori Abe; Munetaka Minoguchi; Akio Nakamura,,,vusad2019.txt
+2,2019,paper,Learning Personal Tastes in Choosing Fashion Outfits,Yusan Lin; Maryam Moosaei; Hao Yang,,,vusad2019.txt
+2,2019,paper,Study on Fashion Image Retrieval Methods for Efficient Fashion Visual Search,Sanghyuk Park; Minchul Shin; Sungho Ham; Seungkwon Choe; Yoohoon Kang,,,vusad2019.txt
+2,2019,paper,Modeling Image Composition for Visual Aesthetic Assessment,Dong Liu; Rohit Puri; Nagendra Kamath; Subhabrata Bhattacharya,,,vusad2019.txt
+2,2019,paper,Fashion-AttGAN: Attribute-Aware Fashion Editing With Multi-Objective GAN,Qing Ping; Bing Wu; Wanying Ding; Jiangbo Yuan,,,vusad2019.txt
+2,2019,paper,Powering Robust Fashion Retrieval With Information Rich Feature Embeddings,Ayush Chopra; Abhishek Sinha; Hiresh Gupta; Mausoom Sarkar; Kumar Ayush; Balaji Krishnamurthy,,,vusad2019.txt
+2,2019,paper,SizeNet: Weakly Supervised Learning of Visual Size and Fit in Fashion Images,Nour Karessli; Romain Guigourès; Reza Shirvany,,,vusad2019.txt
+2,2019,paper,A Detect-Then-Retrieve Model for Multi-Domain Fashion Item Retrieval,Michal Kucer; Naila Murray,,,vusad2019.txt

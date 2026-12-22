@@ -1,0 +1,11 @@
+# WOMOT 2003, held with CVPR 2003
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Tracking Random Sets of Vehicles in Terrain | Hedvig Sidenbladh {Hedvig Sidenbladh Dblpkxhedvigkjellstrom}; Sven-Lennart Wirkander {Sven-Lennart Wirkander Dblpecxbjhe}
+Multi-Object Tracking Using a Generalized Multi-Object First-Order Moment Filter | Ronald P. S. Mahler {Ronald P. S. Mahler Dblpcaxcchg}; Tim Zajic {Tim Zajic Dblpffxchjf}
+A Probabilistic Framework for Multi-modal Multi-Person Tracking | Neal Checka {Neal Checka Dblpdbxhca}; Kevin W. Wilson {Kevin W. Wilson Dblpgfxhicd}; Vibhav Rangarajan {Vibhav Rangarajan Dblpiixbffe}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+Tracking Groups of Pedestrians in Video Sequences | Jorge S. Marques {Jorge S. Marques Dblpbixdide}; Pedro Mendes Jorge {Pedro Mendes Jorge Dblpebxdjjb}; Arnaldo J. Abrantes {Arnaldo J. Abrantes Dblpcjxeibc}; João Miranda Lemos {João Miranda Lemos Dblpebxdibe}
+Enforcing Constraints for Human Body Tracking | David Demirdjian {David Demirdjian Dblpdxdaviddemirdjian}
+General Data Association with Possibly Unresolved Measurements Using Linear Programming | Huimin Chen {Huimin Chen Dblpbhxcbei}; Krishna R. Pattipati {Krishna R. Pattipati Dblpdhxdibf}; Thiagalingam Kirubarajan {Thiagalingam Kirubarajan Dblpkxthiakirubarajan}; Yaakov Bar-Shalom {Yaakov Bar-Shalom Dblphgxdffe}
+A Multi Target Track Before Detect Application | Yvo Boers {Yvo Boers Dblpiexfdba}; Johannes N. Driessen {Johannes N. Driessen Dblpgexbfhd}; F. Verschure {F. Verschure Dblpbhixffba}; W. P. M. H. Heemels {W. P. M. H. Heemels Dblpjhxgeia}; Aleksandar Lj. Juloski {Aleksandar Lj. Juloski Dblpicxbiaj}

@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Semi-supervised Three-dimensional Reconstruction Framework with Generative Adversarial Networks,Chong Yu,,,widget3d2019.txt
+1,2019,paper,A Conditional Generative Adversarial Network for Rendering Point Clouds,Rowel Atienza,,,widget3d2019.txt
+1,2019,paper,DIFFER: Moving Beyond 3D Reconstruction with Differentiable Feature Rendering,Navaneet K. L.; Priyanka Mandikal; Varun Jampani; R. Venkatesh Babu,,,widget3d2019.txt
+1,2019,paper,Coarse-to-Fine 3D Face Reconstruction,Leonardo Galteri; Claudio Ferrari; Giuseppe Lisanti; Stefano Berretti; Alberto Del Bimbo,,,widget3d2019.txt
+1,2019,paper,Learning to Generate Textures on 3D Meshes,Amit Raj; Cusuh Ham; Connelly Barnes; Vladimir G. Kim; Jingwan Lu; James Hays,,,widget3d2019.txt

@@ -1,0 +1,11 @@
+# Registration of Very Large Images 2014, held with CVPR 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W6 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Automatic Geo-location Correction of Satellite Imagery | Özge Can Özcanli {Özge Can Özcanli Dblpbhfxccgc}; Yi Dong {Yi Dong Dblpahxcjce}; Joseph L. Mundy {Joseph L. Mundy Dblpdcxfcjh}; Helen F. Webb {Helen F. Webb Dblpgixbjag}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}; Victor Tom {Victor Tom Dblpjjxfgfe}
+Efficient Change Detection for Very Large Motion Blurred Images | Vijay Rengarajan {Vijay Rengarajan Dblpbffxdchd}; Abhijith Punnappurath {Abhijith Punnappurath Dblpbebxjijf}; A. N. Rajagopalan {A. N. Rajagopalan Dblphdxdehd}; Guna Seetharaman {Guna Seetharaman Dblpdixfajj}
+Non-rigid Registration of 3D Ultrasound Images Using Model-Based Segmentation | Babak Matinfar {Babak Matinfar Dblpbfixfhdi}; Lyubomir Zagorchev {Lyubomir Zagorchev Dblpebxggfb}
+Image Registration of Very Large Images via Genetic Programming | Sarit Chicotay {Sarit Chicotay Dblpbfixfica}; Omid E. David {Omid E. David Dblpjexbfae}; Nathan S. Netanyahu {Nathan S. Netanyahu Dblpfaxdee}
+Efficient and Automated Multimodal Satellite Data Registration through MRFs and Linear Programming | Konstantinos Karantzalos {Konstantinos Karantzalos Dblpfaxcggb}; Aristeidis Sotiras {Aristeidis Sotiras Dblpcixhecf}; Nikos Paragios {Nikos Paragios Dblppxnikosparagios}
+Variational Deformation Method for the Computation of the Average Shape of Organs | Shun Inagaki {Shun Inagaki Dblpbdaxbibj}; Atsushi Imiya {Atsushi Imiya Dblpfdxbabb}
+Adaptive Registration of Very Large Images | Brian P. Jackson {Brian P. Jackson Dblpahxibbg}; A. Ardeshir Goshtasby {A. Ardeshir Goshtasby Dblpgxaardeshirgoshtasby}

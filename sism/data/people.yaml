@@ -1,0 +1,71 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abir-das-dblpbebxbdbb, dblp: "141/1311"}
+  - {id: name:ahmed-m-elgammal-dblpexahmedmelgammal, dblp: "e/AhmedMElgammal"}
+  - {id: name:ahmed-nabil-belbachir-dblpjfxgfhf, dblp: "95/6575"}
+  - {id: name:alberto-del-bimbo-dblpbxalbertodelbimbo, dblp: "b/AlbertoDelBimbo"}
+  - {id: name:alessandro-vinciarelli-dblpajxgaee, dblp: "09/6044"}
+  - {id: name:amit-k-roy-chowdhury-dblpcxamitkroychowdhury, dblp: "c/AmitKRoyChowdhury"}
+  - {id: name:amr-bakry-dblpbdfxejeg, dblp: "135/4946"}
+  - {id: name:ana-c-murillo-dblpfixejhh, dblp: "58/4977"}
+  - {id: name:andreas-ess-dblpeexcihd, dblp: "44/2873"}
+  - {id: name:andrew-d-bagdanov-dblpgexdjdf, dblp: "64/3935"}
+  - {id: name:chong-ding-dblpeaxjcdd, dblp: "40/9233"}
+  - {id: name:christoph-musik-dblpbdaxjcib, dblp: "130/9281"}
+  - {id: name:chung-ching-lin-dblpdhxigbg, dblp: "37/8616"}
+  - {id: name:david-j-kriegman-dblpkxdavidjkriegman, dblp: "k/DavidJKriegman"}
+  - {id: name:federico-pernici-dblphjxcbbe, dblp: "79/2114"}
+  - {id: name:gerhard-rigoll-dblphixcidf, dblp: "78/2835"}
+  - {id: name:giuseppe-lisanti-dblpbexigbi, dblp: "14/8618"}
+  - {id: name:hadi-aliakbarpour-dblpcjxibce, dblp: "29/8124"}
+  - {id: name:hironobu-fujiyoshi-dblphjxcdae, dblp: "79/2304"}
+  - {id: name:iacopo-masi-dblpjjxigbh, dblp: "99/8617"}
+  - {id: name:iljung-s-kwak-dblpbbhxicde, dblp: "117/8234"}
+  - {id: name:jorge-dias-dblpbfjxibaf, dblp: "159/8105"}
+  - {id: name:kamrad-khoshhal-roudposhti-dblpcgxibce, dblp: "26/8124"}
+  - {id: name:larry-s-davis-dblpdxlarrysdavis, dblp: "d/LarrySDavis"}
+  - {id: name:lijun-yin-dblpyxlijunyin, dblp: "y/LijunYin"}
+  - {id: name:lubomir-d-bourdev-dblpfcxfeg, dblp: "52/546"}
+  - {id: name:luc-van-gool-dblpgbxfabh, dblp: "61/5017"}
+  - {id: name:luis-santos-dblpcdxfdbeyb, dblp: "23/5314-1"}
+  - {id: name:marco-cristani-dblpfixcibb, dblp: "58/2811"}
+  - {id: name:marilyn-wolf-dblpdhgxgfgg, dblp: "376/6566"}
+  - {id: name:marko-tanaskovic-dblpbdfxgdei, dblp: "135/6348"}
+  - {id: name:martin-hofmann-dblphxmartinhofmannbb, dblp: "h/MartinHofmann11"}
+  - {id: name:martin-kampel-dblpahxdiag, dblp: "07/3806"}
+  - {id: name:masanari-takagi-dblpbcixhjbd, dblp: "128/7913"}
+  - {id: name:mohamed-elhoseiny-dblpbcfxcije, dblp: "125/2894"}
+  - {id: name:norbert-brandle-dblpfcxdbaa, dblp: "52/3100"}
+  - {id: name:orit-kliper-gross-dblpjixbacii, dblp: "98/10288"}
+  - {id: name:philipp-blauensteiner-dblpjexddfc, dblp: "94/3352"}
+  - {id: name:pietro-pala-dblpfjxccaj, dblp: "59/2209"}
+  - {id: name:radu-dondera-dblpdfxggbb, dblp: "35/6611"}
+  - {id: name:rita-cucchiara-dblpcxritacucchiara, dblp: "c/RitaCucchiara"}
+  - {id: name:serge-j-belongie-dblpbxsjbelongie, dblp: "b/SJBelongie"}
+  - {id: name:shaun-j-canavan-dblpjcxibbg, dblp: "92/8116"}
+  - {id: name:shu-zhang-dblpdaxchaayh, dblp: "30/2700-7"}
+  - {id: name:simone-calderara-dblpbdxecc, dblp: "13/422"}
+  - {id: name:stefan-vogtenhuber-dblpbhcxcieh, dblp: "172/2847"}
+  - {id: name:stefano-pellegrini-dblpefxigba, dblp: "45/8610"}
+  - {id: name:stephan-schraml-dblpbaxhdi, dblp: "10/738"}
+  - {id: name:takayoshi-yamashita-dblpgexffba, dblp: "64/5510"}
+  - {id: name:tal-hassner-dblpgcxg, dblp: "62/6"}
+  - {id: name:thomas-s-huang-dblphxthomasshuang, dblp: "h/ThomasSHuang"}
+  - {id: name:vittorio-murino-dblpgcxghja, dblp: "62/6790"}
+  - {id: name:vlad-i-morariu-dblpchxgghb, dblp: "27/6671"}
+  - {id: name:xing-zhang-dblpfcxfcgeybc, dblp: "52/5264-12"}
+  - {id: name:yang-hu-dblpedxegifyg, dblp: "43/4685-6"}
+  - {id: name:yangmuzi-zhang-dblpbddxhcjg, dblp: "133/7296"}
+  - {id: name:yi-sun-dblpgfxchaj, dblp: "65/2709"}
+  - {id: name:yossi-itcher-dblpbbhxicid, dblp: "117/8283"}
+  - {id: name:yuji-yamauchi-dblpaixdgih, dblp: "08/3687"}

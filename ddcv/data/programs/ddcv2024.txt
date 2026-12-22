@@ -1,0 +1,15 @@
+# DD-CV 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/DDCV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Exploring the Impact of Dataset Bias on Dataset Distillation | Yao Lu {Yao Lu Dblpcgxfggcyeb}; Jianyang Gu {Jianyang Gu Dblpcebxhddc}; Xuguang Chen {Xuguang Chen Dblphbxbchh}; Saeed Vahidian {Saeed Vahidian Dblpbgfxadid}; Qi Xuan {Qi Xuan Dblpdhxiiiiyb}
+Generative Dataset Distillation: Balancing Global Structure and Local Details | Longzhen Li {Longzhen Li Dblpbbjxicci}; Guang Li {Guang Li Dblpbexdhgeyi}; Ren Togo {Ren Togo Dblpbihxaagj}; Keisuke Maeda {Keisuke Maeda Dblpbdexdabf}; Takahiro Ogawa {Takahiro Ogawa Dblpefxgfci}; Miki Haseyama {Miki Haseyama Dblpcjxfjie}
+AugData Distillation for Monocular 3D Human Pose Estimation | Jiman Kim {Jiman Kim Dblpeixhbgd}
+Coreset Selection for Object Detection | Hojun Lee {Hojun Lee Dblpaexfcdjyc}; Suyoung Kim {Suyoung Kim Dblpgfxcacd}; Junhoo Lee {Junhoo Lee Dblpdggxfdic}; Jaeyoung Yoo {Jaeyoung Yoo Dblpbfgxjdjd}; Nojun Kwak {Nojun Kwak Dblpejxciag}
+ATOM: Attention Mixer for Efficient Dataset Distillation | Samir Khaki {Samir Khaki Dblpdaexddja}; Ahmad Sajedi {Ahmad Sajedi Dblpcjaxhgbc}; Kai Wang {Kai Wang Dblphixcaccydg}; Lucy Z. Liu {Lucy Z. Liu Dblpdfixeiff}; Yuri A. Lawryshyn {Yuri A. Lawryshyn Dblpbcfxjbea}; Konstantinos N. Plataniotis {Konstantinos N. Plataniotis Dblppxkonstantinosnplataniotis}
+Dataset condensation with latent quantile matching | Wei Wei {Wei Wei Dblpcexebafyfi}; Tom De Schepper {Tom De Schepper Dblpbjdxedha}; Kevin Mets {Kevin Mets Dblpcdxbbfdb}
+Large-scale Dataset Pruning with Dynamic Uncertainty | Muyang He {Muyang He Dblpbjcxgbib}; Shuo Yang {Shuo Yang Dblphixbbac}; Tiejun Huang {Tiejun Huang Dblphxtiejunhuang}; Bo Zhao {Bo Zhao Dblpjexeibaybf}
+DeepDistAL: Deepfake Dataset Distillation using Active Learning | Md. Shohel Rana {Md. Shohel Rana Dblpccfxdhae}; Mohammad Nur Nobi {Mohammad Nur Nobi Dblpdbgxacfj}; Andrew H. Sung {Andrew H. Sung Dblphjxbcac}
+DynaDistill: Leveraging Real-Time Feedback for Effective Dataset Distillation | Zongxiong Chen {Zongxiong Chen Dblpcfgxgdde}; Derui Zhu {Derui Zhu Dblpcadxjdca}; Jiahui Geng {Jiahui Geng Dblpccixfgcf}; Sonja Schimmler {Sonja Schimmler Dblpjexgcc}; Manfred Hauswirth {Manfred Hauswirth Dblphxmanfredhauswirth}
+Leveraging Perceptual Scores for Dataset Pruning in Computer Vision Tasks | Raghavendra Singh {Raghavendra Singh Dblphhxfbha}
+CheckMATE: Efficient Video Summarization by Checking Mutually Averaged Temporal Encapsulation | Masud An-Nur Islam Fahim {Masud An-Nur Islam Fahim Dblpcadxdjci}; Jani Boutellier {Jani Boutellier Dblphixgcba}

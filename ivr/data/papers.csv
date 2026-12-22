@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Generating Mosaics with Minimum Distortions,Doron Feldman; Assaf Zomet,,,ivr2004.txt
+1,2004,paper,Mosaicing with Parallax using Time Warping,Alex Rav-Acha; Yael Shor; Shmuel Peleg,,,ivr2004.txt
+1,2004,paper,The Dense Estimation of Motion and Appearance in Layers,Hulya Yalcin; Michael J. Black; Ronan Fablet,,,ivr2004.txt
+1,2004,paper,Motion Segmentation by EM Clustering of Good Features,King Yuen Wong; Minas E. Spetsakis,,,ivr2004.txt
+1,2004,paper,Hybrid Image Registration based on Configural Matching of Scale-Invariant Salient Region Features,Xiaolei Huang; Yiyong Sun; Dimitris N. Metaxas; Frank Sauer; Chenyang Xu,,,ivr2004.txt
+1,2004,paper,Automated Registration of High Resolution Images from Slide Presentation and Whiteboard Handwriting via a Video Camera,Weihong Li; Hao Tang; Zhigang Zhu,,,ivr2004.txt
+1,2004,paper,A Shadow Based Method for Image to Model Registration,Alejandro J. Troccoli; Peter K. Allen,,,ivr2004.txt
+1,2004,paper,Boundary Matting for View Synthesis,Samuel W. Hasinoff; Sing Bing Kang; Richard Szeliski,,,ivr2004.txt
+1,2004,paper,Easy Camera Calibration From Inter-Image Homographies,Xiaochun Cao; Hassan Foroosh,,,ivr2004.txt
+1,2004,paper,A Mathematical Comparison of Point Detectors,Marco Zuliani; Charles S. Kenney; B. S. Manjunath,,,ivr2004.txt
+1,2004,paper,Class-Based Matching of Object Parts,Evgeniy Bart; Shimon Ullman,,,ivr2004.txt
+1,2004,paper,Robust Registration and Tracking Using Kernel Density Correlation,Maneesh Singh; Himanshu Arora; Narendra Ahuja,,,ivr2004.txt
+1,2004,paper,Precise Simultaneous Estimation of Image Deformation Parameters,Masao Shimizu; Takahiro Yano; Masatoshi Okutomi,,,ivr2004.txt

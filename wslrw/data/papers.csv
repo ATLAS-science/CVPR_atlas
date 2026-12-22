@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Semi-supervised learning based on generative adversarial network: a comparison between good GAN and bad GAN approach,Wenyuan Li; Zichen Wang; Jiayun Li; Jennifer Polson; William Speier; Corey W. Arnold,,,wslrw2019.txt
+1,2019,paper,Utilizing the Instability in Weakly Supervised Object Detection,Boxiao Liu; Yan Gao; Nan Guo; Xiaochun Ye; Fang Wan; Haihang You; Dongrui Fan,,,wslrw2019.txt
+1,2019,paper,Dense Crowd Counting Convolutional Neural Networks with Minimal Data using Semi-Supervised Dual-Goal Generative Adversarial Networks,Greg Olmschenk; Jin Chen; Hao Tang; Zhigang Zhu,,,wslrw2019.txt
+1,2019,paper,Self-supervised Difference Detection for Refinement CRF and Seed Interpolation,Wataru Shimoda; Keiji Yanai,,,wslrw2019.txt
+1,2019,paper,Missing Labels in Object Detection,Mengmeng Xu; Yancheng Bai; Bernard Ghanem,,,wslrw2019.txt
+1,2019,paper,Semantic Part RCNN for Real-World Pedestrian Detection,Mengmeng Xu; Yancheng Bai; Sally Sisi Qu; Bernard Ghanem,,,wslrw2019.txt
+1,2019,paper,A Dual Attention Network with Semantic Embedding for Few-shot Learning,Shipeng Yan; Songyang Zhang; Xuming He,,,wslrw2019.txt
+1,2019,paper,A pairwise learning strategy for video-based face recognition,Meng Zhang; Rujie Liu; Hajime Nada; Hidetsugu Uchida; Tomoaki Matsunami; Narishige Abe,,,wslrw2019.txt
+1,2019,paper,Class Subset Selection for Partial Domain Adaptation,Fariba Zohrizadeh; Mohsen Kheirandishfard; Farhad Kamangar,,,wslrw2019.txt

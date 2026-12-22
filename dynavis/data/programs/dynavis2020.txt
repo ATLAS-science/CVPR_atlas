@@ -1,0 +1,7 @@
+# DynaVis 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w21 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The "Vertigo Effect" on Your Smartphone: Dolly Zoom via Single Shot View Synthesis | Yangwen Liang {Yangwen Liang Dblpchbxhghf}; Rohit Ranade {Rohit Ranade Dblpchbxhgjc}; Shuangquan Wang {Shuangquan Wang Dblpcdxfaad}; Dongwoon Bai {Dongwoon Bai Dblpahxcghd}; Jungwon Lee {Jungwon Lee Dblpihxdib}
+Bilinear Parameterization For Differentiable Rank-Regularization | Marcus Valtonen Örnhag {Marcus Valtonen Örnhag Dblpcbhxcggc}; Carl Olsson {Carl Olsson Dblpghxfeij}; Anders Heyden {Anders Heyden Dblpifxhbh}
+Semi-supervised 3D Face Representation Learning from Unconstrained Photo Collections | Zhongpai Gao {Zhongpai Gao Dblpbejxejec}; Juyong Zhang {Juyong Zhang Dblpdixfbcf}; Yudong Guo {Yudong Guo Dblpbdxidii}; Chao Ma {Chao Ma Dblphjxbffcye}; Guangtao Zhai {Guangtao Zhai Dblpbjxdcda}; Xiaokang Yang {Xiaokang Yang Dblpagxdahbyb}

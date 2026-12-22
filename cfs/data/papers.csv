@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Multi-Modal Face Presentation Attack Detection via Spatial and Channel Attentions,Guoqing Wang; Chuanxin Lan; Hu Han; Shiguang Shan; Xilin Chen,,,cfs2019.txt
+1,2019,paper,High-Level Features for Multimodal Deception Detection in Videos,Rodrigo Rill-García; Hugo Jair Escalante; Luis Villaseñor-Pineda; Verónica Reyes-Meza,,,cfs2019.txt
+1,2019,paper,FeatherNets: Convolutional Neural Networks as Light as Feather for Face Anti-Spoofing,Peng Zhang; Fuhao Zou; Zhiwen Wu; Nengli Dai; Skarpness Mark; Michael Fu; Juan Zhao; Kai Li,,,cfs2019.txt
+1,2019,paper,Deep Anomaly Detection for Generalized Face Anti-Spoofing,Daniel Pérez-Cabo; David Jimenez-Cabello; Artur Costa-Pazo; Roberto Javier López-Sastre,,,cfs2019.txt
+1,2019,paper,Multi-Modal Face Anti-Spoofing Attack Detection Challenge at CVPR2019,Ajian Liu; Jun Wan; Sergio Escalera; Hugo Jair Escalante; Zichang Tan; Qi Yuan; Kai Wang; Chi Lin; Guodong Guo; Isabelle Guyon; Stan Z. Li,,,cfs2019.txt
+1,2019,paper,FaceBagNet: Bag-Of-Local-Features Model for Multi-Modal Face Anti-Spoofing,Tao Shen; Yuyu Huang; Zhijun Tong,,,cfs2019.txt
+1,2019,paper,Recognizing Multi-Modal Face Spoofing With Face Recognition Networks,Aleksandr Parkin; Oleg Grinchuk,,,cfs2019.txt

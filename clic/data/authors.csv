@@ -1,0 +1,363 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:zhibo-chen-dblpfexgfgb,Zhibo Chen,,6,0,0,0,0,0,0,2020,2022,2020 2021 2022,13,4,high,one spelling of the name
+name:emre-aksu-dblpbjcxbeia,Emre Aksu,,5,0,0,0,0,0,0,2018,2021,2018 2019 2020 2021,12,5,high,one spelling of the name
+name:francesco-cricri-dblpjfxhibe,Francesco Cricri,,5,0,0,0,0,0,0,2018,2021,2018 2019 2020 2021,12,5,high,one spelling of the name
+name:hsueh-ming-hang-dblpjbxdbba,Hsueh-Ming Hang,,5,0,0,0,0,0,0,2018,2021,2018 2019 2020 2021,7,14,high,one spelling of the name
+name:jani-lainema-dblpijxgibb,Jani Lainema,,5,0,0,0,0,0,0,2018,2021,2018 2019 2020 2021,12,5,high,one spelling of the name
+name:ming-li-dblpbibxcicb,Ming Li,,5,0,0,0,0,0,0,2018,2020,2018 2019 2020,8,12,high,one spelling of the name
+name:miska-m-hannuksela-dblpecxbcbf,Miska M. Hannuksela,,5,0,0,0,0,0,0,2018,2021,2018 2019 2020 2021,12,5,high,one spelling of the name
+name:wen-hsiao-peng-dblpgcxcdie,Wen-Hsiao Peng,,5,0,0,0,0,0,0,2018,2021,2018 2019 2020 2021,7,14,high,one spelling of the name
+name:chih-peng-chang-dblpcdaxccih,Chih-Peng Chang,,4,0,0,0,0,0,0,2018,2020,2018 2019 2020,7,14,high,one spelling of the name
+name:david-alexandre-dblpcdaxcbcf,David Alexandre,,4,0,0,0,0,0,0,2018,2020,2018 2019 2020,7,14,high,one spelling of the name
+name:heming-sun-dblpbbjxabjb,Heming Sun,,4,0,0,0,0,0,0,2018,2020,2018 2019 2020,5,0,high,one spelling of the name
+name:jinjia-zhou-dblphhxibbg,Jinjia Zhou,,4,0,0,0,0,0,0,2020,2021,2020 2021,13,0,high,one spelling of the name
+name:jiro-katto-dblpffxdccg,Jiro Katto,,4,0,0,0,0,0,0,2018,2020,2018 2019 2020,5,0,high,one spelling of the name
+name:ronggang-wang-dblpgexgcih,Ronggang Wang,,4,0,0,0,0,0,0,2020,2022,2020 2021 2022,14,1,high,one spelling of the name
+name:tong-chen-dblpccxbfbcye,Tong Chen,,4,0,0,0,0,0,0,2018,2021,2018 2019 2021,6,16,high,one spelling of the name
+name:zhan-ma-dblpajxcjejyb,Zhan Ma,,4,0,0,0,0,0,0,2018,2021,2018 2019 2021,6,16,high,one spelling of the name
+name:zhengxue-cheng-dblpbhjxbabi,Zhengxue Cheng,,4,0,0,0,0,0,0,2018,2021,2018 2019 2020 2021,10,0,high,one spelling of the name
+name:zhizheng-zhang-dblpghxehfiye,Zhizheng Zhang,,4,0,0,0,0,0,0,2020,2021,2020 2021,7,4,high,one spelling of the name
+name:changsheng-xia-dblpcdaxcbjg,Changsheng Xia,,3,0,0,0,0,0,0,2018,2020,2018 2020,8,12,high,one spelling of the name
+name:chunhui-yang-dblpdjxfja,Chunhui Yang,,3,0,0,0,0,0,0,2020,2022,2020 2021 2022,11,1,high,one spelling of the name
+name:gang-he-dblpjgxdbidyc,Gang He,,3,0,0,0,0,0,0,2020,2022,2020 2022,14,0,high,one spelling of the name
+name:haojie-liu-dblpbfxbajfi,Haojie Liu,,3,0,0,0,0,0,0,2018,2019,2018 2019,5,16,high,one spelling of the name
+name:hiroaki-akutsu-dblpbgbxibab,Hiroaki Akutsu,,3,0,0,0,0,0,0,2019,2021,2019 2020 2021,5,17,high,one spelling of the name
+name:jianhua-hu-dblpfdxcjfh,Jianhua Hu,,3,0,0,0,0,0,0,2018,2019,2018 2019,3,12,high,one spelling of the name
+name:jiayu-yang-dblpceexiddh,Jiayu Yang,,3,0,0,0,0,0,0,2020,2022,2020 2021 2022,11,1,high,one spelling of the name
+name:jing-zhou-dblpabxcdfg,Jing Zhou,,3,0,0,0,0,0,0,2019,2021,2019 2020 2021,13,1,high,one spelling of the name
+name:jooyoung-lee-dblpbaxbageye,Jooyoung Lee,,3,0,0,0,0,0,0,2019,2020,2019 2020,11,7,high,one spelling of the name
+name:junmin-wu-dblpjdxfagc,Junmin Wu,,3,0,0,0,0,0,0,2018,2020,2018 2019 2020,8,6,high,one spelling of the name
+name:lei-zhou-dblphcxfhej,Lei Zhou,,3,0,0,0,0,0,0,2018,2020,2018 2019 2020,8,6,high,one spelling of the name
+name:ning-wang-dblpegxcaafybaj,Ning Wang,,3,0,0,0,0,0,0,2019,2022,2019 2020 2022,16,2,high,one spelling of the name
+name:seunghyun-cho-dblphhxhaa,Seunghyun Cho,,3,0,0,0,0,0,0,2019,2020,2019 2020,8,7,high,one spelling of the name
+name:yaojun-wu-dblpceaxhbiiyb,Yaojun Wu,,3,0,0,0,0,0,0,2020,2021,2020 2021,5,4,high,one spelling of the name
+name:yi-ma-dblpgjxbbbc,Yi Ma,,3,0,0,0,0,0,0,2020,2022,2020 2021 2022,12,1,high,one spelling of the name
+name:yundong-zhang-dblpbffxdbie,Yundong Zhang,,3,0,0,0,0,0,0,2018,2020,2018 2020,8,12,high,one spelling of the name
+name:zhengang-li-dblpcdixaded,Zhengang Li,,3,0,0,0,0,0,0,2019,2022,2019 2020 2022,16,2,high,one spelling of the name
+name:zongyu-guo-dblpcehxebdi,Zongyu Guo,,3,0,0,0,0,0,0,2020,2021,2020 2021,5,4,high,one spelling of the name
+name:caglar-aytekin-dblpbgxiied,Çaglar Aytekin,,3,0,0,0,0,0,0,2018,2019,2018 2019,8,5,high,one spelling of the name
+name:akifumi-suzuki-dblpcaixfjeb,Akifumi Suzuki,,2,0,0,0,0,0,0,2020,2021,2020 2021,5,17,high,one spelling of the name
+name:andre-kaup-dblpaaxgdcj,André Kaup,,2,0,0,0,0,0,0,2021,2022,2021 2022,4,23,high,one spelling of the name
+name:benoit-brummer-dblpcecxjcff,Benoit Brummer,,2,0,0,0,0,0,0,2020,2021,2020 2021,1,44,high,one spelling of the name
+name:chih-chun-chan-dblpbeexcicb,Chih-Chun Chan,,2,0,0,0,0,0,0,2020,2021,2020 2021,5,14,high,one spelling of the name
+name:christophe-de-vleeschouwer-dblpfhxdjgf,Christophe De Vleeschouwer,,2,0,0,0,0,0,0,2020,2021,2020 2021,1,44,high,one spelling of the name
+name:chunlei-cai-dblpbjcxieha,Chunlei Cai,,2,0,0,0,0,0,0,2018,2019,2018 2019,8,6,high,one spelling of the name
+name:eckehard-g-steinbach-dblpsxeckehardgsteinbach,Eckehard G. Steinbach,,2,0,0,0,0,0,0,2018,2019,2018 2019,1,46,high,one spelling of the name
+name:esa-rahtu-dblpdexdieg,Esa Rahtu,,2,0,0,0,0,0,0,2020,2021,2020 2021,7,5,high,one spelling of the name
+name:fabian-brand-dblpcabxhceb,Fabian Brand,,2,0,0,0,0,0,0,2021,2022,2021 2022,4,23,high,one spelling of the name
+name:fei-yang-dblpbjxcfaeye,Fei Yang,,2,0,0,0,0,0,0,2021,2022,2021 2022,7,15,high,one spelling of the name
+name:hamed-r-tavakoli-dblphgxiagg,Hamed R. Tavakoli,,2,0,0,0,0,0,0,2020,2021,2020 2021,7,5,high,one spelling of the name
+name:hongkui-wang-dblpbjaxedjf,Hongkui Wang,,2,0,0,0,0,0,0,2019,2020,2019 2020,11,2,high,one spelling of the name
+name:honglei-zhang-dblpeaxcibcyb,Honglei Zhang,,2,0,0,0,0,0,0,2020,2021,2020 2021,7,5,high,one spelling of the name
+name:hyoungjin-kwon-dblpbcaxjbdb,Hyoungjin Kwon,,2,0,0,0,0,0,0,2019,2020,2019 2020,10,7,high,one spelling of the name
+name:jin-soo-choi-dblpfhxejbf,Jin Soo Choi,,2,0,0,0,0,0,0,2019,2020,2019 2020,8,7,high,one spelling of the name
+name:kai-cui-dblphfxhchiyd,Kai Cui,,2,0,0,0,0,0,0,2018,2019,2018 2019,1,46,high,one spelling of the name
+name:kiyoharu-aizawa-dblphbxfecg,Kiyoharu Aizawa,,2,0,0,0,0,0,0,2020,2021,2020 2021,5,17,high,one spelling of the name
+name:kristian-fischer-dblphbxchhhyb,Kristian Fischer,,2,0,0,0,0,0,0,2021,2022,2021 2022,4,23,high,one spelling of the name
+name:lei-li-dblpbdxhaah,Lei Li,,2,0,0,0,0,0,0,2020,2020,2020,9,0,high,one spelling of the name
+name:li-yu-dblphaxfjbdyd,Li Yu,,2,0,0,0,0,0,0,2019,2020,2019 2020,11,2,high,one spelling of the name
+name:luis-herranz-dblpgexcce,Luis Herranz,,2,0,0,0,0,0,0,2021,2022,2021 2022,7,15,high,one spelling of the name
+name:lvfang-tao-dblpchbxhghd,Lvfang Tao,,2,0,0,0,0,0,0,2020,2021,2020 2021,8,11,high,one spelling of the name
+name:marta-mrak-dblphjxeida,Marta Mrak,,2,0,0,0,0,0,0,2021,2022,2021 2022,7,15,high,one spelling of the name
+name:masaru-takeuchi-dblpfixfeg,Masaru Takeuchi,,2,0,0,0,0,0,0,2018,2019,2018 2019,3,0,high,one spelling of the name
+name:michael-tschannen-dblpbdexjice,Michael Tschannen,,2,0,0,0,0,0,0,2018,2022,2018 2022,9,9,high,one spelling of the name
+name:nannan-zou-dblpcgdxdccf,Nannan Zou,,2,0,0,0,0,0,0,2020,2021,2020 2021,7,5,high,one spelling of the name
+name:qiu-shen-dblpifxibbg,Qiu Shen,,2,0,0,0,0,0,0,2018,2019,2018 2019,4,16,high,one spelling of the name
+name:runsen-feng-dblpchbxhbfj,Runsen Feng,,2,0,0,0,0,0,0,2020,2020,2020,4,4,high,one spelling of the name
+name:seyoon-jeong-dblpaexeggb,Seyoon Jeong,,2,0,0,0,0,0,0,2019,2020,2019 2020,8,7,high,one spelling of the name
+name:sihan-wen-dblpcfaxfhaj,Sihan Wen,,2,0,0,0,0,0,0,2019,2020,2019 2020,5,1,high,one spelling of the name
+name:taco-cohen-dblpbecxcjad,Taco S. Cohen,Taco Cohen,2,0,0,0,0,0,0,2020,2020,2020,5,22,high,one spelling of the name
+name:takahiro-naruko-dblpbegxdfeg,Takahiro Naruko,,2,0,0,0,0,0,0,2019,2021,2019 2021,4,17,high,one spelling of the name
+name:wei-gao-dblpcixcahdyd,Wei Gao,,2,0,0,0,0,0,0,2020,2021,2020 2021,8,11,high,one spelling of the name
+name:wei-cheng-lee-dblpebxiefa,Wei-Cheng Lee,,2,0,0,0,0,0,0,2019,2020,2019 2020,5,14,high,one spelling of the name
+name:xiangji-wu-dblpcfaxffdj,Xiangji Wu,,2,0,0,0,0,0,0,2019,2020,2019 2020,5,6,high,one spelling of the name
+name:xin-li-dblpajxbdgfyic,Xin Li,,2,0,0,0,0,0,0,2020,2022,2020 2022,6,4,high,one spelling of the name
+name:xing-wen-dblpjjxibbg,Xing Wen,,2,0,0,0,0,0,0,2022,2022,2022,10,0,high,one spelling of the name
+name:xing-zeng-dblpefxhija,Xing Zeng,,2,0,0,0,0,0,0,2020,2022,2020 2022,12,2,high,one spelling of the name
+name:yan-ye-dblpeexfdiayd,Yan Ye,,2,0,0,0,0,0,0,2020,2022,2020 2022,5,21,high,one spelling of the name
+name:yanding-peng-dblpdaaxhgfg,Yanding Peng,,2,0,0,0,0,0,0,2021,2022,2021 2022,7,4,high,one spelling of the name
+name:yibo-fan-dblpbfxghhc,Yibo Fan,,2,0,0,0,0,0,0,2020,2020,2020,5,0,high,one spelling of the name
+name:yongqi-zhai-dblpdaaxhdhc,Yongqi Zhai,,2,0,0,0,0,0,0,2021,2022,2021 2022,11,1,high,one spelling of the name
+name:younhee-kim-dblpgjxddbe,Younhee Kim,,2,0,0,0,0,0,0,2020,2020,2020,9,7,high,one spelling of the name
+name:yung-han-ho-dblpcfexiccj,Yung-Han Ho,,2,0,0,0,0,0,0,2020,2021,2020 2021,5,14,high,one spelling of the name
+name:zhao-wang-dblpigxjibye,Zhao Wang,,2,0,0,0,0,0,0,2020,2022,2020 2022,5,21,high,one spelling of the name
+name:zhenzhong-chen-dblpahxjfeyb,Zhenzhong Chen,,2,0,0,0,0,0,0,2018,2022,2018 2022,14,3,high,one spelling of the name
+name:zizheng-liu-dblpbhexefba,Zizheng Liu,,2,0,0,0,0,0,0,2018,2022,2018 2022,14,3,high,one spelling of the name
+name:a-murat-tekalp-dblpaaxfacj,A. Murat Tekalp,,1,0,0,0,0,0,0,2018,2018,2018,2,38,high,one spelling of the name
+name:abdelaziz-djelouah-dblpbbjxbehd,Abdelaziz Djelouah,,1,0,0,0,0,0,0,2019,2019,2019,3,31,high,one spelling of the name
+name:abhishek-kumar-sinha-dblpchgxiadb,Abhishek Kumar Sinha,,1,0,0,0,0,0,0,2022,2022,2022,2,39,high,one spelling of the name
+name:akira-nakagawa-dblpihxbadaf,Akira Nakagawa,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:alekh-karkada-ashok-dblpcdaxccbc,Alekh Karkada Ashok,,1,0,0,0,0,0,0,2018,2018,2018,1,43,high,one spelling of the name
+name:alex-lytchier-dblpchbxhejf,Alex Lytchier,,1,0,0,0,0,0,0,2020,2020,2020,5,18,high,one spelling of the name
+name:alexander-kopte-dblpdbaxbijb,Alexander Kopte,,1,0,0,0,0,0,0,2022,2022,2022,4,23,high,one spelling of the name
+name:alexander-zheludkov-dblpcdaxcdah,Alexander Zheludkov,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:alexey-martemyanov-dblpcdaxcaaa,Alexey Martemyanov,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:ali-benlalah-dblpdbhxffef,Ali Benlalah,,1,0,0,0,0,0,0,2022,2022,2022,5,9,high,one spelling of the name
+name:alireza-zare-dblpbeexfhfe,Alireza Zare,,1,0,0,0,0,0,0,2019,2019,2019,6,5,high,one spelling of the name
+name:amirhossein-habibian-dblpgdxieca,AmirHossein Habibian,,1,0,0,0,0,0,0,2020,2020,2020,3,22,high,one spelling of the name
+name:andreas-bar-dblpcdgxfaac,Andreas Bär,,1,0,0,0,0,0,0,2022,2022,2022,3,29,high,one spelling of the name
+name:andres-almansa-dblpiaxgfib,Andrés Almansa,,1,0,0,0,0,0,0,2018,2018,2018,3,30,high,one spelling of the name
+name:anna-volokitin-dblpbjaxbghh,Anna Volokitin,,1,0,0,0,0,0,0,2022,2022,2022,5,9,high,one spelling of the name
+name:antti-hallapuro-dblpjdxcgga,Antti Hallapuro,,1,0,0,0,0,0,0,2019,2019,2019,5,5,high,one spelling of the name
+name:anurag-mittal-dblpfjxggbe,Anurag Mittal,,1,0,0,0,0,0,0,2022,2022,2022,2,40,high,one spelling of the name
+name:arsalan-zafar-dblpchbxhbbh,Arsalan Zafar,,1,0,0,0,0,0,0,2020,2020,2020,5,18,high,one spelling of the name
+name:arulkumar-subramaniam-dblpbiixgded,Arulkumar Subramaniam,,1,0,0,0,0,0,0,2022,2022,2022,2,40,high,one spelling of the name
+name:aupendu-kar-dblpccaxedch,Aupendu Kar,,1,0,0,0,0,0,0,2018,2018,2018,4,24,high,one spelling of the name
+name:bin-li-dblpijxghgeybc,Bin Li,,1,0,0,0,0,0,0,2021,2021,2021,4,27,high,one spelling of the name
+name:bing-yu-dblpehxcbcj,Bing Yu,,1,0,0,0,0,0,0,2020,2020,2020,7,0,high,one spelling of the name
+name:bo-bai-dblpbaxeaai,Bo Bai,,1,0,0,0,0,0,0,2020,2020,2020,5,19,high,one spelling of the name
+name:boris-filippov-dblpbgjxdgdf,Boris Filippov,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:brian-amberg-dblphdxdgad,Brian Amberg,,1,0,0,0,0,0,0,2022,2022,2022,5,9,high,one spelling of the name
+name:bruno-macchiavello-dblpffxcjdc,Bruno Macchiavello,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:chang-wu-dblphhxjciyb,Chang Wu,,1,0,0,0,0,0,0,2020,2020,2020,7,0,high,one spelling of the name
+name:chang-wu-dblphhxjci,Chang Wu,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:chao-liu-dblpbfxfjcdych,Chao Liu,,1,0,0,0,0,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:chaoyi-lin-dblpbjcxigbi,Chaoyi Lin,,1,0,0,0,0,0,0,2022,2022,2022,4,25,high,one spelling of the name
+name:chen-fu-dblpdfxcegh,Chen Fu,,1,0,0,0,0,0,0,2021,2021,2021,2,0,high,one spelling of the name
+name:chen-tung-lai-dblpcfaxffac,Chen-Tung Lai,,1,0,0,0,0,0,0,2019,2019,2019,2,41,high,one spelling of the name
+name:cheng-yen-yang-dblpadxbaedd,Cheng-Yen Yang,,1,0,0,0,0,0,0,2019,2019,2019,5,14,high,one spelling of the name
+name:chenjian-gao-dblpdcgxgcdi,Chenjian Gao,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:chi-do-kim-pham-dblpcehxidhe,Chi Do-Kim Pham,,1,0,0,0,0,0,0,2021,2021,2021,2,0,high,one spelling of the name
+name:chri-besenbruch-dblpchbxhbdh,Chri Besenbruch,,1,0,0,0,0,0,0,2020,2020,2020,5,18,high,one spelling of the name
+name:christopher-schroers-dblpbbhxfjab,Christopher Schroers,,1,0,0,0,0,0,0,2019,2019,2019,3,31,high,one spelling of the name
+name:chuanmin-jia-dblpbhhxibfg,Chuanmin Jia,,1,0,0,0,0,0,0,2021,2021,2021,4,28,high,one spelling of the name
+name:ciro-cursio-dblpceaxadgf,Ciro Cursio,,1,0,0,0,0,0,0,2020,2020,2020,5,18,high,one spelling of the name
+name:dailan-he-dblpcegxciaj,Dailan He,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:dajiang-zhou-dblphjxdfab,Dajiang Zhou,,1,0,0,0,0,0,0,2021,2021,2021,7,0,high,one spelling of the name
+name:dang-khoa-le-tan-dblpbjjxbica,Dang-Khoa Le Tan,,1,0,0,0,0,0,0,2018,2018,2018,4,26,high,one spelling of the name
+name:danial-maleki-dblpccaxfffc,Danial Maleki,,1,0,0,0,0,0,0,2018,2018,2018,3,32,high,one spelling of the name
+name:debajyoti-dhar-dblpbcixdbic,Debajyoti Dhar,,1,0,0,0,0,0,0,2022,2022,2022,2,39,high,one spelling of the name
+name:debdoot-sheet-dblpbcaxdjaj,Debdoot Sheet,,1,0,0,0,0,0,0,2018,2018,2018,4,24,high,one spelling of the name
+name:dekai-chen-dblpchbxhehf,Dekai Chen,,1,0,0,0,0,0,0,2020,2020,2020,7,12,high,one spelling of the name
+name:diankai-zhang-dblpcjdxjeaa,Diankai Zhang,,1,0,0,0,0,0,0,2022,2022,2022,7,2,high,one spelling of the name
+name:dimitrios-kollias-dblpbhdxihih,Dimitrios Kollias,,1,0,0,0,0,0,0,2020,2020,2020,5,18,high,one spelling of the name
+name:dinghao-yang-dblpcfaxbhic,Dinghao Yang,,1,0,0,0,0,0,0,2020,2020,2020,5,11,high,one spelling of the name
+name:dong-liu-dblpjixbhdhyc,Dong Liu,,1,0,0,0,0,0,0,2020,2020,2020,3,35,high,one spelling of the name
+name:dong-wei-dblpdexecjc,Dong Wei,,1,0,0,0,0,0,0,2018,2018,2018,1,45,high,one spelling of the name
+name:donghyun-kim-dblpddxghejybh,Donghyun Kim,,1,0,0,0,0,0,0,2020,2020,2020,5,7,high,one spelling of the name
+name:dror-gill-dblpcdaxcchg,Dror Gill,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:edson-m-hung-dblpigxgdge,Edson M. Hung,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:eduardo-peixoto-dblpibxibah,Eduardo Peixoto,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:eirikur-agustsson-dblpbedxhbah,Eirikur Agustsson,,1,0,0,0,0,0,0,2018,2018,2018,4,9,high,one spelling of the name
+name:eli-ben-david-dblpcdaxcbdd,Eli Ben-David,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:elizabeth-k-cole-dblpcgcxdihc,Elizabeth K. Cole,,1,0,0,0,0,0,0,2022,2022,2022,3,33,high,one spelling of the name
+name:fabian-mentzer-dblpbigxiaca,Fabian Mentzer,,1,0,0,0,0,0,0,2018,2018,2018,4,9,high,one spelling of the name
+name:fei-xiong-dblpjfxdhee,Fei Xiong,,1,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:feiyang-liu-dblpjjxbbafc,Feiyang Liu,,1,0,0,0,0,0,0,2018,2018,2018,9,3,high,one spelling of the name
+name:feng-wang-dblpjaxeccf,Feng Wang,,1,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:gang-he-dblpjgxdbidyb,Gang He,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:gonca-bakar-dblpcbdxajej,Gonca Bakar,,1,0,0,0,0,0,0,2018,2018,2018,2,38,high,one spelling of the name
+name:guangjie-ren-dblpbfexcgad,Guangjie Ren,,1,0,0,0,0,0,0,2022,2022,2022,6,3,high,one spelling of the name
+name:guillaume-sautiere-dblpcfexaiah,Guillaume Sautière,,1,0,0,0,0,0,0,2020,2020,2020,2,22,high,one spelling of the name
+name:guo-lu-dblphgxhiaf,Guo Lu,,1,0,0,0,0,0,0,2019,2019,2019,4,6,high,one spelling of the name
+name:guoxin-li-dblpedxddde,Guoxin Li,,1,0,0,0,0,0,0,2020,2020,2020,7,12,high,one spelling of the name
+name:haichuan-ma-dblpcbdxfheh,Haichuan Ma,,1,0,0,0,0,0,0,2020,2020,2020,3,35,high,one spelling of the name
+name:hailang-yang-dblpcfaxfegd,Hailang Yang,,1,0,0,0,0,0,0,2019,2019,2019,7,2,high,one spelling of the name
+name:han-zhu-dblpacxbfffyd,Han Zhu,,1,0,0,0,0,0,0,2018,2018,2018,9,3,high,one spelling of the name
+name:hao-tao-dblpjhxbbed,Hao Tao,,1,0,0,0,0,0,0,2020,2020,2020,7,2,high,one spelling of the name
+name:henrique-costa-jung-dblpchbxhegd,Henrique Costa Jung,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:hongjiu-yu-dblpdcfxfcch,Hongjiu Yu,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:hongwei-qin-dblpbgbxbibj,Hongwei Qin,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:huairui-wang-dblpcidxjafh,Huairui Wang,,1,0,0,0,0,0,0,2022,2022,2022,6,3,high,one spelling of the name
+name:huang-ching-chun-dblpcfaxfgdi,Huang Ching Chun,,1,0,0,0,0,0,0,2019,2019,2019,2,41,high,one spelling of the name
+name:hui-yong-kim-dblpfjxiiec,Hui Yong Kim,,1,0,0,0,0,0,0,2019,2019,2019,6,7,high,one spelling of the name
+name:huiming-zheng-dblpdaaxhcja,Huiming Zheng,,1,0,0,0,0,0,0,2021,2021,2021,4,11,high,one spelling of the name
+name:huu-le-dblpbjbxegda,Huu Le,,1,0,0,0,0,0,0,2018,2018,2018,4,26,high,one spelling of the name
+name:hyeonjoon-moon-dblpijxfifc,Hyeonjoon Moon,,1,0,0,0,0,0,0,2021,2021,2021,3,34,high,one spelling of the name
+name:hyun-min-cho-dblpdchxdecb,Hyun Min Cho,,1,0,0,0,0,0,0,2022,2022,2022,1,47,high,one spelling of the name
+name:hyunsuk-ko-dblpjhxjbee,Hyunsuk Ko,,1,0,0,0,0,0,0,2019,2019,2019,6,7,high,one spelling of the name
+name:jan-xu-dblpchbxhbha,Jan Xu,,1,0,0,0,0,0,0,2020,2020,2020,5,18,high,one spelling of the name
+name:javier-preciozzi-dblpbcbxibac,Javier Preciozzi,,1,0,0,0,0,0,0,2018,2018,2018,3,30,high,one spelling of the name
+name:jiahao-li-dblpbfaxffceyb,Jiahao Li,,1,0,0,0,0,0,0,2021,2021,2021,4,27,high,one spelling of the name
+name:jiahua-xu-dblpcaaxadbgyb,Jiahua Xu,,1,0,0,0,0,0,0,2021,2021,2021,4,4,high,one spelling of the name
+name:jiahui-yu-dblpbifxbagayc,Jiahui Yu,,1,0,0,0,0,0,0,2018,2018,2018,2,42,high,one spelling of the name
+name:jian-qian-dblpcdcxcehj,Jian Qian,,1,0,0,0,0,0,0,2020,2020,2020,7,2,high,one spelling of the name
+name:jianzhao-liu-dblpchcxjbbg,Jianzhao Liu,,1,0,0,0,0,0,0,2022,2022,2022,4,4,high,one spelling of the name
+name:jiapeng-hu-dblpcedxhgdb,Jiapeng Hu,,1,0,0,0,0,0,0,2021,2021,2021,7,0,high,one spelling of the name
+name:jiaying-liu-dblpdcxbjh,Jiaying Liu,,1,0,0,0,0,0,0,2020,2020,2020,3,35,high,one spelling of the name
+name:jie-feng-dblpcexhaad,Jie Feng,,1,0,0,0,0,0,0,2020,2020,2020,4,6,high,one spelling of the name
+name:jihoon-do-dblpcefxhabg,Jihoon Do,,1,0,0,0,0,0,0,2020,2020,2020,5,7,high,one spelling of the name
+name:jing-nie-dblpdjxfejd,Jing Nie,,1,0,0,0,0,0,0,2020,2020,2020,7,12,high,one spelling of the name
+name:jing-wang-dblpacxhdgybje,Jing Wang,,1,0,0,0,0,0,0,2020,2020,2020,5,19,high,one spelling of the name
+name:jing-zhao-dblpgjxfiicybb,Jing Zhao,,1,0,0,0,0,0,0,2021,2021,2021,4,27,high,one spelling of the name
+name:jingchi-zhang-dblpcafxadih,Jingchi Zhang,,1,0,0,0,0,0,0,2022,2022,2022,7,2,high,one spelling of the name
+name:jinwen-zan-dblpehxgbhh,Jinwen Zan,,1,0,0,0,0,0,0,2020,2020,2020,7,12,high,one spelling of the name
+name:jixiang-luo-dblpcggxgdjc,Jixiang Luo,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:joaquim-campos-dblpcecxhjha,Joaquim Campos,,1,0,0,0,0,0,0,2019,2019,2019,3,31,high,one spelling of the name
+name:john-m-pauly-dblpjfxghci,John M. Pauly,,1,0,0,0,0,0,0,2022,2022,2022,3,33,high,one spelling of the name
+name:jonas-lohdefink-dblpcdgxfcaj,Jonas Löhdefink,,1,0,0,0,0,0,0,2022,2022,2022,3,29,high,one spelling of the name
+name:jonas-sitzmann-dblpceaxddea,Jonas Sitzmann,,1,0,0,0,0,0,0,2022,2022,2022,3,29,high,one spelling of the name
+name:jonatan-samuelsson-dblpedxjegd,Jonatan Samuelsson,,1,0,0,0,0,0,0,2018,2018,2018,1,48,high,one spelling of the name
+name:jongho-kim-dblpfjxehag,Jongho Kim,,1,0,0,0,0,0,0,2020,2020,2020,5,7,high,one spelling of the name
+name:junhui-liang-dblpcfaxfehi,Junhui Liang,,1,0,0,0,0,0,0,2019,2019,2019,7,2,high,one spelling of the name
+name:junru-li-dblpcacxgicg,Junru Li,,1,0,0,0,0,0,0,2022,2022,2022,4,25,high,one spelling of the name
+name:junxi-zhang-dblpbhdxdjdd,Junxi Zhang,,1,0,0,0,0,0,0,2022,2022,2022,6,3,high,one spelling of the name
+name:kai-li-dblpbibxcifd,Kai Li,,1,0,0,0,0,0,0,2021,2021,2021,8,1,high,one spelling of the name
+name:kai-lin-dblpjexcah,Kai Lin,,1,0,0,0,0,0,0,2021,2021,2021,4,28,high,one spelling of the name
+name:kai-zhang-dblpffxjfhyh,Kai Zhang,,1,0,0,0,0,0,0,2022,2022,2022,4,25,high,one spelling of the name
+name:keizo-kato-dblpebxejj,Keizo Kato,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:keng-jui-chang-dblpbcgxcddg,Keng-Jui Chang,,1,0,0,0,0,0,0,2019,2019,2019,3,37,high,one spelling of the name
+name:kepeng-xu-dblpcehxebib,Kepeng Xu,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:khawar-islam-dblpcgbxchba,Khawar Islam,,1,0,0,0,0,0,0,2021,2021,2021,3,34,high,one spelling of the name
+name:kiho-choi-dblphjxbded,Kiho Choi,,1,0,0,0,0,0,0,2022,2022,2022,1,47,high,one spelling of the name
+name:kimihiko-kazui-dblpjixbbfdb,Kimihiko Kazui,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:koki-tsubota-dblpcbdxidea,Koki Tsubota,,1,0,0,0,0,0,0,2021,2021,2021,4,17,high,one spelling of the name
+name:kristen-grauman-dblpfhxeffd,Kristen Grauman,,1,0,0,0,0,0,0,2018,2018,2018,1,49,high,one spelling of the name
+name:kuldeep-kulkarni-dblpbcgxefgi,Kuldeep Kulkarni,,1,0,0,0,0,0,0,2022,2022,2022,5,20,high,one spelling of the name
+name:l-minh-dang-dblpebexighh,L. Minh Dang,,1,0,0,0,0,0,0,2021,2021,2021,3,34,high,one spelling of the name
+name:ladan-tahvildari-dblpcdxfdbd,Ladan Tahvildari,,1,0,0,0,0,0,0,2019,2019,2019,1,50,high,one spelling of the name
+name:li-chen-dblpcxlichencb,Li Chen,,1,0,0,0,0,0,0,2019,2019,2019,4,6,high,one spelling of the name
+name:li-guo-dblpacxjcjyg,Li Guo,,1,0,0,0,0,0,0,2021,2021,2021,7,0,high,one spelling of the name
+name:li-xu-dblpifxcbgiyi,Li Xu,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:li-zhang-dblpijxfjjcyg,Li Zhang,,1,0,0,0,0,0,0,2022,2022,2022,4,25,high,one spelling of the name
+name:liangwei-yu-dblpcdhxjfhc,Liangwei Yu,,1,0,0,0,0,0,0,2022,2022,2022,4,21,high,one spelling of the name
+name:lingyu-zhu-dblpcicxbgad,Lingyu Zhu,,1,0,0,0,0,0,0,2022,2022,2022,4,21,high,one spelling of the name
+name:linjie-zhou-dblpaixgigj,Linjie Zhou,,1,0,0,0,0,0,0,2020,2020,2020,5,11,high,one spelling of the name
+name:linkai-luo-dblpfixibh,Linkai Luo,,1,0,0,0,0,0,0,2018,2018,2018,1,51,high,one spelling of the name
+name:litian-li-dblpccdxjbfe,Litian Li,,1,0,0,0,0,0,0,2022,2022,2022,5,1,high,one spelling of the name
+name:luc-van-gool-dblpgbxfabh,Luc Van Gool,,1,0,0,0,0,0,0,2018,2018,2018,4,9,high,one spelling of the name
+name:man-m-ho-dblpcghxfcii,Man M. Ho,,1,0,0,0,0,0,0,2020,2020,2020,4,0,high,one spelling of the name
+name:marc-gorriz-blanch-dblpcbaxcfai,Marc Górriz Blanch,,1,0,0,0,0,0,0,2022,2022,2022,6,15,high,one spelling of the name
+name:marc-windsheimer-dblpdchxdahj,Marc Windsheimer,,1,0,0,0,0,0,0,2022,2022,2022,4,23,high,one spelling of the name
+name:mario-gonzalez-dblpdfxhfhiyc,Mario González,,1,0,0,0,0,0,0,2018,2018,2018,3,30,high,one spelling of the name
+name:mei-yang-dblpdcxgefi,Mei Yang,,1,0,0,0,0,0,0,2018,2018,2018,1,45,high,one spelling of the name
+name:ming-lu-dblpbfxfjjhyd,Ming Lu,,1,0,0,0,0,0,0,2019,2019,2019,3,16,high,one spelling of the name
+name:ming-sun-dblpdjxbehb,Ming Sun,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:ming-sun-dblpdjxbehbyi,Ming Sun,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:mohammad-amin-sadeghi-dblpgexcjgc,Mohammad Amin Sadeghi,,1,0,0,0,0,0,0,2018,2018,2018,3,32,high,one spelling of the name
+name:mohammad-mahdi-derakhshani-dblpccaxfhdh,Mohammad Mahdi Derakhshani,,1,0,0,0,0,0,0,2018,2018,2018,3,32,high,one spelling of the name
+name:muchen-li-dblpbccxcggg,Muchen Li,,1,0,0,0,0,0,0,2020,2020,2020,4,0,high,one spelling of the name
+name:nagaraju-palani-dblpcdaxccca,Nagaraju Palani,,1,0,0,0,0,0,0,2018,2018,2018,1,43,high,one spelling of the name
+name:ngai-man-cheung-dblpicxdgaf,Ngai-Man Cheung,,1,0,0,0,0,0,0,2018,2018,2018,4,26,high,one spelling of the name
+name:nicolo-savioli-dblpccdxeajh,Nicolò Savioli,,1,0,0,0,0,0,0,2019,2019,2019,0,54,high,one spelling of the name
+name:nikhil-kapoor-dblpgjxhcfd,Nikhil Kapoor,,1,0,0,0,0,0,0,2022,2022,2022,5,20,high,one spelling of the name
+name:nikolay-terterov-dblpcdaxcbib,Nikolay Terterov,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:nilson-donizete-guerin-junior-dblpbggxeicc,Nilson Donizete Guerin Júnior,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:nirmalya-ghosh-dblpgexbcfa,Nirmalya Ghosh,,1,0,0,0,0,0,0,2018,2018,2018,4,24,high,one spelling of the name
+name:ogun-kirmemis-dblpcdaxccbg,Ogun Kirmemis,,1,0,0,0,0,0,0,2018,2018,2018,2,38,high,one spelling of the name
+name:pablo-muse-dblpafxcdbh,Pablo Musé,,1,0,0,0,0,0,0,2018,2018,2018,3,30,high,one spelling of the name
+name:pavel-tiktov-dblpcdaxcbda,Pavel Tiktov,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:pedro-garcia-freitas-dblpbcdxhhcf,Pedro Garcia Freitas,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:pedro-sanches-dblpdbjxeeca,Pedro Sanches,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:per-hermansson-dblpbjjxaihc,Per Hermansson,,1,0,0,0,0,0,0,2018,2018,2018,1,48,high,one spelling of the name
+name:phat-nguyen-dblpccfxiccj,Phat Nguyen,,1,0,0,0,0,0,0,2019,2019,2019,2,41,high,one spelling of the name
+name:pinar-akyazi-dblpijxihbg,Pinar Akyazi,,1,0,0,0,0,0,0,2019,2019,2019,1,52,high,one spelling of the name
+name:qiang-hu-dblpjdxfgcjyd,Qiang Hu,,1,0,0,0,0,0,0,2019,2019,2019,4,6,high,one spelling of the name
+name:qingxi-meng-dblpchjxjjef,Qingxi Meng,,1,0,0,0,0,0,0,2022,2022,2022,3,33,high,one spelling of the name
+name:radu-timofte-dblpcexigbg,Radu Timofte,,1,0,0,0,0,0,0,2018,2018,2018,4,9,high,one spelling of the name
+name:rajat-jaiswal-dblpdchxdbcc,Rajat Jaiswal,,1,0,0,0,0,0,0,2022,2022,2022,5,20,high,one spelling of the name
+name:ramanathan-sethuraman-dblpiexdgeg,Ramanathan Sethuraman,,1,0,0,0,0,0,0,2018,2018,2018,4,24,high,one spelling of the name
+name:renam-castro-da-silva-dblpbjjxaigb,Renam Castro da Silva,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:reza-pourreza-dblpacxhcfcyc,Reza Pourreza,,1,0,0,0,0,0,0,2020,2020,2020,3,22,high,one spelling of the name
+name:ru-ling-liao-dblpbfaxgheh,Ru-Ling Liao,,1,0,0,0,0,0,0,2020,2020,2020,2,21,high,one spelling of the name
+name:ruiqin-xiong-dblpbcxgjai,Ruiqin Xiong,,1,0,0,0,0,0,0,2021,2021,2021,4,27,high,one spelling of the name
+name:ruofan-wang-dblpbixbabdd,Ruofan Wang,,1,0,0,0,0,0,0,2021,2021,2021,8,1,high,one spelling of the name
+name:rushil-gupta-dblpcjhxeicb,Rushil Gupta,,1,0,0,0,0,0,0,2022,2022,2022,5,20,high,one spelling of the name
+name:s-manthira-moorthi-dblpbcixdbii,S. Manthira Moorthi,,1,0,0,0,0,0,0,2022,2022,2022,2,39,high,one spelling of the name
+name:saikat-dutta-dblpbegxhjjbyc,Saikat Dutta,,1,0,0,0,0,0,0,2022,2022,2022,2,40,high,one spelling of the name
+name:saiping-zhang-dblpbjjxidic,Saiping Zhang,,1,0,0,0,0,0,0,2022,2022,2022,6,15,high,one spelling of the name
+name:sanbao-su-dblpccbxciif,Sanbao Su,,1,0,0,0,0,0,0,2018,2018,2018,4,6,high,one spelling of the name
+name:sebastian-martin-dblpbjxgbbc,Sebastian Martin,,1,0,0,0,0,0,0,2022,2022,2022,5,9,high,one spelling of the name
+name:sepehr-eghbali-dblpbcaxihjg,Sepehr Eghbali,,1,0,0,0,0,0,0,2019,2019,2019,1,50,high,one spelling of the name
+name:shan-liu-dblpejxecbfyb,Shan Liu,,1,0,0,0,0,0,0,2018,2018,2018,9,3,high,one spelling of the name
+name:shanshe-wang-dblpbcgxefea,Shanshe Wang,,1,0,0,0,0,0,0,2021,2021,2021,4,28,high,one spelling of the name
+name:sharmila-nangi-dblpdchxdhef,Sharmila Nangi,,1,0,0,0,0,0,0,2022,2022,2022,5,20,high,one spelling of the name
+name:sharon-carmel-dblpcdaxcbae,Sharon Carmel,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:shengwei-wang-dblpjgxccad,Shengwei Wang,,1,0,0,0,0,0,0,2019,2019,2019,7,2,high,one spelling of the name
+name:shihao-wang-dblpffxicdj,Shihao Wang,,1,0,0,0,0,0,0,2021,2021,2021,7,0,high,one spelling of the name
+name:shinichiro-omachi-dblpoxshinichiroomachi,Shinichiro Omachi,,1,0,0,0,0,0,0,2021,2021,2021,3,36,high,one spelling of the name
+name:shiqi-wang-dblpfixjbefyb,Shiqi Wang,,1,0,0,0,0,0,0,2022,2022,2022,4,21,high,one spelling of the name
+name:shiyi-liu-dblpchbxhegj,Shiyi Liu,,1,0,0,0,0,0,0,2020,2020,2020,4,1,high,one spelling of the name
+name:shoma-iwai-dblpchdxebbj,Shoma Iwai,,1,0,0,0,0,0,0,2021,2021,2021,3,36,high,one spelling of the name
+name:shreyas-vasanawala-dblpfexjhhf,Shreyas Vasanawala,,1,0,0,0,0,0,0,2022,2022,2022,3,33,high,one spelling of the name
+name:shuai-wan-dblpgdxdace,Shuai Wan,,1,0,0,0,0,0,0,2022,2022,2022,6,15,high,one spelling of the name
+name:simeng-sun-dblpcaexicgb,Simeng Sun,,1,0,0,0,0,0,0,2020,2020,2020,3,4,high,one spelling of the name
+name:simon-meierhans-dblpccaxdici,Simon Meierhans,,1,0,0,0,0,0,0,2019,2019,2019,3,31,high,one spelling of the name
+name:siwei-ma-dblpeaxfeac,Siwei Ma,,1,0,0,0,0,0,0,2021,2021,2021,4,28,high,one spelling of the name
+name:soheila-nadalian-dblpccaxfhcb,Soheila Nadalian,,1,0,0,0,0,0,0,2018,2018,2018,3,32,high,one spelling of the name
+name:sri-phani-krishna-karri-dblpbebxijgb,Sri Phani Krishna Karri,,1,0,0,0,0,0,0,2018,2018,2018,4,24,high,one spelling of the name
+name:stefan-brugger-dblpdbhxfbac,Stefan Brugger,,1,0,0,0,0,0,0,2022,2022,2022,5,9,high,one spelling of the name
+name:sudeep-katakol-dblpcgdxghie,Sudeep Katakol,,1,0,0,0,0,0,0,2021,2021,2021,3,15,high,one spelling of the name
+name:sujin-lee-dblpgdxhgic,Sujin Lee,,1,0,0,0,0,0,0,2021,2021,2021,3,34,high,one spelling of the name
+name:suryateja-bv-dblpcfjxgjec,Suryateja BV,,1,0,0,0,0,0,0,2022,2022,2022,5,20,high,one spelling of the name
+name:taejin-lee-dblpaexggdh,Taejin Lee,,1,0,0,0,0,0,0,2020,2020,2020,5,7,high,one spelling of the name
+name:tamar-rott-shaham-dblpbifxhjae,Tamar Rott Shaham,,1,0,0,0,0,0,0,2018,2018,2018,1,53,high,one spelling of the name
+name:tamar-shoham-dblpebxbaiba,Tamar Shoham,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:tao-yu-dblpghxbabeybc,Tao Yu,,1,0,0,0,0,0,0,2022,2022,2022,4,4,high,one spelling of the name
+name:tao-yue-dblpeaxhecdyd,Tao Yue,,1,0,0,0,0,0,0,2018,2018,2018,4,16,high,one spelling of the name
+name:thanh-toan-do-dblpcixigjc,Thanh-Toan Do,,1,0,0,0,0,0,0,2018,2018,2018,4,26,high,one spelling of the name
+name:thomas-s-huang-dblphxthomasshuang,Thomas S. Huang,,1,0,0,0,0,0,0,2018,2018,2018,2,42,high,one spelling of the name
+name:tiansheng-guo-dblpcdbxcggd,Tiansheng Guo,,1,0,0,0,0,0,0,2020,2020,2020,5,19,high,one spelling of the name
+name:ties-van-rozendaal-dblpcehxbbej,Ties van Rozendaal,,1,0,0,0,0,0,0,2020,2020,2020,2,22,high,one spelling of the name
+name:tim-fingscheidt-dblpadxhica,Tim Fingscheidt,,1,0,0,0,0,0,0,2022,2022,2022,3,29,high,one spelling of the name
+name:timmy-wang-dblpcfaxfhca,Timmy Wang,,1,0,0,0,0,0,0,2019,2019,2019,0,55,high,one spelling of the name
+name:ting-fu-dblpbdcxhjdh,Ting Fu,,1,0,0,0,0,0,0,2021,2021,2021,7,0,high,one spelling of the name
+name:tom-vaughan-dblpcdaxccce,Tom Vaughan,,1,0,0,0,0,0,0,2018,2018,2018,9,8,high,one spelling of the name
+name:tomer-michaeli-dblphaxdbii,Tomer Michaeli,,1,0,0,0,0,0,0,2018,2018,2018,1,53,high,one spelling of the name
+name:tomo-miyazaki-dblpbhhxgijc,Tomo Miyazaki,,1,0,0,0,0,0,0,2021,2021,2021,3,36,high,one spelling of the name
+name:tong-ouyang-dblpccgxigag,Tong Ouyang,,1,0,0,0,0,0,0,2022,2022,2022,6,3,high,one spelling of the name
+name:tongda-xu-dblpcchxiajg,Tongda Xu,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:touradj-ebrahimi-dblphcxgjgf,Touradj Ebrahimi,,1,0,0,0,0,0,0,2019,2019,2019,1,52,high,one spelling of the name
+name:trinh-man-hoang-dblpcfhxicgi,Trinh Man Hoang,,1,0,0,0,0,0,0,2020,2020,2020,2,0,high,one spelling of the name
+name:tuan-hoang-dblpdbxcchb,Tuan Hoang,,1,0,0,0,0,0,0,2018,2018,2018,4,26,high,one spelling of the name
+name:vanessa-testoni-dblpebxdgag,Vanessa Testoni,,1,0,0,0,0,0,0,2020,2020,2020,8,13,high,one spelling of the name
+name:vijay-veerabadran-dblpccaxedcf,Vijay Veerabadran,,1,0,0,0,0,0,0,2020,2020,2020,3,22,high,one spelling of the name
+name:wanjie-sun-dblpbdixgihd,Wanjie Sun,,1,0,0,0,0,0,0,2018,2018,2018,9,3,high,one spelling of the name
+name:wei-jiang-dblpcbxdidjydb,Wei Jiang,,1,0,0,0,0,0,0,2022,2022,2022,5,1,high,one spelling of the name
+name:wei-zhou-dblpgjxfabbycb,Wei Zhou,,1,0,0,0,0,0,0,2021,2021,2021,4,4,high,one spelling of the name
+name:wei-chen-chiu-dblpbeixjebd,Wei-Chen Chiu,,1,0,0,0,0,0,0,2019,2019,2019,3,37,high,one spelling of the name
+name:weiying-xie-dblpbfaxdjdh,Weiying Xie,,1,0,0,0,0,0,0,2020,2020,2020,7,0,high,one spelling of the name
+name:wenhao-zhang-dblpfhxhefi,Wenhao Zhang,,1,0,0,0,0,0,0,2020,2020,2020,7,2,high,one spelling of the name
+name:wenli-zhang-dblpeexgbic,Wenli Zhang,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:wenwei-han-dblpcjexihfc,Wenwei Han,,1,0,0,0,0,0,0,2022,2022,2022,6,3,high,one spelling of the name
+name:xiang-pan-dblpfjxhej,Xiang Pan,,1,0,0,0,0,0,0,2018,2018,2018,9,3,high,one spelling of the name
+name:xianglin-wang-dblpagxjfd,Xianglin Wang,,1,0,0,0,0,0,0,2020,2020,2020,7,0,high,one spelling of the name
+name:xiaoyu-zhang-dblpbcxfjchyc,Xiaoyu Zhang,,1,0,0,0,0,0,0,2020,2020,2020,5,11,high,one spelling of the name
+name:xingyang-ni-dblpbgdxeeic,Xingyang Ni,,1,0,0,0,0,0,0,2018,2018,2018,5,5,high,one spelling of the name
+name:xining-wang-dblpdaaxhehh,Xining Wang,,1,0,0,0,0,0,0,2021,2021,2021,2,16,high,one spelling of the name
+name:xinjie-shi-dblpccxdhah,Xinjie Shi,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:xiongxin-zhao-dblpifxifha,Xiongxin Zhao,,1,0,0,0,0,0,0,2021,2021,2021,7,0,high,one spelling of the name
+name:yamei-chen-dblpccjxdafe,Yamei Chen,,1,0,0,0,0,0,0,2019,2019,2019,7,2,high,one spelling of the name
+name:yan-lu-dblpbfxeidayb,Yan Lu,,1,0,0,0,0,0,0,2021,2021,2021,4,27,high,one spelling of the name
+name:yan-wang-dblpfjxccchyia,Yan Wang,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:yan-zhou-dblpgaxfbfh,Yan Zhou,,1,0,0,0,0,0,0,2018,2018,2018,9,3,high,one spelling of the name
+name:yang-song-dblpcexeeha,Yang Song,,1,0,0,0,0,0,0,2021,2021,2021,7,0,high,one spelling of the name
+name:yat-hong-lam-dblpcebxfbgi,Yat Hong Lam,,1,0,0,0,0,0,0,2019,2019,2019,6,5,high,one spelling of the name
+name:yen-chung-chen-dblpdbxiici,Yen-Chung Chen,,1,0,0,0,0,0,0,2019,2019,2019,3,37,high,one spelling of the name
+name:yi-hsuan-tsai-dblpbecxcjce,Yi-Hsuan Tsai,,1,0,0,0,0,0,0,2019,2019,2019,3,37,high,one spelling of the name
+name:yihui-feng-dblpbjcxifdf,Yihui Feng,,1,0,0,0,0,0,0,2020,2020,2020,5,19,high,one spelling of the name
+name:yiming-li-dblplxyimingliyb,Yiming Li,,1,0,0,0,0,0,0,2018,2018,2018,9,3,high,one spelling of the name
+name:ying-chen-dblpcbxffcb,Ying Chen,,1,0,0,0,0,0,0,2021,2021,2021,8,1,high,one spelling of the name
+name:yingbin-wang-dblpbicxefib,Yingbin Wang,,1,0,0,0,0,0,0,2018,2018,2018,9,3,high,one spelling of the name
+name:yixin-gao-dblpijxibbh,Yixin Gao,,1,0,0,0,0,0,0,2021,2021,2021,4,4,high,one spelling of the name
+name:yong-wang-dblpiexcgje,Yong Wang,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:yonghua-wang-dblphexdcih,Yonghua Wang,,1,0,0,0,0,0,0,2022,2022,2022,7,2,high,one spelling of the name
+name:yoshihiro-sugaya-dblpjjxbeci,Yoshihiro Sugaya,,1,0,0,0,0,0,0,2021,2021,2021,3,36,high,one spelling of the name
+name:yu-chuan-su-dblpfdxgcjj,Yu-Chuan Su,,1,0,0,0,0,0,0,2018,2018,2018,1,49,high,one spelling of the name
+name:yuan-chen-dblpffxgjfi,Yuan Chen,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:yuchen-fan-dblpbcaxeajfyb,Yuchen Fan,,1,0,0,0,0,0,0,2018,2018,2018,2,42,high,one spelling of the name
+name:yue-gao-dblpddxdajjybb,Yue Gao,,1,0,0,0,0,0,0,2018,2018,2018,4,6,high,one spelling of the name
+name:yue-li-dblpgbxfaaybf,Yue Li,,1,0,0,0,0,0,0,2022,2022,2022,4,25,high,one spelling of the name
+name:yueyu-hu-dblpbjixbeba,Yueyu Hu,,1,0,0,0,0,0,0,2020,2020,2020,3,35,high,one spelling of the name
+name:yunfei-zheng-dblpigxeagg,Yunfei Zheng,,1,0,0,0,0,0,0,2020,2020,2020,7,0,high,one spelling of the name
+name:yunlin-long-dblpdchxdbaf,Yunlin Long,,1,0,0,0,0,0,0,2022,2022,2022,7,2,high,one spelling of the name
+name:yunying-ge-dblpchbxhbch,Yunying Ge,,1,0,0,0,0,0,0,2020,2020,2020,5,19,high,one spelling of the name
+name:yuyang-wu-dblpcefxddci,Yuyang Wu,,1,0,0,0,0,0,0,2021,2021,2021,4,11,high,one spelling of the name
+name:yuyang-xue-dblpcebxjigf,Yuyang Xue,,1,0,0,0,0,0,0,2019,2019,2019,0,56,high,one spelling of the name
+name:ze-cui-dblpbcbxiidh,Ze Cui,,1,0,0,0,0,0,0,2020,2020,2020,5,19,high,one spelling of the name
+name:zhangming-huang-dblpchbxhgha,Zhangming Huang,,1,0,0,0,0,0,0,2020,2020,2020,7,12,high,one spelling of the name
+name:zhaocheng-liu-dblpfaxhgei,Zhaocheng Liu,,1,0,0,0,0,0,0,2022,2022,2022,6,15,high,one spelling of the name
+name:zhen-zhang-dblpbjxfbbc,Zhen Zhang,,1,0,0,0,0,0,0,2022,2022,2022,7,2,high,one spelling of the name
+name:zheng-yang-dblpfjxfiag,Zheng Yang,,1,0,0,0,0,0,0,2022,2022,2022,5,1,high,one spelling of the name
+name:zhenhong-sun-dblpcfaxfhfa,Zhenhong Sun,,1,0,0,0,0,0,0,2019,2019,2019,3,6,high,one spelling of the name
+name:zhimeng-huang-dblpcjaxjdbf,Zhimeng Huang,,1,0,0,0,0,0,0,2021,2021,2021,4,28,high,one spelling of the name
+name:zhimin-tang-dblpgdxhej,Zhimin Tang,,1,0,0,0,0,0,0,2018,2018,2018,1,51,high,one spelling of the name
+name:zhiming-tan-dblpbcdxcfdc,Zhiming Tan,,1,0,0,0,0,0,0,2020,2020,2020,5,1,high,one spelling of the name
+name:zhisheng-zhong-dblpbgixahie,Zhisheng Zhong,,1,0,0,0,0,0,0,2020,2020,2020,3,17,high,one spelling of the name
+name:zhiyang-qi-dblpcjhxjgaa,Zhiyang Qi,,1,0,0,0,0,0,0,2021,2021,2021,4,11,high,one spelling of the name
+name:zhiyong-gao-dblpgexcjbg,Zhiyong Gao,,1,0,0,0,0,0,0,2019,2019,2019,4,6,high,one spelling of the name
+name:zijia-ma-dblpdchxdhdi,Zijia Ma,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:ziming-yang-dblpghxgjje,Ziming Yang,,1,0,0,0,0,0,0,2022,2022,2022,9,10,high,one spelling of the name
+name:ziwen-zhang-dblpbdaxjhjf,Ziwen Zhang,,1,0,0,0,0,0,0,2020,2020,2020,4,6,high,one spelling of the name
+name:zixuan-guo-dblpcadxccbbyc,Zixuan Guo,,1,0,0,0,0,0,0,2020,2020,2020,5,11,high,one spelling of the name
+name:ziyuan-luo-dblpcehxjfii,Ziyuan Luo,,1,0,0,0,0,0,0,2021,2021,2021,4,4,high,one spelling of the name

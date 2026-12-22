@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Face Animation with an Attribute-Guided Diffusion Model,Bohan Zeng; Xuhui Liu; Sicheng Gao; Boyu Liu; Hong Li; Jianzhuang Liu; Baochang Zhang,,,gcv2023.txt
+1,2023,paper,Explore the Power of Synthetic Data on Few-shot Object Detection,Shaobo Lin; Kun Wang; Xingyu Zeng; Rui Zhao,,,gcv2023.txt
+1,2023,paper,Internal Diverse Image Completion,Noa Alkobi; Tamar Rott Shaham; Tomer Michaeli,,,gcv2023.txt
+1,2023,paper,Leveraging GANs for data scarcity of COVID-19: Beyond the hype,Hazrat Ali; Christer Grönlund; Zubair Shah,,,gcv2023.txt
+1,2023,paper,Face Transformer: Towards High Fidelity and Accurate Face Swapping,Kaiwen Cui; Rongliang Wu; Fangneng Zhan; Shijian Lu,,,gcv2023.txt
+1,2023,paper,Controllable GAN Synthesis Using Non-Rigid Structure-from-Motion,René Haas; Stella Graßhof; Sami S. Brandt,,,gcv2023.txt
+1,2023,paper,Discovering Class-Specific GAN Controls for Semantic Image Synthesis,Edgar Schönfeld; Julio Borges; Vadim Sushko; Bernt Schiele; Anna Khoreva,,,gcv2023.txt
+1,2023,paper,One-shot Unsupervised Domain Adaptation with Personalized Diffusion Models,Yasser Benigmim; Subhankar Roy; Slim Essid; Vicky Kalogeiton; Stéphane Lathuilière,,,gcv2023.txt
+1,2023,paper,DeSRF: Deformable Stylized Radiance Field,Shiyao Xu; Lingzhi Li; Li Shen; Zhouhui Lian,,,gcv2023.txt
+1,2023,paper,Unsupervised Style-based Explicit 3D Face Reconstruction from Single Image,Heng Yu; Zoltan A. Milacski; László A. Jeni,,,gcv2023.txt
+1,2023,paper,Generating Adversarial Attacks in the Latent Space,Nitish Shukla; Sudipta Banerjee,,,gcv2023.txt
+1,2023,paper,Unsupervised Bidirectional Style Transfer Network using Local Feature Transform Module,Kangmin Bae; Hyung-Il Kim; Yongjin Kwon; Jinyoung Moon,,,gcv2023.txt
+1,2023,paper,Improving Normalizing Flows with the Approximate Mass for Out-of-Distribution Detection,Samy Chali; Inna Kucher; Marc Duranton; Jacques-Olivier Klein,,,gcv2023.txt
+1,2023,paper,Scene Graph Driven Text-Prompt Generation for Image Inpainting,Tripti Shukla; Paridhi Maheshwari; Rajhans Singh; Ankita Shukla; Kuldeep Kulkarni; Pavan K. Turaga,,,gcv2023.txt
+1,2023,paper,Diversity is Definitely Needed: Improving Model-Agnostic Zero-shot Classification via Stable Diffusion,Jordan Shipard; Arnold Wiliem; Kien Nguyen Thanh; Wei Xiang; Clinton Fookes,,,gcv2023.txt
+1,2023,paper,Benchmarking Robustness to Text-Guided Corruptions,Mohammadreza Mofayezi; Yasamin Medghalchi,,,gcv2023.txt
+1,2023,paper,Look ATME: The Discriminator Mean Entropy Needs Attention,Edgardo Solano-Carrillo; Ángel Bueno Rodríguez; Borja Carrillo-Perez; Yannik Steiniger; Jannis Stoppe,,,gcv2023.txt
+1,2023,paper,Diffusion-Enhanced PatchMatch: A Framework for Arbitrary Style Transfer with Diffusion Models,Mark Hamazaspyan; Shant Navasardyan,,,gcv2023.txt
+1,2023,paper,Identity-driven Three-Player Generative Adversarial Network for Synthetic-based Face Recognition,Jan Niklas Kolf; Tim Rieber; Jurek Elliesen; Fadi Boutros; Arjan Kuijper; Naser Damer,,,gcv2023.txt
+1,2023,paper,GAN-based Vision Transformer for High-Quality Thermal Image Enhancement,Mohamed Amine Marnissi; Abir Fathallah,,,gcv2023.txt
+1,2023,paper,Vision + Language Applications: A Survey,Yutong Zhou; Nobutaka Shimada,,,gcv2023.txt
+1,2023,paper,Universal Guidance for Diffusion Models,Arpit Bansal; Hong-Min Chu; Avi Schwarzschild; Soumyadip Sengupta; Micah Goldblum; Jonas Geiping; Tom Goldstein,,,gcv2023.txt
+1,2023,paper,Exploring Compositional Visual Generation with Latent Classifier Guidance,Changhao Shi; Haomiao Ni; Kai Li; Shaobo Han; Mingfu Liang; Martin Renqiang Min,,,gcv2023.txt
+2,2024,paper,An Empty Room is All We Want: Automatic Defurnishing of Indoor Panoramas,Mira Slavcheva; Dave Gausebeck; Kevin Chen; David Buchhofer; Azwad Sabik; Chen Ma; Sachal Dhillon; Olaf Brandt; Alan Dolhasz,,,gcv2024.txt
+2,2024,paper,ART•V: Auto-Regressive Text-to-Video Generation with Diffusion Models,Wenming Weng; Ruoyu Feng; Yanhui Wang; Qi Dai; Chunyu Wang; Dacheng Yin; Zhiyuan Zhao; Kai Qiu; Jianmin Bao; Yuhui Yuan; Chong Luo; Yueyi Zhang; Zhiwei Xiong,,,gcv2024.txt
+2,2024,paper,Investigating the Effectiveness of Cross-Attention to Unlock Zero-Shot Editing of Text-to-Video Diffusion Models,Saman Motamed; Wouter Van Gansbeke; Luc Van Gool,,,gcv2024.txt
+2,2024,paper,StereoDiffusion: Training-Free Stereo Image Generation Using Latent Diffusion Models,Lezhong Wang; Jeppe Revall Frisvad; Mark Bo Jensen; Siavash Arjomand Bigdeli,,,gcv2024.txt
+2,2024,paper,iEdit: Localised Text-guided Image Editing with Weak Supervision,Rumeysa Bodur; Erhan Gundogdu; Binod Bhattarai; Tae-Kyun Kim; Michael Donoser; Loris Bazzani,,,gcv2024.txt
+2,2024,paper,OmniControlNet: Dual-stage Integration for Conditional Image Generation,Yilin Wang; Haiyang Xu; Xiang Zhang; Zeyuan Chen; Zhizhou Sha; Zirui Wang; Zhuowen Tu,,,gcv2024.txt
+2,2024,paper,Robust Disaster Assessment from Aerial Imagery Using Text-to-Image Synthetic Data,Tarun Kalluri; Jihyeon Lee; Kihyuk Sohn; Sahil Singla; Manmohan Chandraker; Joseph Xu; Jeremiah Z. Liu,,,gcv2024.txt
+2,2024,paper,MixSyn: Compositional Image Synthesis with Fuzzy Masks and Style Fusion,Ilke Demir; Umur Aybars Ciftci,,,gcv2024.txt
+2,2024,paper,AI Art Neural Constellation: Revealing the Collective and Contrastive State of AI-Generated and Human Art,Faizan Farooq Khan; Diana Kim; Divyansh Jha; Youssef Mohamed; Hanna H. Chang; Ahmed Elgammal; Luba Elliott; Mohamed Elhoseiny,,,gcv2024.txt
+2,2024,paper,GeoGen: Geometry-Aware Generative Modeling via Signed Distance Functions,Salvatore Esposito; Qingshan Xu; Kacper Kania; Charlie Hewitt; Octave Mariotti; Lohit Petikam; Julien Valentin; Arno Onken; Oisin Mac Aodha,,,gcv2024.txt
+2,2024,paper,Salient Object-Aware Background Generation using Text-Guided Diffusion Models,Amir Erfan Eshratifar; João V. B. Soares; Kapil Thadani; Shaunak Mishra; Mikhail Kuznetsov; Yueh-Ning Ku; Paloma de Juan,,,gcv2024.txt
+2,2024,paper,Style Transfer for 2D Talking Head Generation,Trong-Thang Pham; Tuong Do; Nhat Le; Ngan Le; Hung Nguyen; Erman Tjiputra; Quang Tran; Anh Nguyen,,,gcv2024.txt
+2,2024,paper,LatentMan : Generating Consistent Animated Characters using Image Diffusion Models,Abdelrahman Eldesokey; Peter Wonka,,,gcv2024.txt
+2,2024,paper,Segmentation-Free Guidance for Text-to-Image Diffusion Models,Kambiz Azarian; Debasmit Das; Qiqi Hou; Fatih Porikli,,,gcv2024.txt
+2,2024,paper,Can Synthetic Plant Images From Generative Models Facilitate Rare Species Identification and Classification?,Debajyoti Dasgupta; Arijit Mondal; Partha Pratim Chakraborty,,,gcv2024.txt
+2,2024,paper,Contrastive Clothing and Pose Generation for Cloth-Changing Person Re-Identification,Vuong D. Nguyen; Pranav Mantini; Shishir K. Shah,,,gcv2024.txt
+2,2024,paper,PQ-VAE: Learning Hierarchical Discrete Representations with Progressive Quantization,Lun Huang; Qiang Qiu; Guillermo Sapiro,,,gcv2024.txt
+2,2024,paper,GenVideo: One-shot target-image and shape aware video editing using T2I diffusion models,Sai Sree Harsha; Ambareesh Revanur; Dhwanit Agarwal; Shradha Agrawal,,,gcv2024.txt
+2,2024,paper,Efficient Exploration of Image Classifier Failures with Bayesian Optimization and Text-to-Image Models,Adrien Le-Coz; Houssem Ouertatani; Stéphane Herbin; Faouzi Adjed,,,gcv2024.txt
+2,2024,paper,MVDiff: Scalable and Flexible Multi-view Diffusion for 3D Object Reconstruction from Single-View,Emmanuelle Bourigault; Pauline Bourigault,,,gcv2024.txt
+2,2024,paper,Gaussian Splatting Decoder for 3D-aware Generative Adversarial Networks,Florian Barthel; Arian Beckmann; Wieland Morgenstern; Anna Hilsmann; Peter Eisert,,,gcv2024.txt

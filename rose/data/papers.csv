@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Tragedy Plus Time: Capturing Unintended Human Activities from Weakly-labeled Videos,Arnav Chakravarthy; Zhiyuan Fang; Yezhou Yang,,,rose2022.txt
+1,2022,paper,Analysis and Extensions of Adversarial Training for Video Classification,Kaleab Alemayehu Kinfu; René Vidal,,,rose2022.txt
+1,2022,paper,CENet: Consolidation-and-Exploration Network for Continuous Domain Adaptation,Chi Zhang; Yalu Cheng; Pengxu Wei; Hongliang He; Jie Chen,,,rose2022.txt
+1,2022,paper,Pose-based Contrastive Learning for Domain Agnostic Activity Representations,David Schneider; M. Saquib Sarfraz; Alina Roitberg; Rainer Stiefelhagen,,,rose2022.txt
+1,2022,paper,Continual Active Adaptation to Evolving Distributional Shifts,Amrutha Machireddy; Ranganath Krishnan; Nilesh A. Ahuja; Omesh Tickoo,,,rose2022.txt

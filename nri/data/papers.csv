@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Localised-NeRF: Specular Highlights and Colour Gradient Localising in NeRF,Dharmendra Selvaratnam; Dena Bazazian,,,nri2024.txt
+1,2024,paper,Recon3D: High Quality 3D Reconstruction from a Single Image Using Generated Back-View Explicit Priors,Ruiyang Chen; Mohan Yin; Jiawei Shen; Wei Ma,,,nri2024.txt
+1,2024,paper,GHNeRF: Learning Generalizable Human Features with Efficient Neural Radiance Fields,Arnab Dey; Di Yang; Rohith Agaram; Antitza Dantcheva; Andrew I. Comport; Srinath Sridhar; Jean Martinet,,,nri2024.txt
+1,2024,paper,Analyzing the Internals of Neural Radiance Fields,Lukas Radl; Andreas Kurz; Michael Steiner; Markus Steinberger,,,nri2024.txt
+1,2024,paper,Unveiling the Ambiguity in Neural Inverse Rendering: A Parameter Compensation Analysis,Georgios Kouros; Minye Wu; Sushruth Nagesh; Xianling Zhang; Tinne Tuytelaars,,,nri2024.txt
+1,2024,paper,SAD-GS: Shape-aligned Depth-supervised Gaussian Splatting,Pou-Chun Kung; Seth Isaacson; Ram Vasudevan; Katherine A. Skinner,,,nri2024.txt
+1,2024,paper,CoLa-SDF: Controllable Latent StyleSDF for Disentangled 3D Face Generation,Rahul Dey; Bernhard Egger; Vishnu Naresh Boddeti; Ye Wang; Tim K. Marks,,,nri2024.txt
+1,2024,paper,SLAIM: Robust Dense Neural SLAM for Online Tracking and Mapping,Vincent Cartillier; Grant Schindler; Irfan Essa,,,nri2024.txt
+1,2024,paper,NeRF as Pretraining at Scale: Generalizable 3D-Aware Semantic Representation Learning from View Prediction,Wenyan Cong; Hanxue Liang; Zhiwen Fan; Peihao Wang; Yifan Jiang; Dejia Xu; A. Cengiz Öztireli; Zhangyang Wang,,,nri2024.txt
+1,2024,paper,Neural Fields for Co-Reconstructing 3D Objects from Incidental 2D Data,Dylan Campbell; Eldar Insafutdinov; João F. Henriques; Andrea Vedaldi,,,nri2024.txt
+1,2024,paper,DiCo-NeRF: Difference of Cosine Similarity for Neural Rendering of Fisheye Driving Scenes,Jiho Choi; Gyutae Hwang; Sang Jun Lee,,,nri2024.txt

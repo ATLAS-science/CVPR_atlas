@@ -1,0 +1,15 @@
+# Component Analysis 2007, held with CVPR 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Regularized Mixed Dimensionality and Density Learning in Computer Vision | Gloria Haro {Gloria Haro Dblphxgloriaharo}; Gregory Randall {Gregory Randall Dblpdbxcihe}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}
+The Hierarchical Isometric Self-Organizing Map for Manifold Representation | Haiying Guan {Haiying Guan Dblpabxecbf}; Matthew Turk {Matthew Turk Dblpgbxddib}
+Manifold Learning Techniques in Image Analysis of High-dimensional Diffusion Tensor Magnetic Resonance Images | Parmeshwar Khurd {Parmeshwar Khurd Dblpdjxchdj}; Sajjad Baloch {Sajjad Baloch Dblpjaxbffg}; Ruben C. Gur {Ruben C. Gur Dblpgxrubencgur}; Christos Davatzikos {Christos Davatzikos Dblpdxchristosdavatzikos}; Ragini Verma {Ragini Verma Dblpafxehab}
+A Graph Cut Approach to Image Segmentation in Tensor Space | James G. Malcolm {James G. Malcolm Dblpdexhecc}; Yogesh Rathi {Yogesh Rathi Dblpdhxdeie}; Allen R. Tannenbaum {Allen R. Tannenbaum Dblptxallentannenbaum}
+Nonnegative Tucker Decomposition | Yong-Deok Kim {Yong-Deok Kim Dblpjjxbfgf}; Seungjin Choi {Seungjin Choi Dblpfgxeigeyb}
+A linear estimation method for 3D pose and facial animation tracking | José Alonso Ybáñez Zepeda {José Alonso Ybáñez Zepeda Dblpjixeifi}; Franck Davoine {Franck Davoine Dblpbcxceeg}; Maurice Charbit {Maurice Charbit Dblphixceje}
+Estimating Cluster Overlap on Manifolds and its Application to Neuropsychiatric Disorders | Peng Wang {Peng Wang Dblpjfxeeecyf}; Christian Köhler {Christian Köhler Dblpjbxbfaeyc}; Ragini Verma {Ragini Verma Dblpafxehab}
+Dimensionality Reduction and Clustering on Statistical Manifolds | Sang-Mook Lee {Sang-Mook Lee Dblpjbxffaf}; A. Lynn Abbott {A. Lynn Abbott Dblpehxgaec}; Philip A. Araman {Philip A. Araman Dblpehxgebg}
+Sparse Kernels for Bayes Optimal Discriminant Analysis | Onur C. Hamsici {Onur C. Hamsici Dblpfbxbcdd}; Aleix M. Martinez {Aleix M. Martinez Dblpmxaleixmmartinez}
+Conformal Embedding Analysis with Local Graph Modeling on the Unit Hypersphere | Yun Fu {Yun Fu Dblpaaxfibfyb}; Ming Liu {Ming Liu Dblpcaxcadjyj}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Optimal Dimensionality Discriminant Analysis and Its Application to Image Recognition | Feiping Nie {Feiping Nie Dblpiaxfhff}; Shiming Xiang {Shiming Xiang Dblpibxgfhf}; Yangqiu Song {Yangqiu Song Dblpigxcbfj}; Changshui Zhang {Changshui Zhang Dblpzxchangshuizhang}

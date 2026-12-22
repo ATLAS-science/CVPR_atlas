@@ -1,0 +1,60 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Heterogeneous Multi-task Learning for Human Pose Estimation with Deep Convolutional Neural Network,Sijin Li; Zhi-Qiang Liu; Antoni B. Chan,,,deepvision2014.txt
+1,2014,paper,Generalized Autoencoder: A Neural Network Framework for Dimensionality Reduction,Wei Wang; Yan Huang; Yizhou Wang; Liang Wang,,,deepvision2014.txt
+1,2014,paper,Unrolling Loopy Top-Down Semantic Feedback in Convolutional Deep Networks,Carlo Gatta; Adriana Romero; Joost van de Weijer,,,deepvision2014.txt
+1,2014,paper,CNN Features Off-the-Shelf: An Astounding Baseline for Recognition,Ali Sharif Razavian; Hossein Azizpour; Josephine Sullivan; Stefan Carlsson,,,deepvision2014.txt
+1,2014,paper,A Piggyback Representation for Action Recognition,Lior Wolf; Yair Hanani; Tal Hassner,,,deepvision2014.txt
+2,2015,paper,Self-tuned deep super resolution,Zhangyang Wang; Yingzhen Yang; Zhaowen Wang; Shiyu Chang; Wei Han; Jianchao Yang; Thomas S. Huang,,,deepvision2015.txt
+2,2015,paper,"Channel-Max, Channel-Drop and Stochastic Max-pooling",Yuchi Huang; Xiuyu Sun; Ming Lu; Ming Xu,,,deepvision2015.txt
+2,2015,paper,Convolutional recurrent neural networks: Learning spatial dependencies for image representation,Zhen Zuo; Bing Shuai; Gang Wang; Xiao Liu; Xingxing Wang; Bing Wang; Yushi Chen,,,deepvision2015.txt
+2,2015,paper,Deep learning of binary hash codes for fast image retrieval,Kevin Lin; Huei-Fang Yang; Jen-Hao Hsiao; Chu-Song Chen,,,deepvision2015.txt
+2,2015,paper,From generic to specific deep representations for visual recognition,Hossein Azizpour; Ali Sharif Razavian; Josephine Sullivan; Atsuto Maki; Stefan Carlsson,,,deepvision2015.txt
+2,2015,paper,Subset feature learning for fine-grained category classification,ZongYuan Ge; Christopher McCool; Conrad Sanderson; Peter I. Corke,,,deepvision2015.txt
+2,2015,paper,Exploiting local features from deep networks for image retrieval,Joe Yue-Hei Ng; Fan Yang; Larry S. Davis,,,deepvision2015.txt
+2,2015,paper,Object level deep feature pooling for compact image representation,Konda Reddy Mopuri; R. Venkatesh Babu,,,deepvision2015.txt
+2,2015,paper,Multi-scale pyramid pooling for deep convolutional representation,Donggeun Yoo; Sunggyun Park; Joon-Young Lee; In So Kweon,,,deepvision2015.txt
+2,2015,paper,Color constancy using CNNs,Simone Bianco; Claudio Cusano; Raimondo Schettini,,,deepvision2015.txt
+2,2015,paper,Learning to count with deep object features,Santi Seguí; Oriol Pujol; Jordi Vitrià,,,deepvision2015.txt
+3,2016,paper,Joint Learning of Convolutional Neural Networks and Temporally Constrained Metrics for Tracklet Association,Bing Wang; Li Wang; Bing Shuai; Zhen Zuo; Ting Liu; Kap Luk Chan; Gang Wang,,,deepvision2016.txt
+3,2016,paper,Faster R-CNN Features for Instance Search,Amaia Salvador; Xavier Giró-i-Nieto; Ferran Marqués; Shin'ichi Satoh,,,deepvision2016.txt
+3,2016,paper,Deep End2End Voxel2Voxel Prediction,Du Tran; Lubomir D. Bourdev; Rob Fergus; Lorenzo Torresani; Manohar Paluri,,,deepvision2016.txt
+3,2016,paper,Adversarial Diversity and Hard Positive Generation,Andras Rozsa; Ethan M. Rudd; Terrance E. Boult,,,deepvision2016.txt
+3,2016,paper,Learning by Tracking: Siamese CNN for Robust Target Association,Laura Leal-Taixé; Cristian Canton-Ferrer; Konrad Schindler,,,deepvision2016.txt
+3,2016,paper,ReSeg: A Recurrent Neural Network-Based Model for Semantic Segmentation,Francesco Visin; Adriana Romero; Kyunghyun Cho; Matteo Matteucci; Marco Ciccone; Kyle Kastner; Yoshua Bengio; Aaron C. Courville,,,deepvision2016.txt
+3,2016,paper,Rich Image Captioning in the Wild,Kenneth Tran; Xiaodong He; Lei Zhang; Jian Sun,,,deepvision2016.txt
+4,2017,paper,Concurrence-Aware Long Short-Term Sub-Memories for Person-Person Action Recognition,Xiangbo Shu; Jinhui Tang; Guo-Jun Qi; Yan Song; Zechao Li; Liyan Zhang,,,deepvision2017.txt
+4,2017,paper,Crowd-11: A Dataset for Fine Grained Crowd Behaviour Analysis,Camille Dupont; Luis Tobias; Bertrand Luvison,,,deepvision2017.txt
+4,2017,paper,Temporal Domain Neural Encoder for Video Representation Learning,Hao Hu; Zhaowen Wang; Joon-Young Lee; Zhe Lin; Guo-Jun Qi,,,deepvision2017.txt
+4,2017,paper,Recurrent Memory Addressing for Describing Videos,Arnav Kumar Jain; Abhinav Agarwalla; Kumar Krishna Agrawal; Pabitra Mitra,,,deepvision2017.txt
+4,2017,paper,Temporally Steered Gaussian Attention for Video Understanding,Shagan Sah; Thang Nguyen; Miguel Domínguez; Felipe Petroski Such; Raymond W. Ptucha,,,deepvision2017.txt
+4,2017,paper,SANet: Structure-Aware Network for Visual Tracking,Heng Fan; Haibin Ling,,,deepvision2017.txt
+4,2017,paper,Fixation Prediction in Videos Using Unsupervised Hierarchical Features,Julius Wang; Hamed R. Tavakoli; Jorma Laaksonen,,,deepvision2017.txt
+4,2017,paper,Learning Latent Temporal Connectionism of Deep Residual Visual Abstractions for Identifying Surgical Tools in Laparoscopy Procedures,Kaustuv Mishra; Rachana Sathish; Debdoot Sheet,,,deepvision2017.txt
+4,2017,paper,Kernalised Multi-resolution Convnet for Visual Tracking,Di Wu; Wenbin Zou; Xia Li; Yong Zhao,,,deepvision2017.txt
+5,2019,paper,Convolutional Neural Networks on Randomized Data,Cristian Ivan,,,deepvision2019.txt
+5,2019,paper,Semi-Supervised Robust Deep Neural Networks for Multi-Label Classification,Hakan Cevikalp; Burak Benligiray; Ömer Nezih Gerek; Hasan Saribas,,,deepvision2019.txt
+5,2019,paper,Joint Learning of Neural Networks via Iterative Reweighted Least Squares,Zaiwei Zhang; Xiangru Huang; Qixing Huang; Xiao Zhang; Yuan Li,,,deepvision2019.txt
+5,2019,paper,Enhancing Salient Object Segmentation Through Attention,Anuj Pahuja; Avishek Majumder; Anirban Chakraborty; R. Venkatesh Babu,,,deepvision2019.txt
+5,2019,paper,Deep Robust Single Image Depth Estimation Neural Network Using Scene Understanding,Haoyu Ren; Mostafa El-Khamy; Jungwon Lee,,,deepvision2019.txt
+5,2019,paper,Maximally Compact and Separated Features with Regular Polytope Networks,Federico Pernici; Matteo Bruni; Claudio Baecchi; Alberto Del Bimbo,,,deepvision2019.txt
+5,2019,paper,Normal Estimation for Accurate 3D Mesh Reconstruction with Point Cloud Model Incorporating Spatial Structure,Taisuke Hashimoto; Masaki Saito,,,deepvision2019.txt
+5,2019,paper,"A Nonlinear, Noise-aware, Quasi-clustering Approach to Learning Deep CNNs from Noisy Labels",Ishan Jindal; Matthew S. Nokleby; Daniel Pressel,,,deepvision2019.txt
+5,2019,paper,Global Sum Pooling: A Generalization Trick for Object Counting with Small Datasets of Large Images,Shubhra Aich; Ian Stavness,,,deepvision2019.txt
+5,2019,paper,Style Augmentation: Data Augmentation via Style Randomization,Philip T. G. Jackson; Amir Atapour Abarghouei; Stephen Bonner; Toby P. Breckon; Boguslaw Obara,,,deepvision2019.txt
+5,2019,paper,Budget-aware Semi-Supervised Semantic and Instance Segmentation,Miriam Bellver; Amaia Salvador; Jordi Torres; Xavier Giró-i-Nieto,,,deepvision2019.txt
+5,2019,paper,SANE: Towards Improved Prediction Robustness via Stochastically Activated Network Ensembles,Ibrahim Ben Daya; Mohammad Javad Shafiee; Michelle Karg,,,deepvision2019.txt
+5,2019,paper,Unsupervised Learning of Paired Style Statistics for Unpaired Image Translation,Saeid Motiian; Quinn Jones; Stanislav Pidhorskyi; Gianfranco Doretto,,,deepvision2019.txt
+5,2019,paper,Automatic Labeling of Data for Transfer Learning,Parijat Dube; Bishwaranjan Bhattacharjee; Siyu Huo; Patrick Watson; Brian M. Belgodere,,,deepvision2019.txt
+6,2020,paper,Homogeneous Linear Inequality Constraints for Neural Network Activations,Thomas Frerix; Matthias Nießner; Daniel Cremers,,,deepvision2020.txt
+6,2020,paper,"SUW-Learn: Joint Supervised, Unsupervised, Weakly Supervised Deep Learning for Monocular Depth Estimation",Haoyu Ren; Aman Raj; Mostafa El-Khamy; Jungwon Lee,,,deepvision2020.txt
+6,2020,paper,Top-Down Networks: A coarse-to-fine reimagination of CNNs,Ioannis Lelekas; Nergis Tomen; Silvia L. Pintea; Jan C. van Gemert,,,deepvision2020.txt
+6,2020,paper,MUTE: Inter-class Ambiguity Driven Multi-hot Target Encoding for Deep Neural Network Design,Mayoore S. Jaiswal; Bumsoo Kang; Jinho Lee; Minsik Cho,,,deepvision2020.txt
+6,2020,paper,SmoothMix: a Simple Yet Effective Data Augmentation to Train Robust Classifiers,Jin-Ha Lee; Muhammad Zaigham Zaheer; Marcella Astrid; Seung-Ik Lee,,,deepvision2020.txt
+6,2020,paper,S2LD: Semi-Supervised Landmark Detection in Low Resolution Images and Impact on Face Verification,Amit Kumar; Rama Chellappa,,,deepvision2020.txt
+6,2020,paper,P2L: Predicting Transfer Learning for Images and Semantic Relations,Bishwaranjan Bhattacharjee; John R. Kender; Matthew Hill; Parijat Dube; Siyu Huo; Michael R. Glass; Brian M. Belgodere; Sharath Pankanti; Noel Codella; Patrick Watson,,,deepvision2020.txt
+6,2020,paper,Semi-Supervised Learning with Scarce Annotations,Sylvestre-Alvise Rebuffi; Sébastien Ehrhardt; Kai Han; Andrea Vedaldi; Andrew Zisserman,,,deepvision2020.txt
+6,2020,paper,Spatio-temporal action detection and localization using a hierarchical LSTM,Akshaya Ramaswamy; Karthik Seemakurthy; Jayavardhana Gubbi; Balamuralidhar Purushothaman,,,deepvision2020.txt
+6,2020,paper,Can We Learn Heuristics For Graphical Model Inference Using Reinforcement Learning?,Safa Messaoud; Maghav Kumar; Alexander G. Schwing,,,deepvision2020.txt
+6,2020,paper,Distilling Knowledge from Refinement in Multiple Instance Detection Networks,Luis Felipe de Araujo Zeni; Cláudio R. Jung,,,deepvision2020.txt
+6,2020,paper,Robust One Shot Audio to Video Generation,Neeraj Kumar; Srishti Goel; Ankur Narang; Hasan Mujtaba,,,deepvision2020.txt
+6,2020,paper,Deflating Dataset Bias Using Synthetic Data Augmentation,Nikita Jaipuria; Xianling Zhang; Rohan Bhasin; Mayar Arafa; Punarjay Chakravarty; Shubham Shrivastava; Sagar Manglani; Vidya N. Murali,,,deepvision2020.txt

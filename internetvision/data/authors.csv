@@ -1,0 +1,68 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:pietro-perona-dblppxpietroperona,Pietro Perona,,2,0,0,0,0,0,0,2008,2009,2008 2009,5,0,high,one spelling of the name
+name:trevor-darrell-dblpdxtrevordarrell,Trevor Darrell,,2,0,0,0,0,0,0,2008,2008,2008,4,4,high,one spelling of the name
+name:aayush-sharma-dblpcdxffbe,Aayush Sharma,,1,0,0,0,0,0,0,2008,2008,2008,3,5,high,one spelling of the name
+name:adarsh-kowdle-dblpcfxibah,Adarsh Kowdle,,1,0,0,0,0,0,0,2009,2009,2009,3,8,high,one spelling of the name
+name:alex-holub-dblpddxbhg,Alex Holub,,1,0,0,0,0,0,0,2009,2009,2009,4,1,high,one spelling of the name
+name:alexander-c-berg-dblphdxcdei,Alexander C. Berg,,1,0,0,0,0,0,0,2009,2009,2009,1,13,high,one spelling of the name
+name:alexander-sorokin-dblpecxdadb,Alexander Sorokin,,1,0,0,0,0,0,0,2008,2008,2008,1,14,high,one spelling of the name
+name:alexei-a-efros-dblpeaxgbfi,Alexei A. Efros,,1,0,0,0,0,0,0,2008,2008,2008,2,12,high,one spelling of the name
+name:anders-bjorholm-dahl-dblpaaxfgdc,Anders Bjorholm Dahl,,1,0,0,0,0,0,0,2008,2008,2008,1,15,high,one spelling of the name
+name:andrei-makhanov-dblpcfcxhbcj,Andrei Makhanov,,1,0,0,0,0,0,0,2009,2009,2009,4,1,high,one spelling of the name
+name:andrew-c-gallagher-dblphdxcfj,Andrew C. Gallagher,,1,0,0,0,0,0,0,2009,2009,2009,3,6,high,one spelling of the name
+name:antonio-torralba-dblptxantoniobtorralba,Antonio Torralba,,1,0,0,0,0,0,0,2008,2008,2008,4,2,high,one spelling of the name
+name:asaad-hakeem-dblpddxfcbh,Asaad Hakeem,,1,0,0,0,0,0,0,2008,2008,2008,3,7,high,one spelling of the name
+name:atiq-islam-dblpcixeehf,Atiq Islam,,1,0,0,0,0,0,0,2009,2009,2009,4,1,high,one spelling of the name
+name:biliana-kaneva-dblpahxbjgb,Biliana Kaneva,,1,0,0,0,0,0,0,2008,2008,2008,4,2,high,one spelling of the name
+name:d-ross-dblpbhcxdfgi,D. Ross,,1,0,0,0,0,0,0,2009,2009,2009,4,3,high,one spelling of the name
+name:david-a-forsyth-dblpfxdavidaforsyth,David A. Forsyth,,1,0,0,0,0,0,0,2008,2008,2008,1,14,high,one spelling of the name
+name:devi-parikh-dblpgexcbcb,Devi Parikh,,1,0,0,0,0,0,0,2009,2009,2009,3,8,high,one spelling of the name
+name:dhiraj-joshi-dblpicxfdfb,Dhiraj Joshi,,1,0,0,0,0,0,0,2009,2009,2009,3,6,high,one spelling of the name
+name:dhruv-batra-dblpghxgfig,Dhruv Batra,,1,0,0,0,0,0,0,2009,2009,2009,3,8,high,one spelling of the name
+name:diego-rother-dblpfhxgcfi,Diego Rother,,1,0,0,0,0,0,0,2008,2008,2008,2,10,high,one spelling of the name
+name:gang-hua-dblphfxfcaj,Gang Hua,,1,0,0,0,0,0,0,2008,2008,2008,3,5,high,one spelling of the name
+name:grant-schindler-dblpicxeidj,Grant Schindler,,1,0,0,0,0,0,0,2008,2008,2008,2,11,high,one spelling of the name
+name:guillermo-sapiro-dblpicxfbhf,Guillermo Sapiro,,1,0,0,0,0,0,0,2008,2008,2008,2,10,high,one spelling of the name
+name:hanning-zhou-dblpcgxcfd,Hanning Zhou,,1,0,0,0,0,0,0,2009,2009,2009,1,16,high,one spelling of the name
+name:henrik-aanaes-dblpfaxchaa,Henrik Aanaes,,1,0,0,0,0,0,0,2008,2008,2008,1,15,high,one spelling of the name
+name:jie-yu-dblphexdedhyb,Jie Yu,,1,0,0,0,0,0,0,2009,2009,2009,3,6,high,one spelling of the name
+name:jiebo-luo-dblpcfxffef,Jiebo Luo,,1,0,0,0,0,0,0,2009,2009,2009,3,6,high,one spelling of the name
+name:john-j-lee-dblpccxdcjjyc,John J. Lee,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:josef-sivic-dblphbxfaag,Josef Sivic,,1,0,0,0,0,0,0,2008,2008,2008,4,2,high,one spelling of the name
+name:kevin-chiu-dblpfixfiac,Kevin Chiu,,1,0,0,0,0,0,0,2009,2009,2009,1,17,high,one spelling of the name
+name:lance-williams-dblpajxfhai,Lance Williams,,1,0,0,0,0,0,0,2008,2008,2008,2,10,high,one spelling of the name
+name:larry-zitnick-dblpbaxgiii,Larry Zitnick,,1,0,0,0,0,0,0,2008,2008,2008,2,11,high,one spelling of the name
+name:lihi-zelnik-manor-dblpzxlihizelnikmanor,Lihi Zelnik-Manor,,1,0,0,0,0,0,0,2008,2008,2008,2,0,high,one spelling of the name
+name:mario-e-munich-dblpcjxdcij,Mario E. Munich,,1,0,0,0,0,0,0,2009,2009,2009,3,0,high,one spelling of the name
+name:martial-hebert-dblphxmartialhebert,Martial Hebert,,1,0,0,0,0,0,0,2008,2008,2008,2,12,high,one spelling of the name
+name:matthew-a-brown-dblpjdxjjii,Matthew A. Brown,,1,0,0,0,0,0,0,2008,2008,2008,2,11,high,one spelling of the name
+name:mohamed-aly-dblpebxdihbyb,Mohamed Aly,,1,0,0,0,0,0,0,2009,2009,2009,3,0,high,one spelling of the name
+name:mun-wai-lee-dblphhxcdaf,Mun Wai Lee,,1,0,0,0,0,0,0,2008,2008,2008,3,7,high,one spelling of the name
+name:nathan-jacobs-dblpicxdbea,Nathan Jacobs,,1,0,0,0,0,0,0,2009,2009,2009,4,3,high,one spelling of the name
+name:niels-haering-dblpicxfafa,Niels Haering,,1,0,0,0,0,0,0,2008,2008,2008,3,7,high,one spelling of the name
+name:noah-snavely-dblpddxegdg,Noah Snavely,,1,0,0,0,0,0,0,2009,2009,2009,3,9,high,one spelling of the name
+name:peter-welinder-dblphgxibah,Peter Welinder,,1,0,0,0,0,0,0,2009,2009,2009,3,0,high,one spelling of the name
+name:pierre-moreels-dblphgxfeci,Pierre Moreels,,1,0,0,0,0,0,0,2009,2009,2009,4,1,high,one spelling of the name
+name:r-s-kaminsky-dblpbhcxdfih,R. S. Kaminsky,,1,0,0,0,0,0,0,2009,2009,2009,3,9,high,one spelling of the name
+name:rahul-raguram-dblpgdxfhdh,Rahul Raguram,,1,0,0,0,0,0,0,2008,2008,2008,1,18,high,one spelling of the name
+name:ramesh-raskar-dblprxrameshraskar,Ramesh Raskar,,1,0,0,0,0,0,0,2009,2009,2009,1,17,high,one spelling of the name
+name:richard-szeliski-dblpegxcbig,Richard Szeliski,,1,0,0,0,0,0,0,2009,2009,2009,3,9,high,one spelling of the name
+name:robert-pless-dblphgxbjgh,Robert Pless,,1,0,0,0,0,0,0,2009,2009,2009,4,3,high,one spelling of the name
+name:robert-speyer-dblpdgxbaa,Robert Speyer,,1,0,0,0,0,0,0,2009,2009,2009,4,3,high,one spelling of the name
+name:rui-yang-dblpjcxbjec,Rui Yang,,1,0,0,0,0,0,0,2009,2009,2009,4,1,high,one spelling of the name
+name:santosh-kumar-divvala-dblpidxhgfi,Santosh Kumar Divvala,,1,0,0,0,0,0,0,2008,2008,2008,2,12,high,one spelling of the name
+name:sara-zanetti-dblpbhcxccbd,Sara Zanetti,,1,0,0,0,0,0,0,2008,2008,2008,2,0,high,one spelling of the name
+name:shai-avidan-dblpacxgbh,Shai Avidan,,1,0,0,0,0,0,0,2008,2008,2008,4,2,high,one spelling of the name
+name:song-chun-zhu-dblpbaxbadbd,Song-Chun Zhu,,1,0,0,0,0,0,0,2008,2008,2008,3,7,high,one spelling of the name
+name:steven-m-seitz-dblpsxstevenmseitz,Steven M. Seitz,,1,0,0,0,0,0,0,2009,2009,2009,3,9,high,one spelling of the name
+name:svetlana-lazebnik-dblpffxfbia,Svetlana Lazebnik,,1,0,0,0,0,0,0,2008,2008,2008,1,18,high,one spelling of the name
+name:tamara-l-berg-dblpgdxghih,Tamara L. Berg,,1,0,0,0,0,0,0,2009,2009,2009,1,13,high,one spelling of the name
+name:todd-e-zickler-dblpddxcchj,Todd E. Zickler,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:tom-yeh-dblpafxgegf,Tom Yeh,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:tsuhan-chen-dblpcxtsuhanchen,Tsuhan Chen,,1,0,0,0,0,0,0,2009,2009,2009,3,8,high,one spelling of the name
+name:walker-burgin-dblphixhffa,Walker Burgin,,1,0,0,0,0,0,0,2009,2009,2009,4,3,high,one spelling of the name
+name:william-t-freeman-dblpigxggfa,William T. Freeman,,1,0,0,0,0,0,0,2008,2008,2008,4,2,high,one spelling of the name
+name:zak-stone-dblpbccxebci,Zak Stone,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:zhengyou-zhang-dblphdxfaed,Zhengyou Zhang,,1,0,0,0,0,0,0,2008,2008,2008,3,5,high,one spelling of the name
+name:zicheng-liu-dblplxzichengliu,Zicheng Liu,,1,0,0,0,0,0,0,2008,2008,2008,3,5,high,one spelling of the name
+name:zongyi-liu-dblpbcxcacc,Zongyi Liu,,1,0,0,0,0,0,0,2009,2009,2009,1,16,high,one spelling of the name

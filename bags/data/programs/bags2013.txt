@@ -1,0 +1,9 @@
+# Behavior Analysis in Games 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W8 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+"You're It!": Role Identification Using Pairwise Interactions in Tag Games | Alejandro Moreno {Alejandro Moreno Dblpbgxhfed}; Ronald Poppe {Ronald Poppe Dblpgdxeaha}
+Affective Gaming: A Comprehensive Survey | Irene Kotsia {Irene Kotsia Dblpjdxbcbh}; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Spiros Fotopoulos {Spiros Fotopoulos Dblpiixebhg}
+Action Recognition with Temporal Relationships | Guangchun Cheng {Guangchun Cheng Dblpbebxbcjj}; Yiwen Wan {Yiwen Wan Dblpbebxbcig}; Wasana Santiteerakul {Wasana Santiteerakul Dblpbebxbdca}; Shijun Tang {Shijun Tang Dblpgcxhhfj}; Bill P. Buckles {Bill P. Buckles Dblpbxbillpbuckles}
+THETIS: Three Dimensional Tennis Shots a Human Action Dataset | Sofia Gourgari {Sofia Gourgari Dblpbebxbcii}; Georgios Goudelis {Georgios Goudelis Dblphfxhhg}; Konstantinos Karpouzis {Konstantinos Karpouzis Dblpeexdcjb}; Stefanos D. Kollias {Stefanos D. Kollias Dblpkxstefanosdkollias}
+3D Interaction Environment for Free View Point TV and Games Using Multiple Tablet Computers | Rob Dupre {Rob Dupre Dblpbebxbcjb}; Raúl A. Herrera Acuña {Raúl A. Herrera Acuña Dblpbbixfbei}; Vasileios Argyriou {Vasileios Argyriou Dblpdcxeih}; Sergio A. Velastin {Sergio A. Velastin Dblpiexfhgd}

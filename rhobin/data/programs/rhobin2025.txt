@@ -1,0 +1,8 @@
+# RHOBIN 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/RHOBIN (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+CondiMen: Conditional Multi-Person Mesh Recovery | Romain Brégier {Romain Brégier Dblpbjcxcada}; Fabien Baradel {Fabien Baradel Dblpbjixbdfc}; Thomas Lucas {Thomas Lucas Dblpbjcxbihdyc}; Salma Galaaoui {Salma Galaaoui Dblpdfhxdebi}; Matthieu Armando {Matthieu Armando Dblpcfcxbagi}; Philippe Weinzaepfel {Philippe Weinzaepfel Dblpcjxjjij}; Grégory Rogez {Grégory Rogez Dblpejxeeai}
+Physics-based Human Pose Estimation from a Single Moving RGB Camera | Ayce Idil Aytekin {Ayce Idil Aytekin Dblpebbxejcj}; Chuqiao Li {Chuqiao Li Dblpdcaxdfag}; Diogo C. Luvizon {Diogo C. Luvizon Dblpbeixjjbi}; Rishabh Dabral {Rishabh Dabral Dblpcbaxcdde}; Martin R. Oswald {Martin R. Oswald Dblpdhxhchc}; Marc Habermann {Marc Habermann Dblpcchxchee}; Christian Theobalt {Christian Theobalt Dblpffxddeg}
+Short-term 3D Human Mesh Recovery with Virtual Markers Disentanglement | Xiyuan Kang {Xiyuan Kang Dblpcagxecch}; Yi Yuan {Yi Yuan Dblpgaxd}; Xu Dong {Xu Dong Dblpeexifgb}; Muhammad Awais {Muhammad Awais Dblpiaxdgdjyb}; Lilian Tang {Lilian Tang Dblpfixggb}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}; Zhenhua Feng {Zhenhua Feng Dblpdeixhfieyb}
+PoseSynViT: Lightweight and Scalable Vision Transformers for Human Pose Estimation | Sonain Jamil {Sonain Jamil Dblpchaxihjb}

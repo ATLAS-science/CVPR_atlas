@@ -1,0 +1,18 @@
+# Real-Time 3-D Sensors 2004, held with CVPR 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+High-Resolution, Real-time 3D Shape Acquisition | Song Zhang {Song Zhang Dblpgfxdgd}; Peisen Huang {Peisen Huang Dblpfcxejaj}
+Real-Time Stereo by using Dynamic Programming | Sven Forstmann {Sven Forstmann Dblpjcxgbdc}; Yutaka Kanou {Yutaka Kanou Dblpfdxfcfb}; Jun Ohya {Jun Ohya Dblpgdxeghe}; Sven Thüring {Sven Thüring Dblpgbxcjaj}; Alfred Schmitt {Alfred Schmitt Dblpbexgeeg}
+Supervised Parametric Classification of Aerial LiDAR Data | Amin P. Charaniya {Amin P. Charaniya Dblpbhjxagii}; Roberto Manduchi {Roberto Manduchi Dblpmxrobertomanduchi}; Suresh K. Lodha {Suresh K. Lodha Dblpfgxfed}
+A Distributed Approach for Real Time 3D Modeling | Jean-Sébastien Franco {Jean-Sébastien Franco Dblpghxej}; Clément Ménier {Clément Ménier Dblpidxbiej}; Edmond Boyer {Edmond Boyer Dblpbxedmondboyer}; Bruno Raffin {Bruno Raffin Dblphexcggc}
+Adaptive Scanning for Online 3D Model Acquisition | Thomas P. Koninckx {Thomas P. Koninckx Dblpecxbeih}; Tobias Jaeggli {Tobias Jaeggli Dblpgbxbafg}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+A Unified Framework for Performance Evaluation of 3-D Reconstruction Techniques | Ahmed Eid {Ahmed Eid Dblpfcxcaji}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+Real-time 3D Surface Tracking and Its Applications | Nicholas A. Ramey {Nicholas A. Ramey Dblpjexecji}; Jason J. Corso {Jason J. Corso Dblpgixceeh}; William W. Lau {William W. Lau Dblphjxbdhg}; Darius Burschka {Darius Burschka Dblpbxdariusburschka}; Gregory D. Hager {Gregory D. Hager Dblpbcxfibe}
+A Time-Of-Flight Depth Sensor - System Description, Issues and Solutions | S. Burak Gokturk {S. Burak Gokturk Dblpbhjxagjg}; Hakan Yalcin {Hakan Yalcin Dblpjgxgjcf}; Cyrus Bamji {Cyrus Bamji Dblpghxcccf}
+Improved Real-Time Stereo on Commodity Graphics Hardware | Ruigang Yang {Ruigang Yang Dblpaixfgja}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}; Sifang Li {Sifang Li Dblpecxebej}
+Visual Tracking Using Depth Data | Harsh Nanda {Harsh Nanda Dblpcdxfbbh}; Kikuo Fujimura {Kikuo Fujimura Dblpfxkikuofujimura}
+Constraints for Heterogeneous Sensor Auto-Calibration | Qilong Zhang {Qilong Zhang Dblpccxdhda}; Robert Pless {Robert Pless Dblphgxbjgh}
+A Tool for Range Sensing and Environment Discovery for the Blind | Dan Yuan {Dan Yuan Dblpeexdiha}; Roberto Manduchi {Roberto Manduchi Dblpmxrobertomanduchi}
+Surface Determination by Photometric Ranging | Jeffrey B. Mulligan {Jeffrey B. Mulligan Dblpcjxbgj}; Xavier L. C. Brolly {Xavier L. C. Brolly Dblphaxcde}
+Tyzx DeepSea High Speed Stereo Vision System | John Iselin Woodfill {John Iselin Woodfill Dblpebxgbfd}; Gaile Gordon {Gaile Gordon Dblpgxgaileggordon}; Ron Buck {Ron Buck Dblpejxbc}

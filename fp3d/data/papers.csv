@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Adaptive color classification for structured light systems,Philipp Fechteler; Peter Eisert,,,fp3d2008.txt
+1,2008,paper,3D face shape approximation from intensities using Partial Least Squares,Mario Castelán; Johan Van Horebeek,,,fp3d2008.txt
+1,2008,paper,Estimating 3D facial pose in video with just three points,Ginés García-Mateos; Alberto Ruiz; Pedro E. López-de-Teruel; Antonio L. Rodríguez; Lorenzo Fernández Maimó,,,fp3d2008.txt
+1,2008,paper,Face pose estimation and tracking using automatic 3D model construction,Pedro Jiménez; Jesús Nuevo; Luis Miguel Bergasa,,,fp3d2008.txt
+1,2008,paper,3D facial expression recognition based on automatically selected features,Hao Tang; Thomas S. Huang,,,fp3d2008.txt
+1,2008,paper,3D face matching and registration based on hyperbolic Ricci flow,Wei Zeng; Xiaotian Yin; Yun Zeng; Yu-Kun Lai; Xianfeng Gu; Dimitris Samaras,,,fp3d2008.txt

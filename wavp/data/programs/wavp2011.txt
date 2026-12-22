@@ -1,0 +1,12 @@
+# WAVP 2011, held with CVPR 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Mesh-based global motion compensation for robust mosaicking and detection of moving objects in aerial surveillance | Marco Munderloh {Marco Munderloh Dblpajxiiec}; Holger Meuel {Holger Meuel Dblpagxbbfdc}; Jörn Ostermann {Jörn Ostermann Dblpoxjornostermann}
+Robust control point detection for aerial synthetic aperture radar via a logarithmic quasi-random scale space framework | Alexander Wong {Alexander Wong Dblpfcxeeab}
+Low bit rate ROI based video coding for HDTV aerial surveillance video sequences | Holger Meuel {Holger Meuel Dblpagxbbfdc}; Marco Munderloh {Marco Munderloh Dblpajxiiec}; Jörn Ostermann {Jörn Ostermann Dblpoxjornostermann}
+Efficient structure from motion with weak position and orientation priors | Arnold Irschara {Arnold Irschara Dblpjgxfbbd}; Christof Hoppe {Christof Hoppe Dblpjbxehai}; Horst Bischof {Horst Bischof Dblpgjxdhjd}; Stefan Kluckner {Stefan Kluckner Dblpacxggaj}
+Automatic alignment of 3D reconstructions using a Digital Surface Model | Andreas Wendel {Andreas Wendel Dblpjcxieid}; Arnold Irschara {Arnold Irschara Dblpjgxfbbd}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Inferring tracklets for multi-object tracking | Jan Prokaj {Jan Prokaj Dblpfcxfgah}; M. Duchaineau {M. Duchaineau Dblpbhcxccch}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Learning scene categories from high resolution satellite image for aerial video analysis | Anil M. Cheriyadat {Anil M. Cheriyadat Dblpcexdgcg}
+Recognizing human-vehicle interactions from aerial video without training | Jong Taek Lee {Jong Taek Lee Dblpdixhhci}; Chia-Chih Chen {Chia-Chih Chen Dblpbfxchid}; Jake K. Aggarwal {Jake K. Aggarwal Dblpaxjakekaggarwal}

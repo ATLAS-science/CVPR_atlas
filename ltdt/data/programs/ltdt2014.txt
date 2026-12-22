@@ -1,0 +1,9 @@
+# LTDT 2014, held with CVPR 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W18 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Persistent People Tracking and Face Capture over a Wide Area | Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}; Yinghao Cai {Yinghao Cai Dblpcixccch}
+Tracklet Association in Detect-Then-Track Paradigm for Long-Term Multi-person Tracking | Bing Wang {Bing Wang Dblpagxbjajyd}; Gang Wang {Gang Wang Dblphbxecjcybc}; Kap Luk Chan {Kap Luk Chan Dblpabxbcbf}; Li Wang {Li Wang Dblpfixgibayfh}
+On Fast Trackers that are Robust to Partial Occlusions | Lu Zhang {Lu Zhang Dblpicxbagajydg}; Hamdi Dibeklioglu {Hamdi Dibeklioglu Dblphhxeeia}; Laurens van der Maaten {Laurens van der Maaten Dblpfdxcgfa}
+The Matrioska Tracking Algorithm on LTDT2014 Dataset | Mario Edoardo Maresca {Mario Edoardo Maresca Dblpbddxjecj}; Alfredo Petrosino {Alfredo Petrosino Dblpcaxdbef}
+On-Line Video Motion Estimation by Invariant Receptive Inputs | Marco Gori {Marco Gori Dblpgxmarcogori}; Marco Lippi {Marco Lippi Dblpibxbdhg}; Marco Maggini {Marco Maggini Dblpfjxbcdd}; Stefano Melacci {Stefano Melacci Dblpjgxeefg}

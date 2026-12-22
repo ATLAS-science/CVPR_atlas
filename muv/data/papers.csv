@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,TIU-ReID: Target Identity Unlearning for Person Re-Identification,Jingong Chen; Dongyoun Kim; Chulwoo Pack; Jun Huang; Kwanghee Won,,,muv2026.txt
+1,2026,paper,Class Unlearning via Depth-Aware Removal of Forget-Specific Directions,Arman Hatami; Romina Aalishah; Ilya E. Monosov,,,muv2026.txt
+1,2026,paper,Evaluating and Enhancing Generative Model Unlearning with LLM World Knowledge,Scott Mahan; Eric Yeats; Darryl Hannan; Henry Kvinge; Timothy Doster; Wilson Fearn,,,muv2026.txt
+1,2026,paper,Machine Unlearning in Computer Vision: Survey of Methods from Discriminative to Generative Foundation Models,Kaveh Safavigerdini; Juan Mogollon; Amirreza Daghighi; Kannappan Palaniappan,,,muv2026.txt
+1,2026,paper,RUB: Evaluating Residual Knowledge in Unlearned Models,Hao Xuan; Xingyu Li,,,muv2026.txt

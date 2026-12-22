@@ -1,0 +1,11 @@
+# OmniCV 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w38 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Toward Real-world Panoramic Image Enhancement | Yupeng Zhang {Yupeng Zhang Dblpicxeibg}; Hengzhi Zhang {Hengzhi Zhang Dblpbfexdgfh}; Daojing Li {Daojing Li Dblpahxjgdb}; Liyan Liu {Liyan Liu Dblpejxgfeb}; Hong Yi {Hong Yi Dblpdbxieh}; Wei Wang {Wei Wang Dblpdfxhajc}; Hiroshi Suitoh {Hiroshi Suitoh Dblpchbxhcdf}; Makoto Odamaki {Makoto Odamaki Dblpcajxcbcc}
+A Deep Physical Model for Solar Irradiance Forecasting with Fisheye Images | Vincent Le Guen {Vincent Le Guen Dblpbfixjhdf}; Nicolas Thome {Nicolas Thome Dblpggxeajf}
+Upright and Stabilized Omnidirectional Depth Estimation for Wide-baseline Multi-camera Inertial Systems | Changhee Won {Changhee Won Dblpcdgxgdhe}; Hochang Seok {Hochang Seok Dblpcbjxbgdf}; Jongwoo Lim {Jongwoo Lim Dblpfexfje}
+ArUcOmni: detection of highly reliable fiducial markers in panoramic images | Jaouad Hajjami {Jaouad Hajjami Dblpchbxhbhe}; Jordan Caracotte {Jordan Caracotte Dblpchbxhfce}; Guillaume Caron {Guillaume Caron Dblpffxhhdg}; Thibault Napoléon {Thibault Napoléon Dblphbxcigc}
+RAPiD: Rotation-Aware People Detection in Overhead Fisheye Images | Zhihao Duan {Zhihao Duan Dblpcfdxgfbg}; Mustafa Ozan Tezcan {Mustafa Ozan Tezcan Dblpbhjxeghj}; Hayato Nakamura {Hayato Nakamura Dblpcggxbfdh}; Prakash Ishwar {Prakash Ishwar Dblpgbxfgdh}; Janusz Konrad {Janusz Konrad Dblpbhxcdib}
+Unsupervised Learning of Metric Representations with Slow Features from Omnidirectional Views | Mathias Franzius {Mathias Franzius Dblpjexcabi}; Benjamin Metka {Benjamin Metka Dblpbdgxjegb}; Muhammad Haris {Muhammad Haris Dblpbecxbgbeyd}; Ute Bauer-Wersing {Ute Bauer-Wersing Dblpjixede}
+Deep Lighting Environment Map Estimation from Spherical Panoramas | Vasileios Gkitsas {Vasileios Gkitsas Dblpcejxcdci}; Nikolaos Zioulis {Nikolaos Zioulis Dblpbgjxdedd}; Federico Alvarez {Federico Alvarez Dblpeexfbdj}; Dimitrios Zarpalas {Dimitrios Zarpalas Dblpfexcadh}; Petros Daras {Petros Daras Dblpdaxhbe}

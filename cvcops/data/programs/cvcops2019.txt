@@ -1,0 +1,17 @@
+# CV-COPS 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_CV-COPS (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Privacy-Preserving Action Recognition Using Coded Aperture Videos | Zihao W. Wang {Zihao W. Wang Dblpcfaxfgaj}; Vibhav Vineet {Vibhav Vineet Dblpacxiagh}; Francesco Pittaluga {Francesco Pittaluga Dblpbghxfdae}; Sudipta N. Sinha {Sudipta N. Sinha Dblpafxcfh}; Oliver Cossairt {Oliver Cossairt Dblpdhxdfae}; Sing Bing Kang {Sing Bing Kang Dblpkxsingbingkang}
+Evading Face Recognition via Partial Tampering of Faces | Puspita Majumdar {Puspita Majumdar Dblpcdaxccdf}; Akshay Agarwal {Akshay Agarwal Dblpbfcxdghcyb}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}
+Privacy-Preserving Annotation of Face Images Through Attribute-Preserving Face Synthesis | Sola S. Shirai {Sola S. Shirai Dblpcfaxfeai}; Jacob Whitehill {Jacob Whitehill Dblpbhxcidd}
+RRU-Net: The Ringed Residual U-Net for Image Splicing Forgery Detection | Xiuli Bi {Xiuli Bi Dblpjcxiga}; Yang Wei {Yang Wei Dblpbaxcecjyc}; Bin Xiao {Bin Xiao Dblpedxfbdeyc}; Weisheng Li {Weisheng Li Dblpbaxhicbyb}
+Towards Deep Neural Network Training on Encrypted Data | Karthik Nandakumar {Karthik Nandakumar Dblpidxdihe}; Nalini K. Ratha {Nalini K. Ratha Dblpfdxfbhb}; Sharath Pankanti {Sharath Pankanti Dblpcfxebda}; Shai Halevi {Shai Halevi Dblpgfxehib}
+Fooling Automated Surveillance Cameras: Adversarial Patches to Attack Person Detection | Simen Thys {Simen Thys Dblpcdjxgaaf}; Wiebe Van Ranst {Wiebe Van Ranst Dblpbhaxeage}; Toon Goedemé {Toon Goedemé Dblpbdxbadc}
+AnonymousNet: Natural Face De-Identification With Measurable Privacy | Tao Li {Tao Li Dblphfxegab}; Lei Lin {Lei Lin Dblpbhxcgfe}
+Regularizer to Mitigate Gradient Masking Effect During Single-Step Adversarial Training | Vivek B. S. {Vivek B. S. Dblpccfxeghf}; Arya Baburaj {Arya Baburaj Dblpcfaxfhch}; R. Venkatesh Babu {R. Venkatesh Babu Dblpcaxgcij}
+Privacy Preserving Group Membership Verification and Identification | Marzieh Gheisari {Marzieh Gheisari Dblpbgexeahi}; Teddy Furon {Teddy Furon Dblpaaxdigc}; Laurent Amsaleg {Laurent Amsaleg Dblpaxlamsaleg}
+Bag-Of-Lies: A Multimodal Dataset for Deception Detection | Viresh Gupta {Viresh Gupta Dblpcecxegjd}; Mohit Agarwal {Mohit Agarwal Dblpdixefccyh}; Manik Arora {Manik Arora Dblpcfaxfdjd}; Tanmoy Chakraborty {Tanmoy Chakraborty Dblpgfxcbdgyc}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}
+Dropping Pixels for Adversarial Robustness | Hossein Hosseini {Hossein Hosseini Dblpjbxhcca}; Sreeram Kannan {Sreeram Kannan Dblpgbxihhe}; Radha Poovendran {Radha Poovendran Dblpcjxfaee}
+DP-CGAN: Differentially Private Synthetic Data and Label Generation | Reihaneh Torkzadehmahani {Reihaneh Torkzadehmahani Dblpcfaxffdc}; Peter Kairouz {Peter Kairouz Dblpbcjxbcfe}; Benedict Paten {Benedict Paten Dblpidxhagh}
+Defending Against Adversarial Attacks Using Random Forest | Yifan Ding {Yifan Ding Dblpbfgxdihayc}; Liqiang Wang {Liqiang Wang Dblpacxdddbyb}; Huan Zhang {Huan Zhang Dblpcdxbhjhyb}; Jinfeng Yi {Jinfeng Yi Dblpbbhxeiji}; Deliang Fan {Deliang Fan Dblpbcjxbhab}; Boqing Gong {Boqing Gong Dblpcjxhefh}

@@ -1,0 +1,11 @@
+# Biometrics 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/Biometrics (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Towards a Deeper Understanding of Skeleton-based Gait Recognition | Torben Teepe {Torben Teepe Dblpciexajbh}; Johannes Gilg {Johannes Gilg Dblpciexaiha}; Fabian Herzog {Fabian Herzog Dblpceixiceg}; Stefan Hörmann {Stefan Hörmann Dblpiixdjjyb}; Gerhard Rigoll {Gerhard Rigoll Dblphixcidf}
+ElasticFace: Elastic Margin Loss for Deep Face Recognition | Fadi Boutros {Fadi Boutros Dblpcdbxcfab}; Naser Damer {Naser Damer Dblpjixbaagf}; Florian Kirchbuchner {Florian Kirchbuchner Dblpbhaxaddd}; Arjan Kuijper {Arjan Kuijper Dblpkxarjankuijper}
+Residual Feature Pyramid Network for Enhancement of Vascular Patterns | Ketan Kotwal {Ketan Kotwal Dblpgaxjigf}; Sébastien Marcel {Sébastien Marcel Dblpdbxfaeg}
+True Black-Box Explanation in Facial Analysis | Domingo Mery {Domingo Mery Dblpddxgaea}
+Privacy-friendly Synthetic Data for the Development of Face Morphing Attack Detectors | Naser Damer {Naser Damer Dblpjixbaagf}; César Augusto Fontanillo López {César Augusto Fontanillo López Dblpdbfxjaeh}; Meiling Fang {Meiling Fang Dblpcgaxadbg}; Noémie Spiller {Noémie Spiller Dblpdaaxeceb}; Minh Vu Pham {Minh Vu Pham Dblpdbfxjcjj}; Fadi Boutros {Fadi Boutros Dblpcdbxcfab}
+On the Effect of Atmospheric Turbulence in the Feature Space of Deep Face Recognition | Wes Robbins {Wes Robbins Dblpdcexbajh}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+MinNet: Minutia Patch Embedding Network for Automated Latent Fingerprint Recognition | Halil Ibrahim Öztürk {Halil Ibrahim Öztürk Dblpcigxjeaa}; Berkay Selbes {Berkay Selbes Dblpcacxhedf}; Yusuf Artan {Yusuf Artan Dblpbcxddid}

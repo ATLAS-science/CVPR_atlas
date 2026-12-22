@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:changxin-gao-dblpjjxhegd, dblp: "99/7463"}
+  - {id: name:daniele-rigato-dblpdccxgefe, dblp: "322/6454"}
+  - {id: name:david-d-cox-dblpeixhgfj, dblp: "48/7659"}
+  - {id: name:fiora-pirri-dblppxfiorapirri, dblp: "p/FioraPirri"}
+  - {id: name:georgios-tzimiropoulos-dblpadxdchd, dblp: "03/3273"}
+  - {id: name:irene-kotsia-dblpjdxbcbh, dblp: "93/1217"}
+  - {id: name:john-k-tsotsos-dblptxjohnktsotsos, dblp: "t/JohnKTsotsos"}
+  - {id: name:k-joulan-dblpbhcxccei, dblp: "172/2248"}
+  - {id: name:maja-pantic-dblppxmajapantic, dblp: "p/MajaPantic"}
+  - {id: name:matia-pizzoli-dblpijxheeg, dblp: "89/7446"}
+  - {id: name:matthew-a-brown-dblpjdxjjii, dblp: "93/9988"}
+  - {id: name:neil-d-b-bruce-dblpaaxfiei, dblp: "00/5848"}
+  - {id: name:nicolas-hautiere-dblphxhautiere, dblp: "h/Hautiere"}
+  - {id: name:nicolas-pinto-dblpajxhfii, dblp: "09/7588"}
+  - {id: name:nong-sang-dblpbaxbfef, dblp: "10/1545"}
+  - {id: name:nuno-vasconcelos-dblphixeiag, dblp: "78/4806"}
+  - {id: name:pascal-fua-dblpfxpfua, dblp: "f/PFua"}
+  - {id: name:redjan-shabani-dblpdccxgfhj, dblp: "322/6579"}
+  - {id: name:roland-bremond-dblpghxfecb, dblp: "67/5421"}
+  - {id: name:sabine-susstrunk-dblpsxssusstrunk, dblp: "s/SSusstrunk"}
+  - {id: name:stefanos-zafeiriou-dblpcfxbiif, dblp: "25/1885"}
+  - {id: name:sunhyoung-han-dblphgxecj, dblp: "76/429"}
+  - {id: name:todd-e-zickler-dblpddxcchj, dblp: "33/2279"}
+  - {id: name:vasileios-argyriou-dblpdcxeih, dblp: "32/487"}
+  - {id: name:vijay-mahadevan-dblpedxcdcb, dblp: "43/2321"}
+  - {id: name:xun-shi-dblpaixigfc, dblp: "08/8652"}
+  - {id: name:zak-stone-dblpbccxebci, dblp: "122/4128"}

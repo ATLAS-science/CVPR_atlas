@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Multi-Scale Weighted Branch Network for Remote Sensing Image Classification,Kunping Yang; Zicheng Liu; Qikai Lu; Gui-Song Xia,,,doai2019.txt
+1,2019,paper,Window Detection in Facades for Aerial Texture Files of 3D CityGML Models,Franziska Lippoldt,,,doai2019.txt
+1,2019,paper,Learning Object-Wise Semantic Representation for Detection in Remote Sensing Imagery,Chengzheng Li; Chunyan Xu; Zhen Cui; Dan Wang; Zequn Jie; Tong Zhang; Jian Yang,,,doai2019.txt
+1,2019,paper,iSAID: A Large-scale Dataset for Instance Segmentation in Aerial Images,Syed Waqas Zamir; Aditya Arora; Akshita Gupta; Salman H. Khan; Guolei Sun; Fahad Shahbaz Khan; Fan Zhu; Ling Shao; Gui-Song Xia; Xiang Bai,,,doai2019.txt
+1,2019,paper,ArcticNet: A Deep Learning Solution to Classify the Arctic Area,Ziyu Jiang; Kate Von Ness; Julie Loisel; Zhangyang Wang,,,doai2019.txt
+1,2019,paper,The Aerial Elephant Dataset: A New Public Benchmark for Aerial Object Detection,Johannes Naude; Deon Joubert,,,doai2019.txt
+1,2019,paper,Multi-Cue Vehicle Detection for Semantic Video Compression in Georegistered Aerial Videos,Noor Al-Shakarji; Filiz Bunyak; Hadi Aliakbarpour; Guna Seetharaman; Kannappan Palaniappan,,,doai2019.txt

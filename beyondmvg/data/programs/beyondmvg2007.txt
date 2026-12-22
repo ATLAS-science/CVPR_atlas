@@ -1,0 +1,14 @@
+# Beyond Multiview Geometry 2007, held with CVPR 2007
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Efficient Sampling of Disparity Space for Fast And Accurate Matching | Jan Cech {Jan Cech Dblphexceda}; Radim Sára {Radim Sára Dblpfaxcchf}
+A Quasi-Minimal Model for Paper-Like Surfaces | Mathieu Perriollat {Mathieu Perriollat Dblpaexehhg}; Adrien Bartoli {Adrien Bartoli Dblpfixcage}
+Multiview normal field integration using level set methods | Ju Yong Chang {Ju Yong Chang Dblpjdxcced}; Kyoung Mu Lee {Kyoung Mu Lee Dblpbhxeacj}; Sang Uk Lee {Sang Uk Lee Dblplxsanguklee}
+Constrained Optimization for Retinal Curvature Estimation Using an Affine Camera | Thitiporn Chanwimaluang {Thitiporn Chanwimaluang Dblpeixeibh}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfe}
+An MRF and Gaussian Curvature Based Shape Representation for Shape Matching | Pengdong Xiao {Pengdong Xiao Dblphhxcfch}; Nick Barnes {Nick Barnes Dblpebxcjae}; Tibério S. Caetano {Tibério S. Caetano Dblpfixgigh}; Paulette Lieby {Paulette Lieby Dblphaxgehj}
+Robust Click-Point Linking: Matching Visually Dissimilar Local Regions | Kazunori Okada {Kazunori Okada Dblpidxefih}; Xiaolei Huang {Xiaolei Huang Dblpcjdxijhe}
+Opti-Acoustic Stereo Imaging, System Calibration and 3-D Reconstruction | Shahriar Negahdaripour {Shahriar Negahdaripour Dblpcexceid}; Hicham Sekkati {Hicham Sekkati Dblpdixccib}; Hamed Pirsiavash {Hamed Pirsiavash Dblpahxgdea}
+Scene-space Feature Detectors | Yves Jean {Yves Jean Dblpghxid}
+Active Visual Object Reconstruction using D-, E-, and T-Optimal Next Best Views | Stefan Wenhardt {Stefan Wenhardt Dblpcbxbgjj}; Benjamin Deutsch {Benjamin Deutsch Dblpifxgdjh}; Elli Angelopoulou {Elli Angelopoulou Dblpeixfggg}; Heinrich Niemann {Heinrich Niemann Dblpnxheinrichniemann}
+Joint Priors for Variational Shape and Appearance Modeling | Jeremy D. Jackson {Jeremy D. Jackson Dblpfbxbeja}; Anthony J. Yezzi {Anthony J. Yezzi Dblpyxajyezzi}; Stefano Soatto {Stefano Soatto Dblpaixbcgc}

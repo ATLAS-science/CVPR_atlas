@@ -1,0 +1,10 @@
+# Joint Detection, Tracking and Prediction 2018, held with CVPR 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W29 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+HP-GAN: Probabilistic 3D Human Motion Prediction via GAN | Emad Barsoum {Emad Barsoum Dblpaaxcgfi}; John R. Kender {John R. Kender Dblplxjohnrkender}; Zicheng Liu {Zicheng Liu Dblplxzichengliu}
+Fusion of Head and Full-Body Detectors for Multi-Object Tracking | Roberto Henschel {Roberto Henschel Dblpbfcxface}; Laura Leal-Taixé {Laura Leal-Taixé Dblpehxieid}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}
+Re-Identification for Online Person Tracking by Modeling Space-Time Continuum | Neeti Narayan {Neeti Narayan Dblpcafxdjcd}; Nishant Sankaran {Nishant Sankaran Dblpbhbxfgcc}; Srirangaraj Setlur {Srirangaraj Setlur Dblpiaxbdii}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+DIY Human Action Dataset Generation | Mehran Khodabandeh {Mehran Khodabandeh Dblpbfjxcagf}; Hamid Reza Vaezi Joze {Hamid Reza Vaezi Joze Dblpjexcdae}; Ilya Zharkov {Ilya Zharkov Dblpcbhxdecb}; Vivek Pradeep {Vivek Pradeep Dblpcgxhgfj}
+Joint Detection and Online Multi-Object Tracking | Hilke Kieritz {Hilke Kieritz Dblpbhjxfeec}; Wolfgang Hübner {Wolfgang Hübner Dblpjhxcggiyb}; Michael Arens {Michael Arens Dblpgjxfdjb}
+Convolutional Social Pooling for Vehicle Trajectory Prediction | Nachiket Deo {Nachiket Deo Dblpbhdxgfah}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}

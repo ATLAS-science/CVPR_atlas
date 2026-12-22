@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Learning Robot Activities from First-Person Human Videos Using Convolutional Future Regression,Jangwon Lee; Michael S. Ryoo,,,dlrv2017.txt
+1,2017,paper,End-to-End Driving in a Realistic Racing Game with Deep Reinforcement Learning,Etienne Perot; Maximilian Jaritz; Marin Toromanoff; Raoul de Charette,,,dlrv2017.txt
+1,2017,paper,Automated Risk Assessment for Scene Understanding and Domestic Robots Using RGB-D Data and 2.5D CNNs at a Patch Level,Rob Dupre; Georgios Tzimiropoulos; Vasileios Argyriou,,,dlrv2017.txt
+1,2017,paper,Semantic Instance Segmentation for Autonomous Driving,Bert De Brabandere; Davy Neven; Luc Van Gool,,,dlrv2017.txt
+1,2017,paper,Real-Time Hand Grasp Recognition Using Weakly Supervised Two-Stage Convolutional Neural Networks for Understanding Manipulation Actions,Ji Woong Kim; Sujeong You; Sang Hoon Ji; Hong Seok Kim,,,dlrv2017.txt
+1,2017,paper,Finding Anomalies with Generative Adversarial Networks for a Patrolbot,Wallace E. Lawson; Esube Bekele; Keith Sullivan,,,dlrv2017.txt
+1,2017,paper,Time-Contrastive Networks: Self-Supervised Learning from Multi-view Observation,Pierre Sermanet; Corey Lynch; Jasmine Hsu; Sergey Levine,,,dlrv2017.txt
+1,2017,paper,Curiosity-Driven Exploration by Self-Supervised Prediction,Deepak Pathak; Pulkit Agrawal; Alexei A. Efros; Trevor Darrell,,,dlrv2017.txt
+1,2017,paper,Leveraging Deep Reinforcement Learning for Reaching Robotic Tasks,Kapil D. Katyal; I-Jeng Wang; Philippe Burlina,,,dlrv2017.txt
+1,2017,paper,Hand Movement Prediction Based Collision-Free Human-Robot Interaction,Yiwei Wang; Xin Ye; Yezhou Yang; Wenlong Zhang,,,dlrv2017.txt
+1,2017,paper,3D Pose Regression Using Convolutional Neural Networks,Siddharth Mahendran; Haider Ali; René Vidal,,,dlrv2017.txt
+1,2017,paper,Tuning Modular Networks with Weighted Losses for Hand-Eye Coordination,Fangyi Zhang; Jürgen Leitner; Michael Milford; Peter I. Corke,,,dlrv2017.txt
+1,2017,paper,Episode-Based Active Learning with Bayesian Neural Networks,Feras Dayoub; Niko Sünderhauf; Peter I. Corke,,,dlrv2017.txt
+1,2017,paper,Detecting and Grouping Identical Objects for Region Proposal and Classification,Wim Abbeloos; Sergio Caccamo; Esra Ataer Cansizoglu; Yuichi Taguchi; Chen Feng; Teng-Yok Lee,,,dlrv2017.txt
+2,2018,paper,VisDA: A Synthetic-to-Real Benchmark for Visual Domain Adaptation,Xingchao Peng; Ben Usman; Neela Kaushik; Dequan Wang; Judy Hoffman; Kate Saenko,,,dlrv2018.txt
+2,2018,paper,Paris-Lille-3D: A Point Cloud Dataset for Urban Scene Segmentation and Classification,Xavier Roynard; Jean-Emmanuel Deschaud; François Goulette,,,dlrv2018.txt
+2,2018,paper,New Metrics and Experimental Paradigms for Continual Learning,Tyler L. Hayes; Ronald Kemker; Nathan D. Cahill; Christopher Kanan,,,dlrv2018.txt
+2,2018,paper,Action-Conditioned Convolutional Future Regression Models for Robot Imitation Learning,Alan Wu; A. J. Piergiovanni; Michael S. Ryoo,,,dlrv2018.txt
+2,2018,paper,Falling Things: A Synthetic Dataset for 3D Object Detection and Pose Estimation,Jonathan Tremblay; Thang To; Stan Birchfield,,,dlrv2018.txt
+2,2018,paper,Learning Instance Segmentation by Interaction,Deepak Pathak; Yide Shentu; Dian Chen; Pulkit Agrawal; Trevor Darrell; Sergey Levine; Jitendra Malik,,,dlrv2018.txt
+2,2018,paper,Active Vision Dataset Benchmark,Phil Ammirato; Alexander C. Berg; Jana Kosecka,,,dlrv2018.txt
+2,2018,paper,Zero-Shot Visual Imitation,Deepak Pathak; Parsa Mahmoudieh; Guanghao Luo; Pulkit Agrawal; Dian Chen; Yide Shentu; Evan Shelhamer; Jitendra Malik; Alexei A. Efros; Trevor Darrell,,,dlrv2018.txt
+2,2018,paper,Embodied Question Answering,Abhishek Das; Samyak Datta; Georgia Gkioxari; Stefan Lee; Devi Parikh; Dhruv Batra,,,dlrv2018.txt

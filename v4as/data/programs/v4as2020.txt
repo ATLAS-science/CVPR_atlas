@@ -1,0 +1,8 @@
+# V4AS 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w14 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+HIDeGan: A Hyperspectral-guided Image Dehazing GAN | Aditya Mehta {Aditya Mehta Dblpcajxbffa}; Harsh Sinha {Harsh Sinha Dblpccixagdi}; Pratik Narang {Pratik Narang Dblpbdcxjdjh}; Murari Mandal {Murari Mandal Dblpbhfxigci}
+Removal of Image Obstacles for Vehicle-mounted Surrounding Monitoring Cameras by Real-time Video Inpainting | Yoshihiro Hirohashi {Yoshihiro Hirohashi Dblpbegxcgeb}; Kenichi Narioka {Kenichi Narioka Dblpchxbabh}; Masanori Suganuma {Masanori Suganuma Dblpbhjxjahf}; Xing Liu {Xing Liu Dblpihxdbeeyba}; Yukimasa Tamatsu {Yukimasa Tamatsu Dblpjcxchd}; Takayuki Okatani {Takayuki Okatani Dblpbixeibb}
+A new multimodal RGB and polarimetric image dataset for road scenes analysis | Rachel Blin {Rachel Blin Dblpcfaxjbgi}; Samia Ainouz {Samia Ainouz Dblpedxdejb}; Stéphane Canu {Stéphane Canu Dblpbhxbcc}; Fabrice Mériaudeau {Fabrice Mériaudeau Dblphaxgcif}
+Implicit Euler ODE Networks for Single-Image Dehazing | Jiawei Shen {Jiawei Shen Dblpbiaxeegg}; Zhuoyan Li {Zhuoyan Li Dblpgixchjg}; Lei Yu {Lei Yu Dblpabxchhfyg}; Gui-Song Xia {Gui-Song Xia Dblpjhxfje}; Wen Yang {Wen Yang Dblpecxdibeyb}

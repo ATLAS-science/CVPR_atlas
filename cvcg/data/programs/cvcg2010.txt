@@ -1,0 +1,15 @@
+# CVCG 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Human pose estimation from a single view point, real-time range sensor | Matheen Siddiqui {Matheen Siddiqui Dblpbhxeibb}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Fast and robust CAMShift tracking | D. Exner {D. Exner Dblpbfxejhi}; Erich Bruns {Erich Bruns Dblpggxdddb}; Daniel Kurz {Daniel Kurz Dblphgxjhd}; Anselm Grundhöfer {Anselm Grundhöfer Dblpidxcfjj}; Oliver Bimber {Oliver Bimber Dblpbxoliverbimber}
+Automatic seamless video mosaic from webcams using LSF techniques | Kondela Solo Emmanuel {Kondela Solo Emmanuel Dblpbhcxdfdj}; Dong Jun Huang {Dong Jun Huang Dblpbcaxeebb}
+FlowGames | Jakob Santner {Jakob Santner Dblpfhxigfd}; Manuel Werlberger {Manuel Werlberger Dblpijxgah}; Thomas Mauthner {Thomas Mauthner Dblpjfxggeg}; Wolfgang Paier {Wolfgang Paier Dblpbfexadif}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Sparse representations for facial expressions recognition via l1 optimization | Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Maria Petrou {Maria Petrou Dblpiaxghfj}
+Real-Time 3D multi-person tracking using Monte Carlo Surface Sampling | Cristian Canton-Ferrer {Cristian Canton-Ferrer Dblpedxjfa}; Josep R. Casas {Josep R. Casas Dblpdfxgejg}; Montse Pardàs {Montse Pardàs Dblpfbxfbbh}
+Image quality assessment using a rotated Gaussian discrimination function | Bobby Geary {Bobby Geary Dblpbhcxdegh}; Christos Grecos {Christos Grecos Dblpigxgajc}
+Automatic change detection in an indoor environment | Hussein Al-Khateeb {Hussein Al-Khateeb Dblpbhcxccgb}; Maria Petrou {Maria Petrou Dblpiaxghfj}
+Dense photometric stereo reconstruction on many core GPUs | Andreas Varnavas {Andreas Varnavas Dblpegxegcj}; Vasileios Argyriou {Vasileios Argyriou Dblpdcxeih}; Jeffrey Ng {Jeffrey Ng Dblpjaxefib}; Anil A. Bharath {Anil A. Bharath Dblphbxedbj}
+Immersive and perceptual human-computer interaction using computer vision techniques | Jinchang Ren {Jinchang Ren Dblpcfxjcb}; Theodore Vlachos {Theodore Vlachos Dblpcaxejcf}; Vasileios Argyriou {Vasileios Argyriou Dblpdcxeih}
+Action recognition by employing combined directional motion history and energy images | Md. Atiqur Rahman Ahad {Md. Atiqur Rahman Ahad Dblpaexbbfi}; Joo Kooi Tan {Joo Kooi Tan Dblphjxdefd}; Hyoungseop Kim {Hyoungseop Kim Dblphfxffh}; Seiji Ishikawa {Seiji Ishikawa Dblpidxeaha}

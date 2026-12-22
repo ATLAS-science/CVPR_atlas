@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Monocular RGB Hand Pose Inference From Unsupervised Refinable Nets,Endri Dibra; Silvan Melchior; Ali Balkis; Thomas Wolf; Cengiz Öztireli; Markus H. Gross,,,human3d2018.txt
+1,2018,paper,Unsupervised Features for Facial Expression Intensity Estimation Over Time,Maren Awiszus; Stella Grasshof; Felix Kuhnke; Jörn Ostermann,,,human3d2018.txt
+1,2018,paper,Deep Learning Whole Body Point Cloud Scans From a Single Depth Map,Nolan Lunscher; John S. Zelek,,,human3d2018.txt
+1,2018,paper,"HandyNet: A One-Stop Solution to Detect, Segment, Localize & Analyze Driver Hands",Akshay Rangesh; Mohan M. Trivedi,,,human3d2018.txt

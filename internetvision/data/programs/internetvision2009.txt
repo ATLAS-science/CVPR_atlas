@@ -1,0 +1,13 @@
+# Internet Vision 2009, held with CVPR 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Finding iconic images | Tamara L. Berg {Tamara L. Berg Dblpgdxghih}; Alexander C. Berg {Alexander C. Berg Dblphdxcdei}
+Towards automated large scale discovery of image families | Mohamed Aly {Mohamed Aly Dblpebxdihbyb}; Peter Welinder {Peter Welinder Dblphgxibah}; Mario E. Munich {Mario E. Munich Dblpcjxdcij}; Pietro Perona {Pietro Perona Dblppxpietroperona}
+Page frame segmentation for contextual advertising in print on demand books | Hanning Zhou {Hanning Zhou Dblpcgxcfd}; Zongyi Liu {Zongyi Liu Dblpbcxcacc}
+Cutout-search: Putting a name to the picture | Dhruv Batra {Dhruv Batra Dblpghxgfig}; Adarsh Kowdle {Adarsh Kowdle Dblpcfxibah}; Devi Parikh {Devi Parikh Dblpgexcbcb}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+Computer vision on tap | Kevin Chiu {Kevin Chiu Dblpfixfiac}; Ramesh Raskar {Ramesh Raskar Dblprxrameshraskar}
+Adventures in archiving and using three years of webcam images | Nathan Jacobs {Nathan Jacobs Dblpicxdbea}; Walker Burgin {Walker Burgin Dblphixhffa}; Robert Speyer {Robert Speyer Dblpdgxbaa}; D. Ross {D. Ross Dblpbhcxdfgi}; Robert Pless {Robert Pless Dblphgxbjgh}
+Towards unlocking web video: Automatic people tracking and clustering | Alex Holub {Alex Holub Dblpddxbhg}; Pierre Moreels {Pierre Moreels Dblphgxfeci}; Atiq Islam {Atiq Islam Dblpcixeehf}; Andrei Makhanov {Andrei Makhanov Dblpcfcxhbcj}; Rui Yang {Rui Yang Dblpjcxbjec}
+Geo-location inference from image content and user tags | Andrew C. Gallagher {Andrew C. Gallagher Dblphdxcfj}; Dhiraj Joshi {Dhiraj Joshi Dblpicxfdfb}; Jie Yu {Jie Yu Dblphexdedhyb}; Jiebo Luo {Jiebo Luo Dblpcfxffef}
+Alignment of 3D point clouds to overhead images | R. S. Kaminsky {R. S. Kaminsky Dblpbhcxdfih}; Noah Snavely {Noah Snavely Dblpddxegdg}; Steven M. Seitz {Steven M. Seitz Dblpsxstevenmseitz}; Richard Szeliski {Richard Szeliski Dblpegxcbig}

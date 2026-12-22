@@ -1,0 +1,8 @@
+# VOCVALC 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_VOCVALC (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+CeMNet: Self-Supervised Learning for Accurate Continuous Ego-Motion Estimation | Minhaeng Lee {Minhaeng Lee Dblpdfxfcje}; Charless C. Fowlkes {Charless C. Fowlkes Dblpjaxebfh}
+Motion and Depth Augmented Semantic Segmentation for Autonomous Navigation | Hazem Rashed {Hazem Rashed Dblpcdexihib}; Ahmad El Sallab {Ahmad El Sallab Dblpbjcxbegb}; Senthil Kumar Yogamani {Senthil Kumar Yogamani Dblpbebxbdai}; Mohamed El-Helw {Mohamed El-Helw Dblpbhxiccb}
+Visual-GPS: Ego-Downward and Ambient Video Based Person Location Association | Liang Yang {Liang Yang Dblpafxdjdd}; Hao Jiang {Hao Jiang Dblpdixgaej}; Zhouyuan Huo {Zhouyuan Huo Dblpbhixifgc}; Jizhong Xiao {Jizhong Xiao Dblpjhxcabd}
+Unsupervised Monocular Depth and Ego-Motion Learning With Structure and Semantics | Vincent Casser {Vincent Casser Dblpcafxcgeh}; Sören Pirk {Sören Pirk Dblphjxjcia}; Reza Mahjourian {Reza Mahjourian Dblpehxje}; Anelia Angelova {Anelia Angelova Dblpegxdagf}

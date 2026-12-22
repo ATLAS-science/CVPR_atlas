@@ -1,0 +1,11 @@
+# DOAI 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_DOAI (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Multi-Scale Weighted Branch Network for Remote Sensing Image Classification | Kunping Yang {Kunping Yang Dblpcfaxfeef}; Zicheng Liu {Zicheng Liu Dblplxzichengliuyd}; Qikai Lu {Qikai Lu Dblpbegxdcia}; Gui-Song Xia {Gui-Song Xia Dblpjhxfje}
+Window Detection in Facades for Aerial Texture Files of 3D CityGML Models | Franziska Lippoldt {Franziska Lippoldt Dblpbjfxfhcd}
+Learning Object-Wise Semantic Representation for Detection in Remote Sensing Imagery | Chengzheng Li {Chengzheng Li Dblpcbixggjd}; Chunyan Xu {Chunyan Xu Dblphaxiefd}; Zhen Cui {Zhen Cui Dblpfjxiejbyb}; Dan Wang {Dan Wang Dblpcdxcaga}; Zequn Jie {Zequn Jie Dblpbgbxbjfi}; Tong Zhang {Tong Zhang Dblpahxecchycb}; Jian Yang {Jian Yang Dblpyxjianyangd}
+iSAID: A Large-scale Dataset for Instance Segmentation in Aerial Images | Syed Waqas Zamir {Syed Waqas Zamir Dblpbeaxhibb}; Aditya Arora {Aditya Arora Dblpcdaxdgda}; Akshita Gupta {Akshita Gupta Dblpcdaxdggiye}; Salman H. Khan {Salman H. Khan Dblpdcxbbfdfyb}; Guolei Sun {Guolei Sun Dblpcahxhghj}; Fahad Shahbaz Khan {Fahad Shahbaz Khan Dblpafxigbi}; Fan Zhu {Fan Zhu Dblpjgxceefyb}; Ling Shao {Ling Shao Dblphfxbcib}; Gui-Song Xia {Gui-Song Xia Dblpjhxfje}; Xiang Bai {Xiang Bai Dblpfjxcheb}
+ArcticNet: A Deep Learning Solution to Classify the Arctic Area | Ziyu Jiang {Ziyu Jiang Dblpcdcxjhci}; Kate Von Ness {Kate Von Ness Dblpcecxidaa}; Julie Loisel {Julie Loisel Dblpcecxhhji}; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}
+The Aerial Elephant Dataset: A New Public Benchmark for Aerial Object Detection | Johannes Naude {Johannes Naude Dblpcfaxfegi}; Deon Joubert {Deon Joubert Dblpcfaxfgbi}
+Multi-Cue Vehicle Detection for Semantic Video Compression in Georegistered Aerial Videos | Noor Al-Shakarji {Noor Al-Shakarji Dblpbiixhebj}; Filiz Bunyak {Filiz Bunyak Dblpagxdbhc}; Hadi Aliakbarpour {Hadi Aliakbarpour Dblpcjxibce}; Guna Seetharaman {Guna Seetharaman Dblpdixfajj}; Kannappan Palaniappan {Kannappan Palaniappan Dblpcbxhaa}

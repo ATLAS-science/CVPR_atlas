@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Tempered Self-Similarity Alignment for Physically Plausible Video Generation,Manjin Kim; Suha Kwak; Minsu Cho,,,vgbe2026.txt
+1,2026,paper,Physics-Aware Video Instance Removal Benchmark,Zirui Li; Xinghao Chen; Lingyu Jiang; Dengzhe Hou; Fangzhou Lin; Kazunori Yamada; Xiangbo Gao; Zhengzhong Tu,,,vgbe2026.txt
+1,2026,paper,Risk-Controllable Multi-View Diffusion for Driving Scenario Generation,Hongyi Lin; Wenxiu Shi; Heye Huang; Dingyi Zhuang; Song Zhang; Yang Liu; Xiaobo Qu; Jinhua Zhao,,,vgbe2026.txt
+1,2026,paper,AIGVE-MACS: Unified Multi-Aspect Commenting and Scoring Model for AI-Generated Video Evaluation,Xiao Liu; Jiawei Zhang,,,vgbe2026.txt
+1,2026,paper,"Generative AI Video Evaluation: Survey of Metrics, Benchmarks, and Trustworthiness",Kaveh Safavigerdini; Bijaya Kumar Hatuwal; Amirreza Daghighi; Kannappan Palaniappan,,,vgbe2026.txt
+1,2026,paper,VGBE 2026 Challenge on Image-to-Video Consistent Generation: Methods and Results,Mingyang Wu; Siyuan Yang; Shuo Xing; Ashirbad Mishra; Soumik Dey; Xiangbo Gao; Jinyu Zhao; Jiongze Yu; Fangzhou Lin; Zhengzhong Tu; Yu Lei; Zelin Feng; Xiaopeng Zhou; Yujie Guo; Fang Liu; Lingling Li; Hongyang Du; Junjie Ye; Xiaoyan Cong; Runhao Li; Jingcheng Ni; Aman Agarwal; Zeqi Zhou; Zekun Li; Randall Balestriero; Yue Wang; Debajyoti Dasgupta; Parth Mishra; Gaurang Garg; Pranshu Goel; Sukh Manpreet Kaur; Siwei Meng; Pu Luo; Cong Xu; Yumei Li; Licheng Jiao; Xu Liu; Wenping Ma,,,vgbe2026.txt
+1,2026,paper,Inferring Dynamic Physical Properties from Video Foundation Models,Guanqi Zhan; Xianzheng Ma; Weidi Xie; Andrew Zisserman,,,vgbe2026.txt

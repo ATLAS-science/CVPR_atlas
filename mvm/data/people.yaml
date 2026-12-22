@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-w-harley-dblpbfjxcahh, dblp: "159/2077"}
+  - {id: name:adriana-kovashka-dblpfbxigfc, dblp: "51/8652"}
+  - {id: name:alan-fern-dblpejxghge, dblp: "49/6764"}
+  - {id: name:bortik-bandyopadhyay-dblpbifxbdbd, dblp: "185/1313"}
+  - {id: name:byoung-tak-zhang-dblpajxfgic, dblp: "09/5682"}
+  - {id: name:chris-hickey-dblpcbhxeddd, dblp: "217/4333"}
+  - {id: name:christopher-myers-dblpadxgafj, dblp: "03/6059"}
+  - {id: name:daniel-schmidt-dblpccxbjgfyi, dblp: "22/1965-8"}
+  - {id: name:david-k-han-dblpbcxfgjc, dblp: "12/5692"}
+  - {id: name:fuxin-li-dblpadxchid, dblp: "03/2783"}
+  - {id: name:goonmeet-bajaj-dblpcahxiaad, dblp: "207/8003"}
+  - {id: name:gordon-briggs-dblpabxjhha, dblp: "01/9770"}
+  - {id: name:graham-w-taylor-dblpbhxbgdd, dblp: "17/1633"}
+  - {id: name:hanwang-zhang-dblphjxibbg, dblp: "79/8116"}
+  - {id: name:hsiao-yu-fish-tung-dblpbjjxbggb, dblp: "199/1661"}
+  - {id: name:hung-nguyen-dblpaaxfbeh, dblp: "00/5147"}
+  - {id: name:j-eric-taylor-dblpchixcehd, dblp: "278/2473"}
+  - {id: name:jay-patravali-dblpcadxiedb, dblp: "203/8431"}
+  - {id: name:jianqiang-huang-dblpcahxbjabyb, dblp: "207/1901-1"}
+  - {id: name:katerina-fragkiadaki-dblpcbxihia, dblp: "21/8780"}
+  - {id: name:keren-ye-dblpcadxifai, dblp: "203/8508"}
+  - {id: name:mihir-prabhudesai-dblpcejxjcbe, dblp: "249/9214"}
+  - {id: name:mingda-zhang-dblpcfxbabdd, dblp: "25/10133"}
+  - {id: name:pranav-maneriker-dblpbiixhaai, dblp: "188/7008"}
+  - {id: name:qianru-sun-dblpbchxgbdc, dblp: "127/6132"}
+  - {id: name:rebecca-hwa-dblpcjxdcah, dblp: "29/3207"}
+  - {id: name:shamit-lal-dblpcbfxjjbe, dblp: "215/9914"}
+  - {id: name:shashank-shekhar-dblpbixgdgiyf, dblp: "18/6368-5"}
+  - {id: name:shubhankar-potdar-dblpchbxhcdi, dblp: "271/7238"}
+  - {id: name:srinivasan-parthasarathy-dblppxsparathasarathy, dblp: "p/SParathasarathy"}
+  - {id: name:sungmin-eum-dblpecxbaifj, dblp: "42/10859"}
+  - {id: name:tan-wang-dblpbixgidj, dblp: "18/6839"}

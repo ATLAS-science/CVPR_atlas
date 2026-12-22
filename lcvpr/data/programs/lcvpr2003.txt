@@ -1,0 +1,13 @@
+# LCVPR 2003, held with CVPR 2003
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Coevolutionary Computation for Synthesis of Recognition Systems | Krzysztof Krawiec {Krzysztof Krawiec Dblpcjxchad}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+MDL-based Genetic Programming for Object Detection | Yingqiang Lin {Yingqiang Lin Dblpjdxigc}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+Learning Visual Feature Detectors for Obstacle Avoidance using Genetic Programming | Andrew J. Marek {Andrew J. Marek Dblpfexbjaj}; William D. Smart {William D. Smart Dblpfexbded}; Martin C. Martin {Martin C. Martin Dblpegxehhc}
+Iterative Relief | Bruce A. Draper {Bruce A. Draper Dblphixfehi}; Carol Kaito {Carol Kaito Dblpbhixffai}; José Bins {José Bins Dblpadxddde}
+Kernel Pooled Local Subspaces for Classification | Peng Zhang {Peng Zhang Dblpcbxbaeiybg}; Jing Peng {Jing Peng Dblpafxedddyb}; Carlotta Domeniconi {Carlotta Domeniconi Dblpfaxfbfi}
+Robust Fusion of Uncertain Information | Haifeng Chen {Haifeng Chen Dblpaixfh}; Peter Meer {Peter Meer Dblpgaxgcja}
+An Integrated Learning Framework for Recognition Based on Images | Xiuwen Liu {Xiuwen Liu Dblpijxdahhyb}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
+Carving Prior Manifolds Using Inequalities | Martin Eriksson {Martin Eriksson Dblpfgxbgij}; Stefan Carlsson {Stefan Carlsson Dblpbhxhaj}
+Two Sequential Stages Classifier for Multispectral Data | Refaat M. Mohamed {Refaat M. Mohamed Dblpgdxface}; Aly A. Farag {Aly A. Farag Dblpffxgeba}

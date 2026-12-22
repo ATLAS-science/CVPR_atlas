@@ -1,0 +1,16 @@
+# All CNWASA workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2010, dates: "June 13-18, 2010", place: "San Francisco, CA, USA", web: "https://dblp.org/db/conf/cvpr/", program: "cnwasa2010.txt", checked: true, host: cvpr}
+- {n: 2, year: 2011, dates: "June 20-25, 2011", place: "Colorado Springs, CO, USA", web: "https://dblp.org/db/conf/cvpr/", program: "cnwasa2011.txt", checked: true, host: cvpr}
+- {n: 3, year: 2012, dates: "June 16-21, 2012", place: "Providence, RI, USA", web: "https://dblp.org/db/conf/cvpr/", program: "cnwasa2012.txt", checked: true, host: cvpr}
+- {n: 4, year: 2013, dates: "June 23-28, 2013", place: "Portland, OR, USA", web: "https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W17", program: "cnwasa2013.txt", checked: true, host: cvpr}

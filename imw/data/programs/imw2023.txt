@@ -1,0 +1,14 @@
+# IMW 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/IMW (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Language Guided Local Infiltration for Interactive Image Retrieval | Fuxiang Huang {Fuxiang Huang Dblpbccxbfjj}; Lei Zhang {Lei Zhang Dblpgexfgggydi}
+ZippyPoint: Fast Interest Point Detection, Description, and Matching through Mixed Precision Discretization | Menelaos Kanakis {Menelaos Kanakis Dblpcaixbhfh}; Simon Maurer {Simon Maurer Dblpbhjxhjeg}; Matteo Spallanzani {Matteo Spallanzani Dblpcebxjgcf}; Ajad Chhatkuli {Ajad Chhatkuli Dblpbejxhgff}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Geometry Enhanced Reference-based Image Super-resolution | Han Zou {Han Zou Dblpbehxfbdj}; Liang Xu {Liang Xu Dblpfexdeca}; Takayuki Okatani {Takayuki Okatani Dblpbixeibb}
+SphereGlue: Learning Keypoint Matching on High Resolution Spherical Images | Christiano Couto Gava {Christiano Couto Gava Dblphhxeihe}; Vishal Mukunda {Vishal Mukunda Dblpdfexighg}; Tewodros Habtegebrial {Tewodros Habtegebrial Dblpcbixgbfi}; Federico Raue {Federico Raue Dblpbgjxeiia}; Sebastian Palacio {Sebastian Palacio Dblpbggxaccc}; Andreas Dengel {Andreas Dengel Dblpdxandreasdengel}
+Multi-scale Local Implicit Keypoint Descriptor for Keypoint Matching | JongMin Lee {JongMin Lee Dblpgixccc}; Eunhyeok Park {Eunhyeok Park Dblpbgbxaicj}; Sungjoo Yoo {Sungjoo Yoo Dblpicxgcbi}
+Are Local Features All You Need for Cross-Domain Visual Place Recognition? | Giovanni Barbarani {Giovanni Barbarani Dblpdeexgcfb}; Mohamad Mostafa {Mohamad Mostafa Dblpbdfxejhf}; Hajali Bayramov {Hajali Bayramov Dblpdeexfhdc}; Gabriele Trivigno {Gabriele Trivigno Dblpdbixbafj}; Gabriele Moreno Berton {Gabriele Moreno Berton Dblpchgxfdad}; Carlo Masone {Carlo Masone Dblpcgxidgf}; Barbara Caputo {Barbara Caputo Dblpaexhadi}
+Learning Multi-scale Representations with Single-stream Network for Video Retrieval | Chia-Hui Wang {Chia-Hui Wang Dblpddxdcgj}; Yu-Chee Tseng {Yu-Chee Tseng Dblpcfxfiai}; Ting-Hui Chiang {Ting-Hui Chiang Dblpbgaxchcd}; Yan-Ann Chen {Yan-Ann Chen Dblpgdxeffc}
+Structured Epipolar Matcher for Local Feature Matching | Jiahao Chang {Jiahao Chang Dblpdccxhghe}; Jiahuan Yu {Jiahuan Yu Dblpdeexcaea}; Tianzhu Zhang {Tianzhu Zhang Dblpbfxhgedyb}
+ConVol-E: Continuous Volumetric Embeddings for Human-Centric Dense Correspondence Estimation | Amogh Tiwari {Amogh Tiwari Dblpddaxbjdb}; Pranav Manu {Pranav Manu Dblpdfexihjb}; Nakul Rathore {Nakul Rathore Dblpdfexifeg}; Astitva Srivastava {Astitva Srivastava Dblpcjexieei}; Avinash Sharma {Avinash Sharma Dblpaixeibbyb}
+Find My Astronaut Photo: Automated Localization and Georectification of Astronaut Photography | Alex Stoken {Alex Stoken Dblpdfexibgb}; Kenton Fisher {Kenton Fisher Dblpdfexidbc}

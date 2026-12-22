@@ -1,0 +1,17 @@
+# All FedVision workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2022, dates: "June 18-24, 2022", place: "New Orleans, LA, USA", web: "https://openaccess.thecvf.com/CVPR2022_workshops/FedVision", program: "fedvision2022.txt", checked: true, host: cvpr}
+- {n: 2, year: 2023, dates: "June 17-24, 2023", place: "Vancouver, Canada", web: "https://openaccess.thecvf.com/CVPR2023_workshops/FedVision", program: "fedvision2023.txt", checked: true, host: cvpr}
+- {n: 3, year: 2024, dates: "June 16-22, 2024", place: "Seattle, WA, USA", web: "https://openaccess.thecvf.com/CVPR2024_workshops/FedVision-2024", program: "fedvision2024.txt", checked: true, host: cvpr}
+- {n: 4, year: 2025, dates: "June 11-15, 2025", place: "Nashville, TN, USA", web: "https://openaccess.thecvf.com/CVPR2025_workshops/FedVision", program: "fedvision2025.txt", checked: true, host: cvpr}
+- {n: 5, year: 2026, dates: "June 3-7, 2026", place: "Denver, CO, USA", web: "https://openaccess.thecvf.com/CVPR2026_workshops/FedVision", program: "fedvision2026.txt", checked: true, host: cvpr}

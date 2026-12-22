@@ -1,0 +1,13 @@
+# Group and Crowd Behavior 2015, held with CVPR 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W4 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Walking and talking: A bilinear approach to multi-label action recognition | Sameh Khamis {Sameh Khamis Dblpbbhxeifa}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Discovering human interactions in videos with limited data labeling | Mehran Khodabandeh {Mehran Khodabandeh Dblpbfjxcagf}; Arash Vahdat {Arash Vahdat Dblpjcxibai}; Guang-Tong Zhou {Guang-Tong Zhou Dblpdhxidbf}; Hossein Hajimirsadeghi {Hossein Hajimirsadeghi Dblpgexibdb}; Mehrsan Javan Roshtkhari {Mehrsan Javan Roshtkhari Dblpgbxbgj}; Greg Mori {Greg Mori Dblpmxgregmori}; Stephen Se {Stephen Se Dblpehxecba}
+MuseumVisitors: A dataset for pedestrian and group detection, gaze estimation and behavior understanding | Federico Bartoli {Federico Bartoli Dblpbffxdbba}; Giuseppe Lisanti {Giuseppe Lisanti Dblpbexigbi}; Lorenzo Seidenari {Lorenzo Seidenari Dblpgdxibai}; Svebor Karaman {Svebor Karaman Dblphjxidbh}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}
+Subject centric group feature for person re-identification | Li Wei {Li Wei Dblpcdxbej}; Shishir K. Shah {Shishir K. Shah Dblpifxigbd}
+The GRODE metrics: Exploring the performance of group detection approaches | Francesco Setti {Francesco Setti Dblpjjxijbe}; Marco Cristani {Marco Cristani Dblpfixcibb}
+Learning to identify leaders in crowd | Francesco Solera {Francesco Solera Dblpbddxjeca}; Simone Calderara {Simone Calderara Dblpbdxecc}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}
+A comparison of crowd commotion measures from generative models | Sadegh Mohammadi {Sadegh Mohammadi Dblpbfjxbbgbyb}; Hamed Kiani {Hamed Kiani Dblpbbjxadgd}; Alessandro Perina {Alessandro Perina Dblpfexbbjf}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+Real-time anomaly detection and localization in crowded scenes | Mohammad Sabokrou {Mohammad Sabokrou Dblpbgdxcada}; Mahmood Fathy {Mahmood Fathy Dblpiexcjj}; Mojtaba Hosseini {Mojtaba Hosseini Dblphhxegcd}; Reinhard Klette {Reinhard Klette Dblpkxreinhardklette}
+Dominant flow extraction and analysis in traffic surveillance videos | Srinivas S. Kruthiventi {Srinivas S. Kruthiventi Dblpbgcxgbid}; R. Venkatesh Babu {R. Venkatesh Babu Dblpcaxgcij}

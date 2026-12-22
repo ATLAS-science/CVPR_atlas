@@ -1,0 +1,13 @@
+# CVPR4HB 2011, held with CVPR 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A common framework for real-time emotion recognition and facial action unit detection | Tobias Gehrig {Tobias Gehrig Dblpccxbeej}; Hazim Kemal Ekenel {Hazim Kemal Ekenel Dblpcgxbdjg}
+Deciphering the face | A. M. Martinez {A. M. Martinez Dblpbhcxccfi}
+Facial behaviometrics: The case of facial deformation in spontaneous smile/laughter | Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Designing frameworks for automatic affect prediction and classification in dimensional space | Mihalis A. Nicolaou {Mihalis A. Nicolaou Dblpdcxigbf}; Hatice Gunes {Hatice Gunes Dblpdixbhed}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Towards an Optimal Affect-Sensitive Instructional System of cognitive skills | Jacob Whitehill {Jacob Whitehill Dblpbhxcidd}; Zewelanji Serpell {Zewelanji Serpell Dblpbefxdgga}; Aysha Foster {Aysha Foster Dblpbefxdgec}; Yi-Ching Lin {Yi-Ching Lin Dblpbefxdgfj}; B. Pearson {B. Pearson Dblpbhcxccha}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+Sparse representations of image gradient orientations for visual recognition and tracking | Georgios Tzimiropoulos {Georgios Tzimiropoulos Dblpadxdchd}; Stefanos Zafeiriou {Stefanos Zafeiriou Dblpcfxbiif}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Localizing actions through sequential 2D video projections | Hakan Boyraz {Hakan Boyraz Dblpafxchhe}; Marshall F. Tappen {Marshall F. Tappen Dblpefxecgg}; Rahul Sukthankar {Rahul Sukthankar Dblpfhxdhhf}
+Automatic visual mimicry expression analysis in interpersonal interaction | Xiaofan Sun {Xiaofan Sun Dblphfxihdb}; Khiet P. Truong {Khiet P. Truong Dblpcgxfgge}; Anton Nijholt {Anton Nijholt Dblpaixegfh}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Learning human behaviour patterns in work environments | Chih-Wei Chen {Chih-Wei Chen Dblpgixfjah}; Asier Aztiria {Asier Aztiria Dblpbbxbfbi}; Hamid K. Aghajan {Hamid K. Aghajan Dblpcdxbdaf}

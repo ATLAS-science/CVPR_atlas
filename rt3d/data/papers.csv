@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,"High-Resolution, Real-time 3D Shape Acquisition",Song Zhang; Peisen Huang,,,rt3d2004.txt
+1,2004,paper,Real-Time Stereo by using Dynamic Programming,Sven Forstmann; Yutaka Kanou; Jun Ohya; Sven Thüring; Alfred Schmitt,,,rt3d2004.txt
+1,2004,paper,Supervised Parametric Classification of Aerial LiDAR Data,Amin P. Charaniya; Roberto Manduchi; Suresh K. Lodha,,,rt3d2004.txt
+1,2004,paper,A Distributed Approach for Real Time 3D Modeling,Jean-Sébastien Franco; Clément Ménier; Edmond Boyer; Bruno Raffin,,,rt3d2004.txt
+1,2004,paper,Adaptive Scanning for Online 3D Model Acquisition,Thomas P. Koninckx; Tobias Jaeggli; Luc Van Gool,,,rt3d2004.txt
+1,2004,paper,A Unified Framework for Performance Evaluation of 3-D Reconstruction Techniques,Ahmed Eid; Aly A. Farag,,,rt3d2004.txt
+1,2004,paper,Real-time 3D Surface Tracking and Its Applications,Nicholas A. Ramey; Jason J. Corso; William W. Lau; Darius Burschka; Gregory D. Hager,,,rt3d2004.txt
+1,2004,paper,"A Time-Of-Flight Depth Sensor - System Description, Issues and Solutions",S. Burak Gokturk; Hakan Yalcin; Cyrus Bamji,,,rt3d2004.txt
+1,2004,paper,Improved Real-Time Stereo on Commodity Graphics Hardware,Ruigang Yang; Marc Pollefeys; Sifang Li,,,rt3d2004.txt
+1,2004,paper,Visual Tracking Using Depth Data,Harsh Nanda; Kikuo Fujimura,,,rt3d2004.txt
+1,2004,paper,Constraints for Heterogeneous Sensor Auto-Calibration,Qilong Zhang; Robert Pless,,,rt3d2004.txt
+1,2004,paper,A Tool for Range Sensing and Environment Discovery for the Blind,Dan Yuan; Roberto Manduchi,,,rt3d2004.txt
+1,2004,paper,Surface Determination by Photometric Ranging,Jeffrey B. Mulligan; Xavier L. C. Brolly,,,rt3d2004.txt
+1,2004,paper,Tyzx DeepSea High Speed Stereo Vision System,John Iselin Woodfill; Gaile Gordon; Ron Buck,,,rt3d2004.txt

@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Large Scale Medical Image Search via Unsupervised PCA Hashing,Xiang Yu; Shaoting Zhang; Bo Liu; Lin Zhong; Dimitris N. Metaxas,,,bigdatacv2013.txt
+1,2013,paper,Big Data Scalability Issues in WAAS,Jan Prokaj; Xuemei Zhao; Jongmoo Choi; Gérard G. Medioni,,,bigdatacv2013.txt
+1,2013,paper,Iterative Reconstruction of Large Scenes Using Heterogeneous Feature Tracking,M. V. Rohith; Stephen Rhein; Guoyu Lu; Scott Sorensen; Andrew R. Mahoney; Hajo Eicken; G. Carleton Ray; Chandra Kambhamettu,,,bigdatacv2013.txt
+1,2013,paper,"Learning Regularized, Query-Dependent Bilinear Similarities for Large Scale Image Retrieval",Zhanghui Kuang; Jian Sun; Kwan-Yee Kenneth Wong,,,bigdatacv2013.txt
+1,2013,paper,Lost But Found? Harnessing the Internet for Photometric Completion,Pratyush Sahay; A. N. Rajagopalan,,,bigdatacv2013.txt
+1,2013,paper,Duplicate Discovery on 2 Billion Internet Images,Xin-Jing Wang; Lei Zhang; Ce Liu,,,bigdatacv2013.txt
+1,2013,paper,Efficient Category Mining by Leveraging Instance Retrieval,Abhinav Goel; Mayank Juneja; C. V. Jawahar,,,bigdatacv2013.txt
+1,2013,paper,Peak Valley Edge Patterns: A New Descriptor for Biomedical Image Indexing and Retrieval,Subrahmanyam Murala; Q. M. Jonathan Wu,,,bigdatacv2013.txt
+1,2013,paper,Decoupling Sparse Coding with Fusion of Fisher Vectors and Scalable SVMs for Large-Scale Visual Recognition,Zhengping Ji,,,bigdatacv2013.txt
+1,2013,paper,Exploiting Unlabeled Ages for Aging Pattern Analysis on a Large Database,Chao Zhang; Guodong Guo,,,bigdatacv2013.txt

@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Probing the Reliability of Driving VLMs: From Inconsistent Responses to Grounded Temporal Reasoning,Chun-Peng Chang; Chen-Yu Wang; Holger Caesar; Alain Pagani,,,autopilot2026.txt
+1,2026,paper,OmniSieve: Query-Guided Adaptive Token Allocation for Efficient Multi-View Vision-Language Reasoning,Preetam Chhimpa; Indrajit Ghosh,,,autopilot2026.txt
+1,2026,paper,Automingo: Seeing the Unseen - Vision-Language Edge Case Dataset for Detection and Analysis of Autonomous Driving,Vaclav Divis; Íñigo Barcelo Álvarez; Alejandro Farinas Nubla; Enrique Sanchez; Antonio Hernandez-Ros Briales; Ondřej Valach; Ivan Gruber; Marek Hrúz,,,autopilot2026.txt
+1,2026,paper,TopoMaskV3: 3D Mask Head with Dense Offset and Height Predictions for Road Topology Understanding,Muhammet Esat Kalfaoglu; Halil Ibrahim Öztürk; Ozsel Kilinc; Alptekin Temizel,,,autopilot2026.txt
+1,2026,paper,ACCIDENT: A Benchmark Dataset for Vehicle Accident Detection from Traffic Surveillance Videos,Lukas Picek; Michal Čermák; Marek Hanzl; Vojtěch Čermák,,,autopilot2026.txt
+1,2026,paper,"Drive Like Humans, Plan Like Machines: An Explicit Sense and Safety Aware Autonomous Driving Framework",Xia Wang; Ziyan An; Yuhang Zhang; Meiyi Ma; Daniel B. Work; Jonathan Sprinkle,,,autopilot2026.txt
+1,2026,paper,Spatial-aware Vision Language Model for Autonomous Driving,Weijie Wei; Zhipeng Luo; Feng Ling; Venice Erin Liong,,,autopilot2026.txt

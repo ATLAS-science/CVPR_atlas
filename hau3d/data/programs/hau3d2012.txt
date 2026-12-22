@@ -1,0 +1,14 @@
+# HAU3D 2012, held with CVPR 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+An online HDP-HMM for joint action segmentation and classification in motion capture data | Ava Bargi {Ava Bargi Dblpgexjgfj}; Richard Yi Da Xu {Richard Yi Da Xu Dblpdixdage}; Massimo Piccardi {Massimo Piccardi Dblppxmassimopiccardi}
+Sequence of the Most Informative Joints (SMIJ): A new representation for human skeletal action recognition | Ferda Ofli {Ferda Ofli Dblpbbxcfde}; Rizwan Chaudhry {Rizwan Chaudhry Dblpgaxhgfj}; Gregorij Kurillo {Gregorij Kurillo Dblpfjxeahj}; René Vidal {René Vidal Dblpvxrenevidal}; Ruzena Bajcsy {Ruzena Bajcsy Dblpbxruzenabajcsy}
+EigenJoints-based action recognition using Naïve-Bayes-Nearest-Neighbor | Xiaodong Yang {Xiaodong Yang Dblpbjxbffbyb}; Yingli Tian {Yingli Tian Dblpfexicfa}
+View invariant human action recognition using histograms of 3D joints | Lu Xia {Lu Xia Dblpcexjgci}; Chia-Chih Chen {Chia-Chih Chen Dblpbfxchid}; J. K. Aggarwal {J. K. Aggarwal Dblpaxjakekaggarwal}
+Two-person interaction detection using body-pose features and multiple instance learning | Kiwon Yun {Kiwon Yun Dblpjaxeidd}; Jean Honorio {Jean Honorio Dblpajxeifh}; Debaleena Chattopadhyay {Debaleena Chattopadhyay Dblpbbhxibfa}; Tamara L. Berg {Tamara L. Berg Dblpgdxghih}; Dimitris Samaras {Dimitris Samaras Dblpsxdimitrissamaras}
+Human pose tracking by parametric annealing | Prabhu Kaliamoorthi {Prabhu Kaliamoorthi Dblpibxbbcgf}; Ramakrishna Kakarala {Ramakrishna Kakarala Dblpcexefaa}
+Head pose estimation on depth data based on Particle Swarm Optimization | Pashalis Padeleris {Pashalis Padeleris Dblpbbhxicgf}; Xenophon Zabulis {Xenophon Zabulis Dblphfxeied}; Antonis A. Argyros {Antonis A. Argyros Dblpibxdhbf}
+Scene flow by tracking in intensity and depth data | Julian Quiroga {Julian Quiroga Dblpjhxbabf}; Frederic Devernay {Frederic Devernay Dblpbaxcicc}; James L. Crowley {James L. Crowley Dblpfaxdcij}
+3D skeletal reconstruction from low-resolution multi-view images | Mayank Rana {Mayank Rana Dblpbbhxibgh}; Graham W. Taylor {Graham W. Taylor Dblpbhxbgdd}; Ian Spiro {Ian Spiro Dblpcdxgdab}; Christoph Bregler {Christoph Bregler Dblpbxchristophbregler}
+Fast quality-guided phase unwrapping algorithm for 3D profilometry based on object image edge detection | Ke Chen {Ke Chen Dblpehxgfcj}; Jiangtao Xi {Jiangtao Xi Dblpagxeaae}; Yanguang Yu {Yanguang Yu Dblpbjxcchg}

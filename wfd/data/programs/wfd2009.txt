@@ -1,0 +1,10 @@
+# Feature Detectors 2009, held with CVPR 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Lonely but attractive: Sparse color salient points for object retrieval and categorization | Julian Stöttinger {Julian Stöttinger Dblpbbxgdfd}; Allan Hanbury {Allan Hanbury Dblpffxggid}; Theo Gevers {Theo Gevers Dblpbcxggaa}; Nicu Sebe {Nicu Sebe Dblpcaxdfbj}
+SUSurE: Speeded Up Surround Extrema feature detector and descriptor for realtime applications | Mosalam Ebrahimi {Mosalam Ebrahimi Dblpcgxbaeha}; Walterio W. Mayol-Cuevas {Walterio W. Mayol-Cuevas Dblpgexdgaj}
+Robust feature matching in 2.3µs | Simon Taylor {Simon Taylor Dblpgexbbcg}; Edward Rosten {Edward Rosten Dblpbexdgda}; Tom Drummond {Tom Drummond Dblpfaxbgdd}
+Fast features for time constrained object detection | Gary Overett {Gary Overett Dblpafxghjb}; Lars Petersson {Lars Petersson Dblpbixfeif}
+HALF-SIFT: High-Accurate Localized Features for SIFT | Kai Cordes {Kai Cordes Dblpgaxihdi}; Oliver Müller {Oliver Müller Dblpedxgdajyd}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}; Jörn Ostermann {Jörn Ostermann Dblpoxjornostermann}
+Incremental Bayesian learning of feature points from natural images | Miika Toivanen {Miika Toivanen Dblpcaxhiaf}; Jouko Lampinen {Jouko Lampinen Dblpjcxdegf}

@@ -1,0 +1,10 @@
+# UG2+ 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/UG2 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+MM-BSN: Self-Supervised Image Denoising for Real-World with Multi-Mask based on Blind-Spot Network | Dan Zhang {Dan Zhang Dblpcbxiac}; Fangfang Zhou {Fangfang Zhou Dblpdcxiedh}; Yuwen Jiang {Yuwen Jiang Dblpdeexcigc}; Zhengming Fu {Zhengming Fu Dblpegxejda}
+Dilated Convolutional Transformer for High-Quality Image Deraining | Yufeng Li {Yufeng Li Dblphcxbaccyb}; Jiyang Lu {Jiyang Lu Dblpdchxdech}; Hongming Chen {Hongming Chen Dblpjjxeichye}; Xianhao Wu {Xianhao Wu Dblpdfexiagb}; Xiang Chen {Xiang Chen Dblpgexdagcybf}
+Temporally Averaged Regression for Semi-Supervised Low-Light Image Enhancement | Sunhyeok Lee {Sunhyeok Lee Dblpdahxggii}; Donggon Jang {Donggon Jang Dblpdahxgjcd}; Dae-Shik Kim {Dae-Shik Kim Dblpcfxcdei}
+Learning to See in Nighttime Driving Scenes with Inter-frequency Priors | Zhentao Fan {Zhentao Fan Dblpdbhxbefe}; Xianhao Wu {Xianhao Wu Dblpdfexiagb}; Xiang Chen {Xiang Chen Dblpgexdagcybf}; Yufeng Li {Yufeng Li Dblphcxbaccyb}
+FLIGHT Mode On: A Feather-Light Network for Low-Light Image Enhancement | Mustafa Ozcan {Mustafa Ozcan Dblpbfgxceia}; Hamza Ergezer {Hamza Ergezer Dblpbfixbaja}; Mustafa Ayazoglu {Mustafa Ayazoglu Dblpcixibda}
+NeRT: Implicit Neural Representations for Unsupervised Atmospheric Turbulence Mitigation | Weiyun Jiang {Weiyun Jiang Dblpchhxafif}; Vivek Boominathan {Vivek Boominathan Dblpbcaxhbbj}; Ashok Veeraraghavan {Ashok Veeraraghavan Dblpiexifi}

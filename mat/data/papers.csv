@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,MixStyle-Based Contrastive Test-Time Adaptation: Pathway to Domain Generalization,Kota Yamashita; Kazuhiro Hotta,,,mat2024.txt
+1,2024,paper,Fully Test-time Adaptation for Object Detection,Xiaoqian Ruan; Wei Tang,,,mat2024.txt
+1,2024,paper,Test-time Specialization of Dynamic Neural Networks,Sam Leroux; Dewant Katare; Aaron Yi Ding; Pieter Simoens,,,mat2024.txt
+1,2024,paper,ST2ST: Self-Supervised Test-time Adaptation for Video Action Recognition,Masud An Nur Islam Fahim; Mohammed Innat; Jani Boutellier,,,mat2024.txt
+1,2024,paper,Unknown Sample Discovery for Source Free Open Set Domain Adaptation,Chowdhury Sadman Jahan; Andreas E. Savakis,,,mat2024.txt

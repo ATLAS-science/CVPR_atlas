@@ -1,0 +1,115 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,An Autoencoder-based Learned Image Compressor: Description of Challenge Proposal by NCTU,David Alexandre; Chih-Peng Chang; Wen-Hsiao Peng; Hsueh-Ming Hang,,,clic2018.txt
+1,2018,paper,An Implementation of Picture Compression with A CNN-based Auto-encoder,Ming Li; Jianhua Hu; Changsheng Xia; Yundong Zhang,,,clic2018.txt
+1,2018,paper,Autoencoders with Variable Sized Latent Vector for Image Compression,Alekh Karkada Ashok; Nagaraju Palani,,,clic2018.txt
+1,2018,paper,Block-optimized Variable Bit Rate Neural Image Compression,Çaglar Aytekin; Xingyang Ni; Francesco Cricri; Jani Lainema; Emre Aksu; Miska M. Hannuksela,,,clic2018.txt
+1,2018,paper,BlockCNN: A Deep Network for Artifact Removal and Image Compression,Danial Maleki; Soheila Nadalian; Mohammad Mahdi Derakhshani; Mohammad Amin Sadeghi,,,clic2018.txt
+1,2018,paper,CNN-Optimized Image Compression with Uncertainty based Resource Allocation,Zhenzhong Chen; Yiming Li; Feiyang Liu; Zizheng Liu; Xiang Pan; Wanjie Sun; Yingbin Wang; Yan Zhou; Han Zhu; Shan Liu,,,clic2018.txt
+1,2018,paper,Combine Traditional Compression Method With Convolutional Neural Networks,Jianhua Hu; Ming Li; Changsheng Xia; Yundong Zhang,,,clic2018.txt
+1,2018,paper,Compression artifact removal using multi-scale reshuffling convolutional network,Zhimin Tang; Linkai Luo,,,clic2018.txt
+1,2018,paper,Decoder Side Image Quality Enhancement exploiting Inter-channel Correlation in a 3-stage CNN: Submission to CLIC 2018,Kai Cui; Eckehard G. Steinbach,,,clic2018.txt
+1,2018,paper,Deep Image Compression via End-to-End Learning,Haojie Liu; Tong Chen; Qiu Shen; Tao Yue; Zhan Ma,,,clic2018.txt
+1,2018,paper,DeepVQ: A Deep Network Architecture for Vector Quantization,Dang-Khoa Le Tan; Huu Le; Tuan Hoang; Thanh-Toan Do; Ngai-Man Cheung,,,clic2018.txt
+1,2018,paper,Deformation Aware Image Compression,Tamar Rott Shaham; Tomer Michaeli,,,clic2018.txt
+1,2018,paper,Extreme Learned Image Compression with GANs,Eirikur Agustsson; Michael Tschannen; Fabian Mentzer; Radu Timofte; Luc Van Gool,,,clic2018.txt
+1,2018,paper,Fully Convolutional Model for Variable Bit Length and Lossy High Density Compression of Mammograms,Aupendu Kar; Sri Phani Krishna Karri; Nirmalya Ghosh; Ramanathan Sethuraman; Debdoot Sheet,,,clic2018.txt
+1,2018,paper,Image compression with xvc,Jonatan Samuelsson; Per Hermansson,,,clic2018.txt
+1,2018,paper,Joint denoising and decompression using CNN regularization,Mario González; Javier Preciozzi; Pablo Musé; Andrés Almansa,,,clic2018.txt
+1,2018,paper,Learned Compression Artifact Removal by Deep Residual Networks,Ogun Kirmemis; Gonca Bakar; A. Murat Tekalp,,,clic2018.txt
+1,2018,paper,Learning Compressible 360deg Video Isomers,Yu-Chuan Su; Kristen Grauman,,,clic2018.txt
+1,2018,paper,Perceptually optimized low bit-rate image encoding,Eli Ben-David; Sharon Carmel; Boris Filippov; Dror Gill; Alexey Martemyanov; Tamar Shoham; Nikolay Terterov; Pavel Tiktov; Tom Vaughan; Alexander Zheludkov,,,clic2018.txt
+1,2018,paper,"Performance Comparison of Convolutional AutoEncoders, Generative Adversarial Networks and Super-Resolution for Image Compression",Zhengxue Cheng; Heming Sun; Masaru Takeuchi; Jiro Katto,,,clic2018.txt
+1,2018,paper,Variational Autoencoder for Low Bit-rate Image Compression,Lei Zhou; Chunlei Cai; Yue Gao; Sanbao Su; Junmin Wu,,,clic2018.txt
+1,2018,paper,Wide-activated Deep Residual Networks based Restoration for BPG-compressed Images,Yuchen Fan; Jiahui Yu; Thomas S. Huang,,,clic2018.txt
+1,2018,paper,YASO,Dong Wei; Mei Yang,,,clic2018.txt
+2,2019,paper,Extended End-to-End optimized Image Compression Method based on a Context-Adaptive Entropy Model,Jooyoung Lee; Seunghyun Cho; Seyoon Jeong; Hyoungjin Kwon; Hyunsuk Ko; Hui Yong Kim; Jin Soo Choi,,,clic2019.txt
+2,2019,paper,End-to-End Learned ROI Image Compression,Hiroaki Akutsu; Takahiro Naruko,,,clic2019.txt
+2,2019,paper,Learning-Based Image Compression using Convolutional Autoencoder and Wavelet Decomposition,Pinar Akyazi; Touradj Ebrahimi,,,clic2019.txt
+2,2019,paper,A Compression Objective and a Cycle Loss for Neural Image Compression,Çaglar Aytekin; Francesco Cricri; Antti Hallapuro; Jani Lainema; Emre Aksu; Miska M. Hannuksela,,,clic2019.txt
+2,2019,paper,Efficient Learning Based Sub-pixel Image Compression,Chunlei Cai; Guo Lu; Qiang Hu; Li Chen; Zhiyong Gao,,,clic2019.txt
+2,2019,paper,Content Adaptive Optimization for Neural Image Compression,Joaquim Campos; Simon Meierhans; Abdelaziz Djelouah; Christopher Schroers,,,clic2019.txt
+2,2019,paper,Description of Challenge Proposal by NCTU: An Autoencoder-based Image Compressor with Principle Component Analysis and Soft-Bit Rate Estimation,Chih-Peng Chang; David Alexandre; Wen-Hsiao Peng; Hsueh-Ming Hang,,,clic2019.txt
+2,2019,paper,Learning Patterns of Latent Residual for Improving Video Compression,Yen-Chung Chen; Keng-Jui Chang; Yi-Hsuan Tsai; Wei-Chen Chiu,,,clic2019.txt
+2,2019,paper,Deep Residual Learning for Image Compression,Zhengxue Cheng; Heming Sun; Masaru Takeuchi; Jiro Katto,,,clic2019.txt
+2,2019,paper,Low Bit-rate Image Compression based on Post-processing with Grouped Residual Dense Network,Seunghyun Cho,,,clic2019.txt
+2,2019,paper,Learned Prior Information for Image Compression,Huang Ching Chun; Phat Nguyen; Chen-Tung Lai,,,clic2019.txt
+2,2019,paper,Decoder Side Color Image Quality Enhancement using a Wavelet Transform based 3-stage Convolutional Neural Network,Kai Cui; Eckehard G. Steinbach,,,clic2019.txt
+2,2019,paper,Discriminative Quantization for Fast Similarity Search,Sepehr Eghbali; Ladan Tahvildari,,,clic2019.txt
+2,2019,paper,An Image Coder With CNN Optimizations,Jianhua Hu,,,clic2019.txt
+2,2019,paper,Compressing Weight-updates for Image Artifacts Removal Neural Networks,Yat Hong Lam; Alireza Zare; Çaglar Aytekin; Francesco Cricri; Jani Lainema; Emre Aksu; Miska M. Hannuksela,,,clic2019.txt
+2,2019,paper,Learned Image Compression with Residual Coding,Wei-Cheng Lee; David Alexandre; Chih-Peng Chang; Wen-Hsiao Peng; Cheng-Yen Yang; Hsueh-Ming Hang,,,clic2019.txt
+2,2019,paper,A Better Color Space Conversion Based on Learned Variances For Image Compression,Ming Li,,,clic2019.txt
+2,2019,paper,VimicroABCnet: An Image Coder Combining A Better Color Space Conversion Algorithm and A Post Enhancing Network,Ming Li,,,clic2019.txt
+2,2019,paper,Practical Stacked Non-local Attention Modules for Image Compression,Haojie Liu; Tong Chen; Qiu Shen; Zhan Ma,,,clic2019.txt
+2,2019,paper,Learned Image Restoration for VVC Intra Coding,Ming Lu; Tong Chen; Haojie Liu; Zhan Ma,,,clic2019.txt
+2,2019,paper,A Hybrid Approach Between Adversarial Generative Networks and Actor-Critic Policy Gradient for Low Rate High-Resolution Image Compression,Nicolò Savioli,,,clic2019.txt
+2,2019,paper,Joint learned and traditional image compression for transparent coding,Timmy Wang,,,clic2019.txt
+2,2019,paper,RDO-based Secondary Prediction Scheme for Image Compression,Hongkui Wang; Junhui Liang; Yamei Chen; Hailang Yang; Shengwei Wang; Li Yu; Ning Wang; Zhengang Li,,,clic2019.txt
+2,2019,paper,Variational Autoencoder based Image Compression with Pyramidal Features and Context Entropy Model,Sihan Wen,,,clic2019.txt
+2,2019,paper,Attention Based Image Compression Post-Processing Convlutional Neural Network,Yuyang Xue,,,clic2019.txt
+2,2019,paper,Multi-scale and Context-adaptive Entropy Model for Image Compression,Jing Zhou,,,clic2019.txt
+2,2019,paper,End-to-end Optimized Image Compression with Attention Mechanism,Lei Zhou; Zhenhong Sun; Xiangji Wu; Junmin Wu,,,clic2019.txt
+3,2020,paper,Improve Image Codec's Performance By Variating Post Enhancing Neural Network: Submission of zxw for CLIC2020,Ming Li; Yundong Zhang; Changsheng Xia; Jinwen Zan; Zhangming Huang; Dekai Chen; Guoxin Li; Jing Nie,,,clic2020.txt
+3,2020,paper,3-D Context Entropy Model for Improved Practical Image Compression,Zongyu Guo; Yaojun Wu; Runsen Feng; Zhizheng Zhang; Zhibo Chen,,,clic2020.txt
+3,2020,paper,Ultra Low Bitrate Learned Image Compression by Selective Detail Decoding,Hiroaki Akutsu; Akifumi Suzuki; Zhisheng Zhong; Kiyoharu Aizawa,,,clic2020.txt
+3,2020,paper,Learned Video Compression with Feature-level Residuals,Runsen Feng; Yaojun Wu; Zongyu Guo; Zhizheng Zhang; Zhibo Chen,,,clic2020.txt
+3,2020,paper,Variable Rate Image Compression with Content Adaptive Optimization,Tiansheng Guo; Jing Wang; Ze Cui; Yihui Feng; Yunying Ge; Bo Bai,,,clic2020.txt
+3,2020,paper,"SR-CL-DMC: P-frame coding with Super-Resolution, Color Learning, and Deep Motion Compensation",Man M. Ho; Jinjia Zhou; Gang He; Muchen Li; Lei Li,,,clic2020.txt
+3,2020,paper,Low Bitrate Image Compression with Discretized Gaussian Mixture Likelihoods,Zhengxue Cheng; Heming Sun; Jiro Katto,,,clic2020.txt
+3,2020,paper,Post-Processing Network Based on Dense Inception Attention for Video Compression,Hao Tao; Jian Qian; Li Yu; Hongkui Wang; Wenhao Zhang; Zhengang Li; Ning Wang; Xing Zeng,,,clic2020.txt
+3,2020,paper,Efficient Context-Aware Lossy Image Compression,Jan Xu; Alex Lytchier; Ciro Cursio; Dimitrios Kollias; Chri Besenbruch; Arsalan Zafar,,,clic2020.txt
+3,2020,paper,Compression Artifact Removal with Ensemble Learning of Neural Networks,Yueyu Hu; Haichuan Ma; Dong Liu; Jiaying Liu,,,clic2020.txt
+3,2020,paper,Joint Learned and Traditional Video Compression for P Frame,Zhao Wang; Ru-Ling Liao; Yan Ye,,,clic2020.txt
+3,2020,paper,Towards the Perceptual Quality Enhancement of Low Bit-rate Compressed Images,Younhee Kim; Seunghyun Cho; Jooyoung Lee; Seyoon Jeong; Jin Soo Choi; Jihoon Do,,,clic2020.txt
+3,2020,paper,A Hybrid Image Codec with Learned Residual Coding,Wei-Cheng Lee; Hsueh-Ming Hang,,,clic2020.txt
+3,2020,paper,Learned Low Bit-rate Image Compression with Adversarial Mechanism,Jiayu Yang; Chunhui Yang; Yi Ma; Shiyi Liu; Ronggang Wang,,,clic2020.txt
+3,2020,paper,End-to-End Learning for Video Frame Compression with Self-Attention,Nannan Zou; Honglei Zhang; Francesco Cricri; Hamed R. Tavakoli; Jani Lainema; Emre Aksu; Miska M. Hannuksela; Esa Rahtu,,,clic2020.txt
+3,2020,paper,A Training Method for Image Compression Networks to Improve Perceptual Quality of Reconstructions,Jooyoung Lee; Donghyun Kim; Younhee Kim; Hyoungjin Kwon; Jongho Kim; Taejin Lee,,,clic2020.txt
+3,2020,paper,Joint motion and residual information latent representation for P-frame coding,Renam Castro da Silva; Nilson Donizete Guerin Júnior; Pedro Sanches; Henrique Costa Jung; Eduardo Peixoto; Bruno Macchiavello; Edson M. Hung; Vanessa Testoni; Pedro Garcia Freitas,,,clic2020.txt
+3,2020,paper,A Video Compression Framework Using an Overfitted Restoration Neural Network,Gang He; Chang Wu; Lei Li; Jinjia Zhou; Xianglin Wang; Yunfei Zheng; Bing Yu; Weiying Xie,,,clic2020.txt
+3,2020,paper,P-frame Coding Proposal by NCTU: Parametric Video Prediction through Backprop-based Motion Estimation,Yung-Han Ho; Chih-Chun Chan; David Alexandre; Wen-Hsiao Peng; Chih-Peng Chang,,,clic2020.txt
+3,2020,paper,An Image Compression Framework with Learning-based Filter,Heming Sun; Chao Liu; Jiro Katto; Yibo Fan,,,clic2020.txt
+3,2020,paper,Low-rate Image Compression with Super-resolution Learning,Wei Gao; Lvfang Tao; Linjie Zhou; Dinghao Yang; Xiaoyu Zhang; Zixuan Guo,,,clic2020.txt
+3,2020,paper,End-to-end Optimized Video Compression with MV-Residual Prediction,Xiangji Wu; Ziwen Zhang; Jie Feng; Lei Zhou; Junmin Wu,,,clic2020.txt
+3,2020,paper,Multi-scale Grouped Dense Network for VVC Intra Coding,Xin Li; Simeng Sun; Zhizheng Zhang; Zhibo Chen,,,clic2020.txt
+3,2020,paper,Image Compression with Encoder-Decoder Matched Semantic Segmentation,Trinh Man Hoang; Jinjia Zhou; Yibo Fan,,,clic2020.txt
+3,2020,paper,Variable Rate Image Compression Method with Dead-zone Quantizer,Jing Zhou; Akira Nakagawa; Keizo Kato; Sihan Wen; Kimihiko Kazui; Zhiming Tan,,,clic2020.txt
+3,2020,paper,Adapting JPEG XS gains and priorities to tasks and contents,Benoit Brummer; Christophe De Vleeschouwer,,,clic2020.txt
+3,2020,paper,Lossy Compression with Distortion Constrained Optimization,Ties van Rozendaal; Guillaume Sautière; Taco S. Cohen,,,clic2020.txt
+3,2020,paper,Adversarial Distortion for Learned Video Compression,Vijay Veerabadran; Reza Pourreza; AmirHossein Habibian; Taco S. Cohen,,,clic2020.txt
+4,2021,paper,Multi-Metric Fusion Network for Image Quality Assessment,Yanding Peng; Jiahua Xu; Ziyuan Luo; Wei Zhou; Zhibo Chen,,,clic2021.txt
+4,2021,paper,Deep Learning Based Spatial-Temporal In-Loop Filtering for Versatile Video Coding,Chi Do-Kim Pham; Chen Fu; Jinjia Zhou,,,clic2021.txt
+4,2021,paper,Beyond VVC: Towards Perceptual Quality Optimized Video Compression Using Multi-Scale Hybrid Approaches,Zhimeng Huang; Kai Lin; Chuanmin Jia; Shanshe Wang; Siwei Ma,,,clic2021.txt
+4,2021,paper,Learned Video Compression With Intra-Guided Enhancement and Implicit Motion Information,Nannan Zou; Honglei Zhang; Francesco Cricri; Hamed R. Tavakoli; Jani Lainema; Emre Aksu; Miska M. Hannuksela; Esa Rahtu,,,clic2021.txt
+4,2021,paper,Image Compression With Recurrent Neural Network and Generalized Divisive Normalization,Khawar Islam; L. Minh Dang; Sujin Lee; Hyeonjoon Moon,,,clic2021.txt
+4,2021,paper,A Universal Encoder Rate Distortion Optimization Framework for Learned Compression,Jing Zhao; Bin Li; Jiahao Li; Ruiqin Xiong; Yan Lu,,,clic2021.txt
+4,2021,paper,Rate-Distortion Optimized Learning-Based Image Compression Using an Adaptive Hierachical Autoencoder With Conditional Hyperprior,Fabian Brand; Kristian Fischer; André Kaup,,,clic2021.txt
+4,2021,paper,End-to-End Optimized Image Compression With Competition of Prior Distributions,Benoit Brummer; Christophe De Vleeschouwer,,,clic2021.txt
+4,2021,paper,Perceptual Image Compression Using Relativistic Average Least Squares GANs,Zhengxue Cheng; Ting Fu; Jiapeng Hu; Li Guo; Shihao Wang; Xiongxin Zhao; Dajiang Zhou; Yang Song,,,clic2021.txt
+4,2021,paper,Self Texture Transfer Networks for Low Bitrate Image Compression,Shoma Iwai; Tomo Miyazaki; Yoshihiro Sugaya; Shinichiro Omachi,,,clic2021.txt
+4,2021,paper,Learned Image Compression With Super-Resolution Residual Modules and DISTS Optimization,Akifumi Suzuki; Hiroaki Akutsu; Takahiro Naruko; Koki Tsubota; Kiyoharu Aizawa,,,clic2021.txt
+4,2021,paper,Subjective Quality Optimized Efficient Image Compression,Xining Wang; Tong Chen; Zhan Ma,,,clic2021.txt
+4,2021,paper,Perceptual Friendly Variable Rate Image Compression,Yixin Gao; Yaojun Wu; Zongyu Guo; Zhizheng Zhang; Zhibo Chen,,,clic2021.txt
+4,2021,paper,DANICE: Domain Adaptation Without Forgetting in Neural Image Compression,Sudeep Katakol; Luis Herranz; Fei Yang; Marta Mrak,,,clic2021.txt
+4,2021,paper,Deep Image Compression With Latent Optimization and Piece-Wise Quantization Approximation,Yuyang Wu; Zhiyang Qi; Huiming Zheng; Lvfang Tao; Wei Gao,,,clic2021.txt
+4,2021,paper,End-to-End Learned Image Compression With Augmented Normalizing Flows,Yung-Han Ho; Chih-Chun Chan; Wen-Hsiao Peng; Hsueh-Ming Hang,,,clic2021.txt
+4,2021,paper,Variable Rate ROI Image Compression Optimized for Visual Quality,Yi Ma; Yongqi Zhai; Chunhui Yang; Jiayu Yang; Ruofan Wang; Jing Zhou; Kai Li; Ying Chen; Ronggang Wang,,,clic2021.txt
+5,2022,paper,Self-Supervised Variable Rate Image Compression using Visual Attention,Abhishek Kumar Sinha; S. Manthira Moorthi; Debajyoti Dhar,,,clic2022.txt
+5,2022,paper,Non-linear Motion Estimation for Video Frame Interpolation using Space-time Convolutions,Saikat Dutta; Arulkumar Subramaniam; Anurag Mittal,,,clic2022.txt
+5,2022,paper,Adaptive Bitrate Quantization Scheme Without Codebook for Learned Image Compression,Jonas Löhdefink; Jonas Sitzmann; Andreas Bär; Tim Fingscheidt,,,clic2022.txt
+5,2022,paper,Neural Face Video Compression using Multiple Views,Anna Volokitin; Stefan Brugger; Ali Benlalah; Sebastian Martin; Brian Amberg; Michael Tschannen,,,clic2022.txt
+5,2022,paper,Slimmable Video Codec,Zhaocheng Liu; Luis Herranz; Fei Yang; Saiping Zhang; Shuai Wan; Marta Mrak; Marc Górriz Blanch,,,clic2022.txt
+5,2022,paper,Learned Compression of High Dimensional Image Datasets,Elizabeth K. Cole; Qingxi Meng; John M. Pauly; Shreyas Vasanawala,,,clic2022.txt
+5,2022,paper,User-Guided Variable Rate Learned Image Compression,Rushil Gupta; Suryateja BV; Nikhil Kapoor; Rajat Jaiswal; Sharmila Nangi; Kuldeep Kulkarni,,,clic2022.txt
+5,2022,paper,RDONet: Rate-Distortion Optimized Learned Image Compression with Variable Depth,Fabian Brand; Kristian Fischer; Alexander Kopte; Marc Windsheimer; André Kaup,,,clic2022.txt
+5,2022,paper,PO-ELIC: Perception-Oriented Efficient Learned Image Coding,Dailan He; Ziming Yang; Hongjiu Yu; Tongda Xu; Jixiang Luo; Yuan Chen; Chenjian Gao; Xinjie Shi; Hongwei Qin; Yan Wang,,,clic2022.txt
+5,2022,paper,Perceptual in-Loop Filter for Image and Video Compression,Huairui Wang; Guangjie Ren; Tong Ouyang; Junxi Zhang; Wenwei Han; Zizheng Liu; Zhenzhong Chen,,,clic2022.txt
+5,2022,paper,Neural Network-based In-Loop Filter for CLIC 2022,Yonghua Wang; Jingchi Zhang; Zhengang Li; Xing Zeng; Zhen Zhang; Diankai Zhang; Yunlin Long; Ning Wang,,,clic2022.txt
+5,2022,paper,Super-Resolution based Video Coding Scheme,Hyun Min Cho; Kiho Choi,,,clic2022.txt
+5,2022,paper,A Neural-network Enhanced Video Coding Framework beyond VVC,Junru Li; Yue Li; Chaoyi Lin; Kai Zhang; Li Zhang,,,clic2022.txt
+5,2022,paper,Learned Low Bitrate Video Compression with Space-Time Super-Resolution,Jiayu Yang; Chunhui Yang; Fei Xiong; Feng Wang; Ronggang Wang,,,clic2022.txt
+5,2022,paper,Hybrid video coding scheme based on VVC and spatio-temporal attention convolution neural network,Gang He; Kepeng Xu; Chang Wu; Zijia Ma; Xing Wen; Ming Sun,,,clic2022.txt
+5,2022,paper,SwinIQA: Learned Swin Distance for Compressed Image Quality Assessment,Jianzhao Liu; Xin Li; Yanding Peng; Tao Yu; Zhibo Chen,,,clic2022.txt
+5,2022,paper,Focused Feature Differentiation Network for Image Quality Assessment,Gang He; Yong Wang; Li Xu; Wenli Zhang; Ming Sun; Xing Wen,,,clic2022.txt
+5,2022,paper,Image Quality Assessment with Transformers and Multi-Metric Fusion Modules,Wei Jiang; Litian Li; Yi Ma; Yongqi Zhai; Zheng Yang; Ronggang Wang,,,clic2022.txt
+5,2022,paper,A Soft-ranked Index Fusion Framework with Saliency Weighting for Image Quality Assessment,Liangwei Yu; Zhao Wang; Yan Ye; Lingyu Zhu; Shiqi Wang,,,clic2022.txt

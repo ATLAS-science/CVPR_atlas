@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Progressive Domain Adaptation for Object Detection,Han-Kai Hsu; Wei-Chih Hung; Hung-Yu Tseng; Chun-Han Yao; Yi-Hsuan Tsai; Maneesh Singh; Ming-Hsuan Yang,,,v4as2019.txt
+1,2019,paper,CATS 2: Color And Thermal Stereo Scenes with Semantic Labels,Wayne Treible; Philip Saponaro; Yi Liu; Agnijit Das Gupta; Vinit Veerendraveer Singh; Scott Sorensen; Chandra Kambhamettu,,,v4as2019.txt
+1,2019,paper,Recovering the Unseen: Benchmarking the Generalization of Enhancement Methods to Real World Data in Heavy Fog,Mario Bijelic; Paula Kysela; Tobias Gruber; Werner Ritter; Klaus Dietmayer,,,v4as2019.txt
+1,2019,paper,Automatic adaptation of object detectors to new domains using self-training,Aruni RoyChowdhury; Prithvijit Chakrabarty; Ashish Singh; SouYoung Jin; Huaizu Jiang; Liangliang Cao; Erik G. Learned-Miller,,,v4as2019.txt
+1,2019,paper,Model Vulnerability to Distributional Shifts over Image Transformation Sets,Riccardo Volpi; Vittorio Murino,,,v4as2019.txt
+1,2019,paper,Heavy Rain Image Restoration: Integrating Physics Model and Conditional Adversarial Learning,Ruoteng Li; Loong-Fah Cheong; Robby T. Tan,,,v4as2019.txt
+1,2019,paper,Bidirectional Deep Residual learning for Haze Removal,Guisik Kim; Jinhee Park; Suhyeon Ha; Junseok Kwon,,,v4as2019.txt
+1,2019,paper,Is it Raining Outside? Detection of Rainfall using General-Purpose Surveillance Cameras,Joakim Bruslund Haurum; Chris H. Bahnsen; Thomas B. Moeslund,,,v4as2019.txt
+1,2019,paper,Gotta Adapt 'Em All: Joint Pixel and Feature-Level Domain Adaptation for Recognition in the Wild,Luan Tran; Kihyuk Sohn; Xiang Yu; Xiaoming Liu; Manmohan Chandraker,,,v4as2019.txt
+1,2019,paper,FastDraw: Addressing the Long Tail of Lane Detection by Adapting a Sequential Prediction Network,Jonah Philion,,,v4as2019.txt
+1,2019,paper,Reducing Steganography In Cycle-consistency GANs,Horia Porav; Valentina Musat; Paul Newman,,,v4as2019.txt
+1,2019,paper,Attribute-Controlled Traffic Data Augmentation Using Conditional Generative Models,Amitangshu Mukherjee; Ameya Joshi; Soumik Sarkar; Chinmay Hegde,,,v4as2019.txt
+1,2019,paper,ProcSy: Procedural Synthetic Dataset Generation Towards Influence Factor Studies Of Semantic Segmentation Networks,Samin Khan; Buu Phan; Rick Salay; Krzysztof Czarnecki,,,v4as2019.txt
+2,2020,paper,HIDeGan: A Hyperspectral-guided Image Dehazing GAN,Aditya Mehta; Harsh Sinha; Pratik Narang; Murari Mandal,,,v4as2020.txt
+2,2020,paper,Removal of Image Obstacles for Vehicle-mounted Surrounding Monitoring Cameras by Real-time Video Inpainting,Yoshihiro Hirohashi; Kenichi Narioka; Masanori Suganuma; Xing Liu; Yukimasa Tamatsu; Takayuki Okatani,,,v4as2020.txt
+2,2020,paper,A new multimodal RGB and polarimetric image dataset for road scenes analysis,Rachel Blin; Samia Ainouz; Stéphane Canu; Fabrice Mériaudeau,,,v4as2020.txt
+2,2020,paper,Implicit Euler ODE Networks for Single-Image Dehazing,Jiawei Shen; Zhuoyan Li; Lei Yu; Gui-Song Xia; Wen Yang,,,v4as2020.txt
+3,2022,paper,An Efficient Domain-Incremental Learning Approach to Drive in All Weather Conditions,Muhammad Jehanzeb Mirza; Marc Masana; Horst Possegger; Horst Bischof,,,v4as2022.txt
+3,2022,paper,Physics Based Image Deshadowing Using Local Linear Model,Tamir Einy; Efrat Immer; Gilad Vered; Shai Avidan,,,v4as2022.txt
+3,2022,paper,DooDLeNet: Double DeepLab Enhanced Feature Fusion for Thermal-color Semantic Segmentation,Oriel Frigo; Lucien Martin-Gaffé; Catherine Wacongne,,,v4as2022.txt
+3,2022,paper,RestoreX-AI: A Contrastive Approach towards Guiding Image Restoration via Explainable AI Systems,Aboli Marathe; Pushkar Jain; Rahee Walambe; Ketan Kotecha,,,v4as2022.txt
+3,2022,paper,A Categorized Reflection Removal Dataset with Diverse Real-world Scenes,Chenyang Lei; Xuhua Huang; Chenyang Qi; Yankun Zhao; Wenxiu Sun; Qiong Yan; Qifeng Chen,,,v4as2022.txt

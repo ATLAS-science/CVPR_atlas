@@ -1,0 +1,6 @@
+# DDADS 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/DDADS (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning to Drive from a World Model | Mitchell Goff {Mitchell Goff Dblpeafxicha}; Greg Hogan {Greg Hogan Dblpeafxhhfb}; George Hotz {George Hotz Dblpbifxbahc}; Armand du Parc Locmaria {Armand du Parc Locmaria Dblpeafxifaj}; Kacper Raczy {Kacper Raczy Dblpeafxiahi}; Harald Schäfer {Harald Schäfer Dblpeafxifgd}; Adeeb Shihadeh {Adeeb Shihadeh Dblpeafxhhhg}; Weixing Zhang {Weixing Zhang Dblpbcgxdchd}; Yassine Yousfi {Yassine Yousfi Dblpceexfbbc}
+MObI: Multimodal Object Inpainting Using Diffusion Models | Alexandru Buburuzan {Alexandru Buburuzan Dblpdfixbhbj}; Anuj Sharma {Anuj Sharma Dblpbdxejdg}; John Redford {John Redford Dblphfxgca}; Puneet K. Dokania {Puneet K. Dokania Dblpbfaxecbb}; Romain Mueller {Romain Mueller Dblpcagxgbfh}

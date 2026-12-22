@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,VLA-AD: Agentic Vision-Language Foundation Models for Context-Aware Anomaly Detection,Asma Belhadi; Youcef Djenouri; Ahmed Nabil Belbachir,,,datamfm2026.txt
+1,2026,paper,Uncertainty-Guided Data Curation for 3D Object Detection,Nikita Durasov; Rafid Mahmood; Jiwoong Choi; Marc T. Law; James Lucas; Pascal Fua; Jose M. Alvarez,,,datamfm2026.txt
+1,2026,paper,Longitudinal Multimodal Modeling for Alzheimer's Disease with Pre-trained Brain Latent Diffusion and Mixture-of-Experts Fusion,Zeqing Li; Linlin Gao; Liming Dong; Hao Huang,,,datamfm2026.txt
+1,2026,paper,Adversarial Feedback from Segmentation Network to Siamese Diffusion for Improving Polyp Segmentation,Kairi Osaki; Kazuhiro Hotta,,,datamfm2026.txt
+1,2026,paper,VLM Reality Check: A Causal Counterfactual Benchmark for Diagnosing Cognitive Biases in Vision-Language Models,Ayan Sar; Pranav Puri; Anurag Kaushish; Sampurna Roy; Sumit Aich; Tanupriya Choudhury; Ajith Abraham,,,datamfm2026.txt
+1,2026,paper,Cineaste: A Fine-grained Contextual Movie Question Answering Benchmark with Automated Data Curation,Nisarg A Shah; Amir Ziai; Chaitanya Ekanadham; Vishal M. Patel,,,datamfm2026.txt
+1,2026,paper,Learning Multimodal Priors with Shared Vector Quantization for Incomplete Multimodal Diagnosis,Yian Wang; Linlin Gao; Zeqing Li,,,datamfm2026.txt
+1,2026,paper,TimeCausality: Evaluating the Causal Ability in Time Dimension for Vision Language Models,Zeqing Wang; Shiyuan Zhang; Chengpei Tang; Keze Wang,,,datamfm2026.txt
+1,2026,paper,Scalable Parallel Prompting for Complex AV Video Captioning,April Yang; Roberto Amoroso; Nikita Durasov; Devansh Bisla; Sandipan Kundu; Elmar Haussmann; Ruchi Bhargava; Maying Shen; Nadine Chang; Jose M. Alvarez,,,datamfm2026.txt
+1,2026,paper,AdGaze-3500: Evaluating Large Multimodal Models' Ability to Predict Human Attention to Ads,Jianping Ye; Michel Wedel,,,datamfm2026.txt

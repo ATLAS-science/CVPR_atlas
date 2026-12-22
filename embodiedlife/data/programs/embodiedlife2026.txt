@@ -1,0 +1,5 @@
+# Embodied AI in Life 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/EmbodiedAIinLife (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+AoE: Always-on Egocentric Human Video Collection for Embodied AI | Bowen Yang {Bowen Yang Dblpbhgxdjhe}; Zishuo Li {Zishuo Li Dblpceixicjf}; Yang Sun {Yang Sun Dblpdaxfice}; Changtao Miao {Changtao Miao Dblpcihxjcdg}; Yifan Yang {Yifan Yang Dblpidxij}; Man Luo {Man Luo Dblpeexbaadg}; Xiaotong Yan {Xiaotong Yan Dblpcdexdgbi}; Feng Jiang {Feng Jiang Dblphfxbgjd}; Jinchuan Shi {Jinchuan Shi Dblpbidxaiie}; Yankai Fu {Yankai Fu Dblpdghxhahc}; Ning Chen {Ning Chen Dblpfgxbgha}; Junkai Zhao {Junkai Zhao Dblphbxeihg}; Pengwei Wang {Pengwei Wang Dblpaixbabbjye}; Guocai Yao {Guocai Yao Dblpbcixafga}; Shanghang Zhang {Shanghang Zhang Dblpjfxbbfdb}; Hao Chen {Hao Chen Dblpbhfxddce}; Zhe Li {Zhe Li Dblpbbxhfbyib}; Kai Zhu {Kai Zhu Dblphfxeahi}
+Chain of Uncertain Rewards with Large Language Models for Reinforcement Learning | Shentong Mo {Shentong Mo Dblpcibxhbei}

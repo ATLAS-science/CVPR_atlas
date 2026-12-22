@@ -1,0 +1,7 @@
+# VOCVALC 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/VOCVALC (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Splat-SLAM: Globally Optimized RGB-only SLAM with 3D Gaussians | Erik Sandström {Erik Sandström Dblpbjcxjcfb}; Ganlin Zhang {Ganlin Zhang Dblpcdbxhegcyb}; Keisuke Tateno {Keisuke Tateno Dblpcfxbfcg}; Michael Oechsle {Michael Oechsle Dblpcdcxcegi}; Michael Niemeyer {Michael Niemeyer Dblpcdcxbhbc}; Youmin Zhang {Youmin Zhang Dblpbbjxfjbhyi}; Manthan Patel {Manthan Patel Dblpciaxcjcf}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}; Martin R. Oswald {Martin R. Oswald Dblpdhxhchc}; Federico Tombari {Federico Tombari Dblpbgxdfdj}
+Salient Object Detection with Dynamic Convolutions | Rohit Venkata Sai Dulam {Rohit Venkata Sai Dulam Dblpcfixajfe}; Chandra Kambhamettu {Chandra Kambhamettu Dblpehxehhd}
+Feature Matching in the Dark: Homography-Based RGB-IR Feature Transformation for Low-Light Vision | Kyle O'Donnell {Kyle O'Donnell Dblpbjhxhgff}; Chandra Kambhamettu {Chandra Kambhamettu Dblpehxehhd}

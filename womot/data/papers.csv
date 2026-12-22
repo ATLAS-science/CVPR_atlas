@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Tracking Random Sets of Vehicles in Terrain,Hedvig Sidenbladh; Sven-Lennart Wirkander,,,womot2003.txt
+1,2003,paper,Multi-Object Tracking Using a Generalized Multi-Object First-Order Moment Filter,Ronald P. S. Mahler; Tim Zajic,,,womot2003.txt
+1,2003,paper,A Probabilistic Framework for Multi-modal Multi-Person Tracking,Neal Checka; Kevin W. Wilson; Vibhav Rangarajan; Trevor Darrell,,,womot2003.txt
+1,2003,paper,Tracking Groups of Pedestrians in Video Sequences,Jorge S. Marques; Pedro Mendes Jorge; Arnaldo J. Abrantes; João Miranda Lemos,,,womot2003.txt
+1,2003,paper,Enforcing Constraints for Human Body Tracking,David Demirdjian,,,womot2003.txt
+1,2003,paper,General Data Association with Possibly Unresolved Measurements Using Linear Programming,Huimin Chen; Krishna R. Pattipati; Thiagalingam Kirubarajan; Yaakov Bar-Shalom,,,womot2003.txt
+1,2003,paper,A Multi Target Track Before Detect Application,Yvo Boers; Johannes N. Driessen; F. Verschure; W. P. M. H. Heemels; Aleksandar Lj. Juloski,,,womot2003.txt

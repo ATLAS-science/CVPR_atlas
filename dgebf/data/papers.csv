@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,FM-LoRA: Factorized Low-Rank Meta-Prompting for Continual Learning,Xiaobing Yu; Jin Yang; Xiao Wu; Peijie Qiu; Xiaofeng Liu,,,dgebf2025.txt
+1,2025,paper,T-SAM: Transductive Learning for Segment Anything Model,Rangel Daroya; Deepak Chandran; Subhransu Maji; Andrea Fanelli,,,dgebf2025.txt
+1,2025,paper,Domain Generalization for Semantic Segmentation: A Survey,Manuel Schwonberg; Hanno Gottschalk,,,dgebf2025.txt
+1,2025,paper,Separating Shared and Domain-Specific LoRAs for Multi-Domain Learning,Yusaku Takama; Ning Ding; Tatsuya Yokota; Toru Tamaki,,,dgebf2025.txt
+1,2025,paper,Improving Open-World Object Localization by Discovering Background,Ashish Singh; Michael Jones; Kuan-Chuan Peng; Anoop Cherian; Moitreya Chatterjee; Erik G. Learned-Miller,,,dgebf2025.txt
+1,2025,paper,Mixture-of-Shape-Experts (MoSE): End-to-End Shape Dictionary Framework to Prompt SAM for Generalizable Medical Segmentation,Jia Wei; Xiaoqi Zhao; Jonghye Woo; Jinsong Ouyang; Georges El Fakhri; Qingyu Chen; Xiaofeng Liu,,,dgebf2025.txt
+1,2025,paper,Domain Generalization through Attenuation of Domain-Specific Information,Reiji Saito; Kazuhiro Hotta,,,dgebf2025.txt
+1,2025,paper,IMC: A Benchmark for Invariant Learning under Multiple Causes,Taero Kim; Seonggyun Lee; Joonseong Kang; Youngjun Choi; Wonsang Yun; Nicole Hee-Yeon Kim; Ziyu Chen; Lexing Xie; Kyungwoo Song,,,dgebf2025.txt
+1,2025,paper,Task-conditioned Ensemble of Expert Models for Continuous Learning,Renu Sharma; Debasmita Pal; Arun Ross,,,dgebf2025.txt
+1,2025,paper,Task-Level Contrastiveness for Cross-Domain Few-Shot Learning,Kristi Topollai; Anna Choromanska,,,dgebf2025.txt
+1,2025,paper,MoPEFT: A Mixture-of-PEFTs for the Segment Anything Model,Rajat Sahay; Andreas E. Savakis,,,dgebf2025.txt
+1,2025,paper,Confidence-calibrated covariate shift correction for few-shot classification in Vision-Language Models,Behraj Khan; Rizwan Qureshi; Nouman M. Durrani; Tahir Qasim Syed,,,dgebf2025.txt
+1,2025,paper,ARDGen: Augmentation Regularization for Domain-Generalized Medical Report Generation,Syed Bilal Ahsan; Muhammad Ikhalas; Muhammad Muzamil Khan; Sana Ullah; Muhammad Zaigham Zaheer,,,dgebf2025.txt
+1,2025,paper,PiCaZo: Pixel-Aligned Contrastive Learning for Zero-Shot Domain Adaptation,Aniruddh Sikdar; Arya Kishor; Ishika Kadam; Suresh Sundaram,,,dgebf2025.txt
+1,2025,paper,Prototype-Based Continual Learning with Label-free Replay Buffer and Cluster Preservation Loss,Agil Aghasanli; Yi Li; Plamen Angelov,,,dgebf2025.txt
+1,2025,paper,VISTA-CLIP: Visual Incremental Self-Tuned Adaptation for Efficient Continual Panoptic Segmentation,Manjunath D; Shrikar Madhu; Aniruddh Sikdar; Suresh Sundaram,,,dgebf2025.txt
+1,2025,paper,PhysNav-DG: A Novel Adaptive Framework for Robust VLM-Sensor Fusion in Navigation Applications,Trisanth Srinivasan; Santosh V. Patapati,,,dgebf2025.txt
+2,2026,paper,Domain-Agnostic Feature Modulation for Semi-Supervised Domain Generalization,Venuri Amarasinghe; Kalinga Bandara; Isun Randila; Asini Jayakody; Chamuditha Jayanga Galappaththige; Ranga Rodrigo,,,dgebf2026.txt
+2,2026,paper,HybridRDG: Zero-Shot ASD Biomarker Detection from Multi-Paradigm EEG via Hybrid Deep-Riemannian Domain Generalization,Ayesha Anzer; Abdul Bais,,,dgebf2026.txt
+2,2026,paper,Replay-Free Continual Low-Rank Adaptation with Dynamic Memory,Huancheng Chen; Jingtao Li; Weiming Zhuang; Chen Chen; Lingjuan Lyu,,,dgebf2026.txt
+2,2026,paper,HQF-Net: A Hybrid Quantum-Classical Multi-Scale Fusion Network for Remote Sensing Image Segmentation,Md Aminur Hossain; Ayush V. Patel; Siddhant Gole; Sanjay K. Singh; Biplab Banerjee,,,dgebf2026.txt
+2,2026,paper,Magnitude-Aware Phase Jittering for Domain-Generalized Semantic Segmentation,Ryota Kanie; Kazuhiro Hotta,,,dgebf2026.txt
+2,2026,paper,CrossFlowDG: Bridging the Modality Gap with Cross-modal Flow Matching for Domain Generalization,Antonios Kritikos; Nikolaos Spanos; Athanasios Voulodimos,,,dgebf2026.txt
+2,2026,paper,Continuous Temporal Domain Generalization via Uncertainty-aware Dynamic Decomposition,Jingjing Li; Jingjun Yi; Huimin Huang; Hao Zheng; Wei Ji; Haolan Zhan; Yawen Huang; Yuexiang Li; Yefeng Zheng,,,dgebf2026.txt
+2,2026,paper,BiCLIP: Domain Canonicalization via Structured Geometric Transformation,Pranav Mantini; Shishir K Shah,,,dgebf2026.txt
+2,2026,paper,"Coarse Experts Generalize, Fine Experts Memorize: Spectral Decomposition of Adapters for Parameter-Efficient Domain Generalization",Mahmoud Soliman; Mohamed S. Shehata,,,dgebf2026.txt
+2,2026,paper,Teresa: Uncertainty-Aware Generalizable Chest X-ray Report Generation and Disease Classification,Sana Ullah; Muhammad Ikhalas; Syed Bilal Ahsan; Muhammad Muzamil Khan; Muhammad Zaigham Zaheer; Karthik Nandakumar,,,dgebf2026.txt

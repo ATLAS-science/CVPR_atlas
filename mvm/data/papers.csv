@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Learning Intuitive Physics by Explaining Surprise,Hung Nguyen; Jay Patravali; Fuxin Li; Alan Fern,,,mvm2020.txt
+1,2020,paper,Story Completion with Explicit Modeling of Commonsense Knowledge,Mingda Zhang; Keren Ye; Rebecca Hwa; Adriana Kovashka,,,mvm2020.txt
+1,2020,paper,Visual Commonsense Representation Learning via Causal Inference,Tan Wang; Jianqiang Huang; Hanwang Zhang; Qianru Sun,,,mvm2020.txt
+1,2020,paper,SomethingFinder: Localizing undefined regions using referring expressions,Sungmin Eum; David K. Han; Gordon Briggs,,,mvm2020.txt
+1,2020,paper,Response Time Analysis for Explainability of Visual Processing in CNNs,J. Eric Taylor; Shashank Shekhar; Graham W. Taylor,,,mvm2020.txt
+1,2020,paper,Hierarchical Color Learning in Convolutional Neural Networks,Chris Hickey; Byoung-Tak Zhang,,,mvm2020.txt
+1,2020,paper,Understanding Knowledge Gaps in Visual Question Answering: Implications for Gap Identification and Testing,Goonmeet Bajaj; Bortik Bandyopadhyay; Daniel Schmidt; Pranav Maneriker; Christopher Myers; Srinivasan Parthasarathy,,,mvm2020.txt
+1,2020,paper,3DQ-Nets: Visual Concepts Emerge in Pose Equivariant 3D Quantized Neural Scene Representations,Mihir Prabhudesai; Shamit Lal; Hsiao-Yu Fish Tung; Adam W. Harley; Shubhankar Potdar; Katerina Fragkiadaki,,,mvm2020.txt

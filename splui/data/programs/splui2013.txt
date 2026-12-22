@@ -1,0 +1,7 @@
+# Structured Prediction 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W14 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Collective Activity Detection Using Hinge-loss Markov Random Fields | Ben London {Ben London Dblpbcgxehef}; Sameh Khamis {Sameh Khamis Dblpbbhxeifa}; Stephen H. Bach {Stephen H. Bach Dblpjaxbahh}; Bert Huang {Bert Huang Dblpjdxbahjd}; Lise Getoor {Lise Getoor Dblpgxlisegetoor}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Accelerated Training of Linear Object Detectors | Charles Dubout {Charles Dubout Dblpibxibaj}; François Fleuret {François Fleuret Dblpjaxfcgf}
+Hierarchical Feature Pooling with Structure Learning: A New Method for Pedestrian Detection | Xiaoyu Wang {Xiaoyu Wang Dblpfixehhfyc}; Liangliang Cao {Liangliang Cao Dblpjfxgjbf}; Rogério Schmidt Feris {Rogério Schmidt Feris Dblpfxrogerioschmidtferis}; Ankur Datta {Ankur Datta Dblpjaxh}; Tony X. Han {Tony X. Han Dblpbbxfgje}

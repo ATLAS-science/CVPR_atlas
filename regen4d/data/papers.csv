@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Object-Aware 4D Human Motion Generation,Shurui Gui; Deep Patel; Xiner Li; Martin Renqiang Min,,,regen4d2026.txt
+1,2026,paper,Any4D: Unified Feed-Forward Metric 4D Reconstruction,Jay Karhade; Nikhil Keetha; Yuchen Zhang; Tanisha Gupta; Akash Sharma; Sebastian Scherer; Deva Ramanan,,,regen4d2026.txt
+1,2026,paper,SeasonScapes: Learning Large-scale Re-lightable 3D Landscapes with Seasonal Variation from Sparse Webcams,Timo Kleger; Qi Ma; Deheng Zhang; Luc Van Gool; Danda Pani Paudel,,,regen4d2026.txt
+1,2026,paper,Reshoot-Anything: A Self-Supervised Model for In-the-Wild Video Reshooting,Avinash Paliwal; Adithya Iyer; Shivin Yadav; Muhammad Afridi; Midhun Harikumar,,,regen4d2026.txt
+1,2026,paper,A Dataset and Evaluation for Complex 4D Markerless Human Motion Capture,Yeeun Park; Miqdad Naduthodi; Suryansh Kumar,,,regen4d2026.txt
+1,2026,paper,BulletGen: Improving 4D Reconstruction with Bullet-Time Generation,Denis Rozumny; Jonathon Luiten; Numair Khan; Johannes Schönberger; Peter Kontschieder,,,regen4d2026.txt
+1,2026,paper,SimScene: Automated Photorealistic Scene Reconstruction for Geographically Scalable Physical AI,Sourang Sri hari; Dibyendusekhar Goswami; Abhishek Shinde; Mayank Gupta; Anuj Gupta,,,regen4d2026.txt
+1,2026,paper,"Portals: Persistent, Editable 4D Spatial World Models on Edge Devices",James A. Tunick; Ryan Brant; Jacob D. Pennock; Justin Kasowski,,,regen4d2026.txt
+1,2026,paper,3D Gaussian Splatting for Efficient Retrospective Dynamic Scene Novel View Synthesis,Yunxiao Zhang; Suryansh Kumar,,,regen4d2026.txt

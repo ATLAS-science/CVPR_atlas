@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,OO-dMVMT: A Deep Multi-view Multi-task Classification Framework for Real-time 3D Hand Gesture Classification and Segmentation,Federico Cunico; Federico Girella; Andrea Avogaro; Marco Emporio; Andrea Giachetti; Marco Cristani,,,cv4mr2023.txt
+1,2023,paper,Three Recipes for Better 3D Pseudo-GTs of 3D Human Mesh Estimation in the Wild,Gyeongsik Moon; Hongsuk Choi; Sanghyuk Chun; Jiyoung Lee; Sangdoo Yun,,,cv4mr2023.txt
+1,2023,paper,3DSAINT Representation for 3D Point Clouds,Chandra Kambhamettu,,,cv4mr2023.txt
+1,2023,paper,Face Image Lighting Enhancement Using a 3D Model,Qiulin Chen; Jan P. Allebach,,,cv4mr2023.txt
+1,2023,paper,"BOP Challenge 2022 on Detection, Segmentation and Pose Estimation of Specific Rigid Objects",Martin Sundermeyer; Tomas Hodan; Yann Labbé; Gu Wang; Eric Brachmann; Bertram Drost; Carsten Rother; Jiri Matas,,,cv4mr2023.txt
+1,2023,paper,Dual Attention Poser: Dual Path Body Tracking Based on Attention,Xinhan Di; Xiaokun Dai; Xinkang Zhang; Xinrong Chen,,,cv4mr2023.txt
+2,2024,paper,GRIB: Combining Global Reception and Inductive Bias For Human Segmentation and Matting,Yezhi Shen; Weichen Xu; Qian Lin; Jan P. Allebach; Fengqing Zhu,,,cv4mr2024.txt
+2,2024,paper,3D Human Scan With A Moving Event Camera,Kai Kohyama; Shintaro Shiba; Yoshimitsu Aoki,,,cv4mr2024.txt
+2,2024,paper,fMPI: Fast Novel View Synthesis in the Wild with Layered Scene Representations,Jonas Kohler; Nicolas Griffiths Sanchez; Luca Cavalli; Catherine Herold; Alberto Garcia Garcia; Albert Pumerola; Ali Thabet,,,cv4mr2024.txt
+2,2024,paper,"BOP Challenge 2023 on Detection, Segmentation and Pose Estimation of Seen and Unseen Rigid Objects",Tomas Hodan; Martin Sundermeyer; Yann Labbé; Van Nguyen Nguyen; Gu Wang; Eric Brachmann; Bertram Drost; Vincent Lepetit; Carsten Rother; Jiri Matas,,,cv4mr2024.txt
+2,2024,paper,Modeling Detailed Human Geometry with Adaptive Local Refinement,Bang Du; Kunyao Chen; Haochen Zhang; Fei Yin; Baichuan Wu; Truong Nguyen,,,cv4mr2024.txt

@@ -1,0 +1,21 @@
+# GMBV 2004, held with CVPR 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Wedgelet Enhanced Appearance Models | Sune Darkner {Sune Darkner Dblpafxfjii}; Rasmus Larsen {Rasmus Larsen Dblpbaxbbicyb}; Mikkel B. Stegmann {Mikkel B. Stegmann Dblpffxccii}; Bjarne K. Ersbøll {Bjarne K. Ersbøll Dblpcbxcecc}
+Learning Generative Visual Models from Few Training Examples: An Incremental Bayesian Approach Tested on 101 Object Categories | Li Fei-Fei {Li Fei-Fei Dblphjxcfci}; Rob Fergus {Rob Fergus Dblphhxdhgd}; Pietro Perona {Pietro Perona Dblppxpietroperona}
+Fast Unsupervised Greedy Learning of Multiple Objects and Parts from Video | Michalis K. Titsias {Michalis K. Titsias Dblpbjxfdif}; Christopher K. I. Williams {Christopher K. I. Williams Dblpwxchristopherkiwilliams}
+Shape Matching with Belief Propagation: Using Dynamic Quantization to Accomodate Occlusion and Clutter | James M. Coughlan {James M. Coughlan Dblpedxgfaf}; Huiying Shen {Huiying Shen Dblpcixccgc}
+A Statistical Approach to Large Deformation Diffeomorphisms | Bo Markussen {Bo Markussen Dblpdjxbahe}
+Nonlinear Generative Models for Dynamic Shape and Dynamic Appearance | Ahmed M. Elgammal {Ahmed M. Elgammal Dblpexahmedmelgammal}
+Stochastic Diffusion for Correspondence Estimation and Objects Segmentation | Sang Hwa Lee {Sang Hwa Lee Dblphcxgdib}; Nam Ik Cho {Nam Ik Cho Dblphaxece}; Jong-Il Park {Jong-Il Park Dblpdhxfigh}
+Interpretation of Complex Scenes Using Generative Dynamic-Structure Models | Sinisa Todorovic {Sinisa Todorovic Dblpabxgijc}; Michael C. Nechyba {Michael C. Nechyba Dblpjfxfbei}
+A Probabilistic Approach to Linear Subspace Fitting for Computer Vision Problems | Takayuki Okatani {Takayuki Okatani Dblpbixeibb}
+3D Periodic Human Motion Reconstruction from 2D Motion Sequences | Zonghua Zhang {Zonghua Zhang Dblpecxdahj}; Nikolaus F. Troje {Nikolaus F. Troje Dblpagxgbed}
+Object Class Recognition with Many Local Features | Scott Helmer {Scott Helmer Dblpdbxbfcc}; David G. Lowe {David G. Lowe Dblpeexiec}
+Modeling Images of Natural 3D Surfaces: Overview and Potential Applications | André Jalobeanu {André Jalobeanu Dblpfexdaea}; Frank O. Kuehnel {Frank O. Kuehnel Dblpfcxbeea}; John C. Stutz {John C. Stutz Dblpedxddjh}
+Visual Hand Tracking Using Nonparametric Belief Propagation | Erik B. Sudderth {Erik B. Sudderth Dblpccxdjcd}; Michael I. Mandel {Michael I. Mandel Dblpigxdije}; William T. Freeman {William T. Freeman Dblpigxggfa}; Alan S. Willsky {Alan S. Willsky Dblpeixggja}
+3D Tracking of Morphable Objects Using Conditionally Gaussian Nonlinear Filters | Tim K. Marks {Tim K. Marks Dblpgcxeifd}; John R. Hershey {John R. Hershey Dblpgaxehje}; J. Cooper Roddey {J. Cooper Roddey Dblpagxgfe}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+A Probabilistic Approach to Optical Flow based Super-Resolution | Rik Fransens {Rik Fransens Dblpehxbadc}; Christoph Strecha {Christoph Strecha Dblpchxdgad}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Bayesian Stereo Matching | Li Cheng {Li Cheng Dblpbdxejdiyb}; Terry Caelli {Terry Caelli Dblpcxterrycaelli}
+Information Scaling Laws in Natural Scenes | Cheng-en Guo {Cheng-en Guo Dblpgcxfcgi}; Ying Nian Wu {Ying Nian Wu Dblpbixfgi}; Song Chun Zhu {Song Chun Zhu Dblpbaxbadbd}

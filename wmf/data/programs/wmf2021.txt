@@ -1,0 +1,17 @@
+# WMF 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/WMF (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Adversarial Threats to DeepFake Detection: A Practical Perspective | Paarth Neekhara {Paarth Neekhara Dblpbjexdbgi}; Brian Dolhansky {Brian Dolhansky Dblpbdexgdcd}; Joanna Bitton {Joanna Bitton Dblpcghxfhac}; Cristian Canton-Ferrer {Cristian Canton-Ferrer Dblpedxjfa}
+Finding Facial Forgery Artifacts With Parts-Based Detectors | Steven Schwarcz {Steven Schwarcz Dblpcdaxeeaj}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+Fashion-Guided Adversarial Attack on Person Segmentation | Marc Treu {Marc Treu Dblpcjaxhcbb}; Trung-Nghia Le {Trung-Nghia Le Dblpaaxbbbbb}; Huy H. Nguyen {Huy H. Nguyen Dblpbhhxicea}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Isao Echizen {Isao Echizen Dblpaexbfaf}
+On the Feasibility of 3D Model-Based Forensic Height and Weight Estimation | Neerja Thakkar {Neerja Thakkar Dblpcebxdbbg}; Hany Farid {Hany Farid Dblpfaxgjjd}
+On the Robustness and Generalizability of Face Synthesis Detection Methods | Johan Sabel {Johan Sabel Dblpdaaxhedj}; Fredrik Johansson {Fredrik Johansson Dblpfixbdec}
+Deep Image Comparator: Learning To Visualize Editorial Change | Alexander Black {Alexander Black Dblpcjfxjadf}; Tu Bui {Tu Bui Dblpbhcxjgci}; Hailin Jin {Hailin Jin Dblphixbac}; Vishy Swaminathan {Vishy Swaminathan Dblpdagxhddi}; John P. Collomosse {John P. Collomosse Dblphcxefae}
+Detecting Deep-Fake Videos From Aural and Oral Dynamics | Shruti Agarwal {Shruti Agarwal Dblpbibxbbeh}; Hany Farid {Hany Farid Dblpfaxgjjd}
+SpoC: Spoofing Camera Fingerprints | Davide Cozzolino {Davide Cozzolino Dblpbcaxcchf}; Justus Thies {Justus Thies Dblpbefxjjib}; Andreas Rössler {Andreas Rössler Dblpcbhxcaeb}; Matthias Nießner {Matthias Nießner Dblpiexiccb}; Luisa Verdoliva {Luisa Verdoliva Dblpgcxjc}
+FReTAL: Generalizing Deepfake Detection Using Knowledge Distillation and Representation Learning | Minha Kim {Minha Kim Dblpcjdxjdca}; Shahroz Tariq {Shahroz Tariq Dblpbjexjcib}; Simon S. Woo {Simon S. Woo Dblpfdxchbg}
+Do Deepfakes Feel Emotions? A Semantic Approach to Detecting Deepfakes via Emotional Inconsistencies | Brian C. Hosler {Brian C. Hosler Dblpcedxggae}; Davide Salvi {Davide Salvi Dblpajxbjgf}; Anthony Murray {Anthony Murray Dblpdaaxhbci}; Fabio Antonacci {Fabio Antonacci Dblpddxghae}; Paolo Bestagini {Paolo Bestagini Dblpfdxbbada}; Stefano Tubaro {Stefano Tubaro Dblpfcxdica}; Matthew C. Stamm {Matthew C. Stamm Dblphhxeccf}
+Expression Transfer Using Flow-Based Generative Models | Andrea Valenzuela {Andrea Valenzuela Dblpdaaxhhee}; Carlos Segura {Carlos Segura Dblpecxgeij}; Ferran Diego {Ferran Diego Dblpbhxghib}; Vicenç Gómez {Vicenç Gómez Dblpiaxebai}
+Manipulation Detection in Satellite Images Using Vision Transformer | János Horváth {János Horváth Dblpabxichc}; Sriram Baireddy {Sriram Baireddy Dblpcedxdcia}; Hanxiang Hao {Hanxiang Hao Dblpcebxfjcc}; Daniel Mas Montserrat {Daniel Mas Montserrat Dblpcccxfhbe}; Edward J. Delp {Edward J. Delp Dblpdxedwardjdelp}
+Forensic Analysis of Video Files Using Metadata | Ziyue Xiang {Ziyue Xiang Dblpcfgxjdge}; János Horváth {János Horváth Dblpabxichc}; Sriram Baireddy {Sriram Baireddy Dblpcedxdcia}; Paolo Bestagini {Paolo Bestagini Dblpfdxbbada}; Stefano Tubaro {Stefano Tubaro Dblpfcxdica}; Edward J. Delp {Edward J. Delp Dblpdxedwardjdelp}

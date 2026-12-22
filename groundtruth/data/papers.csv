@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Adapting a Pedestrian Detector by Boosting LDA Exemplar Classifiers,Jiaolong Xu; David Vázquez; Sebastian Ramos; Antonio M. López; Daniel Ponsa,,,groundtruth2013.txt
+1,2013,paper,Generation of Ground Truth for Object Detection While Playing an Online Game: Productive Gaming or Recreational Working?,Isaak Kavasidis; Concetto Spampinato; Daniela Giordano,,,groundtruth2013.txt
+1,2013,paper,iCub World: Friendly Robots Help Building Good Vision Data-Sets,Sean Ryan Fanello; Carlo Ciliberto; Matteo Santoro; Lorenzo Natale; Giorgio Metta; Lorenzo Rosasco; Francesca Odone,,,groundtruth2013.txt
+1,2013,paper,Weakly Supervised Automatic Annotation of Pedestrian Bounding Boxes,David Vázquez; Jiaolong Xu; Sebastian Ramos; Antonio M. López; Daniel Ponsa,,,groundtruth2013.txt
+1,2013,paper,Ground Truth for Pedestrian Analysis and Application to Camera Calibration,Clement Creusot; Nicolas Courty,,,groundtruth2013.txt
+1,2013,paper,3D Ground-Truth Systems for Object/Human Recognition and Tracking,Afzal Godil; Roger Bostelman; Kamel S. Saidi; William P. Shackleford; Geraldine S. Cheok; Michael Shneier; Tsai Hong,,,groundtruth2013.txt
+1,2013,paper,A Multi-sensor Traffic Scene Dataset with Omnidirectional Video,Philipp Koschorrek; Tommaso Piccini; Per Oberg; Michael Felsberg; Lars Nielsen; Rudolf Mester,,,groundtruth2013.txt
+1,2013,paper,Challenges of Ground Truth Evaluation of Multi-target Tracking,Anton Milan; Konrad Schindler; Stefan Roth,,,groundtruth2013.txt
+1,2013,paper,Leveraging Crowdsourced Data for Creating Temporal Segmentation Ground Truths of Subjective Tasks,Matt Burlick; Olga Koteoglou; Lazaros Karydas; George I. Kamberov,,,groundtruth2013.txt

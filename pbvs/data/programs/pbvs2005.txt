@@ -1,0 +1,24 @@
+# PBVS 2005, held with CVPR 2005
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Model-based validation approaches and matching techniques for automotive vision based pedestrian detection | Alberto Broggi {Alberto Broggi Dblpdjxgbaa}; Alessandra Fascioli {Alessandra Fascioli Dblpijxidc}; Paolo Grisleri {Paolo Grisleri Dblpajxghff}; Thorsten Graf {Thorsten Graf Dblpcixdcfgyb}; Marc-Michael Meinecke {Marc-Michael Meinecke Dblphhxbajhg}
+A Combinational Approach to the Fusion, De-noising and Enhancement of Dual-Energy X-Ray Luggage Images | ZhiYu Chen {ZhiYu Chen Dblpifxcggg}; Yue Zheng {Yue Zheng Dblpehxdhic}; Besma R. Abidi {Besma R. Abidi Dblpegxdbhi}; David L. Page {David L. Page Dblpggxbeab}; Mongi A. Abidi {Mongi A. Abidi Dblpcbxcdfg}
+Multiperspective Thermal IR and Video Arrays for 3D Body Tracking and Driver Activity Analysis | Shinko Y. Cheng {Shinko Y. Cheng Dblpefxgbie}; Sangho Park {Sangho Park Dblpcjxfdjf}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}
+Tracking Humans using Multi-modal Fusion | Xiaotao Zou {Xiaotao Zou Dblpedxbjah}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+Improved Likelihood Function in Particle-based IR Eye Tracking | Dan Witzner Hansen {Dan Witzner Hansen Dblpihxbjh}; Ronald Satria {Ronald Satria Dblpbhcxhici}; Jakob Sorensen {Jakob Sorensen Dblpbhcxhifg}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}
+Kernel Matched Signal Detectors for Hyperspectral Target Detection | Heesung Kwon {Heesung Kwon Dblpbaxfjeg}; Nasser M. Nasrabadi {Nasser M. Nasrabadi Dblpefxeiie}
+Spaceborne Traffic Monitoring with Dual Channel Synthetic Aperture Radar Theory and Experiments | Stefan Hinz {Stefan Hinz Dblphdxciab}; Franz J. Meyer {Franz J. Meyer Dblpfaxbacjj}; Andreas Laika {Andreas Laika Dblpccxeedd}; Richard Bamler {Richard Bamler Dblpdaxeiba}
+Comparative Image Fusion Analysais | Firooz Sadjadi {Firooz Sadjadi Dblpgixbecc}
+Performance Evaluation of Face Recognition using Visual and Thermal Imagery with Advanced Correlation Filters | Jingu Heo {Jingu Heo Dblpebxfaii}; Marios Savvides {Marios Savvides Dblpbdxdhjd}; B. V. K. Vijaya Kumar {B. V. K. Vijaya Kumar Dblphexbhjj}
+Integrating LDV Audio and IR Video for Remote Multimodal Surveillance | Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}; Weihong Li {Weihong Li Dblpgcxdcgc}; George Wolberg {George Wolberg Dblpegxdhgd}
+Fusion-Based Background-Subtraction using Contour Saliency | James W. Davis {James W. Davis Dblphcxfghj}; Vinay Sharma {Vinay Sharma Dblpjfxed}
+Background Estimation under Rapid Gain Change in Thermal Imagery | Hulya Yalcin {Hulya Yalcin Dblpabxeihf}; Robert T. Collins {Robert T. Collins Dblphgxciag}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
+Layered Representation for Pedestrian Detection and Tracking in Infrared Imagery | Congxia Dai {Congxia Dai Dblpiaxegff}; Yunfei Zheng {Yunfei Zheng Dblpigxeagg}; Xin Li {Xin Li Dblpajxbdgfyf}
+Automatic Feature Localization in Thermal Images for Facial Expression Recognition | Leonardo Trujillo {Leonardo Trujillo Dblpgcxbhffyb}; Gustavo Olague {Gustavo Olague Dblpffxehja}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}; Benjamín Hernández {Benjamín Hernández Dblphhxehgc}
+Human Recognition Based on Face Profiles in Video | Xiaoli Zhou {Xiaoli Zhou Dblpdixcdjg}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+Stereo Vision-based approaches for Pedestrian Detection | Massimo Bertozzi {Massimo Bertozzi Dblpijxbfha}; E. Binelli {E. Binelli Dblpbhcxhhhh}; Alberto Broggi {Alberto Broggi Dblpdjxgbaa}; Michael S. Del Rose {Michael S. Del Rose Dblpgbxbbahc}
+Human Activity Recognition in Thermal Infrared Imagery | Ju Han {Ju Han Dblpcfxhcd}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+Multi-View Classifier Swarms for Pedestrian Detection and Tracking | Payam Saisan {Payam Saisan Dblpfjxfdc}; Swarup Medasani {Swarup Medasani Dblpicxfdia}; Yuri Owechko {Yuri Owechko Dblpgdxchjc}
+Multi-Frame Moving Object Track Matching Based on an Incremental Major Color Spectrum Histogram Matching Algorithm | Massimo Piccardi {Massimo Piccardi Dblppxmassimopiccardi}; Eric Dahai Cheng {Eric Dahai Cheng Dblphcxccfi}
+Background Modelling in Infrared and Visible Spectrum Video for People Tracking | Ciarán Ó Conaire {Ciarán Ó Conaire Dblpjixeghh}; Eddie Cooke {Eddie Cooke Dblpccxfhdb}; Noel E. O'Connor {Noel E. O'Connor Dblpabxceih}; Noel Murphy {Noel Murphy Dblpcfxggd}; Alan F. Smeaton {Alan F. Smeaton Dblpsxalanfsmeaton}

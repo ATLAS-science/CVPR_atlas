@@ -1,0 +1,182 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Semantic segmentation of urban scenes by learning local class interactions,Michele Volpi; Vittorio Ferrari,,,earthvision2015.txt
+1,2015,paper,Active learning approach to detecting standing dead trees from ALS point clouds combined with aerial infrared imagery,Przemyslaw Polewski; Wei Yao; Marco Heurich; Peter Krzystek; Uwe Stilla,,,earthvision2015.txt
+1,2015,paper,Universality of wavelet-based non-homogeneous hidden Markov chain model features for hyperspectral signatures,Siwei Feng; Marco F. Duarte; Mario Parente,,,earthvision2015.txt
+1,2015,paper,A semi-supervised approach for ice-water classification using dual-polarization SAR satellite imagery,Fan Li; David A. Clausi; Lei Wang; Linlin Xu,,,earthvision2015.txt
+1,2015,paper,Effective semantic pixel labelling with convolutional networks and Conditional Random Fields,Sakrapee Paisitkriangkrai; Jamie Sherrah; Pranam Janney; Anton van den Hengel,,,earthvision2015.txt
+1,2015,paper,Do deep features generalize from everyday objects to remote sensing and aerial scenes domains?,Otávio Augusto Bizetto Penatti; Keiller Nogueira; Jefersson Alex dos Santos,,,earthvision2015.txt
+1,2015,paper,Matching Persistent Scatterers to optical oblique images,Lukas Schack; Uwe Soergel,,,earthvision2015.txt
+1,2015,paper,"Simultaneous registration and change detection in multitemporal, very high resolution remote sensing data",Maria Vakalopoulou; Konstantinos Karantzalos; Nikos Komodakis; Nikos Paragios,,,earthvision2015.txt
+1,2015,paper,On the location dependence of convolutional neural network features,Scott Workman; Nathan Jacobs,,,earthvision2015.txt
+1,2015,paper,Oil spill candidate detection from SAR imagery using a thresholding-guided stochastic fully-connected conditional random field model,Linlin Xu; Mohammad Javad Shafiee; Alexander Wong; Fan Li; Lei Wang; David A. Clausi,,,earthvision2015.txt
+1,2015,paper,Detection of incomplete enclosures of rectangular shape in remotely sensed images,Igor Zingman; Dietmar Saupe; Karsten Lambers,,,earthvision2015.txt
+2,2017,paper,Robocodes: Towards Generative Street Addresses from Satellite Imagery,Ilke Demir; Forest Hughes; Aman Raj; Kleovoulos Tsourides; Divyaa Ravichandran; Suryanarayana Murthy Muddala; Kaunil Dhruv; Sanyam Garg; Jatin Malhotra; Barrett Doo; Grace Kermani; Ramesh Raskar,,,earthvision2017.txt
+2,2017,paper,Temporal Vegetation Modelling Using Long Short-Term Memory Networks for Crop Identification from Medium-Resolution Multi-spectral Satellite Images,Marc Rußwurm; Marco Körner,,,earthvision2017.txt
+2,2017,paper,Super-Resolution of Multispectral Multiresolution Images from a Single Sensor,Charis Lanaras; José M. Bioucas-Dias; Emmanuel Baltsavias; Konrad Schindler,,,earthvision2017.txt
+2,2017,paper,On the Role of Representations for Reasoning in Large-Scale Urban Scenes,Randi Cabezas; Maros Blaha; Sue Zheng; Guy Rosman; Konrad Schindler; John W. Fisher III,,,earthvision2017.txt
+2,2017,paper,Monitoring Ethiopian Wheat Fungus with Satellite Imagery and Deep Feature Learning,Reid Pryzant; Stefano Ermon; David B. Lobell,,,earthvision2017.txt
+2,2017,paper,Filmy Cloud Removal on Satellite Imagery with Multispectral Conditional Generative Adversarial Nets,Kenji Enomoto; Ken Sakurada; Weimin Wang; Hiroshi Fukui; Masashi Matsuoka; Ryosuke Nakamura; Nobuo Kawaguchi,,,earthvision2017.txt
+2,2017,paper,Automatic 3D Reconstruction from Multi-date Satellite Images,Gabriele Facciolo; Carlo de Franchis; Enric Meinhardt-Llopis,,,earthvision2017.txt
+2,2017,paper,Joint Learning from Earth Observation and OpenStreetMap Data to Get Faster Better Semantic Maps,Nicolas Audebert; Bertrand Le Saux; Sébastien Lefèvre,,,earthvision2017.txt
+2,2017,paper,Dense Semantic Labeling of Very-High-Resolution Aerial Imagery and LiDAR with Fully-Convolutional Neural Networks and Higher-Order CRFs,Yansong Liu; Sankaranarayanan Piramanayagam; Sildomar T. Monteiro; Eli Saber,,,earthvision2017.txt
+2,2017,paper,Nonrigid Registration of Hyperspectral and Color Images with Vastly Different Spatial and Spectral Resolutions for Spectral Unmixing and Pansharpening,Yuan Zhou; Anand Rangarajan; Paul D. Gader,,,earthvision2017.txt
+2,2017,paper,Earth Observation Using SAR and Social Media Images,Yuanyuan Wang; Xiao Xiang Zhu,,,earthvision2017.txt
+3,2018,paper,DeepGlobe 2018: A Challenge to Parse the Earth Through Satellite Images,Ilke Demir; Krzysztof Koperski; David Lindenbaum; Guan Pang; Jing Huang; Saikat Basu; Forest Hughes; Devis Tuia; Ramesh Raskar,,,earthvision2018.txt
+3,2018,paper,D-LinkNet: LinkNet With Pretrained Encoder and Dilated Convolution for High Resolution Satellite Imagery Road Extraction,Lichen Zhou; Chuang Zhang; Ming Wu,,,earthvision2018.txt
+3,2018,paper,Building Detection From Satellite Imagery Using Ensemble of Size-Specific Detectors,Ryuhei Hamaguchi; Shuhei Hikosaka,,,earthvision2018.txt
+3,2018,paper,Dense Fusion Classmate Network for Land Cover Classification,Chao Tian; Cong Li; Jianping Shi,,,earthvision2018.txt
+3,2018,paper,Semantic Binary Segmentation Using Convolutional Networks Without Decoders,Shubhra Aich; William van der Kamp; Ian Stavness,,,earthvision2018.txt
+3,2018,paper,Stacked U-Nets With Multi-Output for Road Extraction,Tao Sun; Zehui Chen; Wenxiang Yang; Yin Wang,,,earthvision2018.txt
+3,2018,paper,Fully Convolutional Network for Automatic Road Extraction From Satellite Imagery,Alexander Buslaev; Selim S. Seferbekov; Vladimir Iglovikov; Alexey Shvets,,,earthvision2018.txt
+3,2018,paper,Road Detection With EOSResUNet and Post Vectorizing Algorithm,Oleksandr Filin; Anton Zapara; Serhii Panchenko,,,earthvision2018.txt
+3,2018,paper,Residual Inception Skip Network for Binary Segmentation,Jigar Doshi,,,earthvision2018.txt
+3,2018,paper,Roadmap Generation Using a Multi-Stage Ensemble of Deep Neural Networks With Smoothing-Based Optimization,Dragos Costea; Alina Marcu; Emil Slusanschi; Marius Leordeanu,,,earthvision2018.txt
+3,2018,paper,Rotated Rectangles for Symbolized Building Footprint Extraction,Matt Dickenson; Lionel Gueguen,,,earthvision2018.txt
+3,2018,paper,Building Detection From Satellite Imagery Using a Composite Loss Function,Sergey Golovanov; Rauf Kurbanov; Aleksey Artamonov; Alex Davydow; Sergey I. Nikolenko,,,earthvision2018.txt
+3,2018,paper,TernausNetV2: Fully Convolutional Network for Instance Segmentation,Vladimir Iglovikov; Selim S. Seferbekov; Alexander Buslaev; Alexey Shvets,,,earthvision2018.txt
+3,2018,paper,Semantic Segmentation Based Building Extraction Method Using Multi-Source GIS Map Datasets and Satellite Imagery,Weijia Li; Conghui He; Jiarui Fang; Haohuan Fu,,,earthvision2018.txt
+3,2018,paper,CNNs Fusion for Building Detection in Aerial Images for the Building Detection Challenge,Rémi Delassus; Romain Giot,,,earthvision2018.txt
+3,2018,paper,Building Extraction From Satellite Images Using Mask R-CNN With Building Boundary Regularization,Kang Zhao; Jungwon Kang; Jaewook Jung; Gunho Sohn,,,earthvision2018.txt
+3,2018,paper,Deep Aggregation Net for Land Cover Classification,Tzu-Sheng Kuo; Keng-Sen Tseng; Jia-Wei Yan; Yen-Cheng Liu; Yu-Chiang Frank Wang,,,earthvision2018.txt
+3,2018,paper,Stacked U-Nets for Ground Material Segmentation in Remote Sensing Imagery,Arthita Ghosh; Max Ehrlich; Sohil Shah; Larry S. Davis; Rama Chellappa,,,earthvision2018.txt
+3,2018,paper,Land Cover Classification From Satellite Imagery With U-Net and Lovasz-Softmax Loss,Alexander Rakhlin; Alex Davydow; Sergey I. Nikolenko,,,earthvision2018.txt
+3,2018,paper,NU-Net: Deep Residual Wide Field of View Convolutional Neural Network for Semantic Segmentation,Mohamed Samy; Karim Amer; Kareem Eissa; Mahmoud Shaker; Mohamed ElHelw,,,earthvision2018.txt
+3,2018,paper,Feature Pyramid Network for Multi-Class Land Segmentation,Selim S. Seferbekov; Vladimir Iglovikov; Alexander Buslaev; Alexey Shvets,,,earthvision2018.txt
+3,2018,paper,Uncertainty Gated Network for Land Cover Segmentation,Guillem Pascual; Santi Seguí; Jordi Vitrià,,,earthvision2018.txt
+3,2018,paper,Land Cover Classification With Superpixels and Jaccard Index Post-Optimization,Alex Davydow; Sergey I. Nikolenko,,,earthvision2018.txt
+4,2019,paper,When a Few Clicks Make All the Difference: Improving Weakly-Supervised Wildlife Detection in UAV Images,Benjamin Kellenberger; Diego Marcos; Devis Tuia,,,earthvision2019.txt
+4,2019,paper,Intrinsic Scene Properties From Hyperspectral Images and LiDAR,Xudong Jin; Yanfeng Gu,,,earthvision2019.txt
+4,2019,paper,The Effects of Super-Resolution on Object Detection Performance in Satellite Imagery,Jacob Shermeyer; Adam Van Etten,,,earthvision2019.txt
+4,2019,paper,Large-Scale DTM Generation From Satellite Data,Liuyun Duan; Mathieu Desbrun; Anne Giraud; Frederic Trastour; Lionel Laurore,,,earthvision2019.txt
+4,2019,paper,Urban Semantic 3D Reconstruction From Multiview Satellite Imagery,Matthew J. Leotta; Chengjiang Long; Bastien Jacquet; Matthieu Zins; Dan Lipsa; Jie Shan; Bo Xu; Zhixin Li; Xu Zhang; Shih-Fu Chang; Matthew Purri; Jia Xue; Kristin J. Dana,,,earthvision2019.txt
+4,2019,paper,Guided Anisotropic Diffusion and Iterative Learning for Weakly Supervised Change Detection,Rodrigo Caye Daudt; Bertrand Le Saux; Alexandre Boulch; Yann Gousseau,,,earthvision2019.txt
+4,2019,paper,Late or Earlier Information Fusion From Depth and Spectral Data? Large-Scale Digital Surface Model Refinement by Hybrid-CGAN,Ksenia Bittner; Peter Reinartz; Marco Körner,,,earthvision2019.txt
+4,2019,paper,Weakly Supervised Fusion of Multiple Overhead Images,Muhammad Usman Rafique; Hunter Blanton; Nathan Jacobs,,,earthvision2019.txt
+5,2020,paper,ResDepth: Learned Residual Stereo Reconstruction,Corinne Stucker; Konrad Schindler,,,earthvision2020.txt
+5,2020,paper,DALES: A Large-scale Aerial LiDAR Data Set for Semantic Segmentation,Nina M. Varney; Vijayan K. Asari; Quinn Graehling,,,earthvision2020.txt
+5,2020,paper,S2A: Wasserstein GAN with Spatio-Spectral Laplacian Attention for Multi-Spectral Band Synthesis,Litu Rout; Indranil Misra; S. Manthira Moorthi; Debajyoti Dhar,,,earthvision2020.txt
+5,2020,paper,Density Map Guided Object Detection in Aerial Images,Changlin Li; Taojiannan Yang; Sijie Zhu; Chen Chen; Shanyue Guan,,,earthvision2020.txt
+5,2020,paper,StandardGAN: Multi-source Domain Adaptation for Semantic Segmentation of Very High Resolution Satellite Images by Data Standardization,Onur Tasar; Yuliya Tarabalka; Alain Giros; Pierre Alliez; Sébastien Clerc,,,earthvision2020.txt
+5,2020,paper,Monte-Carlo Siamese Policy on Actor for Satellite Image Super Resolution,Litu Rout; Saumyaa Shah; S. Manthira Moorthi; Debajyoti Dhar,,,earthvision2020.txt
+5,2020,paper,SpaceNet 6: Multi-Sensor All Weather Mapping Dataset,Jacob Shermeyer; Daniel Hogan; Jason Brown; Adam Van Etten; Nicholas Weir; Fabio Pacifici; Ronny Hänsch; Alexei Bastidas; Scott Soenen; Todd M. Bacastow; Ryan Lewis,,,earthvision2020.txt
+5,2020,paper,FGCN: Deep Feature-based Graph Convolutional Network for Semantic Segmentation of Urban 3D Point Clouds,Saqib Ali Khan; Yilei Shi; Muhammad Shahzad; Xiao Xiang Zhu,,,earthvision2020.txt
+5,2020,paper,Meta-Learning for Few-Shot Land Cover Classification,Marc Rußwurm; Sherrie Wang; Marco Körner; David B. Lobell,,,earthvision2020.txt
+5,2020,paper,Toronto-3D: A Large-scale Mobile LiDAR Dataset for Semantic Segmentation of Urban Roadways,Weikai Tan; Nannan Qin; Lingfei Ma; Ying Li; Jing Du; Guorong Cai; Ke Yang; Jonathan Li,,,earthvision2020.txt
+5,2020,paper,Deep Regression for Imaging Solar Magnetograms using Pyramid Generative Adversarial Networks,Rasha Alshehhi,,,earthvision2020.txt
+5,2020,paper,Multi-Image Super-Resolution for Remote Sensing using Deep Recurrent Networks,Md Rifat Arefin; Vincent Michalski; Pierre-Luc St-Charles; Alfredo Kalaitzis; Sookyung Kim; Samira Ebrahimi Kahou; Yoshua Bengio,,,earthvision2020.txt
+5,2020,paper,RasterNet: Modeling Free-Flow Speed using LiDAR and Overhead Imagery,Armin Hadzic; Hunter Blanton; Weilian Song; Mei Chen; Scott Workman; Nathan Jacobs,,,earthvision2020.txt
+5,2020,paper,Sen1Floods11: a georeferenced dataset to train and test deep learning flood algorithms for Sentinel-1,Derrick Bonafilia; Beth Tellman; Tyler Anderson; Erica Issenberg,,,earthvision2020.txt
+6,2021,paper,QFabric: Multi-Task Change Detection Dataset,Sagar Verma; Akash Panigrahi; Siddharth Gupta,,,earthvision2021.txt
+6,2021,paper,Point2color: 3D Point Cloud Colorization Using a Conditional Generative Network and Differentiable Rendering for Airborne LiDAR,Takayuki Shinohara; Haoyi Xiu; Masashi Matsuoka,,,earthvision2021.txt
+6,2021,paper,Machine-Learned 3D Building Vectorization From Satellite Imagery,Yi Wang; Stefano Zorzi; Ksenia Bittner,,,earthvision2021.txt
+6,2021,paper,OpenGF: An Ultra-Large-Scale Ground Filtering Dataset Built Upon Open ALS Point Clouds Around the World,Nannan Qin; Weikai Tan; Lingfei Ma; Dedong Zhang; Jonathan Li,,,earthvision2021.txt
+6,2021,paper,Towards Indirect Top-Down Road Transport Emissions Estimation,Ryan Mukherjee; Derek M. Rollend; Gordon A. Christie; Armin Hadzic; Sally Matson; Anshu Saksena; Marisa Hughes,,,earthvision2021.txt
+6,2021,paper,"LandCover.ai: Dataset for Automatic Mapping of Buildings, Woodlands, Water and Roads From Aerial Imagery",Adrian Boguszewski; Dominik Batorski; Natalia Ziemba-Jankowska; Tomasz Dziedzic; Anna Zambrzycka,,,earthvision2021.txt
+6,2021,paper,Learning To Predict Crop Type From Heterogeneous Sparse Labels Using Meta-Learning,Gabriel Tseng; Hannah Kerner; Catherine Nakalembe; Inbal Becker-Reshef,,,earthvision2021.txt
+6,2021,paper,Self-Supervised Multi-Image Super-Resolution for Push-Frame Satellite Images,Ngoc Long Nguyen; Jérémy Anger; Axel Davy; Pablo Arias; Gabriele Facciolo,,,earthvision2021.txt
+6,2021,paper,EarthNet2021: A Large-Scale Dataset and Challenge for Earth Surface Forecasting as a Guided Video Prediction Task,Christian Requena-Mesa; Vitus Benson; Markus Reichstein; Jakob Runge; Joachim Denzler,,,earthvision2021.txt
+6,2021,paper,Addressing Visual Search in Open and Closed Set Settings,Nathan Drenkow; Philippe Burlina; Neil Fendley; Onyekachi Odoemene; Jared Markowitz,,,earthvision2021.txt
+6,2021,paper,Shadow Neural Radiance Fields for Multi-View Satellite Photogrammetry,Dawa Derksen; Dario Izzo,,,earthvision2021.txt
+6,2021,paper,Single View Geocentric Pose in the Wild,Gordon A. Christie; Kevin Foster; Shea Hagstrom; Gregory D. Hager; Myron Z. Brown,,,earthvision2021.txt
+6,2021,paper,Training Domain-Invariant Object Detector Faster With Feature Replay and Slow Learner,Chaehyeon Lee; Junghoon Seo; Heechul Jung,,,earthvision2021.txt
+6,2021,paper,Self-Supervised Learning of Remote Sensing Scene Representations Using Contrastive Multiview Coding,Vladan Stojnic; Vladimir Risojevic,,,earthvision2021.txt
+6,2021,paper,Dot Distance for Tiny Object Detection in Aerial Images,Chang Xu; Jinwang Wang; Wen Yang; Lei Yu,,,earthvision2021.txt
+6,2021,paper,Combining Remotely Sensed Imagery With Survival Models for Outage Risk Estimation of the Power Grid,Arpit Jain; Tapan Shah; Mohammed Yousefhussien; Achalesh Pandey,,,earthvision2021.txt
+7,2022,paper,Sat-NeRF: Learning Multi-View Satellite Photogrammetry With Transient Objects and Shadow Modeling Using RPC Cameras,Roger Marí; Gabriele Facciolo; Thibaud Ehret,,,earthvision2022.txt
+7,2022,paper,Self-Supervised Learning to Guide Scientifically Relevant Categorization of Martian Terrain Images,Tejas Panambur; Deep Chakraborty; Melissa Meyer; Ralph Milliken; Erik G. Learned-Miller; Mario Parente,,,earthvision2022.txt
+7,2022,paper,OpenSentinelMap: A Large-Scale Land Use Dataset using OpenStreetMap and Sentinel-2 Imagery,Noah Johnson; Wayne Treible; Daniel E. Crispell,,,earthvision2022.txt
+7,2022,paper,Multi-Layer Modeling of Dense Vegetation from Aerial LiDAR Scans,Ekaterina Kalinicheva; Loïc Landrieu; Clément Mallet; Nesrine Chehata,,,earthvision2022.txt
+7,2022,paper,Unsupervised Change Detection Based on Image Reconstruction Loss,Hyeoncheol Noh; Jingi Ju; Minseok Seo; Jongchan Park; Dong-Geol Choi,,,earthvision2022.txt
+7,2022,paper,Understanding the Role of Weather Data for Earth Surface Forecasting using a ConvLSTM-based Model,Codrut-Andrei Diaconu; Sudipan Saha; Stephan Günnemann; Xiao Xiang Zhu,,,earthvision2022.txt
+7,2022,paper,Prompt-RSVQA: Prompting visual context to a language model for Remote Sensing Visual Question Answering,Christel Chappuis; Valérie Zermatten; Sylvain Lobry; Bertrand Le Saux; Devis Tuia,,,earthvision2022.txt
+7,2022,paper,Cross-dataset Learning for Generalizable Land Use Scene Classification,Dimitri Gominski; Valérie Gouet-Brunet; Liming Chen,,,earthvision2022.txt
+7,2022,paper,Generalized Classification of Satellite Image Time Series with Thermal Positional Encoding,Joachim Nyborg; Charlotte Pelletier; Ira Assent,,,earthvision2022.txt
+7,2022,paper,Single-Shot End-to-end Road Graph Extraction,Gaétan Bahl; Mehdi Bahri; Florent Lafarge,,,earthvision2022.txt
+7,2022,paper,Urban Building Classification (UBC) - A Dataset for Individual Building Detection and Classification from Satellite Imagery,Xingliang Huang; Libo Ren; Chenglong Liu; Yixuan Wang; Hongfeng Yu; Michael Schmitt; Ronny Hänsch; Xian Sun; Hai Huang; Helmut Mayer,,,earthvision2022.txt
+7,2022,paper,Self-supervised Vision Transformers for Land-cover Segmentation and Classification,Linus Scheibenreif; Joëlle Hanna; Michael Mommert; Damian Borth,,,earthvision2022.txt
+7,2022,paper,Transforming Temporal Embeddings to Keypoint Heatmaps for Detection of Tiny Vehicles in Wide Area Motion Imagery (WAMI) Sequences,Farhood Negin; Mohsen Tabejamaat; Renaud Fraisse; François Brémond,,,earthvision2022.txt
+7,2022,paper,Towards assessing agricultural land suitability with causal machine learning,Georgios Giannarakis; Vasileios Sitokonstantinou; Roxanne Suzette Lorilla; Charalampos Kontoes,,,earthvision2022.txt
+7,2022,paper,Hephaestus: A large scale multitask dataset towards InSAR understanding,Nikolaos-Ioannis Bountos; Ioannis Papoutsis; Dimitrios Michail; Andreas Karavias; Panagiotis Elias; Isaak S. Parcharidis,,,earthvision2022.txt
+7,2022,paper,Fast building segmentation from satellite imagery and few local labels,Caleb Robinson; Anthony Ortiz; Hogeun Park; Nancy Lozano-Gracia; Jon Kher Kaw; Tina Sederholm; Rahul Dodhia; Juan M. Lavista Ferres,,,earthvision2022.txt
+7,2022,paper,SpaceNet 8 - The Detection of Flooded Roads and Buildings,Ronny Hänsch; Jacob Arndt; Dalton D. Lunga; Matthew Gibb; Tyler Pedelose; Arnold P. Boedihardjo; Desiree Petrie; Todd M. Bacastow,,,earthvision2022.txt
+8,2023,paper,L1BSR: Exploiting Detector Overlap for Self-Supervised Single-Image Super-Resolution of Sentinel-2 L1B Imagery,Ngoc Long Nguyen; Jérémy Anger; Axel Davy; Pablo Arias; Gabriele Facciolo,,,earthvision2023.txt
+8,2023,paper,APPLeNet: Visual Attention Parameterized Prompt Learning for Few-Shot Remote Sensing Image Generalization using CLIP,Mainak Singha; Ankit Jha; Bhupendra Solanki; Shirsha Bose; Biplab Banerjee,,,earthvision2023.txt
+8,2023,paper,Multi-Date Earth Observation NeRF: The Detail Is in the Shadows,Roger Marí; Gabriele Facciolo; Thibaud Ehret,,,earthvision2023.txt
+8,2023,paper,Cascaded Zoom-in Detector for High Resolution Aerial Images,Akhil Meethal; Eric Granger; Marco Pedersoli,,,earthvision2023.txt
+8,2023,paper,Handheld Burst Super-Resolution Meets Multi-Exposure Satellite Imagery,Jamy Lafenetre; Ngoc Long Nguyen; Gabriele Facciolo; Thomas Eboli,,,earthvision2023.txt
+8,2023,paper,Solar Irradiance Anticipative Transformer,Thomas M. Mercier; Tasmiat Rahman; Amin Sabet,,,earthvision2023.txt
+8,2023,paper,GeoMultiTaskNet: remote sensing unsupervised domain adaptation using geographical coordinates,Valerio Marsocci; Nicolas Gonthier; Anatol Garioud; Simone Scardapane; Clément Mallet,,,earthvision2023.txt
+8,2023,paper,UnCRtainTS: Uncertainty Quantification for Cloud Removal in Optical Satellite Time Series,Patrick Ebel; Vivien Sainte Fare Garnot; Michael Schmitt; Jan Dirk Wegner; Xiao Xiang Zhu,,,earthvision2023.txt
+8,2023,paper,DeepSim-Nets: Deep Similarity Networks for Stereo Image Matching,Mohamed Ali Chebbi; Ewelina Rupnik; Marc Pierrot-Deseilligny; Paul Lopes,,,earthvision2023.txt
+8,2023,paper,Deep unfolding for hyper sharpening using a high-frequency injection module,Jamila Mifdal; Marc Tomás-Cruz; Alessandro Sebastianelli; Bartomeu Coll; Joan Duran,,,earthvision2023.txt
+8,2023,paper,Seasonal Domain Shift in the Global South: Dataset and Deep Features Analysis,Georgios Voulgaris; Andy Philippides; Jonathan Dolley; Jeremy Reffin; Fiona Marshall; Novi Quadrianto,,,earthvision2023.txt
+8,2023,paper,Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning,Valerie Pasquarella; Christopher F. Brown; Wanda Czerwinski; William Rucklidge,,,earthvision2023.txt
+8,2023,paper,Multi-Modal Multi-Objective Contrastive Learning for Sentinel-1/2 Imagery,Jonathan Prexl; Michael Schmitt,,,earthvision2023.txt
+8,2023,paper,Sparse Multimodal Vision Transformer for Weakly Supervised Semantic Segmentation,Joëlle Hanna; Michael Mommert; Damian Borth,,,earthvision2023.txt
+8,2023,paper,Inferring the past: a combined CNN-LSTM deep learning framework to fuse satellites for historical inundation mapping,Jonathan Giezendanner; Rohit Mukherjee; Matthew Purri; Mitchell Thomas; Max Mauerman; A. K. M. Saiful Islam; Beth Tellman,,,earthvision2023.txt
+8,2023,paper,Masked Vision Transformers for Hyperspectral Image Classification,Linus Scheibenreif; Michael Mommert; Damian Borth,,,earthvision2023.txt
+9,2024,paper,UrbanSARFloods: Sentinel-1 SLC-Based Benchmark Dataset for Urban and Open-Area Flood Mapping,Jie Zhao; Zhitong Xiong; Xiao Xiang Zhu,,,earthvision2024.txt
+9,2024,paper,Exploring Robust Features for Few-Shot Object Detection in Satellite Imagery,Xavier Bou; Gabriele Facciolo; Rafael Grompone von Gioi; Jean-Michel Morel; Thibaud Ehret,,,earthvision2024.txt
+9,2024,paper,Efficient local correlation volume for unsupervised optical flow estimation on small moving objects in large satellite images,Sarra Khairi; Etienne Meunier; Renaud Fraisse; Patrick Bouthemy,,,earthvision2024.txt
+9,2024,paper,Deep Generative Data Assimilation in Multimodal Setting,Yongquan Qu; Juan Nathaniel; Shuolin Li; Pierre Gentine,,,earthvision2024.txt
+9,2024,paper,GeoSynth: Contextually-Aware High-Resolution Satellite Image Synthesis,Srikumar Sastry; Subash Khanal; Aayush Dhakal; Nathan Jacobs,,,earthvision2024.txt
+9,2024,paper,Implicit Assimilation of Sparse In Situ Data for Dense & Global Storm Surge Forecasting,Patrick Ebel; Brandon Victor; Peter Naylor; Gabriele Meoni; Federico Serva; Rochelle Schneider,,,earthvision2024.txt
+9,2024,paper,Detecting Out-Of-Distribution Earth Observation Images with Diffusion Models,Georges Le Bellier; Nicolas Audebert,,,earthvision2024.txt
+9,2024,paper,(Street) Lights Will Guide You: Georeferencing Nighttime Astronaut Photography of Earth,Alex Stoken; Peter Ilhardt; Mark Lambert; Kenton Fisher,,,earthvision2024.txt
+9,2024,paper,Cross-sensor super-resolution of irregularly sampled Sentinel-2 time series,Aimi Okabayashi; Nicolas Audebert; Simon Donike; Charlotte Pelletier,,,earthvision2024.txt
+9,2024,paper,SyntStereo2Real: Edge-Aware GAN for Remote Sensing Image-to-Image Translation while Maintaining Stereo Constraint,Vasudha Venkatesan; Daniel Panangian; Mario Fuentes Reyes; Ksenia Bittner,,,earthvision2024.txt
+9,2024,paper,"SUNDIAL: 3D Satellite Understanding through Direct, Ambient, and Complex Lighting Decomposition",Nikhil Behari; Akshat Dave; Kushagra Tiwary; William Yang; Ramesh Raskar,,,earthvision2024.txt
+9,2024,paper,Sat2Cap: Mapping Fine-Grained Textual Descriptions from Satellite Images,Aayush Dhakal; Adeel Ahmad; Subash Khanal; Srikumar Sastry; Hannah Kerner; Nathan Jacobs,,,earthvision2024.txt
+9,2024,paper,Unsupervised Domain Adaptation Architecture Search with Self-Training for Land Cover Mapping,Clifford Broni-Bediako; Junshi Xia; Naoto Yokoya,,,earthvision2024.txt
+9,2024,paper,Charting New Territories: Exploring the Geographic and Geospatial Capabilities of Multimodal LLMs,Jonathan Roberts; Timo Lüddecke; Rehan Sheikh; Kai Han; Samuel Albanie,,,earthvision2024.txt
+9,2024,paper,Radar Fields: An Extension of Radiance Fields to SAR,Thibaud Ehret; Roger Marí; Dawa Derksen; Nicolas Gasnier; Gabriele Facciolo,,,earthvision2024.txt
+9,2024,paper,Contrastive Pretraining for Visual Concept Explanations of Socioeconomic Outcomes,Ivica Obadic; Alex Levering; Lars Pennig; Dário A. B. Oliveira; Diego Marcos; Xiao Xiang Zhu,,,earthvision2024.txt
+9,2024,paper,GeoLLM-Engine: A Realistic Environment for Building Geospatial Copilots,Simranjit Singh; Michael Fore; Dimitrios Stamoulis,,,earthvision2024.txt
+9,2024,paper,Let me show you how it's done - Cross-modal knowledge distillation as pretext task for semantic segmentation,Rudhishna Narayanan Nair; Ronny Hänsch,,,earthvision2024.txt
+9,2024,paper,"Good at captioning, bad at counting: Benchmarking GPT-4V on Earth observation data",Chenhui Zhang; Sherrie Wang,,,earthvision2024.txt
+10,2025,paper,Hybrid AI-Physical Modeling for Penetration Bias Correction in X-band InSAR DEMs: A Greenland Case Study,Islam Mansour; Georg Fischer; Ronny Hänsch; Irena Hajnsek,,,earthvision2025.txt
+10,2025,paper,CoDEx: Combining Domain Expertise for Spatial Generalization in Satellite Image Analysis,Abhishek Kuriyal; Elliot Vincent; Mathieu Aubry; Loïc Landrieu,,,earthvision2025.txt
+10,2025,paper,Panopticon: Advancing Any-Sensor Foundation Models for Earth Observation,Leonard Waldmann; Ando Shah; Yi Wang; Nils Lehmann; Adam J. Stewart; Zhitong Xiong; Xiao Xiang Zhu; Stefan Bauer; John Chuang,,,earthvision2025.txt
+10,2025,paper,Bridging Classical and Modern Computer Vision: PerceptiveNet for Tree Crown Semantic Segmentation,Georgios Voulgaris,,,earthvision2025.txt
+10,2025,paper,SARFormer - An Acquisition Parameter Aware Vision Transformer for Synthetic Aperture Radar Data,Jonathan Prexl; Michael Recla; Michael Schmitt,,,earthvision2025.txt
+10,2025,paper,LADI v2: Multi-label Dataset and Classifiers for Low-Altitude Disaster Imagery,Samuel Scheele; Katherine Picchione; Jeffrey Liu,,,earthvision2025.txt
+10,2025,paper,Task-Informed Meta-Learning for Remote Sensing,Gabriel Tseng; Hannah Kerner; David Rolnick,,,earthvision2025.txt
+10,2025,paper,AerOSeg: Harnessing SAM for Open-Vocabulary Segmentation in Remote Sensing Images,Saikat Dutta; Akhil Vasim; Siddhant Gole; Hamid Rezatofighi; Biplab Banerjee,,,earthvision2025.txt
+10,2025,paper,Distribution Shifts at Scale: Out-of-distribution Detection in Earth Observation,Burak Ekim; Girmaw Abebe Tadesse; Caleb Robinson; Gilles Quentin Hacheme; Michael Schmitt; Rahul Dodhia; Juan M. Lavista Ferres,,,earthvision2025.txt
+10,2025,paper,EcoWikiRS: Learning Ecological Representation of Satellite Images from Weak Supervision with Species Observations and Wikipedia,Valérie Zermatten; Javiera Castillo-Navarro; Pallavi Jain; Devis Tuia; Diego Marcos,,,earthvision2025.txt
+10,2025,paper,Explainable Physical PolSAR Autoencoders for Soil Moisture Estimation,Nikita Basargin; Alberto Alonso-González; Irena Hajnsek,,,earthvision2025.txt
+10,2025,paper,Detecting Looted Archaeological Sites from Satellite Image Time Series,Elliot Vincent; Mehraïl Saroufim; Jonathan Chemla; Yves Ubelmann; Philippe Marquis; Jean Ponce; Mathieu Aubry,,,earthvision2025.txt
+10,2025,paper,Scale-Invariant Implicit Neural Representations For Object Counting,Siyuan Xu; Yucheng Wang; Xihaier Luo; Byung-Jun Yoon; Xiaoning Qian,,,earthvision2025.txt
+10,2025,paper,Visual Question Answering on Multiple Remote Sensing Image Modalities,Hichem Boussaid; Lucrezia Tosato; Flora Weissgerber; Camille Kurtz; Laurent Wendling; Sylvain Lobry,,,earthvision2025.txt
+10,2025,paper,"Better Coherence, Better Height: Fusing Physical Models and Deep Learning for Forest Height Estimation from Interferometric SAR Data",Ragini Bal Mahesh; Ronny Hänsch,,,earthvision2025.txt
+10,2025,paper,s2p-hd: Gpu-Accelerated Binocular Stereo Pipeline for Large-Scale Same-Date Stereo,Tristan Amadei; Enric Meinhardt-Llopis; Carlo de Franchis; Jérémy Anger; Thibaud Ehret; Gabriele Facciolo,,,earthvision2025.txt
+10,2025,paper,Mapping biodiversity at very-high resolution in Europe,César Leblanc; Lukás Picek; Rémi Palard; Benjamin Deneu; Maximilien Servajean; Pierre Bonnet; Alexis Joly,,,earthvision2025.txt
+10,2025,paper,FrogDogNet: Fourier frequency Retained visual prompt Output Guidance for Domain Generalization of CLIP in Remote Sensing,Hariseetharam Gunduboina; Muhammad Haris Khan; Biplab Banerjee,,,earthvision2025.txt
+10,2025,paper,REJEPA: A Novel Joint-Embedding Predictive Architecture for Efficient Remote Sensing Image Retrieval,Shabnam Choudhury; Yash Salunkhe; Sarthak Mehrotra; Biplab Banerjee,,,earthvision2025.txt
+10,2025,paper,S-EO: A Large-Scale Dataset for Geometry-Aware Shadow Detection in Remote Sensing Applications,Elías Masquil; Roger Marí; Thibaud Ehret; Enric Meinhardt-Llopis; Pablo Musé; Gabriele Facciolo,,,earthvision2025.txt
+10,2025,paper,TerraMesh: A Planetary Mosaic of Multimodal Earth Observation Data,Benedikt Blumenstiel; Paolo Fraccaro; Valerio Marsocci; Johannes Jakubik; Stefano Maurogiovanni; Mikolaj Czerkawski; Rocco Sedona; Gabriele Cavallaro; Thomas Brunschwiler; Juan Bernabé-Moreno; Nicolas Longepe,,,earthvision2025.txt
+10,2025,paper,SSL4Eco: A Global Seasonal Dataset for Geospatial Foundation Models in Ecology,Elena Plekhanova; Damien Robert; Johannes Dollinger; Emilia Arens; Philipp Brun; Jan Dirk Wegner; Niklaus E. Zimmermann,,,earthvision2025.txt
+11,2026,paper,UniGeoCLIP: Unified Geospatial Contrastive Learning,Guillaume Astruc; Eduard Trulls; Jan Hosang; Loïc Landrieu; Paul-Edouard Sarlin,,,earthvision2026.txt
+11,2026,paper,Covariance Meets Context: Transformer-Based SAR Covariance Prediction Across Frequencies and Time,Nikita Basargin; Alberto Alonso-González; Irena Hajnsek,,,earthvision2026.txt
+11,2026,paper,Where Do Vision-Language Models Fail? World Scale Analysis for Image Country Geolocalization,Siddhant Bharadwaj; Ashish Vashist; Fahimul Aleem; Shruti Vyas,,,earthvision2026.txt
+11,2026,paper,Beyond Conditional Diffusion: A Physics-Guided Diffusion Framework for Joint Forecasting of Physical Drivers and Multispectral Satellite Data,Francesca De Falco; Francesco Mauro; Andrea Ceschini; Alessandro Sebastianelli; Paolo Gamba; Silvia Liberata Ullo; Gabriele Meoni; Massimo Panella; Lorenzo Papa,,,earthvision2026.txt
+11,2026,paper,CraterBench-R: Instance-Level Crater Retrieval for Planetary Scale,Jichao Fang; Lei Zhang; Michael Phillips; Wei Luo,,,earthvision2026.txt
+11,2026,paper,THOR: A Versatile Foundation Model for Earth Observation Climate and Society Applications,Theodor Forgaard; Jarle Reksten; Anders Waldeland; Valerio Marsocci; Nicolas Longepe; Michael Kampffmeyer; Arnt-Borre Salberg,,,earthvision2026.txt
+11,2026,paper,How to Embed Matters: Evaluation of EO Embedding Design Choices,Luis Gilch; Isabelle Wittmann; Maximilian Nitsche; Johannes Jakubik; Arne Ewald; Thomas Brunschwiler,,,earthvision2026.txt
+11,2026,paper,SHRUG-FM: Reliability-Aware Foundation Models for Earth Observation,Maria Gonzalez-Calabuig; Kai-Hendrik Cohrs; Vishal Nedungadi; Zuzanna Osika; Ruben Cartuyvels; Steffen Knoblauch; Joppe Massant; Shruti Nath; Patrick Ebel; Vasileios Sitokonstantinou,,,earthvision2026.txt
+11,2026,paper,CAFOSat: A Strongly Annotated Dataset for Infrastructure-Aware CAFO Mapping Using High-Resolution Imagery,Oishee Bintey Hoque; Nibir Chandra Mandal; Mandy Wilson; Samarth Swarup; Madhav Marathe; Abhijin Adiga,,,earthvision2026.txt
+11,2026,paper,MIRANDA: MId-feature RANk-adversarial Domain Adaptation toward climate change-robust ecological forecasting with deep learning,Yuchang Jiang; Jan Dirk Wegner; Vivien Sainte Fare Garnot,,,earthvision2026.txt
+11,2026,paper,Pretrain Where? Investigating How Pretraining Data Diversity Impacts Geospatial Foundation Model Performance,Amandeep Kaur; Mirali Purohit; Gedeon Muhawenayo; Esther Rolf; Hannah Kerner,,,earthvision2026.txt
+11,2026,paper,Low-Data Supervised Adaptation Outperforms Prompting for Cloud Segmentation Under Domain Shift,Harshith Kethavath; Weiming Hu,,,earthvision2026.txt
+11,2026,paper,Sat2Sound: A Unified Framework for Zero-Shot Soundscape Mapping,Subash Khanal; Srikumar Sastry; Aayush Dhakal; Adeel Ahmad; Abby Stylianou; Nathan Jacobs,,,earthvision2026.txt
+11,2026,paper,GeoGS: Geospatial Gaussian Splatting for Robust 3D Reconstruction from Sparse Satellite Imagery,Han-Gyeol Kim; Seonghyeon Yun; JaeWan Park; Darongsae Kwon,,,earthvision2026.txt
+11,2026,paper,SatUnreal: A High-Precision Synthetic Dataset for Satellite Stereo Matching via Unreal Engine,Han-Gyeol Kim; JaeWan Park; Junmin Park; Darongsae Kwon,,,earthvision2026.txt
+11,2026,paper,Location Is All You Need: Continuous Spatiotemporal Neural Representations of Earth Observation Data,Mojgan Madadikhaljan; Jonathan Prexl; Isabelle Wittmann; Conrad M Albrecht; Michael Schmitt,,,earthvision2026.txt
+11,2026,paper,Sub-Meter Canopy Height Models from Sentinel-2 via Generative Flow Matching,Kiarie Ndegwa,,,earthvision2026.txt
+11,2026,paper,GlaSpectra: Data-Driven Spectral Learning for Ice Calving Front Forecasting,Rohan Putatunda; Sanjay Purushotham; Ratnaksha Lele; Vandana P. Janeja,,,earthvision2026.txt
+11,2026,paper,Rethinking Language Models for Building Outline Extraction from Remote Sensing Imagery,Kuanren Qian; Yang He; Mohamed Moustafa,,,earthvision2026.txt
+11,2026,paper,Enabling Training-Free Text-Based Remote Sensing Segmentation,Jose Sosa; Danila Rukhovich; Anis Kacem; Djamila Aouada,,,earthvision2026.txt
+11,2026,paper,Conflated Inverse Modeling to Generate Diverse and Temperature-Change Inducing Urban Vegetation Patterns,Baris Sarper Tezcan; Hrishikesh Viswanath; Rubab Saher; Daniel Aliaga,,,earthvision2026.txt
+11,2026,paper,NeuCo-Bench: A Novel Benchmark Framework for Neural Embeddings in Earth Observation,Rikard Vinge; Isabelle Wittmann; Jannik Schneider; Michael Marszalek; Luis Gilch; Thomas Brunschwiler; Conrad M Albrecht,,,earthvision2026.txt
+11,2026,paper,A Proxy Consistency Loss for Grounded Fusion of Earth Observation and Location Encoders,Zhongying Wang; Kevin Lane; Levi Cai; Morteza Karimzadeh; Esther Rolf,,,earthvision2026.txt
+11,2026,paper,50 Cities to visit before you classify - A world-wide multi-modal dataset for semantic segmentation of remote sensing imagery,Kenneth Weitzel; Bruno Zabielski; Johannes Heinrich; Ronny Hänsch,,,earthvision2026.txt

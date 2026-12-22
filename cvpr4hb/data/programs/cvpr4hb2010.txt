@@ -1,0 +1,18 @@
+# CVPR4HB 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Annotation and taxonomy of gestures in lecture videos | John R. Zhang {John R. Zhang Dblpeaxbahaa}; Kuangye Guo {Kuangye Guo Dblpbhcxdejd}; Cipta Herwana {Cipta Herwana Dblpbhcxdcjf}; John R. Kender {John R. Kender Dblplxjohnrkender}
+Action recognition based on a bag of 3D points | Wanqing Li {Wanqing Li Dblpfhxddda}; Zhengyou Zhang {Zhengyou Zhang Dblphdxfaed}; Zicheng Liu {Zicheng Liu Dblplxzichengliu}
+Human activity recognition in video using a hierarchical probabilistic latent model | Jun Yin {Jun Yin Dblpfixfecd}; Yan Meng {Yan Meng Dblpedxbadc}
+Attention estimation by simultaneous observation of viewer and view | Anup Doshi {Anup Doshi Dblpchxfcde}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}
+Facial expression invariant head pose normalization using Gaussian Process Regression | Ognjen Rudovic {Ognjen Rudovic Dblpfdxcb}; Ioannis Patras {Ioannis Patras Dblpbixbffg}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Capturing appearance variation in active appearance models | Laurens van der Maaten {Laurens van der Maaten Dblpfdxcgfa}; Emile A. Hendriks {Emile A. Hendriks Dblpbbxhjf}
+Facial expression recognition using Gabor motion energy filters | Tingfan Wu {Tingfan Wu Dblpjixdcde}; Marian Stewart Bartlett {Marian Stewart Bartlett Dblpfexecie}; Javier R. Movellan {Javier R. Movellan Dblpebxeefi}
+A novel approach to American Sign Language (ASL) phrase verification using reversed signing | Zahoor Zafrulla {Zahoor Zafrulla Dblpifxgigi}; Helene Brashear {Helene Brashear Dblpagxeifc}; Harley Hamilton {Harley Hamilton Dblpgixedbd}; Thad Starner {Thad Starner Dblpsxthadstarner}
+Hierarchical preference learning for light control from user feedback | Amir Hossein Khalili {Amir Hossein Khalili Dblpjaxbadcj}; Chen Wu {Chen Wu Dblphixdcbdyc}; Hamid K. Aghajan {Hamid K. Aghajan Dblpcdxbdaf}
+Automatic segmentation of video to aid the study of faucet usability for older adults | Jasper Snoek {Jasper Snoek Dblpjfxgajh}; Babak Taati {Babak Taati Dblpdcxebbg}; Yulia Eskin {Yulia Eskin Dblpcexihee}; Alex Mihailidis {Alex Mihailidis Dblpjdxbggi}
+Facial action unit detection: 3D versus 2D modality | Arman Savran {Arman Savran Dblpfcxgige}; Bülent Sankur {Bülent Sankur Dblpdfxcdfb}; M. Taha Bilge {M. Taha Bilge Dblpcaxbacgj}
+Facial expressions as feedback cue in human-robot interaction - a comparison between human and automatic recognition performances | Christian Lang {Christian Lang Dblphcxcbgiyc}; Sven Wachsmuth {Sven Wachsmuth Dblpibxggga}; Heiko Wersing {Heiko Wersing Dblpjdxbaee}; Marc Hanheide {Marc Hanheide Dblpfaxdhcf}
+Learning spatial weighting via quadratic programming for facial expression analysis | Chia-Te Liao {Chia-Te Liao Dblpjixgedg}; Hui-Ju Chuang {Hui-Ju Chuang Dblpbcaxhbbg}; Chih-Hsueh Duan {Chih-Hsueh Duan Dblpaexiejj}; Shang-Hong Lai {Shang-Hong Lai Dblpchxghj}
+The Extended Cohn-Kanade Dataset (CK+): A complete dataset for action unit and emotion-specified expression | Patrick Lucey {Patrick Lucey Dblpiixefje}; Jeffrey F. Cohn {Jeffrey F. Cohn Dblpfexbbhb}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}; Jason M. Saragih {Jason M. Saragih Dblpcbxdfja}; Zara Ambadar {Zara Ambadar Dblpiexdde}; Iain A. Matthews {Iain A. Matthews Dblpfixibd}

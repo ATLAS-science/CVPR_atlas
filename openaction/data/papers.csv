@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Deep Local Video Feature for Action Recognition,Zhen-Zhong Lan; Yi Zhu; Alexander G. Hauptmann; Shawn D. Newsam,,,openaction2017.txt
+1,2017,paper,Video Action Recognition Based on Deeper Convolution Networks with Pair-Wise Frame Motion Concatenation,Yamin Han; Peng Zhang; Tao Zhuo; Wei Huang; Yanning Zhang,,,openaction2017.txt
+1,2017,paper,Hand-Object Interaction Detection with Fully Convolutional Networks,Matthias Schröder; Helge J. Ritter,,,openaction2017.txt
+1,2017,paper,Object State Recognition for Automatic AR-Based Maintenance Guidance,Pavel Dvorak; Radovan Josth; Elisabetta Delponte,,,openaction2017.txt
+1,2017,paper,When Kernel Methods Meet Feature Learning: Log-Covariance Network for Action Recognition From Skeletal Data,Jacopo Cavazza; Pietro Morerio; Vittorio Murino,,,openaction2017.txt
+1,2017,paper,Fast Simplex-HMM for One-Shot Learning Activity Recognition,Mario Rodríguez; Carlos Orrite; Carlos Medrano; Dimitrios Makris,,,openaction2017.txt

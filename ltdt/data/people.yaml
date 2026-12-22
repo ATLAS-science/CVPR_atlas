@@ -1,0 +1,27 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alfredo-petrosino-dblpcaxdbef, dblp: "20/3145"}
+  - {id: name:bing-wang-dblpagxbjajyd, dblp: "06/1909-3"}
+  - {id: name:gang-wang-dblphbxecjcybc, dblp: "71/4292-12"}
+  - {id: name:gerard-g-medioni-dblpacxdabg, dblp: "02/3016"}
+  - {id: name:hamdi-dibeklioglu-dblphhxeeia, dblp: "77/4480"}
+  - {id: name:kap-luk-chan-dblpabxbcbf, dblp: "01/1215"}
+  - {id: name:laurens-van-der-maaten-dblpfdxcgfa, dblp: "53/2650"}
+  - {id: name:li-wang-dblpfixgibayfh, dblp: "58/6810-57"}
+  - {id: name:lu-zhang-dblpicxbagajydg, dblp: "82/10609-36"}
+  - {id: name:marco-gori-dblpgxmarcogori, dblp: "g/MarcoGori"}
+  - {id: name:marco-lippi-dblpibxbdhg, dblp: "81/1376"}
+  - {id: name:marco-maggini-dblpfjxbcdd, dblp: "59/1233"}
+  - {id: name:mario-edoardo-maresca-dblpbddxjecj, dblp: "133/9429"}
+  - {id: name:stefano-melacci-dblpjgxeefg, dblp: "96/4456"}
+  - {id: name:yinghao-cai-dblpcixccch, dblp: "28/2227"}

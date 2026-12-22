@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,AsymFormer: Asymmetrical Cross-Modal Representation Learning for Mobile Platform Real-Time RGB-D Semantic Segmentation,Siqi Du; Weixi Wang; Renzhong Guo; Ruisheng Wang; Shengjun Tang,,,usm3d2024.txt
+1,2024,paper,SimpliCity: Reconstructing Buildings with Simple Regularized 3D Models,Jean-Philippe Bauchet; Raphael Sulzer; Florent Lafarge; Yuliya Tarabalka,,,usm3d2024.txt
+1,2024,paper,ECLAIR: A High-Fidelity Aerial LiDAR Dataset for Semantic Segmentation,Iaroslav Melekhov; Anand Umashankar; Hyeong-Jin Kim; Vladislav Serkov; Dusty Argyle,,,usm3d2024.txt
+1,2024,paper,uTRAND: Unsupervised Anomaly Detection in Traffic Trajectories,Giacomo D'Amicantonio; Egor Bondarau; Peter H. N. de With,,,usm3d2024.txt
+1,2024,paper,OpenTrench3D: A Photogrammetric 3D Point Cloud Dataset for Semantic Segmentation of Underground Utilities,Lasse H. Hansen; Simon Buus Jensen; Mark P. Philipsen; Andreas Møgelmose; Lars Bodum; Thomas B. Moeslund,,,usm3d2024.txt
+2,2025,paper,NadirFloorNet: reconstructing multi-room floorplans from a small set of registered panoramic images,Giovanni Pintore; Uzair Shah; Marco Agus; Enrico Gobbetti,,,usm3d2025.txt
+2,2025,paper,CityGen: Infinite and Controllable City Layout Generation,Jie Deng; Wenhao Chai; Jianshu Guo; Qixuan Huang; Junsheng Huang; Wenhao Hu; Shengyu Hao; Jenq-Neng Hwang; Gaoang Wang,,,usm3d2025.txt
+2,2025,paper,Proc-GS: Procedural Building Generation for City Assembly with 3D Gaussians,Yixuan Li; Xingjian Ran; Linning Xu; Tao Lu; Mulin Yu; Zhenzhi Wang; Yuanbo Xiangli; Dahua Lin; Bo Dai,,,usm3d2025.txt
+2,2025,paper,Texture2LoD3: Enabling LoD3 Building Reconstruction With Panoramic Images,Wenzhao Tang; Weihang Li; Xiucheng Liang; Olaf Wysocki; Filip Biljecki; Christoph Holst; Boris Jutzi,,,usm3d2025.txt
+2,2025,paper,Turin3D: Evaluating Adaptation Strategies under Label Scarcity in Urban LiDAR Segmentation with Semi-Supervised Techniques,Luca Barco; Giacomo Blanco; Gaetano Chiriaco; Alessia Intini; Luigi La Riccia; Vittorio Scolamiero; Piero Boccardo; Paolo Garza; Fabrizio Dominici,,,usm3d2025.txt
+2,2025,paper,Near-incident detection in railroad environments: lateral distance estimation from train-mounted monocular camera,Yilei Wang; Giacomo D'Amicantonio; Egor Bondarev,,,usm3d2025.txt
+3,2026,paper,EditSSC: Toward Editable Semantic Occupancy Scenes with Unconditional Diffusion Models,Fatima Balde; Raoul de Charette; Alexandre Boulch,,,usm3d2026.txt
+3,2026,paper,DALES 2 : A Renovated Aerial LiDAR Benchmark for 3D Scene Understanding,Moussa Bendjilali; Claire Peyran; Kaaviya Velumani; Antoine Mauri; Nicola Luminari; Pierre Alliez,,,usm3d2026.txt
+3,2026,paper,GeoPriorPC: Nadir-view to 3D Point Cloud Reconstruction for buildings via Two-Stage Diffusion Priors,Youssef Korny; Sunghwan Yoo; Daniel Panangian; Ksenia Bittner; Andreas Wichmann; Gunho Sohn,,,usm3d2026.txt
+3,2026,paper,City-Mesh3R: Simulation-Ready City-Scale 3D Mesh Reconstruction from Multi-View Images,Sayan Paul; Sourav Ghosh; Siddharth Katageri; Soumyadip Maity; Sanjana Sinha; Brojeshwar Bhowmick,,,usm3d2026.txt
+3,2026,paper,Text Reconstruction in 3D Scenes: An Empirical Study of Gaussian Splatting vs. Neural Radiance Fields,Agastya Todi; Pasan Gunawardena; Zhengming Yu; Wenping Wang,,,usm3d2026.txt
+3,2026,paper,GS4City: Hierarchical Semantic Gaussian Splatting via City-Model Priors,Qilin Zhang; Jinyu Zhu; Olaf Wysocki; Benjamin Busam; Boris Jutzi,,,usm3d2026.txt

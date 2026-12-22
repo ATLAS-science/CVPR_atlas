@@ -1,0 +1,9 @@
+# V4AS 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/V4AS (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+An Efficient Domain-Incremental Learning Approach to Drive in All Weather Conditions | Muhammad Jehanzeb Mirza {Muhammad Jehanzeb Mirza Dblpcjfxjade}; Marc Masana {Marc Masana Dblpbdexjgdg}; Horst Possegger {Horst Possegger Dblpbdfxejbh}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Physics Based Image Deshadowing Using Local Linear Model | Tamir Einy {Tamir Einy Dblpdchxdegj}; Efrat Immer {Efrat Immer Dblpdchxdgaf}; Gilad Vered {Gilad Vered Dblpcefxjbha}; Shai Avidan {Shai Avidan Dblpacxgbh}
+DooDLeNet: Double DeepLab Enhanced Feature Fusion for Thermal-color Semantic Segmentation | Oriel Frigo {Oriel Frigo Dblpbgbxbijd}; Lucien Martin-Gaffé {Lucien Martin-Gaffé Dblpdbixjeff}; Catherine Wacongne {Catherine Wacongne Dblpdbgxifej}
+RestoreX-AI: A Contrastive Approach towards Guiding Image Restoration via Explainable AI Systems | Aboli Marathe {Aboli Marathe Dblpchgxiddj}; Pushkar Jain {Pushkar Jain Dblpdbhxgjcg}; Rahee Walambe {Rahee Walambe Dblpccaxecec}; Ketan Kotecha {Ketan Kotecha Dblpggxbbbj}
+A Categorized Reflection Removal Dataset with Diverse Real-world Scenes | Chenyang Lei {Chenyang Lei Dblpbfdxghgj}; Xuhua Huang {Xuhua Huang Dblpcgbxjgac}; Chenyang Qi {Chenyang Qi Dblpcjjxbdij}; Yankun Zhao {Yankun Zhao Dblpgbxbaiab}; Wenxiu Sun {Wenxiu Sun Dblpbgxjihj}; Qiong Yan {Qiong Yan Dblpbccxeibe}; Qifeng Chen {Qifeng Chen Dblpbbhxeibjyb}

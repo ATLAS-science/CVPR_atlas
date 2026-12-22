@@ -1,0 +1,9 @@
+# Precognition 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w66 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Multi-Camera Trajectory Forecasting: Pedestrian Trajectory Prediction in a Network of Cameras | Olly Styles {Olly Styles Dblpcebxfcdd}; Tanaya Guha {Tanaya Guha Dblpaaxihgd}; Victor Sanchez {Victor Sanchez Dblpjgxcfhe}; Alex C. Kot {Alex C. Kot Dblpkxalexchichungkot}
+Dynamic Neural Relational Inference for Forecasting Trajectories | Colin Graber {Colin Graber Dblpcbdxdehd}; Alexander G. Schwing {Alexander G. Schwing Dblphjxjhhf}
+Glaucoma Precognition: Recognizing Preclinical Visual Functional Signs of Glaucoma | Krati Gupta {Krati Gupta Dblpbhcxjfij}; Anshul Thakur {Anshul Thakur Dblpbhgxcfjb}; Michael H. Goldbaum {Michael H. Goldbaum Dblphjxcbac}; Siamak Yousefi {Siamak Yousefi Dblpaaxfji}
+A Multimodal Predictive Agent Model for Human Interaction Generation | Murchana Baruah {Murchana Baruah Dblpbjcxjbbe}; Bonny Banerjee {Bonny Banerjee Dblpefxdifg}
+SILA: An Incremental Learning Approach for Pedestrian Trajectory Prediction | Golnaz Habibi {Golnaz Habibi Dblpfexdbeh}; Nikita Jaipuria {Nikita Jaipuria Dblpcccxchja}; Jonathan P. How {Jonathan P. How Dblpedxbcfg}

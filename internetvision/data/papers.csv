@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Creating and exploring a large photorealistic virtual space,Josef Sivic; Biliana Kaneva; Antonio Torralba; Shai Avidan; William T. Freeman,,,internetvision2008.txt
+1,2008,paper,Can similar scenes help surface layout estimation?,Santosh Kumar Divvala; Alexei A. Efros; Martial Hebert,,,internetvision2008.txt
+1,2008,paper,Meta-tag propagation by co-training an ensemble classifier for improving image search relevance,Aayush Sharma; Gang Hua; Zicheng Liu; Zhengyou Zhang,,,internetvision2008.txt
+1,2008,paper,Utility data annotation with Amazon Mechanical Turk,Alexander Sorokin; David A. Forsyth,,,internetvision2008.txt
+1,2008,paper,SAVE: A framework for semantic annotation of visual events,Mun Wai Lee; Asaad Hakeem; Niels Haering; Song-Chun Zhu,,,internetvision2008.txt
+1,2008,paper,A walk through the web's video clips,Sara Zanetti; Lihi Zelnik-Manor; Pietro Perona,,,internetvision2008.txt
+1,2008,paper,Autotagging Facebook: Social network context improves photo annotation,Zak Stone; Todd E. Zickler; Trevor Darrell,,,internetvision2008.txt
+1,2008,paper,Effective image database search via dimensionality reduction,Anders Bjorholm Dahl; Henrik Aanaes,,,internetvision2008.txt
+1,2008,paper,Scalable classifiers for Internet vision tasks,Tom Yeh; John J. Lee; Trevor Darrell,,,internetvision2008.txt
+1,2008,paper,Computing iconic summaries of general visual concepts,Rahul Raguram; Svetlana Lazebnik,,,internetvision2008.txt
+1,2008,paper,Internet video category recognition,Grant Schindler; Larry Zitnick; Matthew A. Brown,,,internetvision2008.txt
+1,2008,paper,Super-resolution texturing for online virtual globes,Diego Rother; Lance Williams; Guillermo Sapiro,,,internetvision2008.txt
+2,2009,paper,Finding iconic images,Tamara L. Berg; Alexander C. Berg,,,internetvision2009.txt
+2,2009,paper,Towards automated large scale discovery of image families,Mohamed Aly; Peter Welinder; Mario E. Munich; Pietro Perona,,,internetvision2009.txt
+2,2009,paper,Page frame segmentation for contextual advertising in print on demand books,Hanning Zhou; Zongyi Liu,,,internetvision2009.txt
+2,2009,paper,Cutout-search: Putting a name to the picture,Dhruv Batra; Adarsh Kowdle; Devi Parikh; Tsuhan Chen,,,internetvision2009.txt
+2,2009,paper,Computer vision on tap,Kevin Chiu; Ramesh Raskar,,,internetvision2009.txt
+2,2009,paper,Adventures in archiving and using three years of webcam images,Nathan Jacobs; Walker Burgin; Robert Speyer; D. Ross; Robert Pless,,,internetvision2009.txt
+2,2009,paper,Towards unlocking web video: Automatic people tracking and clustering,Alex Holub; Pierre Moreels; Atiq Islam; Andrei Makhanov; Rui Yang,,,internetvision2009.txt
+2,2009,paper,Geo-location inference from image content and user tags,Andrew C. Gallagher; Dhiraj Joshi; Jie Yu; Jiebo Luo,,,internetvision2009.txt
+2,2009,paper,Alignment of 3D point clouds to overhead images,R. S. Kaminsky; Noah Snavely; Steven M. Seitz; Richard Szeliski,,,internetvision2009.txt

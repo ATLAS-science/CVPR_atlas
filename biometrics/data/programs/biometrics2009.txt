@@ -1,0 +1,25 @@
+# Biometrics 2009, held with CVPR 2009
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Impact of involuntary subject movement on 3D face scans | Chris Boehnen {Chris Boehnen Dblpghxcjfc}; Patrick J. Flynn {Patrick J. Flynn Dblpefxcddi}
+A case for the average-half-face in 2D and 3D for face recognition | Joshua Harguess {Joshua Harguess Dblpicxdida}; Jake K. Aggarwal {Jake K. Aggarwal Dblpaxjakekaggarwal}
+Evaluation of spatio-temporal regional features For 3D face analysis | Yi Sun {Yi Sun Dblpgfxchaj}; Lijun Yin {Lijun Yin Dblpyxlijunyin}
+In between 3D Active Appearance Models and 3D Morphable Models | Jingu Heo {Jingu Heo Dblpebxfaii}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+Face recognition at-a-distance based on sparse-stereo reconstruction | Ham M. Rara {Ham M. Rara Dblpeaxhfja}; Shireen Y. Elhabian {Shireen Y. Elhabian Dblpcexcjbc}; Asem M. Ali {Asem M. Ali Dblpfgxfgbb}; Mike Miller {Mike Miller Dblpdexdgeg}; Thomas L. Starr {Thomas L. Starr Dblpbcxfdhj}; Aly A. Farag {Aly A. Farag Dblpffxgeba}
+Posture invariant gender classification for 3D human models | Stefanie Wuhrer {Stefanie Wuhrer Dblpaaxdjfa}; Chang Shu {Chang Shu Dblpsxchangshuyb}; Marc Rioux {Marc Rioux Dblpfdxfghf}
+Combining 2D and 3D hand geometry features for biometric verification | Vivek Kanhangad {Vivek Kanhangad Dblphdxcbja}; Ajay Kumar {Ajay Kumar Dblpifxeghayb}; David Zhang {David Zhang Dblpzxdavidzhang}
+Recognition of walking humans in 3D: Initial results | Koichiro Yamauchi {Koichiro Yamauchi Dblpecxbgbcyc}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}; Hideo Saito {Hideo Saito Dblpbcxgcbh}
+Audio-visual speech synchronization detection using a bimodal linear prediction model | Kshitiz Kumar {Kshitiz Kumar Dblpdbxhicd}; Jirí Navrátil {Jirí Navrátil Dblpaaxgiayb}; Etienne Marcheret {Etienne Marcheret Dblpdfxbegg}; Vit Libal {Vit Libal Dblpchxbjgi}; Ganesh N. Ramaswamy {Ganesh N. Ramaswamy Dblpadxhibj}; Gerasimos Potamianos {Gerasimos Potamianos Dblphixcfbg}
+Face recognition by fusion of local and global matching scores using DS theory: An evaluation with uni-classifier and multi-classifier paradigm | Dakshina Ranjan Kisku {Dakshina Ranjan Kisku Dblpabxgheb}; Massimo Tistarelli {Massimo Tistarelli Dblpeexbajf}; Jamuna Kanta Sing {Jamuna Kanta Sing Dblpeexdbf}; Phalguni Gupta {Phalguni Gupta Dblpfjxbhej}
+Remote audio/video acquisition for human signature detection | Yufu Qu {Yufu Qu Dblpcdxbaahd}; Tao Wang {Tao Wang Dblpbcxfidiyhg}; Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}
+Effect of plastic surgery on face recognition: A preliminary study | Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Afzel Noore {Afzel Noore Dblpebxghfj}
+Identifying sensors from fingerprint images | Nick Bartlow {Nick Bartlow Dblpcgxcgfi}; Nathan D. Kalka {Nathan D. Kalka Dblpibxfgaa}; Bojan Cukic {Bojan Cukic Dblpahxbach}; Arun Ross {Arun Ross Dblprxarunross}
+Biometric data hiding: A 3 factor authentication approach to verify identity with a single image using steganography, encryption and matching | Neha Agrawal {Neha Agrawal Dblpeaxchjf}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+A coding scheme for indexing multimodal biometric databases | Aglika Gyaourova {Aglika Gyaourova Dblpbbxeibe}; Arun Ross {Arun Ross Dblprxarunross}
+Square Loss based regularized LDA for face recognition using image sets | Yanlin Geng {Yanlin Geng Dblpaexhiab}; Caifeng Shan {Caifeng Shan Dblpjixeci}; Pengwei Hao {Pengwei Hao Dblpdbxdjbj}
+Measuring changes in face appearance through aging | Marcos Ortega {Marcos Ortega Dblpigxfchi}; Linda Brodo {Linda Brodo Dblpcfxdjfb}; Manuele Bicego {Manuele Bicego Dblpihxgdcb}; Massimo Tistarelli {Massimo Tistarelli Dblpeexbajf}
+On conversion from color to gray-scale images for face detection | Juwei Lu {Juwei Lu Dblpagxich}; Konstantinos N. Plataniotis {Konstantinos N. Plataniotis Dblppxkonstantinosnplataniotis}
+Global and local quality measures for NIR iris video | Jinyu Zuo {Jinyu Zuo Dblpbcxefhd}; Natalia A. Schmid {Natalia A. Schmid Dblpbgxggii}
+A method for selecting and ranking quality metrics for optimization of biometric recognition systems | Natalia A. Schmid {Natalia A. Schmid Dblpbgxggii}; Francesco Nicolo {Francesco Nicolo Dblpjcxbdf}
+Improving face recognition with a quality-based probabilistic framework | Necmiye Ozay {Necmiye Ozay Dblpajxcjff}; Yan Tong {Yan Tong Dblpcaxcbeg}; Frederick W. Wheeler {Frederick W. Wheeler Dblpfgxjcb}; Xiaoming Liu {Xiaoming Liu Dblplxxiaomingliuaaac}

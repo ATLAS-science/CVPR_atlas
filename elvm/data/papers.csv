@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Adaptive Memory Replay for Continual Learning,James Seale Smith; Lazar Valkov; Shaunak Halbe; Vyshnavi Gutta; Rogério Feris; Zsolt Kira; Leonid Karlinsky,,,elvm2024.txt
+1,2024,paper,Adapting the Segment Anything Model During Usage in Novel Situations,Robin Schön; Julian Lorenz; Katja Ludwig; Rainer Lienhart,,,elvm2024.txt
+1,2024,paper,PMAFusion: Projection-Based Multi-Modal Alignment for 3D Semantic Occupancy Prediction,Shiyao Li; Wenming Yang; Qingmin Liao,,,elvm2024.txt
+1,2024,paper,SAM-CLIP: Merging Vision Foundation Models towards Semantic and Spatial Understanding,Haoxiang Wang; Pavan Kumar Anasosalu Vasu; Fartash Faghri; Raviteja Vemulapalli; Mehrdad Farajtabar; Sachin Mehta; Mohammad Rastegari; Oncel Tuzel; Hadi Pouransari,,,elvm2024.txt
+1,2024,paper,QAttn: Efficient GPU Kernels for mixed-precision Vision Transformers,Piotr Kluska; Adrián Castelló; Florian Scheidegger; A. Cristiano I. Malossi; Enrique S. Quintana-Ortí,,,elvm2024.txt
+1,2024,paper,Efficient Transformer Adaptation with Soft Token Merging,Xin Yuan; Hongliang Fei; Jinoo Baek,,,elvm2024.txt
+1,2024,paper,HaLViT: Half of the Weights are Enough,Onur Can Koyun; Behçet Ugur Töreyin,,,elvm2024.txt
+1,2024,paper,Parameter Efficient Fine-tuning of Self-supervised ViTs without Catastrophic Forgetting,Reza Akbarian Bafghi; Nidhin Harilal; Claire Monteleoni; Maziar Raissi,,,elvm2024.txt
+1,2024,paper,EfficientViT-SAM: Accelerated Segment Anything Model Without Performance Loss,Zhuoyang Zhang; Han Cai; Song Han,,,elvm2024.txt
+1,2024,paper,Lowering PyTorch's Memory Consumption for Selective Differentiation,Samarth Bhatia; Felix Dangel,,,elvm2024.txt
+1,2024,paper,SimFreeze: Adaptively Freeze Vision Transformer Encoders with Token Similarity,Tianyi Shen; Chonghan Lee; Vijaykrishnan Narayanan,,,elvm2024.txt
+1,2024,paper,Layered Diffusion Model for One-Shot High Resolution Text-to-Image Synthesis,Emaad Khwaja; Abdullah Rashwan; Ting Chen; Oliver Wang; Suraj Kothawade; Yeqing Li,,,elvm2024.txt
+1,2024,paper,Unleash the Potential of CLIP for Video Highlight Detection,Donghoon Han; Seunghyeon Seo; Eunhwan Park; Seong-Uk Nam; Nojun Kwak,,,elvm2024.txt
+1,2024,paper,Opportunities for Post-Training Dynamic Layer Sparsity in Large Vision and Language Models,Jordan Dotzel; Carly Jiang; Mohamed Abdelfattah; Zhiru Zhang,,,elvm2024.txt
+1,2024,paper,On Speculative Decoding for Multimodal Large Language Models,Mukul Gagrani; Raghavv Goel; Wonseok Jeon; Junyoung Park; Mingu Lee; Christopher Lott,,,elvm2024.txt
+2,2025,paper,ViDROP: Video Dense Representation through Spatio-Temporal Sparsity,Sepehr Sameni; Simon Jenni; Paolo Favaro,,,elvm2025.txt
+2,2025,paper,Window Token Concatenation for Efficient Visual Large Language Models,Yifan Li; Wentao Bao; Botao Ye; Zhen Tan; Tianlong Chen; Huan Liu; Yu Kong,,,elvm2025.txt
+2,2025,paper,Prompt Categories Cluster for Weakly Supervised Semantic Segmentation,Wangyu Wu; Xianglin Qiu; Siqi Song; Zhenhong Chen; Xiaowei Huang; Fei Ma; Jimin Xiao,,,elvm2025.txt
+2,2025,paper,From Data to Design: Leveraging Frequency Statistics for Efficient Neural Network Architectures,Mustafa Munir; Guihong Li; Md Mostafijur Rahman; Alex Zhang; Radu Marculescu,,,elvm2025.txt
+2,2025,paper,Rethinking the Role of Spatial Mixing,George Cazenavette; Joel Julin; Simon Lucey,,,elvm2025.txt
+2,2025,paper,SmoothCache: A Universal Inference Acceleration Technique for Diffusion Transformers,Joseph Liu; Joshua Geddes; Ziyu Guo; Haomiao Jiang; Mahesh Kumar Nandwana,,,elvm2025.txt
+2,2025,paper,Efficient Image Generation with Variadic Attention Heads,Steven Walton; Ali Hassani; Xingqian Xu; Zhangyang Wang; Humphrey Shi,,,elvm2025.txt
+2,2025,paper,U-Shape Mamba: State Space Model for faster diffusion,Alex Ergasti; Filippo Botti; Tomaso Fontanini; Claudio Ferrari; Massimo Bertozzi; Andrea Prati,,,elvm2025.txt
+2,2025,paper,Dual Precision Quantization for Efficient and Accurate Deep Neural Networks Inference,Tomer Gafni; Asaf Karnieli; Yair Hanani,,,elvm2025.txt
+2,2025,paper,VisionCube: 3D-Aware Vision-Language Model for Multi-Step Spatial Reasoning,Feiyang Wang; Nan Luo; Wangyu Wu,,,elvm2025.txt
+2,2025,paper,Mix-QSAM: Mixed-Precision Quantization of the Segment Anything Model,Navin Ranjan; Andreas E. Savakis,,,elvm2025.txt
+2,2025,paper,Effectiveness of Max-Pooling for Fine-Tuning CLIP on Videos,Fatimah Zohra; Chen Zhao; Shuming Liu; Bernard Ghanem,,,elvm2025.txt
+2,2025,paper,Efficiently Mitigating Video Content Misalignment on Large Vision Model with Time-Series Data Alignment,Hanchen Xie; Rose Ma; Jiageng Zhu; Zheda Mai; Wael Abd-Almageed; Zubin Abraham,,,elvm2025.txt
+2,2025,paper,DEFT-VTON: Efficient Virtual Try-On with Consistent Generalised H-Transform,Xingzi Xu; Qi Li; Shuwen Qiu; Julien Han; Karim Bouyarmane,,,elvm2025.txt
+2,2025,paper,CARN: Complexity-Aware Routing Network for Efficient and Adaptive Inference,Rebati Raman Gaire; Arman Roohi,,,elvm2025.txt
+2,2025,paper,SimCache: Similarity Caching for Efficient VLM-based Scene Understanding,Surya Selvam; Ravi K. Rajendran; Murugan Sankaradas; Anand Raghunathan; Srimat T. Chakradhar,,,elvm2025.txt
+2,2025,paper,Distilling Normalizing Flows,Steven Walton; Valeriy Klyukin; Maksim Artemev; Denis Derkach; Nikita Orlov; Humphrey Shi,,,elvm2025.txt
+2,2025,paper,"Video, How Do Your Tokens Merge?",Sam Pollard; Michael Wray,,,elvm2025.txt

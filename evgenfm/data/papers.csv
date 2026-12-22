@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Diagnostic Benchmark and Iterative Inpainting for Layout-Guided Image Generation,Jaemin Cho; Linjie Li; Zhengyuan Yang; Zhe Gan; Lijuan Wang; Mohit Bansal,,,evgenfm2024.txt
+1,2024,paper,Evaluating and Improving Compositional Text-to-Visual Generation,Baiqi Li; Zhiqiu Lin; Deepak Pathak; Jiayao Li; Yixin Fei; Kewen Wu; Xide Xia; Pengchuan Zhang; Graham Neubig; Deva Ramanan,,,evgenfm2024.txt
+1,2024,paper,Evaluating Multimodal Large Language Models across Distribution Shifts and Augmentations,Aayush Atul Verma; Amir Saeidi; Shamanthak Hegde; Ajay Therala; Fenil Denish Bardoliya; Nagaraju Machavarapu; Shri Ajay Kumar Ravindhiran; Srija Malyala; Agneet Chatterjee; Yezhou Yang; Chitta Baral,,,evgenfm2024.txt
+1,2024,paper,Towards Quantitative Evaluation Metrics for Image Editing Approaches,Dana Cohen Hochberg; Oron Anschel; Alon Shoshan; Igor Kviatkovsky; Manoj Aggarwal; Gérard Guy Medioni,,,evgenfm2024.txt
+1,2024,paper,ReMOVE: A Reference-free Metric for Object Erasure,Aditya Chandrasekar; Goirik Chakrabarty; Jai Bardhan; Ramya Hebbalaguppe; Prathosh AP,,,evgenfm2024.txt
+2,2026,paper,DB-3DME: From Dataset to Benchmark for Human-aligned Automatic 3D Mesh Evaluation,Nanshan Jia; Zhenyu Zhao; Sui Huang; Jingshen Wang; Zeyu Zheng,,,evgenfm2026.txt
+2,2026,paper,ZCFD: A Depth-Aware Global Context and Hallucination Metric for Object Removal,Yoojeong Lee; Kibeom Hong,,,evgenfm2026.txt
+2,2026,paper,FAGER: Factually Grounded Evaluation and Refinement of Text-to-Image Models,Youngsun Lim; Cusuh Ham; Pin-Yu Chen; Deepti Ghadiyaram,,,evgenfm2026.txt

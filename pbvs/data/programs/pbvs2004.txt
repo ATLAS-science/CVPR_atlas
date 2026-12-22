@@ -1,0 +1,21 @@
+# PBVS 2004, held with CVPR 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Joint IEEE Workshop on Object Tracking and Classification Beyond the Visible Spectrum | Riad I. Hammoud {Riad I. Hammoud Dblpidxh}; Robert McMillan {Robert McMillan Dblpbhjxaghb}
+Classifier Swarms for Human Detection in Infrared Imagery | Yuri Owechko {Yuri Owechko Dblpgdxchjc}; Swarup Medasani {Swarup Medasani Dblpicxfdia}; Narayan Srinivasa {Narayan Srinivasa Dblpabxegij}
+Fusion of Visual and Thermal Signatures with Eyeglass Removal for Robust Face Recognition | Jingu Heo {Jingu Heo Dblpebxfaii}; Seong G. Kong {Seong G. Kong Dblphdxgaa}; Besma R. Abidi {Besma R. Abidi Dblpegxdbhi}; Mongi A. Abidi {Mongi A. Abidi Dblpcbxcdfg}
+Detection and Tracking of Moving Objects from Overlapping EO and IR Sensors | Jinman Kang {Jinman Kang Dblpidxgejd}; Kalpitkumar Gajera {Kalpitkumar Gajera Dblpiixbacha}; Isaac Cohen {Isaac Cohen Dblpdfxffhg}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Fusion of Visual and Ultrasonic Information for Environmental Modelling | Christopher Town {Christopher Town Dblpcexhhh}
+Pedestrian Detection and Tracking in Far Infrared Images | Masahiro Yasuno {Masahiro Yasuno Dblpbhjxaghi}; Noboru Yasuda {Noboru Yasuda Dblpbhjxagjd}; Masayoshi Aoki {Masayoshi Aoki Dblpabxejhh}
+Disparity Based Image Segmentation For Occupant Classification | Henry Kong {Henry Kong Dblpbhjxagic}; Qin Sun {Qin Sun Dblpcfxcij}; William A. Bauson {William A. Bauson Dblpbehxiibb}; Stephen J. Kiselewich {Stephen J. Kiselewich Dblpbhcxfafd}; Paul Ainslie {Paul Ainslie Dblpbhjxagij}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}
+Hyperspectral Target Detection Using Kernel Spectral Matched Filter | Heesung Kwon {Heesung Kwon Dblpbaxfjeg}; Nasser M. Nasrabadi {Nasser M. Nasrabadi Dblpefxeiie}
+Robust Background-Subtraction for Person Detection in Thermal Imagery | James W. Davis {James W. Davis Dblphcxfghj}; Vinay Sharma {Vinay Sharma Dblpjfxed}
+Face Recognition in the Dark | Andrea Selinger {Andrea Selinger Dblpsxandreasalgian}; Diego A. Socolinsky {Diego A. Socolinsky Dblpdgxcfid}
+Specular Reflection Removal for Human Detection under Aquatic Environment | Junxian Wang {Junxian Wang Dblpebxdcba}; How-Lung Eng {How-Lung Eng Dblpbbxbdef}; Alvin Harvey Kam {Alvin Harvey Kam Dblpgixigc}; Wei-Yun Yau {Wei-Yun Yau Dblpbfxgibj}
+Visual Tracking With Group Motion Approach | Ali Erkin Arslan {Ali Erkin Arslan Dblpbhjxagih}; Mübeccel Demirekler {Mübeccel Demirekler Dblpbgxefdj}
+An Efficient and Robust Human Classification Algorithm using Finite Frequencies Probing | Yang Ran {Yang Ran Dblpagxcice}; Isaac Weiss {Isaac Weiss Dblpecxgeba}; Qinfen Zheng {Qinfen Zheng Dblpdexbcgj}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Face Recognition in the Thermal Infrared Spectrum | Pradeep Buddharaju {Pradeep Buddharaju Dblphgxcbdj}; Ioannis T. Pavlidis {Ioannis T. Pavlidis Dblpdexdigj}; Ioannis A. Kakadiaris {Ioannis A. Kakadiaris Dblpcjxbaii}
+Implicit Calibration of a Remote Gaze Tracker | Xavier L. C. Brolly {Xavier L. C. Brolly Dblphaxcde}; Jeffrey B. Mulligan {Jeffrey B. Mulligan Dblpcjxbgj}
+Motion Detection Based on Local Variation of Spatiotemporal Texture | Longin Jan Latecki {Longin Jan Latecki Dblpeexbgdd}; Roland Miezianko {Roland Miezianko Dblpjaxfcgi}; Dragoljub Pokrajac {Dragoljub Pokrajac Dblphexefba}
+Moving Humans Detection Based on Multi-Modal Sensor Fusion | Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}; Xiaotao Zou {Xiaotao Zou Dblpedxbjah}

@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Semi-Stereo: A Universal Stereo Matching Framework for Imperfect Data via Semi-supervised Learning,Xin Yue; Zongqing Lu; Xiangru Lin; Wenjia Ren; Zhijing Shao; Haonan Hu; Yu Zhang; Qingmin Liao,,,mv3d2024.txt
+1,2024,paper,MonoSelfRecon: Purely Self-Supervised Explicit Generalizable 3D Reconstruction of Indoor Scenes from Monocular RGB Views,Runfa Li; Upal Mahbub; Vasudev Bhaskaran; Truong Q. Nguyen,,,mv3d2024.txt
+1,2024,paper,Lifting Multi-View Detection and Tracking to the Bird's Eye View,Torben Teepe; Philipp Wolters; Johannes Gilg; Fabian Herzog; Gerhard Rigoll,,,mv3d2024.txt
+1,2024,paper,3D Clothed Human Reconstruction from Sparse Multi-View Images,Jin Gyu Hong; Seung Young Noh; Hee Kyung Lee; Won-Sik Cheong; Ju Yong Chang,,,mv3d2024.txt
+1,2024,paper,SACReg: Scene-Agnostic Coordinate Regression for Visual Localization,Jérôme Revaud; Yohann Cabon; Romain Brégier; JongMin Lee; Philippe Weinzaepfel,,,mv3d2024.txt
+1,2024,paper,DepthVoting: A Few-Shot Point Cloud Classification Model Incorporating a Projection-Based Voting Mechanism,Yunhui Zhu; Jiajing Chen; Senem Velipasalar,,,mv3d2024.txt
+1,2024,paper,Cross-Modal Self-Training: Aligning Images and Pointclouds to learn Classification without Labels,Amaya Dharmasiri; Muzammal Naseer; Salman Khan; Fahad Shahbaz Khan,,,mv3d2024.txt
+1,2024,paper,MIMIC: Masked Image Modeling with Image Correspondences,Kalyani Marathe; Mahtab Bigverdi; Nishat Khan; Tuhin Kundu; Patrick Howe; Sharan Ranjit S; Anand Bhattad; Aniruddha Kembhavi; Linda G. Shapiro; Ranjay Krishna,,,mv3d2024.txt
+1,2024,paper,Selective Multi-View Deep Model for 3D Object Classification,Mona Saleh Alzahrani; Muhammad Usman; Saeed Anwar; Tarek Ahmed Helmy,,,mv3d2024.txt
+1,2024,paper,From 2D Portraits to 3D Realities: Advancing GAN Inversion for Enhanced Image Synthesis,Wonseok Oh; Youngjoo Jo,,,mv3d2024.txt
+1,2024,paper,DGBD: Depth Guided Branched Diffusion for Comprehensive Controllability in Multi-View Generation,Hovhannes Margaryan; Daniil Hayrapetyan; Wenyan Cong; Zhangyang Wang; Humphrey Shi,,,mv3d2024.txt
+1,2024,paper,2T-UNET: A Two-Tower UNet with Depth Clues for Robust Stereo Depth Estimation,Mansi Sharma; Rohit Choudhary; Rithvik Anil,,,mv3d2024.txt
+1,2024,paper,AgileGAN3D: Few-Shot 3D Portrait Stylization by Augmented Transfer Learning,Guoxian Song,,,mv3d2024.txt
+1,2024,paper,Color-cued Efficient Densification Method for 3D Gaussian Splatting,Sieun Kim; Kyungjin Lee; Youngki Lee,,,mv3d2024.txt
+1,2024,paper,PointOfView: A Multi-modal Network for Few-shot 3D Point Cloud Classification Fusing Point and Multi-view Image Features,Huantao Ren; Jiyang Wang; Minmin Yang; Senem Velipasalar,,,mv3d2024.txt
+1,2024,paper,OGRMPI: An Efficient Multiview Integrated Multiplane Image based on Occlusion Guided Residuals,Dae Yeol Lee; Guan-Ming Su; Peng Yin,,,mv3d2024.txt
+1,2024,paper,Sparse multi-view hand-object reconstruction for unseen environments,Yik Lung Pang; Changjae Oh; Andrea Cavallaro,,,mv3d2024.txt
+1,2024,paper,Depth-Regularized Optimization for 3D Gaussian Splatting in Few-Shot Images,Jaeyoung Chung; Jeongtaek Oh; Kyoung Mu Lee,,,mv3d2024.txt
+2,2026,paper,CylinderDepth: Cylindrical Spatial Attention for Multi-View Consistent Self-Supervised Surround Depth Estimation,Samer Abualhanud; Christian Grannemann; Max Mehltretter,,,mv3d2026.txt
+2,2026,paper,Leveraging Mamba and Attention for Robust Multi-View Pedestrian Tracking,Reef Alturki; Faegheh Sardari; Adrian Hilton; Jean-Yves Guillemaut,,,mv3d2026.txt
+2,2026,paper,Towards Minimal Focal Stack in Shape from Focus,Khurram Ashfaq; Muhammad Tariq Mahmood,,,mv3d2026.txt
+2,2026,paper,TerraSky3D: Multi-View Reconstructions of European Landmarks in 4K,Mattia D'Urso; Yuxi Hu; Christian Sormann; Mattia Rossi; Friedrich Fraundorfer,,,mv3d2026.txt
+2,2026,paper,SplatTree: Voxel-Based Multi-Resolution Decoding for Feed-Forward 3D Gaussian Generation,Ran Gong; Zhehong Ren; Tingyu Fan; Yueyu Hu; Yao Wang,,,mv3d2026.txt
+2,2026,paper,Scene-Agnostic Object-Centric Representation Learning for 3D Gaussian Splatting,Tsuheng Hsu; Guiyu Liu; Juho Kannala; Janne Heikkilä,,,mv3d2026.txt
+2,2026,paper,Real-time Gaussian Splatting with Progressive Block-based 3D Reconstruction,Pirazh Khorramshahi; Upal Mahbub; Mehul Arora; Adithya Reddy Nallabolu; Gokce Dane,,,mv3d2026.txt
+2,2026,paper,Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression,Dae Yeol Lee; Birendra Kathariya; Tsung-Wei Huang; Guan-Ming Su; Peng Yin,,,mv3d2026.txt
+2,2026,paper,F3G-Avatar : Face Focussed Full-body Gaussian Avatar,Willem Menu; Erkut Akdag; Pedro Quesado; Yasaman Kashefbahrami; Egor Bondarev,,,mv3d2026.txt
+2,2026,paper,Surf-NeRF: Surface Regularised Neural Radiance Fields,Jack Naylor; Viorela Ila; Donald G. Dansereau,,,mv3d2026.txt
+2,2026,paper,SymmFusion: Injecting Multi-View-Consistent Generative Priors into Symmetry-Guided Point Cloud Completion,Bhanu Pratap Paregi; Vaibhav Kumar,,,mv3d2026.txt
+2,2026,paper,LiveStre4m: Feed-Forward Live Streaming of Novel Views from Unposed Multi-View Video,Pedro Quesado; Erkut Akdag; Yasaman Kashefbahrami; Willem Menu; Egor Bondarev,,,mv3d2026.txt
+2,2026,paper,PAGaS: Pixel-Aligned 1DoF Gaussian Splatting for Depth Refinement,David Recasens; Robert Maier; Javier Civera; Tony Tung; Edmond Boyer,,,mv3d2026.txt
+2,2026,paper,SDFoam: Signed-Distance Foam for explicit surface reconstruction,Antonella Rech; Nicola Conci; Nicola Garau,,,mv3d2026.txt
+2,2026,paper,Benchmarking Stereo Geometry Estimation in the Wild,Jeff Tan; Nikhil Keetha; Yifei Liu; Shubham Tulsiani; Deva Ramanan,,,mv3d2026.txt
+2,2026,paper,Indoor Asset Detection in Large Scale 360deg Drone-Captured Imagery via 3D Gaussian Splatting,Monica Tang; Avideh Zakhor,,,mv3d2026.txt
+2,2026,paper,PointSplat: Efficient Geometry-Driven Pruning and Transformer Refinement for 3D Gaussian Splatting,Anh Thuan Tran; Jana Kosecka,,,mv3d2026.txt
+2,2026,paper,NGOcc: Normal-Guided 3D Occupancy Prediction with Observability-aware Time Fusion,Jufei Wang; Mingwei Wei; Tianheng Qiu; Hu Wei; Huasheng Ni; Xuan Huang,,,mv3d2026.txt
+2,2026,paper,DanceNet3D: A 3D Dance Dataset with Multi-View Videos and 3DGS Reconstructions,Shihang Wei; Mingjian Li; Ran Gong; Yueyu Hu; Yao Wang,,,mv3d2026.txt
+2,2026,paper,In Depth We Trust: Reliable Monocular Depth Supervision for Gaussian Splatting,Wenhui Xiao; Ethan Goan; Rodrigo Santa Cruz; David Ahmedt-Aristizabal; Olivier Salvado; Clinton Fookes; Leo Lebrat,,,mv3d2026.txt
+2,2026,paper,Reducing Closeup Frequency Artifacts for Level-of-Detail 3D Gaussian Splatting,Leonardo Zhou; Dayou Mao; Yuchen Lin; Ashkan Ebadi; Alexander Wong; Yuhao Chen,,,mv3d2026.txt

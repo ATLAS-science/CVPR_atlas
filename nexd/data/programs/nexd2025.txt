@@ -1,0 +1,7 @@
+# NeXD 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/NeXD (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+CACP: Context-Aware Copy-Paste to Enrich Image Content for Data Augmentation | Qiushi Guo {Qiushi Guo Dblpcfdxdgid}; Shaoxiang Wang {Shaoxiang Wang Dblpddbxfhaa}; Chun-Peng Chang {Chun-Peng Chang Dblpdhcxaeag}; Jason R. Rambach {Jason R. Rambach Dblpbjbxhhjj}
+Prototype-Guided Diffusion for Digital Pathology: Achieving Foundation Model Performance with Minimal Clinical Data | Ekaterina Redekop {Ekaterina Redekop Dblpcifxgdgf}; Mara Pleasure {Mara Pleasure Dblpddgxdega}; Vedrana Ivezic {Vedrana Ivezic Dblpdgexgicg}; Zichen Wang {Zichen Wang Dblpbbixdfhe}; Kimberly Flores {Kimberly Flores Dblpdfhxiehh}; Anthony Sisk {Anthony Sisk Dblpchcxjcfj}; William Speier {William Speier Dblpeixbabha}; Corey W. Arnold {Corey W. Arnold Dblpfixjcae}
+Why We Feel: Breaking Boundaries in Emotional Reasoning with Multimodal Large Language Models | Yuxiang Lin {Yuxiang Lin Dblpbcexahbh}; Jingdong Sun {Jingdong Sun Dblpajxibia}; Zhi-Qi Cheng {Zhi-Qi Cheng Dblpbiixbbjd}; Jue Wang {Jue Wang Dblpgjxdjd}; Haomin Liang {Haomin Liang Dblpeafxdijh}; Zebang Cheng {Zebang Cheng Dblpdedxcjbb}; Yifei Dong {Yifei Dong Dblpjixcdahyc}; Jun-Yan He {Jun-Yan He Dblpbhdxdheh}; Xiaojiang Peng {Xiaojiang Peng Dblpbddxgffg}; Xian-Sheng Hua {Xian-Sheng Hua Dblpfgxfiahyb}

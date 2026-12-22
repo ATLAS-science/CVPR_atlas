@@ -1,0 +1,9 @@
+# PRIV 2006, held with CVPR 2006
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Scrambling for Video Surveillance with Privacy | Frédéric Dufaux {Frédéric Dufaux Dblpbfxdbhc}; Touradj Ebrahimi {Touradj Ebrahimi Dblphcxgjgf}
+Model-Based Face De-Identification | Ralph Gross {Ralph Gross Dblpadxche}; Latanya Sweeney {Latanya Sweeney Dblpsxlatanyasweeney}; Fernando De la Torre {Fernando De la Torre Dblpdxfernandodelatorre}; Simon Baker {Simon Baker Dblpifxcfdj}
+Privacy & Security Issues Related to Match Scores | Pranab K. Mohanty {Pranab K. Mohanty Dblpbhcxhigi}; Sudeep Sarkar {Sudeep Sarkar Dblphcxdeha}; Rangachar Kasturi {Rangachar Kasturi Dblpkxrangacharkasturi}
+Securing Fingerprint Template: Fuzzy Vault with Helper Data | Umut Uludag {Umut Uludag Dblpffxiac}; Anil K. Jain {Anil K. Jain Dblpjxanilkjain}
+Cancellable Biometrics and Multispace Random Projections | Andrew Teoh Beng Jin {Andrew Teoh Beng Jin Dblptxandrewteohbengjin}

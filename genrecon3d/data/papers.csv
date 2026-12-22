@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,TFDM: Time-Variant Frequency-Based Point Cloud Diffusion with State Space Model,Jiaxu Liu; Li Li; Hubert P. H. Shum; Toby P. Breckon,,,genrecon3d2026.txt
+1,2026,paper,Action-guided generation of 3D functionality segmentation data,Jaime Corsetti; Francesco Giuliari; Davide Boscaini; Pedro Hermosilla; Andrea Pilzer; Guofeng Mei; Alexandros Delitzas; Francis Engelmann; Fabio Poiesi,,,genrecon3d2026.txt
+1,2026,paper,PersistGS: Differentiable Physics for Object Permanence in 4D Gaussian Splatting,Adrian Ramlal; John S. Zelek,,,genrecon3d2026.txt
+1,2026,paper,StaDy4D: Towards Complete 4D Static-Dynamic Reconstruction with SIGMA,Hao-Tang Tsui; Yu-Rou Tuan; Ethan Lai; Chen-Yu Wang,,,genrecon3d2026.txt
+1,2026,paper,"How to Spin an Object: First, Get the Shape Right",Rishabh Kabra; Drew A Hudson; Sjoerd van Steenkiste; Joao Carreira; Niloy J Mitra,,,genrecon3d2026.txt
+1,2026,paper,PCM-NeRF: Probabilistic Camera Modeling for Neural Radiance Fields under Pose Uncertainty,Shravan Venkatraman; Rakesh Raj Madavan; Pavan Kumar Sathya Venkatesh,,,genrecon3d2026.txt
+1,2026,paper,PhaseFlow4D: Physically Constrained 4D Beam Reconstruction via Feedback-Guided Latent Diffusion,Alexander Scheinker; Alexander Plastun; Peter Ostroumov,,,genrecon3d2026.txt
+1,2026,paper,SPiRF4Humans: Spatio-Temporal Point Cloud Refinement Framework for Humans,Nikhil Akalwadi; Jagadeesh Kalyanshetti; Vijayalaxmi Ashok Aralikatti; Shreyas Shurapali; Ramesh Ashok Tabib; Uma Mudenagudi,,,genrecon3d2026.txt

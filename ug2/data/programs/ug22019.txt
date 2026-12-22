@@ -1,0 +1,9 @@
+# UG2+ 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_UG2_Prize_Challenge (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+All-in-One Underwater Image Enhancement Using Domain-Adversarial Learning | Pritish M. Uplavikar {Pritish M. Uplavikar Dblpcebxjhhi}; Zhenyu Wu {Zhenyu Wu Dblpihxgfibyc}; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}
+Pyramid Convolutional Network for Single Image Deraining | Jing Zhao {Jing Zhao Dblpgjxfiicybb}; Jiyu Xie {Jiyu Xie Dblpccgxcedj}; Ruiqin Xiong {Ruiqin Xiong Dblpbcxgjai}; Siwei Ma {Siwei Ma Dblpeaxfeac}; Tiejun Huang {Tiejun Huang Dblphxtiejunhuang}; Wen Gao {Wen Gao Dblpgxwengao}
+Depth Image Quality Assessment for View Synthesis Based on Weighted Edge Similarity | Leida Li {Leida Li Dblpjcxggda}; Xi Chen {Xi Chen Dblpbgxdcid}; Yu Zhou {Yu Zhou Dblpdgxchciyj}; Jinjian Wu {Jinjian Wu Dblpabxiafg}; Guangming Shi {Guangming Shi Dblpjhxdhec}
+Density-Adaptive Sampling for Heterogeneous Point Cloud Object Segmentation in Autonomous Vehicle Applications | Hasan Asy'ari Arief {Hasan Asy'ari Arief Dblpccexeabe}; Mansur Arief {Mansur Arief Dblpccaxdedi}; Manoj Bhat {Manoj Bhat Dblpbfcxdihd}; Ulf Geir Indahl {Ulf Geir Indahl Dblpgdxbbabg}; Håvard Tveite {Håvard Tveite Dblpedxfjf}; Ding Zhao {Ding Zhao Dblpbdfxhcac}
+Preselection Based Subjective Preference Evaluation for the Quality of Underwater Images | Miao Yang {Miao Yang Dblpbdxhfef}; Yixiang Du {Yixiang Du Dblpceixhccj}; Yue Huang {Yue Huang Dblpeixccaj}; Hantao Liu {Hantao Liu Dblpibxfjdb}; Zhiqiang Wei {Zhiqiang Wei Dblpidxhieyc}; Jintong Hu {Jintong Hu Dblpceixhbcj}; Ke Hu {Ke Hu Dblpcexgice}; Zhibin Sheng {Zhibin Sheng Dblpcfaxffbh}

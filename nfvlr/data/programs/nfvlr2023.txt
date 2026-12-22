@@ -1,0 +1,8 @@
+# NFVLR 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/NFVLR (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning CLIP Guided Visual-Text Fusion Transformer for Video-based Pedestrian Attribute Recognition | Jun Zhu {Jun Zhu Dblpfaxcgeeyb}; Jiandong Jin {Jiandong Jin Dblpcfexgdch}; Zihan Yang {Zihan Yang Dblpcdaxigia}; Xiaohao Wu {Xiaohao Wu Dblpcahxcacf}; Xiao Wang {Xiao Wang Dblpejxghybe}
+Causalainer: Causal Explainer for Automatic Video Summarization | Jia-Hong Huang {Jia-Hong Huang Dblpccxbaajh}; Chao-Han Huck Yang {Chao-Han Huck Yang Dblpcdaxeabc}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}; Min-Hung Chen {Min-Hung Chen Dblpaexgdaf}; Marcel Worring {Marcel Worring Dblpdfxegbd}
+Is Multimodal Vision Supervision Beneficial to Language? | Avinash Madasu {Avinash Madasu Dblpcebxfbfd}; Vasudev Lal {Vasudev Lal Dblpcjaxgjhi}
+Abstract Visual Reasoning Enabled by Language | Giacomo Camposampiero {Giacomo Camposampiero Dblpddaxdfgi}; Loïc Houmard {Loïc Houmard Dblpddaxdebc}; Benjamin Estermann {Benjamin Estermann Dblpchhxfade}; Joël Mathys {Joël Mathys Dblpddexcdfb}; Roger Wattenhofer {Roger Wattenhofer Dblpwxrogerwattenhofer}

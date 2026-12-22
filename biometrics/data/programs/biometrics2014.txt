@@ -1,0 +1,21 @@
+# Biometrics 2014, held with CVPR 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W1 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Hallucinating the Full Face from the Periocular Region via Dimensionally Weighted K-SVD | Felix Juefei-Xu {Felix Juefei-Xu Dblpdfxbbbad}; Dipan K. Pal {Dipan K. Pal Dblpbeixbaaf}; Marios Savvides {Marios Savvides Dblpbdxdhjd}
+Improving 3D Face Details Based on Normal Map of Hetero-source Images | Chang Yang {Chang Yang Dblphexfdeh}; Jiansheng Chen {Jiansheng Chen Dblpihxche}; Nan Su {Nan Su Dblphgxdehc}; Guangda Su {Guangda Su Dblpfexbecb}
+Globality-Locality Preserving Projections for Biometric Data Dimensionality Reduction | Sheng Huang {Sheng Huang Dblpfgxgfifyb}; Ahmed M. Elgammal {Ahmed M. Elgammal Dblpexahmedmelgammal}; Luwen Huangfu {Luwen Huangfu Dblpbbjxdhge}; Dan Yang {Dan Yang Dblpedxdabeyb}; Xiaohong Zhang {Xiaohong Zhang Dblpjbxcjijyc}
+Robust Low-Rank Regularized Regression for Face Recognition with Occlusion | Jianjun Qian {Jianjun Qian Dblpadxdcij}; Jian Yang {Jian Yang Dblpyxjianyangd}; Fanglong Zhang {Fanglong Zhang Dblpbffxdccb}; Zhouchen Lin {Zhouchen Lin Dblplxzhouchenlin}
+Natural vs Artificial Face Classification Using Uniform Local Directional Patterns and Wavelet Uniform Local Directional Patterns | Darryl D'Souza {Darryl D'Souza Dblpjjxbajei}; Roman V. Yampolskiy {Roman V. Yampolskiy Dblpcfxbjgf}
+Landmark Based Facial Component Reconstruction for Recognition across Pose | Gee-Sern Hsu {Gee-Sern Jison Hsu Dblpgexdged}; Hsiao-Chia Peng {Hsiao-Chia Peng Dblpjexjjjb}; Kai-Hsiang Chang {Kai-Hsiang Chang Dblpigxjcjj}
+Effect of Pupil Dilation and Constriction on the Distribution of Bit Errors within the Iris | Inmaculada Tomeo-Reyes {Inmaculada Tomeo-Reyes Dblpbfhxhggd}; Vinod Chandran {Vinod Chandran Dblpaixejdb}
+Optimization of Iris Codes for Improved Recognition | Nitin K. Mahadeo {Nitin K. Mahadeo Dblpfexhiac}; Andrew P. Paplinski {Andrew P. Paplinski Dblppxappaplinski}; Sid Ray {Sid Ray Dblpcfxhaaj}
+Reliable Posterior Probability Estimation for Streaming Face Recognition | Abhijit Bendale {Abhijit Bendale Dblpcaxbaibh}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Learning Minutiae Neighborhoods: A New Binary Representation for Matching Fingerprints | Akhil Vij {Akhil Vij Dblpbbhxicbi}; Anoop M. Namboodiri {Anoop M. Namboodiri Dblpbgxbed}
+Performance Improvement of Phase-Based Correspondence Matching for Palmprint Recognition | Vincent Roux {Vincent Roux Dblpbfixfhij}; Shoichiro Aoyama {Shoichiro Aoyama Dblpbcixebgg}; Koichi Ito {Koichi Ito Dblpdbxceedyb}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+A Robust Approach for Singular Point Extraction Based on Complex Polynomial Model | Jin Qi {Jin Qi Dblpgcxchae}; Suxing Liu {Suxing Liu Dblpfjxhaig}
+Secure Fingerprint Matching with Generic Local Structures | Matthew Morse {Matthew Morse Dblpbfixfhhd}; Jesse Hartloff {Jesse Hartloff Dblpbedxciba}; Thomas Effland {Thomas Effland Dblpbfixfiaa}; Jim Schuler {Jim Schuler Dblpbfixfhfe}; Jennifer Cordaro {Jennifer Cordaro Dblpbfixficg}; Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf}; Atri Rudra {Atri Rudra Dblpaexejia}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+The Value of Multiple Viewpoints in Gesture-Based User Authentication | Jonathan Wu {Jonathan Wu Dblpbcdxfgjcyc}; Janusz Konrad {Janusz Konrad Dblpbhxcdib}; Prakash Ishwar {Prakash Ishwar Dblpgbxfgdh}
+Context-Aware Active Authentication Using Smartphone Accelerometer Measurements | Abena Primo {Abena Primo Dblpbfixfiea}; Vir V. Phoha {Vir V. Phoha Dblpbixfgjf}; Rajesh Kumar {Rajesh Kumar Dblpdaxfgiiybg}; Abdul Serwadda {Abdul Serwadda Dblpecxihdd}
+Can We Use Second Minor Finger Knuckle Patterns to Identify Humans? | Ajay Kumar {Ajay Kumar Dblpifxeghayb}; Zhihuan Xu {Zhihuan Xu Dblpbfixfhjb}
+Face Biometrics Under Spoofing Attacks: Vulnerabilities, Countermeasures, Open Issues, and Research Directions | Abdenour Hadid {Abdenour Hadid Dblpcjxchgf}

@@ -1,0 +1,19 @@
+# Robust Features 2016, held with CVPR 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W24 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fast Image Gradients Using Binary Feature Convolutions | Pierre-Luc St-Charles {Pierre-Luc St-Charles Dblpbehxchfc}; Guillaume-Alexandre Bilodeau {Guillaume-Alexandre Bilodeau Dblpjaxcafe}; Robert Bergevin {Robert Bergevin Dblpihxbada}
+Texture Complexity Based Redundant Regions Ranking for Object Proposal | Wei Ke {Wei Ke Dblpfcxhfggyd}; Tianliang Zhang {Tianliang Zhang Dblpbjaxhdghyd}; Jie Chen {Jie Chen Dblpjcxgcijyb}; Fang Wan {Fang Wan Dblpabxiefyb}; Qixiang Ye {Qixiang Ye Dblpagxeddf}; Zhenjun Han {Zhenjun Han Dblpbbxcjdi}
+Deeply Exploit Depth Information for Object Detection | Saihui Hou {Saihui Hou Dblpbiaxfgeg}; Zilei Wang {Zilei Wang Dblpejxbihi}; Feng Wu {Feng Wu Dblpcfxdjhcyb}
+Efficient Deep Feature Learning and Extraction via StochasticNets | Mohammad Javad Shafiee {Mohammad Javad Shafiee Dblpdbxiiec}; Parthipan Siva {Parthipan Siva Dblpihxecbi}; Paul W. Fieguth {Paul W. Fieguth Dblpfxpwfieguth}; Alexander Wong {Alexander Wong Dblpfcxeeab}
+Embedding Sequential Information into Spatiotemporal Features for Action Recognition | Yuancheng Ye {Yuancheng Ye Dblpbgfxjfjg}; Yingli Tian {Yingli Tian Dblpfexicfa}
+Learning Discriminative Features with Class Encoder | Hailin Shi {Hailin Shi Dblpbhcxbbbc}; Xiangyu Zhu {Xiangyu Zhu Dblpbjxbaagfyb}; Zhen Lei {Zhen Lei Dblpffxbbcyb}; Shengcai Liao {Shengcai Liao Dblpbgxidbd}; Stan Z. Li {Stan Z. Li Dblplxstanzli}
+Do We Need Binary Features for 3D Reconstruction? | Bin Fan {Bin Fan Dblpgaxbafyb}; Qingqun Kong {Qingqun Kong Dblpbccxejcb}; Wei Sui {Wei Sui Dblpbdgxffhc}; Zhiheng Wang {Zhiheng Wang Dblpdexiehi}; Xinchao Wang {Xinchao Wang Dblpcdxiabf}; Shiming Xiang {Shiming Xiang Dblpibxgfhf}; Chunhong Pan {Chunhong Pan Dblpcgxdiba}; Pascal Fua {Pascal Fua Dblpfxpfua}
+Deep Features or Not: Temperature and Time Prediction in Outdoor Scenes | Anna Volokitin {Anna Volokitin Dblpbjaxbghh}; Radu Timofte {Radu Timofte Dblpcexigbg}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Euclidean and Hamming Embedding for Image Patch Description with Convolutional Networks | Zishun Liu {Zishun Liu Dblpbfexacbjyd}; Zhenxi Li {Zhenxi Li Dblpbjbxjdie}; Juyong Zhang {Juyong Zhang Dblpdixfbcf}; Ligang Liu {Ligang Liu Dblpahxbidayb}
+Robust 2DPCA and Its Application | Qianqian Wang {Qianqian Wang Dblpbbixghdfyb}; Quanxue Gao {Quanxue Gao Dblpgdxiae}
+Background Subtraction Using Local SVD Binary Pattern | Lili Guo {Lili Guo Dblpejxgeif}; Dan Xu {Dan Xu Dblpbgxdicdyb}; Zhenping Qiang {Zhenping Qiang Dblpbicxjbeb}
+Generating Discriminative Object Proposals via Submodular Ranking | Yangmuzi Zhang {Yangmuzi Zhang Dblpbddxhcjg}; Zhuolin Jiang {Zhuolin Jiang Dblpicxbbga}; Xi Chen {Xi Chen Dblpbgxdcidybg}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Improving Gradient Histogram Based Descriptors for Pedestrian Detection in Datasets with Large Variations | Prashanth Balasubramanian {Prashanth Balasubramanian Dblpbgbxajcb}; Sarthak Pathak {Sarthak Pathak Dblpbjbxcefa}; Anurag Mittal {Anurag Mittal Dblpfjxggbe}
+Unsupervised Robust Feature-Based Partition Ensembling to Discover Categories | Roberto Javier López-Sastre {Roberto Javier López-Sastre Dblpcixggjg}
+The Best of BothWorlds: Combining Data-Independent and Data-Driven Approaches for Action Recognition | Zhen-Zhong Lan {Zhen-Zhong Lan Dblpchxdhia}; Shoou-I Yu {Shoou-I Yu Dblpcdxheec}; Dezhong Yao {Dezhong Yao Dblpjdxfgddyc}; Ming Lin {Ming Lin Dblpfexdcigyc}; Bhiksha Raj {Bhiksha Raj Dblpgaxdjjg}; Alexander G. Hauptmann {Alexander G. Hauptmann Dblphxalexanderghauptmann}

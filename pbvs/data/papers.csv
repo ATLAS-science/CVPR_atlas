@@ -1,0 +1,379 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Joint IEEE Workshop on Object Tracking and Classification Beyond the Visible Spectrum,Riad I. Hammoud; Robert McMillan,,,pbvs2004.txt
+1,2004,paper,Classifier Swarms for Human Detection in Infrared Imagery,Yuri Owechko; Swarup Medasani; Narayan Srinivasa,,,pbvs2004.txt
+1,2004,paper,Fusion of Visual and Thermal Signatures with Eyeglass Removal for Robust Face Recognition,Jingu Heo; Seong G. Kong; Besma R. Abidi; Mongi A. Abidi,,,pbvs2004.txt
+1,2004,paper,Detection and Tracking of Moving Objects from Overlapping EO and IR Sensors,Jinman Kang; Kalpitkumar Gajera; Isaac Cohen; Gérard G. Medioni,,,pbvs2004.txt
+1,2004,paper,Fusion of Visual and Ultrasonic Information for Environmental Modelling,Christopher Town,,,pbvs2004.txt
+1,2004,paper,Pedestrian Detection and Tracking in Far Infrared Images,Masahiro Yasuno; Noboru Yasuda; Masayoshi Aoki,,,pbvs2004.txt
+1,2004,paper,Disparity Based Image Segmentation For Occupant Classification,Henry Kong; Qin Sun; William A. Bauson; Stephen J. Kiselewich; Paul Ainslie; Riad I. Hammoud,,,pbvs2004.txt
+1,2004,paper,Hyperspectral Target Detection Using Kernel Spectral Matched Filter,Heesung Kwon; Nasser M. Nasrabadi,,,pbvs2004.txt
+1,2004,paper,Robust Background-Subtraction for Person Detection in Thermal Imagery,James W. Davis; Vinay Sharma,,,pbvs2004.txt
+1,2004,paper,Face Recognition in the Dark,Andrea Selinger; Diego A. Socolinsky,,,pbvs2004.txt
+1,2004,paper,Specular Reflection Removal for Human Detection under Aquatic Environment,Junxian Wang; How-Lung Eng; Alvin Harvey Kam; Wei-Yun Yau,,,pbvs2004.txt
+1,2004,paper,Visual Tracking With Group Motion Approach,Ali Erkin Arslan; Mübeccel Demirekler,,,pbvs2004.txt
+1,2004,paper,An Efficient and Robust Human Classification Algorithm using Finite Frequencies Probing,Yang Ran; Isaac Weiss; Qinfen Zheng; Larry S. Davis,,,pbvs2004.txt
+1,2004,paper,Face Recognition in the Thermal Infrared Spectrum,Pradeep Buddharaju; Ioannis T. Pavlidis; Ioannis A. Kakadiaris,,,pbvs2004.txt
+1,2004,paper,Implicit Calibration of a Remote Gaze Tracker,Xavier L. C. Brolly; Jeffrey B. Mulligan,,,pbvs2004.txt
+1,2004,paper,Motion Detection Based on Local Variation of Spatiotemporal Texture,Longin Jan Latecki; Roland Miezianko; Dragoljub Pokrajac,,,pbvs2004.txt
+1,2004,paper,Moving Humans Detection Based on Multi-Modal Sensor Fusion,Bir Bhanu; Xiaotao Zou,,,pbvs2004.txt
+2,2005,paper,Model-based validation approaches and matching techniques for automotive vision based pedestrian detection,Alberto Broggi; Alessandra Fascioli; Paolo Grisleri; Thorsten Graf; Marc-Michael Meinecke,,,pbvs2005.txt
+2,2005,paper,"A Combinational Approach to the Fusion, De-noising and Enhancement of Dual-Energy X-Ray Luggage Images",ZhiYu Chen; Yue Zheng; Besma R. Abidi; David L. Page; Mongi A. Abidi,,,pbvs2005.txt
+2,2005,paper,Multiperspective Thermal IR and Video Arrays for 3D Body Tracking and Driver Activity Analysis,Shinko Y. Cheng; Sangho Park; Mohan M. Trivedi,,,pbvs2005.txt
+2,2005,paper,Tracking Humans using Multi-modal Fusion,Xiaotao Zou; Bir Bhanu,,,pbvs2005.txt
+2,2005,paper,Improved Likelihood Function in Particle-based IR Eye Tracking,Dan Witzner Hansen; Ronald Satria; Jakob Sorensen; Riad I. Hammoud,,,pbvs2005.txt
+2,2005,paper,Kernel Matched Signal Detectors for Hyperspectral Target Detection,Heesung Kwon; Nasser M. Nasrabadi,,,pbvs2005.txt
+2,2005,paper,Spaceborne Traffic Monitoring with Dual Channel Synthetic Aperture Radar Theory and Experiments,Stefan Hinz; Franz J. Meyer; Andreas Laika; Richard Bamler,,,pbvs2005.txt
+2,2005,paper,Comparative Image Fusion Analysais,Firooz Sadjadi,,,pbvs2005.txt
+2,2005,paper,Performance Evaluation of Face Recognition using Visual and Thermal Imagery with Advanced Correlation Filters,Jingu Heo; Marios Savvides; B. V. K. Vijaya Kumar,,,pbvs2005.txt
+2,2005,paper,Integrating LDV Audio and IR Video for Remote Multimodal Surveillance,Zhigang Zhu; Weihong Li; George Wolberg,,,pbvs2005.txt
+2,2005,paper,Fusion-Based Background-Subtraction using Contour Saliency,James W. Davis; Vinay Sharma,,,pbvs2005.txt
+2,2005,paper,Background Estimation under Rapid Gain Change in Thermal Imagery,Hulya Yalcin; Robert T. Collins; Martial Hebert,,,pbvs2005.txt
+2,2005,paper,Layered Representation for Pedestrian Detection and Tracking in Infrared Imagery,Congxia Dai; Yunfei Zheng; Xin Li,,,pbvs2005.txt
+2,2005,paper,Automatic Feature Localization in Thermal Images for Facial Expression Recognition,Leonardo Trujillo; Gustavo Olague; Riad I. Hammoud; Benjamín Hernández,,,pbvs2005.txt
+2,2005,paper,Human Recognition Based on Face Profiles in Video,Xiaoli Zhou; Bir Bhanu,,,pbvs2005.txt
+2,2005,paper,Stereo Vision-based approaches for Pedestrian Detection,Massimo Bertozzi; E. Binelli; Alberto Broggi; Michael S. Del Rose,,,pbvs2005.txt
+2,2005,paper,Human Activity Recognition in Thermal Infrared Imagery,Ju Han; Bir Bhanu,,,pbvs2005.txt
+2,2005,paper,Multi-View Classifier Swarms for Pedestrian Detection and Tracking,Payam Saisan; Swarup Medasani; Yuri Owechko,,,pbvs2005.txt
+2,2005,paper,Multi-Frame Moving Object Track Matching Based on an Incremental Major Color Spectrum Histogram Matching Algorithm,Massimo Piccardi; Eric Dahai Cheng,,,pbvs2005.txt
+2,2005,paper,Background Modelling in Infrared and Visible Spectrum Video for People Tracking,Ciarán Ó Conaire; Eddie Cooke; Noel E. O'Connor; Noel Murphy; Alan F. Smeaton,,,pbvs2005.txt
+3,2006,paper,A Sequential Vehicle Classifier for Infrared Video using Multinomial Pattern Matching,Mark W. Koch; Kevin T. Malone,,,pbvs2006.txt
+3,2006,paper,Multi-Sensory Face Biometric Fusion (for Personal Identification),Ognjen Arandjelovic; Riad I. Hammoud,,,pbvs2006.txt
+3,2006,paper,Multiresolution Approach for Non-Contact Measurements of Arterial Pulse using Thermal Imaging,Sergey Y. Chekmenev; Aly A. Farag; Edward A. Essock,,,pbvs2006.txt
+3,2006,paper,3D Target Scale Estimation and Motion Segmentation for Size Preserving Tracking in PTZ Video,Yi Yao; Besma R. Abidi; Mongi A. Abidi,,,pbvs2006.txt
+3,2006,paper,Robust Moving Object Detection at Distance in the Visible Spectrum and Beyond Using A Moving Camera,Yan Zhang; Stephen J. Kiselewich; William A. Bauson; Riad I. Hammoud,,,pbvs2006.txt
+3,2006,paper,A Class of Detection Filters for Targets and Anomalies in Multispectral / Hyperspectral Imagery,Stefan A. Robila,,,pbvs2006.txt
+3,2006,paper,Moving Object Localization in Thermal Imagery by Forward-backward MHI,Zhaozheng Yin; Robert T. Collins,,,pbvs2006.txt
+3,2006,paper,Coalitional Tracking in Facial Infrared Imaging and Beyond,Jonathan Dowdall; Ioannis T. Pavlidis; Panagiotis Tsiamyrtzis,,,pbvs2006.txt
+3,2006,paper,A Robust Video Object Tracking by Using Active Contours,Mohand Saïd Allili; Djemel Ziou,,,pbvs2006.txt
+3,2006,paper,Robust Multi-Pedestrian Tracking in Thermal-Visible Surveillance Videos,Alex Leykin; Riad I. Hammoud,,,pbvs2006.txt
+3,2006,paper,Robust Video-Based Surveillance by Integrating Target Detection with Tracking,Junxian Wang; George Bebis; Ronald Miller,,,pbvs2006.txt
+3,2006,paper,A Comparative Study of Boosted and Adaptive Particle Filters for Affine-Invariant Target Detection and Tracking,Guoliang Fan; Vijay Venkataraman; Li Tang; Joseph P. Havlicek,,,pbvs2006.txt
+3,2006,paper,Feature-level Fusion for Object Segmentation using Mutual Information,Vinay Sharma; James W. Davis,,,pbvs2006.txt
+3,2006,paper,Invariant Object Material Identification via Discriminant Learning on Absorption Features,Zhouyu Fu; Antonio Robles-Kelly; Robby T. Tan; Terry Caelli,,,pbvs2006.txt
+3,2006,paper,Invariants of Passive Infrared Polarization Transformations,Firooz Sadjadi,,,pbvs2006.txt
+3,2006,paper,An adaptive clustering for multiple object tracking in sequences in and beyond the visible spectrum,Séverine Dubuisson,,,pbvs2006.txt
+4,2007,paper,Thermal Imaging of the Superficial Temporal Artery: An Arterial Pulse Recovery Model,Sergey Y. Chekmenev; Aly A. Farag; Edward A. Essock,,,pbvs2007.txt
+4,2007,paper,Thermal-Visible Video Fusion for Moving Target Tracking and Pedestrian Classification,Alex Leykin; Yang Ran; Riad I. Hammoud,,,pbvs2007.txt
+4,2007,paper,Non-linear IR Scene Prediction for Range Video Surveillance,Mehmet Celenk; James Graham; Kai-Jen Cheng,,,pbvs2007.txt
+4,2007,paper,A Bayesian algorithm for tracking multiple moving objects in outdoor surveillance video,Manjunath Narayana; Donna Haverkamp,,,pbvs2007.txt
+4,2007,paper,Moving Object Detection on a Runway Prior to Landing Using an Onboard Infrared Camera,Cheng-Hua Pai; Yuping Lin; Gérard G. Medioni; Ray Rida Hamza,,,pbvs2007.txt
+4,2007,paper,Detector adaptation by maximising agreement between independent data sources,Ciarán Ó Conaire; Noel E. O'Connor; Alan F. Smeaton,,,pbvs2007.txt
+4,2007,paper,Object of Interest segmentation and Tracking by Using Feature Selection and Active Contours,Mohand Saïd Allili; Djemel Ziou,,,pbvs2007.txt
+4,2007,paper,Application of the Reeb Graph Technique to Vehicle Occupant's Head Detection in Low-resolution Range Images,Pandu Ranga Rao Devarakota; Marta Castillo-Franco; Romuald Ginhoux; Bruno Mirbach; Björn E. Ottersten,,,pbvs2007.txt
+4,2007,paper,Generative Graphical Models for Maneuvering Object Tracking and Dynamics Analysis,Xin Fan; Guoliang Fan,,,pbvs2007.txt
+4,2007,paper,Pedestrian Detection in Infrared Images based on Local Shape Features,Li Zhang; Bo Wu; Ram Nevatia,,,pbvs2007.txt
+4,2007,paper,Robust Occlusion Handling in Object Tracking,Jiyan Pan; Bo Hu,,,pbvs2007.txt
+4,2007,paper,A New Method for Object Tracking Based on Regions Instead of Contours,Nicolás Amézquita Gómez; René Alquézar; Francesc Serratosa,,,pbvs2007.txt
+4,2007,paper,Target Tracking with Online Feature Selection in FLIR Imagery,Vijay Venkataraman; Guoliang Fan; Xin Fan,,,pbvs2007.txt
+4,2007,paper,Extraction of surface normal and index of refraction using a pair of passive infrared polarimetric sensors,Firooz Sadjadi; Farzad Sadjadi,,,pbvs2007.txt
+4,2007,paper,Modulation Domain Template Tracking,Chuong T. Nguyen; Joseph P. Havlicek; Mark B. Yeary,,,pbvs2007.txt
+4,2007,paper,Learning Object Material Categories via Pairwise Discriminant Analysis,Zhouyu Fu; Antonio Robles-Kelly,,,pbvs2007.txt
+4,2007,paper,Part-based Face Recognition Using Near Infrared Images,Ke Pan; Shengcai Liao; Zhijian Zhang; Stan Z. Li; Peiren Zhang,,,pbvs2007.txt
+5,2008,paper,Multispectral visible and infrared imaging for face recognition,Hong Chang; Andreas F. Koschan; Mongi A. Abidi; Seong G. Kong; Chang-Hee Won,,,pbvs2008.txt
+5,2008,paper,Detection and velocity estimation of moving vehicles in high-resolution spaceborne synthetic aperture radar data,Stefan Hinz; Diana Weihing; Steffen Suchandt; Richard Bamler,,,pbvs2008.txt
+5,2008,paper,People detection in low resolution infrared videos,Roland Miezianko; Dragoljub Pokrajac,,,pbvs2008.txt
+5,2008,paper,Fuzzy foreground detection for infrared videos,Fida El Baf; Thierry Bouwmans; Bertrand Vachon,,,pbvs2008.txt
+5,2008,paper,6-DOF pose estimation from single Ultrasound image using 3D IP models,Bo Zheng; Ryoichi Ishikawa; Takeshi Oishi; Jun Takamatsu; Katsushi Ikeuchi,,,pbvs2008.txt
+5,2008,paper,Real-time estimation of human attention field in LWIR and color surveillance videos,Alex Leykin; Riad I. Hammoud,,,pbvs2008.txt
+5,2008,paper,Dealing with occlusion in a probabilistic object tracking method,Nicolás Amézquita Gómez; René Alquézar; Francesc Serratosa,,,pbvs2008.txt
+5,2008,paper,Real-time human detection in urban scenes: Local descriptors and classifiers selection with AdaBoost-like algorithms,Julien Begard; Nicolas Allezard; Patrick Sayd,,,pbvs2008.txt
+5,2008,paper,Integrated target tracking and recognition via joint appearance-motion generative models,Vijay Venkataraman; Xin Fan; Guoliang Fan,,,pbvs2008.txt
+5,2008,paper,Detection of buried objects using GPR change detection in polarimetric Huynen spaces,Firooz Sadjadi; Anders Sullivan; Guillermo C. Gaunaurd,,,pbvs2008.txt
+6,2009,paper,The HFB Face Database for Heterogeneous Face Biometrics research,Stan Z. Li; Zhen Lei; Meng Ao,,,pbvs2009.txt
+6,2009,paper,Object recognition in 3D lidar data with recurrent neural network,Danil V. Prokhorov,,,pbvs2009.txt
+6,2009,paper,Fusion of a camera and a laser range sensor for vehicle recognition,S. Mohottala; Shintaro Ono; Masataka Kagesawa; Katsushi Ikeuchi,,,pbvs2009.txt
+6,2009,paper,Vehicle matching and recognition under large variations of pose and illumination,Tingbo Hou; Sen Wang; Hong Qin,,,pbvs2009.txt
+6,2009,paper,Feature based person detection beyond the visible spectrum,Kai Jüngling; Michael Arens,,,pbvs2009.txt
+6,2009,paper,Pedestrian association and localization in monocular FIR video sequence,Mayank Bansal; Shunguang Wu; Jayan Eledath,,,pbvs2009.txt
+6,2009,paper,Appearance learning by adaptive Kalman filters for FLIR tracking,Vijay Venkataraman; Guoliang Fan; Xin Fan; Joseph P. Havlicek,,,pbvs2009.txt
+6,2009,paper,Dual domain auxiliary particle filter with integrated target signature update,Colin M. Johnston; Nick A. Mould; Joseph P. Havlicek; Guoliang Fan,,,pbvs2009.txt
+6,2009,paper,Fuzzy statistical modeling of dynamic backgrounds for moving object detection in infrared videos,Fida El Baf; Thierry Bouwmans; Bertrand Vachon,,,pbvs2009.txt
+6,2009,paper,Background subtraction in varying illuminations using an ensemble based on an enlarged feature set,Brendan Klare; Sudeep Sarkar,,,pbvs2009.txt
+6,2009,paper,Robust real-time 3D modeling of static scenes using solely a Time-of-Flight sensor,Johannes Feulner; Jochen Penne; Eva N. K. Kollorz; Joachim Hornegger,,,pbvs2009.txt
+6,2009,paper,A rapidly deployable virtual presence extended defense system,Mark W. Koch; Casey Giron; Hung D. Nguyen,,,pbvs2009.txt
+6,2009,paper,Geometric Sequence (GS) imaging with Bayesian smoothing for optical and capacitive imaging sensors,Kuntal Sengupta; Fatih Porikli,,,pbvs2009.txt
+6,2009,paper,A smart sensor with hyperspectral/range fovea and panoramic peripheral view,Tao Wang; Zhigang Zhu; Harvey E. Rhody,,,pbvs2009.txt
+6,2009,paper,A machine learning approach for material detection in hyperspectral images,Raphaël Marée; Benjamin Stevens; Pierre Geurts; Y. Guern; P. Mack,,,pbvs2009.txt
+6,2009,paper,An affine Invariant hyperspectral texture descriptor based upon heavy-tailed distributions and fourier analysis,Pattaraporn Khuwuthyakorn; Antonio Robles-Kelly; Jun Zhou,,,pbvs2009.txt
+7,2010,paper,"Extraction of the superficial facial vasculature, vital signs waveforms and rates using thermal imaging",Travis R. Gault; N. Blumenthal; Aly A. Farag; Thomas L. Starr,,,pbvs2010.txt
+7,2010,paper,Wigner distribution based motion tracking of human beings using thermal imaging,Chandrashekhar N. Padole; Luís A. Alexandre,,,pbvs2010.txt
+7,2010,paper,"Feedback scheme for thermal-visible video registration, sensor fusion, and people tracking",Atousa Torabi; Guillaume Massé; Guillaume-Alexandre Bilodeau,,,pbvs2010.txt
+7,2010,paper,RelCom: Relational combinatorics features for rapid object detection,Vijay Venkataraman; Fatih Porikli,,,pbvs2010.txt
+7,2010,paper,Concealed object detection and segmentation over millimetric waves images,Oriol Martínez; Luis Ferraz; Xavier Binefa; Ignacio Gómez; Carlos Dorronsoro,,,pbvs2010.txt
+7,2010,paper,Active lighting learning for 3D model based vehicle tracking,Tingbo Hou; Sen Wang; Hong Qin,,,pbvs2010.txt
+7,2010,paper,Tracking via object reflectance using a hyperspectral video camera,Hien Van Nguyen; Amit Banerjee; Rama Chellappa,,,pbvs2010.txt
+7,2010,paper,Measuring the quality of figure/ground segmentations,Michael Arens; C. Anderer,,,pbvs2010.txt
+7,2010,paper,Feature matching in underwater environments using sparse linear combinations,Kenton Oliver; Weilin Hou; Song Wang,,,pbvs2010.txt
+7,2010,paper,"Passive 3D sensing, and reconstruction using multi-view imaging",Firooz Sadjadi; E. Ribnick,,,pbvs2010.txt
+7,2010,paper,Airborne analysis and assessment of urban traffic scenes from LiDAR data - Theory and experiments,Wei Yao; Stefan Hinz; Uwe Stilla,,,pbvs2010.txt
+8,2011,paper,Passive infrared technique for buried object detection and classification,Nguyen Trung Thành; Dinh Nho Hao; Hichem Sahli,,,pbvs2011.txt
+8,2011,paper,Coupled label and intensity MRF models for IR target detection,T. Parag,,,pbvs2011.txt
+8,2011,paper,A nonparametric Bayesian approach for enhanced pedestrian detection and foreground segmentation,Tarek Elguebaly; Nizar Bouguila,,,pbvs2011.txt
+8,2011,paper,Diffusion features for target specific recognition with synthetic aperture sonar raw signals and acoustic color,Jason C. Isaacs; James Derek Tucker,,,pbvs2011.txt
+8,2011,paper,Joint target tracking and recognition using view and identity manifolds,Vijay Venkataraman; Guoliang Fan; Liangjiang Yu; Xin Zhang; Weiguang Liu; Joseph P. Havlicek,,,pbvs2011.txt
+8,2011,paper,Automated detection in complex objects using a tracking algorithm in multiple X-ray views,Domingo Mery,,,pbvs2011.txt
+8,2011,paper,Simultaneous identification and tracking of moving targets,Ahmed Shalaby; Asem M. Ali; Aly A. Farag,,,pbvs2011.txt
+8,2011,paper,Where is the rat? Tracking in low contrast thermographic images,Guillaume-Alexandre Bilodeau; Ramla Ghali; Sébastien Desgent; Pierre Langlois; Rana Farah; Pier-Luc St-Onge; Sandra Duss; Lionel Carmant,,,pbvs2011.txt
+8,2011,paper,Local self-similarity as a dense stereo correspondence measure for themal-visible video registration,Atousa Torabi; Guillaume-Alexandre Bilodeau,,,pbvs2011.txt
+8,2011,paper,Silhouette-based features for visible-infrared registration,Guillaume-Alexandre Bilodeau; Pier-Luc St-Onge; R. Garnier,,,pbvs2011.txt
+8,2011,paper,Strip Histogram Grid for efficient LIDAR segmentation from urban environments,Thommen Korah; Swarup Medasani; Yuri Owechko,,,pbvs2011.txt
+8,2011,paper,Extracting spatially and spectrally coherent regions from multispectral images,Farhana Bandukwala,,,pbvs2011.txt
+8,2011,paper,Learning a Gaussian basis for spectra representation aimed at reflectance classification,Antonio Robles-Kelly,,,pbvs2011.txt
+8,2011,paper,A method for object localization in a multiview multimodal camera system,László Havasi; Zoltán Szlávik,,,pbvs2011.txt
+9,2013,paper,"Tri-modal Person Re-identification with RGB, Depth and Thermal Features",Andreas Møgelmose; Chris Bahnsen; Thomas B. Moeslund; Albert Clapés; Sergio Escalera,,,pbvs2013.txt
+9,2013,paper,Fast and Accurate Registration of Visible and Infrared Videos,Socheat Sonn; Guillaume-Alexandre Bilodeau; Philippe Galinier,,,pbvs2013.txt
+9,2013,paper,A Multi-sensor Fusion Framework in 3-D,Vishal Jain; Andrew Miller; Joseph L. Mundy,,,pbvs2013.txt
+9,2013,paper,Overhead-Based Image and Video Geo-localization Framework,Riad I. Hammoud; Scott A. Kuzdeba; Brian Berard; Victor Tom; Richard Ivey; Renu Bostwick; Jason C. HandUber; Lori Vinciguerra; Nathan Shnidman; Byron Smiley,,,pbvs2013.txt
+9,2013,paper,"A Comparative Evaluation of Spectral Reflectance Representations for Spectrum Reconstruction, Interpolation and Classification",Cong Phuoc Huynh; Antonio Robles-Kelly,,,pbvs2013.txt
+9,2013,paper,A Fully Automatic Method to Extract the Heart Rate from Thermal Video,Travis R. Gault; Aly A. Farag,,,pbvs2013.txt
+9,2013,paper,One-Class Multiple-Look Fusion: A Theoretical Comparison of Different Approaches with Examples from Infrared Video,Mark W. Koch,,,pbvs2013.txt
+9,2013,paper,The CASIA NIR-VIS 2.0 Face Database,Stan Z. Li; Dong Yi; Zhen Lei; Shengcai Liao,,,pbvs2013.txt
+9,2013,paper,A Non-invasive Method for Measuring Blood Flow Rate in Superficial Veins from a Single Thermal Image,Ali H. Mahmoud; Ahmed El-Barkouky; Heba Farag; James H. Graham; Aly A. Farag,,,pbvs2013.txt
+9,2013,paper,X-Ray Testing by Computer Vision,Domingo Mery,,,pbvs2013.txt
+9,2013,paper,Automated X-Ray Object Recognition Using an Efficient Search Algorithm in Multiple Views,Domingo Mery; Vladimir Riffo; Irene Zuccar; Christian Pieringer,,,pbvs2013.txt
+9,2013,paper,Shadow Segmentation in SAS and SAR Using Bayesian Elastic Contours,Darshan W. Bryner; Anuj Srivastava,,,pbvs2013.txt
+9,2013,paper,Audio-Visual Feature Fusion for Vehicles Classification in a Surveillance System,Tao Wang; Zhigang Zhu; Riad I. Hammoud,,,pbvs2013.txt
+9,2013,paper,Applications of Human Motion Tracking: Smart Lighting Control,Sung Yong Chun; Chan-Su Lee,,,pbvs2013.txt
+10,2014,paper,A Thermal Infrared Video Benchmark for Visual Analysis,Zheng Wu; Nathan W. Fuller; Diane H. Theriault; Margrit Betke,,,pbvs2014.txt
+10,2014,paper,Low Resolution Person Detection with a Moving Thermal Infrared Camera by Hot Spot Classification,Michael Teutsch; Thomas Mueller; Marco F. Huber; Jürgen Beyerer,,,pbvs2014.txt
+10,2014,paper,Improving Person Tracking Using an Inexpensive Thermal Infrared Sensor,Suren Kumar; Tim K. Marks; Michael J. Jones,,,pbvs2014.txt
+10,2014,paper,Driver Cell Phone Usage Detection from HOV/HOT NIR Images,Yusuf Artan; Orhan Bulan; Robert P. Loce; Peter Paul,,,pbvs2014.txt
+10,2014,paper,Ground-Based Activity Recognition at Distance and behind Wall,Tao Wang; Riad I. Hammoud; Zhigang Zhu,,,pbvs2014.txt
+10,2014,paper,Multi-source Multi-modal Activity Recognition in Aerial Video Surveillance,Riad I. Hammoud; Cem S. Sahin; Erik Blasch; Bradley J. Rhodes,,,pbvs2014.txt
+10,2014,paper,Non-rigid Point Set Registration with Global-Local Topology Preservation,Song Ge; Guoliang Fan; Meng Ding,,,pbvs2014.txt
+10,2014,paper,3D Scene Estimation with Perturbation-Modulated Light and Distributed Sensors,Quan Wang; Xinchi Zhang; Kim L. Boyer,,,pbvs2014.txt
+10,2014,paper,Edge-Weighted Centroid Voronoi Tessellation with Propagation of Consistency Constraint for 3D Grain Segmentation in Microscopic Superalloy Images,Youjie Zhou; Lili Ju; Yu Cao; Jarrell W. Waggoner; Yuewei Lin; Jeff P. Simmons; Song Wang,,,pbvs2014.txt
+10,2014,paper,Joint Shape and Texture Based X-Ray Cargo Image Classification,Jian Zhang; Li Zhang; Ziran Zhao; Yaohong Liu; Jianping Gu; Qiang Li; Duokun Zhang,,,pbvs2014.txt
+10,2014,paper,Use of Sparse Representation for Pedestrian Detection in Thermal Images,Bin Qi; Vijay John; Zheng Liu; Seiichi Mita,,,pbvs2014.txt
+10,2014,paper,A Photon-Mapping Informed Chan-Vese Segmentation Algorithm to Enable Multispectral Sensing and Path-Planning in 3D Virtual Environments,Bruce A. Johnson; Hairong Qi; Jason C. Isaacs,,,pbvs2014.txt
+10,2014,paper,Superpixel Estimation for Hyperspectral Imagery,Pegah Massoudifar; Anand Rangarajan; Paul D. Gader,,,pbvs2014.txt
+10,2014,paper,Automatic Target Recognition in Infrared Imagery Using Dense HOG Features and Relevance Grouping of Vocabulary,Mohammad Nazmul Alam Khan; Guoliang Fan; Douglas R. Heisterkamp; Liangjiang Yu,,,pbvs2014.txt
+10,2014,paper,Ego-Motion Estimation on Range Images Using High-Order Polynomial Expansion,Brian Okorn; Josh Harguess,,,pbvs2014.txt
+11,2015,paper,Comparison of infrared and visible imagery for object tracking: Toward trackers with superior IR performance,Erhan Gundogdu; Huseyin Ozkan; H. Seckin Demir; Hamza Ergezer; Erdem Akagündüz; S. Kubilay Pakin,,,pbvs2015.txt
+11,2015,paper,VAIS: A dataset for recognizing maritime imagery in the visible and infrared spectrums,Mabel M. Zhang; Jean Choi; Kostas Daniilidis; Michael T. Wolf; Christopher Kanan,,,pbvs2015.txt
+11,2015,paper,A comparison of stereo and multiview 3-D reconstruction using cross-sensor satellite imagery,Özge Can Özcanli; Yi Dong; Joseph L. Mundy; Helen F. Webb; Riad I. Hammoud; Victor Tom,,,pbvs2015.txt
+11,2015,paper,Online multimodal video registration based on shape matching,Pierre-Luc St-Charles; Guillaume-Alexandre Bilodeau; Robert Bergevin,,,pbvs2015.txt
+11,2015,paper,Automated feature weighting and random pixel sampling in k-means clustering for terahertz image segmentation,Mohamed Walid Ayech; Djemel Ziou,,,pbvs2015.txt
+11,2015,paper,A model-based approach to finding tracks in SAR CCD images,Tu-Thach Quach; Rebecca Malinas; Mark W. Koch,,,pbvs2015.txt
+11,2015,paper,Efficient person re-identification by hybrid spatiogram and covariance descriptor,Mingyong Zeng; Zemin Wu; Chang Tian; Lei Zhang; Lei Hu,,,pbvs2015.txt
+11,2015,paper,Articulated Gaussian kernel correlation for human pose estimation,Meng Ding; Guoliang Fan,,,pbvs2015.txt
+11,2015,paper,Automation of dormant pruning in specialty crop production: An adaptive framework for automatic reconstruction and modeling of apple trees,Noha M. Elfiky; Shayan A. Akbar; Jianxin Sun; Johnny Park; Avinash C. Kak,,,pbvs2015.txt
+11,2015,paper,A cloud infrastructure for target detection and tracking using audio and video fusion,Kui Liu; Bingwei Liu; Erik Blasch; Dan Shen; Zhonghai Wang; Haibin Ling; Genshe Chen,,,pbvs2015.txt
+11,2015,paper,Make my day - high-fidelity color denoising with Near-Infrared,Hiroto Honda; Radu Timofte; Luc Van Gool,,,pbvs2015.txt
+11,2015,paper,USDOT number localization and recognition from vehicle side-view NIR images,Orhan Bulan; Safwan Wshah; Palghat Ramesh; Vladimir Kozitsky; Aaron Burry,,,pbvs2015.txt
+11,2015,paper,Robust object recognition in RGB-D egocentric videos based on Sparse Affine Hull Kernel,Shaohua Wan; J. K. Aggarwal,,,pbvs2015.txt
+11,2015,paper,Improving superpixel boundaries using information beyond the visual spectrum,Keith Sullivan; Wallace E. Lawson; Donald Sofge,,,pbvs2015.txt
+11,2015,paper,A simply integrated dual-sensor based non-intrusive iris image acquisition system,Jang-Hee Yoo; Byung Jun Kang,,,pbvs2015.txt
+11,2015,paper,Heterogeneous structure fusion for Target Recognition in infrared imagery,Guangfeng Lin; Guoliang Fan; Liangjiang Yu; XiaoBing Kang; Erhu Zhang,,,pbvs2015.txt
+11,2015,paper,Non-rigid articulated point set registration with Local Structure Preservation,Song Ge; Guoliang Fan,,,pbvs2015.txt
+11,2015,paper,Sonar automatic target recognition for underwater UXO remediation,Jason C. Isaacs,,,pbvs2015.txt
+11,2015,paper,NIR-VIS heterogeneous face recognition via cross-spectral joint dictionary learning and reconstruction,Felix Juefei-Xu; Dipan K. Pal; Marios Savvides,,,pbvs2015.txt
+11,2015,paper,Road segmentation using multipass single-pol synthetic aperture radar imagery,Mark W. Koch; Mary M. Moya; Jim G. Chow; Jeremy Goold; Rebecca Malinas,,,pbvs2015.txt
+12,2016,paper,Learning Cross-Spectral Similarity Measures with Deep Convolutional Neural Networks,Cristhian A. Aguilera; Francisco J. Aguilera; Angel Domingo Sappa; Cristhian A. Aguilera; Ricardo Toledo,,,pbvs2016.txt
+12,2016,paper,Distinguishing Weather Phenomena from Bird Migration Patterns in Radar Imagery,Aruni Roy Chowdhury; Daniel Sheldon; Subhransu Maji; Erik G. Learned-Miller,,,pbvs2016.txt
+12,2016,paper,A Modular NMF Matching Algorithm for Radiation Spectra,Melissa L. Koudelka; Daniel J. Dorsey,,,pbvs2016.txt
+12,2016,paper,Evaluation of Feature Channels for Correlation-Filter-Based Visual Object Tracking in Infrared Spectrum,Erhan Gundogdu; Aykut Koç; Berkan Solmaz; Riad I. Hammoud; A. Aydin Alatan,,,pbvs2016.txt
+12,2016,paper,Adaptive Object Classification Using Complex SAR Signatures,Firooz Sadjadi,,,pbvs2016.txt
+12,2016,paper,Scale Invariant Human Action Detection from Depth Cameras Using Class Templates,Kartik Gupta; Arnav Bhavsar,,,pbvs2016.txt
+12,2016,paper,Real-Time Physiological Measurement and Visualization Using a Synchronized Multi-camera System,Otkrist Gupta; Daniel McDuff; Ramesh Raskar,,,pbvs2016.txt
+12,2016,paper,Seeing the Forest from the Trees: A Holistic Approach to Near-Infrared Heterogeneous Face Recognition,Christopher Reale; Nasser M. Nasrabadi; Heesung Kwon; Rama Chellappa,,,pbvs2016.txt
+12,2016,paper,Non-planar Infrared-Visible Registration for Uncalibrated Stereo Pairs,Dinh-Luan Nguyen; Pierre-Luc St-Charles; Guillaume-Alexandre Bilodeau,,,pbvs2016.txt
+12,2016,paper,A Novel Visualization Tool for Evaluating the Accuracy of 3D Sensing and Reconstruction Algorithms for Automatic Dormant Pruning Applications,Fangda Li; Somrita Chattopadhyay; Shayan A. Akbar; Noha M. Elfiky; Avinash C. Kak,,,pbvs2016.txt
+12,2016,paper,A Novel Benchmark RGBD Dataset for Dormant Apple Trees and Its Application to Automatic Pruning,Shayan A. Akbar; Somrita Chattopadhyay; Noha M. Elfiky; Avinash C. Kak,,,pbvs2016.txt
+13,2017,paper,Infrared Variation Optimized Deep Convolutional Neural Network for Robust Automatic Ground Target Recognition,Sungho Kim; Woo-Jin Song; So-Hyun Kim,,,pbvs2017.txt
+13,2017,paper,RGB-D Scene Labeling with Multimodal Recurrent Neural Networks,Heng Fan; Xue Mei; Danil V. Prokhorov; Haibin Ling,,,pbvs2017.txt
+13,2017,paper,Infrared Image Colorization Based on a Triplet DCGAN Architecture,Patricia L. Suarez; Angel Domingo Sappa; Boris Xavier Vintimilla,,,pbvs2017.txt
+13,2017,paper,An Algorithm for Parallel Reconstruction of Jointly Sparse Tensors with Applications to Hyperspectral Imaging,Qun Li; Edgar A. Bernal,,,pbvs2017.txt
+13,2017,paper,Deep Heterogeneous Face Recognition Networks Based on Cross-Modal Distillation and an Equitable Distance Metric,Christopher Reale; Hyungtae Lee; Heesung Kwon,,,pbvs2017.txt
+13,2017,paper,Aerial Vehicle Tracking by Adaptive Fusion of Hyperspectral Likelihood Maps,Burak Uzkent; Aneesh Rangnekar; Matthew J. Hoffman,,,pbvs2017.txt
+13,2017,paper,Fully Convolutional Region Proposal Networks for Multispectral Person Detection,Daniel König; Michael Adam; Christian Jarvers; Georg Layher; Heiko Neumann; Michael Teutsch,,,pbvs2017.txt
+13,2017,paper,A Logarithmic X-Ray Imaging Model for Baggage Inspection: Simulation and Object Detection,Domingo Mery; Aggelos K. Katsaggelos,,,pbvs2017.txt
+13,2017,paper,A Fast Approximate Spectral Unmixing Algorithm Based on Segmentation,Jing Ke; Yi Guo; Arcot Sowmya,,,pbvs2017.txt
+13,2017,paper,The First Automatic Method for Mapping the Pothole in Seagrass,Maryam Rahnemoonfar; Masoud Yari; Abdullah Rahman; Richard Kline,,,pbvs2017.txt
+13,2017,paper,Face Presentation Attack with Latex Masks in Multispectral Videos,Akshay Agarwal; Daksha Yadav; Naman Kohli; Richa Singh; Mayank Vatsa; Afzel Noore,,,pbvs2017.txt
+13,2017,paper,Privacy-Preserving Understanding of Human Body Orientation for Smart Meetings,Indrani Bhattacharya; Noam Eshed; Richard J. Radke,,,pbvs2017.txt
+13,2017,paper,Selecting an Optimized COTS Filter Set for Multispectral Plenoptic Sensing,Timothy Doster; Colin C. Olson; Erin F. Fleet; Michael Yetzbacher,,,pbvs2017.txt
+13,2017,paper,A Novel Detection Paradigm and Its Comparison to Statistical and Kernel-Based Anomaly Detection Algorithms for Hyperspectral Imagery,Colin C. Olson; Timothy Doster,,,pbvs2017.txt
+13,2017,paper,Learning Spatiotemporal Features for Infrared Action Recognition with 3D Convolutional Neural Networks,Zhuolin Jiang; Viktor Rozgic; Sancar Adali,,,pbvs2017.txt
+14,2018,paper,Generating Visible Spectrum Images From Thermal Infrared,Amanda Berg; Jörgen Ahlberg; Michael Felsberg,,,pbvs2018.txt
+14,2018,paper,IR2VI: Enhanced Night Environmental Perception by Unsupervised Thermal Image Translation,Shuo Liu; Vijay John; Erik Blasch; Zheng Liu; Ying Huang,,,pbvs2018.txt
+14,2018,paper,Path Orthogonal Matching Pursuit for Sparse Reconstruction and Denoising of SWIR Maritime Imagery,Timothy Doster; Tegan H. Emerson; Colin C. Olson,,,pbvs2018.txt
+14,2018,paper,Deep Learning Based Single Image Dehazing,Patricia L. Suarez; Angel Domingo Sappa; Boris Xavier Vintimilla; Riad I. Hammoud,,,pbvs2018.txt
+14,2018,paper,Generative Adversarial Networks for Depth Map Estimation From RGB Video,Kin Gwn Lore; Kishore K. Reddy; Michael Giering; Edgar A. Bernal,,,pbvs2018.txt
+14,2018,paper,On the Impact of Parallax Free Colour and Infrared Image Co-Registration to Fused Illumination Invariant Adaptive Background Modelling,Michael Loveday; Toby P. Breckon,,,pbvs2018.txt
+14,2018,paper,Integrated Learning and Feature Selection for Deep Neural Networks in Multispectral Images,Anthony Ortiz; Alonso Granados; Olac Fuentes; Christopher Kiekintveld; Dalton S. Rosario; Zachary Bell,,,pbvs2018.txt
+14,2018,paper,A Comprehensive Solution for Deep-Learning Based Cargo Inspection to Discriminate Goods in Containers,Jiahang Che; Yuxiang Xing; Li Zhang,,,pbvs2018.txt
+14,2018,paper,Cross-Domain Hallucination Network for Fine-Grained Object Recognition,Jin-Fu Lin; Yen-Liang Lin; Erh-Kan King; Hung-Ting Su; Winston H. Hsu,,,pbvs2018.txt
+14,2018,paper,Deep Convolutional Neural Networks With Integrated Quadratic Correlation Filters for Automatic Target Recognition,Brian A. Millikan; Hassan Foroosh; Qiyu Sun,,,pbvs2018.txt
+14,2018,paper,An Online and Flexible Multi-Object Tracking Framework Using Long Short-Term Memory,Xingyu Wan; Jinjun Wang; Sanping Zhou,,,pbvs2018.txt
+14,2018,paper,Polarimetric Synthetic-Aperture-Radar Change-Type Classification With a Hyperparameter-Free Open-Set Classifier,Mark W. Koch; R. Derek West; Robert Riley; Tu-Thach Quach,,,pbvs2018.txt
+14,2018,paper,POL-LWIR Vehicle Detection: Convolutional Neural Networks Meet Polarised Infrared Sensors,Marcel Sheeny; Andrew M. Wallace; Mehryar Emambakhsh; Sen Wang; Barry Connor,,,pbvs2018.txt
+15,2019,paper,Segmentation of Low-Level Temporal Plume Patterns From IR Video,Rajeev Bhatt; M. Gökhan Uzunbas; Thai Hoang; Ozge C. Whiting,,,pbvs2019.txt
+15,2019,paper,Comparing the Effects of Annotation Type on Machine Learning Detection Performance,James F. Mullen Jr.; Franklin R. Tanner; Phil A. Sallee,,,pbvs2019.txt
+15,2019,paper,Siamese CNNs for RGB-LWIR Disparity Estimation,David-Alexandre Beaupré; Guillaume-Alexandre Bilodeau,,,pbvs2019.txt
+15,2019,paper,Image Recovery in the Infrared Domain via Path-Augmented Compressive Sampling Matching Pursuit,Tegan H. Emerson; Colin C. Olson; Anthony Lutz,,,pbvs2019.txt
+15,2019,paper,Channel Attention Networks,Alexei Bastidas; Hanlin Tang,,,pbvs2019.txt
+15,2019,paper,Sur-Real: Frechet Mean and Distance Transform for Complex-Valued Deep Learning,Rudrasis Chakraborty; Jiayun Wang; Stella X. Yu,,,pbvs2019.txt
+15,2019,paper,Variational Learning of Beta-Liouville Hidden Markov Models for Infrared Action Recognition,Samr Ali; Nizar Bouguila,,,pbvs2019.txt
+15,2019,paper,SAR Image Classification Using Few-Shot Cross-Domain Transfer Learning,Mohammad Rostami; Soheil Kolouri; Eric Eaton; Kyungnam Kim,,,pbvs2019.txt
+15,2019,paper,A Benchmark for Deep Learning Based Object Detection in Maritime Environments,Sebastian Moosbauer; Daniel König; Jens Jäkel; Michael Teutsch,,,pbvs2019.txt
+15,2019,paper,Generative Adversarial Networks for Spectral Super-Resolution and Bidirectional RGB-To-Multispectral Mapping,Kin Gwn Lore; Kishore K. Reddy; Michael Giering; Edgar A. Bernal,,,pbvs2019.txt
+15,2019,paper,Three-Stream Convolutional Neural Network With Multi-Task and Ensemble Learning for 3D Action Recognition,Duohan Liang; Guoliang Fan; Guangfeng Lin; Wanjun Chen; Xiaorong Pan; Hong Zhu,,,pbvs2019.txt
+15,2019,paper,In-Vehicle Occupancy Detection With Convolutional Networks on Thermal Images,Farzan Erlik Nowruzi; Wassim A. El Ahmar; Robert Laganière; Amir H. Ghods,,,pbvs2019.txt
+15,2019,paper,Filter Guided Manifold Optimization in the Autoencoder Latent Space,Nate Lannan; Guoliang Fan,,,pbvs2019.txt
+15,2019,paper,Hyperspectral Data to Relative Lidar Depth: An Inverse Problem for Remote Sensing,Savas Özkan; Gozde Bozdagi Akar,,,pbvs2019.txt
+15,2019,paper,Online Reconstruction of Indoor Scenes With Local Manhattan Frame Growing,Mahdi Yazdanpour; Guoliang Fan; Weihua Sheng,,,pbvs2019.txt
+15,2019,paper,Colorizing Near Infrared Images Through a Cyclic Adversarial Approach of Unpaired Samples,Armin Mehri; Angel Domingo Sappa,,,pbvs2019.txt
+15,2019,paper,An Examination of Deep-Learning Based Landmark Detection Methods on Thermal Face Imagery,Domenick Poster; Shuowen Hu; Nasser M. Nasrabadi; Benjamin S. Riggan,,,pbvs2019.txt
+15,2019,paper,Pedestrian Detection in Thermal Images Using Saliency Maps,Debasmita Ghose; Shasvat Mukeshkumar Desai; Sneha Bhattacharya; Deep Chakraborty; Madalina Fiterau; Tauhidur Rahman,,,pbvs2019.txt
+15,2019,paper,Surrogate Contrastive Network for Supervised Band Selection in Multispectral Computer Vision Tasks,Edgar A. Bernal,,,pbvs2019.txt
+15,2019,paper,Dual Graphical Models for Relational Modeling of Indoor Object Categories,Lin Guo; Guoliang Fan; Weihua Sheng,,,pbvs2019.txt
+15,2019,paper,Image Vegetation Index Through a Cycle Generative Adversarial Network,Patricia L. Suarez; Angel Domingo Sappa; Boris Xavier Vintimilla; Riad I. Hammoud,,,pbvs2019.txt
+15,2019,paper,MU-Net: Deep Learning-Based Thermal IR Image Estimation From RGB Image,Yumi Iwashita; Kazuto Nakashima; Sir Rafol; Adrian Stoica; Ryo Kurazume,,,pbvs2019.txt
+15,2019,paper,Borrow From Anywhere: Pseudo Multi-Modal Object Detection in Thermal Imagery,Chaitanya Devaguptapu; Ninad Akolekar; Manuj M. Sharma; Vineeth N. Balasubramanian,,,pbvs2019.txt
+16,2020,paper,C-SURE: Shrinkage Estimator and Prototype Classifier for Complex-Valued Deep Learning,Rudrasis Chakraborty; Yifei Xing; Minxuan Duan; Stella X. Yu,,,pbvs2020.txt
+16,2020,paper,SOFEA: A Non-iterative and Robust Optical Flow Estimation Algorithm for Dynamic Vision Sensors,Weng Fei Low; Zhi Gao; Cheng Xiang; Bharath Ramesh,,,pbvs2020.txt
+16,2020,paper,Mosaic Super-resolution via Sequential Feature Pyramid Networks,Mehrdad Shoeiby; Mohammad Ali Armin; Mohammad Sadegh Aliakbarian; Saeed Anwar; Lars Petersson,,,pbvs2020.txt
+16,2020,paper,TherISuRNet - A Computationally Efficient Thermal Image Super-Resolution Network,Vishal M. Chudasama; Heena Patel; Kalpesh Prajapati; Kishor P. Upla; Raghavendra Ramachandra; Kiran B. Raja; Christoph Busch,,,pbvs2020.txt
+16,2020,paper,Low-Resolution Overhead Thermal Tripwire for Occupancy Estimation,Mertcan Cokbas; Prakash Ishwar; Janusz Konrad,,,pbvs2020.txt
+16,2020,paper,Unsupervised object detection via LWIR/RGB translation,Rachael Abbott; Neil M. Robertson; Jesús Martínez del Rincón; Barry Connor,,,pbvs2020.txt
+16,2020,paper,FusAtNet: Dual Attention based SpectroSpatial Multimodal Fusion Network for Hyperspectral and LiDAR Classification,Satyam Mohla; Shivam Pande; Biplab Banerjee; Subhasis Chaudhuri,,,pbvs2020.txt
+16,2020,paper,A Multi-Level Supervision Model: A novel approach for Thermal Image Super Resolution,Priya Kansal; Sabari Nathan,,,pbvs2020.txt
+16,2020,paper,Thermal Image Super-Resolution Challenge - PBVS 2020,Rafael E. Rivadeneira; Angel Domingo Sappa; Boris Xavier Vintimilla; Lin Guo; Jiankun Hou; Armin Mehri; Parichehr Behjati Ardakani; Heena Patel; Vishal M. Chudasama; Kalpesh Prajapati; Kishor P. Upla; Raghavendra Ramachandra; Kiran B. Raja; Christoph Busch; Feras Almasri; Olivier Debeir; Sabari Nathan; Priya Kansal; Nolan B. Gutierrez; Bardia Mojra; William J. Beksi,,,pbvs2020.txt
+16,2020,paper,Low-latency hand gesture recognition with a low resolution thermal imager,Maarten Vandersteegen; Wouter Reusen; Kristof Van Beeck; Toon Goedemé,,,pbvs2020.txt
+16,2020,paper,High Resolution Radar Dataset for Semi-Supervised Learning of Dynamic Objects,Mohammadreza Mostajabi; Ching Ming Wang; Darsh Ranjan; Gilbert Hsyu,,,pbvs2020.txt
+16,2020,paper,Probabilistic Oriented Object Detection in Automotive Radar,Xu Dong; Pengluo Wang; Pengyue Zhang; Langechuan Liu,,,pbvs2020.txt
+16,2020,paper,VIFB: A Visible and Infrared Image Fusion Benchmark,Xingchen Zhang; Ping Ye; Gang Xiao,,,pbvs2020.txt
+16,2020,paper,Fast Human Head and Shoulder Detection Using Convolutional Networks and RGBD Data,Wassim A. El Ahmar; Farzan Erlik Nowruzi; Robert Laganière,,,pbvs2020.txt
+16,2020,paper,An Evaluation of Objective Image Quality Assessment for Thermal Infrared Video Tone Mapping,Michael Teutsch; Simone Sedelmaier; Sebastian Moosbauer; Gabriel Eilertsen; Thomas Walter,,,pbvs2020.txt
+16,2020,paper,Calibrated Vehicle Paint Signatures for Simulating Hyperspectral Imagery,Zachary Mulhollan; Aneesh Rangnekar; Timothy D. Bauch; Matthew J. Hoffman; Anthony Vodacek,,,pbvs2020.txt
+16,2020,paper,Unsupervised Ensemble-Kernel Principal Component Analysis for Hyperspectral Anomaly Detection,Nicholas Merrill; Colin C. Olson,,,pbvs2020.txt
+17,2021,paper,Generalized Unsupervised Clustering of Hyperspectral Images of Geological Targets in the Near Infrared,Angela F. Gao; Brandon Rasmussen; Peter Kulits; Eva L. Scheller; Rebecca N. Greenberger; Bethany L. Ehlmann,,,pbvs2021.txt
+17,2021,paper,Learning From the Web: Webly Supervised Meta-Learning for Masked Face Recognition,Wenbo Zheng; Lan Yan; Fei-Yue Wang; Chao Gou,,,pbvs2021.txt
+17,2021,paper,Semantic Labeling of Lidar Point Clouds for UAV Applications,Maria Axelsson; Max Holmberg; Sabina Serra; Hannes Ovren; Michael Tulldahl,,,pbvs2021.txt
+17,2021,paper,Self-Training Guided Adversarial Domain Adaptation for Thermal Imagery,Ibrahim Batuhan Akkaya; Fazil Altinel; Ugur Halici,,,pbvs2021.txt
+17,2021,paper,Leveraging Multi Scale Backbone With Multilevel Supervision for Thermal Image Super Resolution,Sabari Nathan; Priya Kansal,,,pbvs2021.txt
+17,2021,paper,Deep Fusion of Appearance and Frame Differencing for Motion Segmentation,Marc Ellenfeld; Sebastian Moosbauer; Rubén Cárdenes; Ulrich Klauck; Michael Teutsch,,,pbvs2021.txt
+17,2021,paper,Quad-DIP for X-Ray Cargo Image Decomposition,Zheng Hu; Qiang Li; Gang Fu; Yuxiang Xing; Li Zhang,,,pbvs2021.txt
+17,2021,paper,Thermal Image Super-Resolution Challenge - PBVS 2021,Rafael E. Rivadeneira; Angel Domingo Sappa; Boris Xavier Vintimilla; Sabari Nathan; Priya Kansal; Armin Mehri; Parichehr Behjati Ardakani; Anurag Dalal; Aparna Akula; Darshika Sharma; Shashwat Pandey; Basant Kumar; Jiaxin Yao; Rongyuan Wu; Kai Feng; Ning Li; Yongqiang Zhao; Heena Patel; Vishal M. Chudasama; Kalpesh Prajapati; Anjali Sarvaiya; Kishor P. Upla; Kiran B. Raja; Raghavendra Ramachandra; Christoph Busch; Feras Almasri; Thomas Vandamme; Olivier Debeir; Nolan B. Gutierrez; Quan H. Nguyen; William J. Beksi,,,pbvs2021.txt
+17,2021,paper,Channel Split Convolutional Neural Network (ChaSNet) for Thermal Image Super-Resolution,Kalpesh Prajapati; Vishal M. Chudasama; Heena Patel; Anjali Sarvaiya; Kishor P. Upla; Kiran B. Raja; Raghavendra Ramachandra; Christoph Busch,,,pbvs2021.txt
+17,2021,paper,Instance Segmentation-Based Identification of Pelagic Species in Acoustic Backscatter Data,Tunai Porto Marques; Melissa Cote; Alireza Rezvanifar; Alexandra Branzan Albu; Kaan Ersahin; Todd Mudge; Stéphane Gauthier,,,pbvs2021.txt
+17,2021,paper,Reconstruction of CASSI-Raman Images With Machine-Learning,Andreas Brorsson; Markus Nordberg; David Gustafsson,,,pbvs2021.txt
+18,2022,paper,Variational Autoencoders for Generating Hyperspectral Imaging Honey Adulteration Data,Tessa Phillips; Waleed H. Abdulla,,,pbvs2022.txt
+18,2022,paper,TMVNet : Using Transformers for Multi-view Voxel-based 3D Reconstruction,Kebin Peng; Rifatul Islam; John Quarles; Kevin Desai,,,pbvs2022.txt
+18,2022,paper,Unsupervised Anomaly Detection from Time-of-Flight Depth Images,Pascal Schneider; Jason R. Rambach; Bruno Mirbach; Didier Stricker,,,pbvs2022.txt
+18,2022,paper,Augmentation of Atmospheric Turbulence Effects on Thermal Adapted Object Detection Models,Engin Uzun; Ahmet Anil Dursun; Erdem Akagündüz,,,pbvs2022.txt
+18,2022,paper,A Two-Stage Shake-Shake Network for Long-Tailed Recognition of SAR Aerial View Objects,Gongzhe Li; Linpeng Pan; Linwei Qiu; Zhiwen Tan; Fengying Xie; Haopeng Zhang,,,pbvs2022.txt
+18,2022,paper,Deep Neural Network with Walsh-Hadamard Transform Layer For Ember Detection during a Wildfire,Hongyi Pan; Diaa Badawi; Chang Chen; Adam C. Watts; Erdem Koyuncu; Ahmet Enis Çetin,,,pbvs2022.txt
+18,2022,paper,From Less to More: Spectral Splitting and Aggregation Network for Hyperspectral Face Super-Resolution,Junjun Jiang; Chenyang Wang; Xianming Liu; Kui Jiang; Jiayi Ma,,,pbvs2022.txt
+18,2022,paper,Multiple Object Detection and Tracking in the Thermal Spectrum,Wassim A. El Ahmar; Dhanvin Kolhatkar; Farzan Erlik Nowruzi; Hamzah Alghamdi; Jonathan Hou; Robert Laganière,,,pbvs2022.txt
+18,2022,paper,Semantic Segmentation for Thermal Images: A Comparative Survey,Zülfiye Kütük; Görkem Algan,,,pbvs2022.txt
+18,2022,paper,AquaGAN: Restoration of Underwater Images,Chaitra Desai; Badduri Sai Sudheer Reddy; Ramesh Ashok Tabib; Ujwala Patil; Uma Mudenagudi,,,pbvs2022.txt
+18,2022,paper,Pseudo-label Generation and Various Data Augmentation for Semi-Supervised Hyperspectral Object Detection,Jun Yu; Liwen Zhang; Shenshen Du; Hao Chang; Keda Lu; Zhong Zhang; Ye Yu; Lei Wang; Qiang Ling,,,pbvs2022.txt
+18,2022,paper,HSI-Guided Intrinsic Image Decomposition for Outdoor Scenes,Fan Zhang; Shaodi You; Yu Li; Ying Fu,,,pbvs2022.txt
+18,2022,paper,3DRRDB: Super Resolution of Multiple Remote Sensing Images using 3D Residual in Residual Dense Blocks,Mohamed Ramzy Ibrahim; Robert Benavente; Felipe Lumbreras; Daniel Ponsa,,,pbvs2022.txt
+18,2022,paper,Cross-modal Image Synthesis within Dual-Energy X-ray Security Imagery,Brian K. S. Isaac-Medina; Neelanjan Bhowmik; Chris G. Willcocks; Toby P. Breckon,,,pbvs2022.txt
+18,2022,paper,CIPPSRNet: A Camera Internal Parameters Perception Network Based Contrastive Learning for Thermal Image Super-Resolution,Kai Wang; Qigong Sun; Yicheng Wang; Huiyuan Wei; Chonghua Lv; Xiaolin Tian; Xu Liu,,,pbvs2022.txt
+18,2022,paper,Multi-modal Aerial View Object Classification Challenge Results - PBVS 2022,Spencer Low; Oliver Nina; Angel Domingo Sappa; Erik Blasch; Nathan Inkawhich,,,pbvs2022.txt
+18,2022,paper,Lidar Positioning for Indoor Precision Navigation,Max Holmberg; Oskar Karlsson; Michael Tulldahl,,,pbvs2022.txt
+18,2022,paper,Lost in Compression: the Impact of Lossy Image Compression on Variable Size Object Detection within Infrared Imagery,Neelanjan Bhowmik; Jack W. Barker; Yona Falinie A. Gaus; Toby P. Breckon,,,pbvs2022.txt
+18,2022,paper,Depthwise Convolution For Compact Object Detector In nighttime Images,Heena Patel; Kalpesh Prajapati; Anjali Sarvaiya; Kishor P. Upla; Kiran B. Raja; Raghavendra Ramachandra; Christoph Busch,,,pbvs2022.txt
+18,2022,paper,Semi-Supervised Hyperspectral Object Detection Challenge Results - PBVS 2022,Aneesh Rangnekar; Zachary Mulhollan; Anthony Vodacek; Matthew J. Hoffman; Angel Domingo Sappa; Erik Blasch; Jun Yu; Liwen Zhang; Shenshen Du; Hao Chang; Keda Lu; Zhong Zhang; Fang Gao; Ye Yu; Feng Shuang; Lei Wang; Qiang Ling; Pranjay Shyam; Kuk-Jin Yoon; Kyung-Soo Kim,,,pbvs2022.txt
+18,2022,paper,ActAR: Actor-Driven Pose Embeddings for Video Action Recognition,Soufiane Lamghari; Guillaume-Alexandre Bilodeau; Nicolas Saunier,,,pbvs2022.txt
+18,2022,paper,GAF-NAU: Gramian Angular Field encoded Neighborhood Attention U-Net for Pixel-Wise Hyperspectral Image Classification,Sidike Paheding; Abel A. Reyes; Anush Kasaragod; Thomas Oommen,,,pbvs2022.txt
+18,2022,paper,Thermal Image Super-Resolution Challenge Results - PBVS 2022,Rafael E. Rivadeneira; Angel Domingo Sappa; Boris Xavier Vintimilla; Jin Kim; Dogun Kim; Zhihao Li; Yingchun Jian; Bo Yan; Leilei Cao; Fengliang Qi; Hongbin Wang; Rongyuan Wu; Lingchen Sun; Yongqiang Zhao; Lin Li; Kai Wang; Yicheng Wang; Xuanming Zhang; Huiyuan Wei; Chonghua Lv; Qigong Sun; Xiaolin Tian; Zhuang Jia; Jiakui Hu; Chenyang Wang; Zhiwei Zhong; Xianming Liu; Junjun Jiang,,,pbvs2022.txt
+18,2022,paper,A Multiview Depth-based Motion Capture Benchmark Dataset for Human Motion Denoising and Enhancement Research,Nate Lannan; Le Zhou; Guoliang Fan,,,pbvs2022.txt
+19,2023,paper,Mitigating Catastrophic Interference using Unsupervised Multi-Part Attention for RGB-IR Face Recognition,Kshitij Nikhal; Nkiruka Uzuegbunam; Bridget Kennedy; Benjamin S. Riggan,,,pbvs2023.txt
+19,2023,paper,Multi-sensor Ensemble-guided Attention Network for Aerial Vehicle Perception Beyond Visible Spectrum,Alicja Kwasniewska; Anastacia MacAllister; Rey Nicolas; Javier Garzás,,,pbvs2023.txt
+19,2023,paper,C-PLES: Contextual Progressive Layer Expansion with Self-attention for Multi-class Landslide Segmentation on Mars using Multimodal Satellite Imagery,Abel A. Reyes; Sidike Paheding; A. Rajaneesh; K. S. Sajinkumar; Thomas Oommen,,,pbvs2023.txt
+19,2023,paper,Enhanced Thermal-RGB Fusion for Robust Object Detection,Wassim A. El Ahmar; Yahya Massoud; Dhanvin Kolhatkar; Hamzah Alghamdi; Mohammad Al Ja'afreh; Robert Laganière; Riad I. Hammoud,,,pbvs2023.txt
+19,2023,paper,Detecting Underwater Discrete Scatterers in Echograms with Deep Learning-Based Semantic Segmentation,Rhythm Vohra; Femina Senjaliya; Melissa Cote; Amanda Dash; Alexandra Branzan Albu; Julek Chawarski; Steve Pearce; Kaan Ersahin,,,pbvs2023.txt
+19,2023,paper,A Meta-learning Approach for Domain Generalisation across Visual Modalities in Vehicle Re-identification,Eleni Kamenou; Jesús Martínez del Rincón; Paul Miller; Patricia Devlin-Hill,,,pbvs2023.txt
+19,2023,paper,VisiTherS: Visible-thermal infrared stereo disparity estimation of human silhouette,Noreen Anwar; Philippe Duplessis-Guindon; Guillaume-Alexandre Bilodeau; Wassim Bouachir,,,pbvs2023.txt
+19,2023,paper,Multimodal Object Detection by Channel Switching and Spatial Attention,Yue Cao; Junchi Bin; Jozsef Hamari; Erik Blasch; Zheng Liu,,,pbvs2023.txt
+19,2023,paper,Multi-modal Aerial View Object Classification Challenge Results - PBVS 2023,Spencer Low; Oliver Nina; Angel Domingo Sappa; Erik Blasch; Nathan Inkawhich,,,pbvs2023.txt
+19,2023,paper,IR Reasoner: Real-time Infrared Object Detection by Visual Reasoning,Meryem Mine Gündogan; Tolga Aksoy; Alptekin Temizel; Ugur Halici,,,pbvs2023.txt
+19,2023,paper,Photometric Correction for Infrared Sensors,Jincheng Zhang; Andrew R. Willis; Kevin M. Brink,,,pbvs2023.txt
+19,2023,paper,Multispectral Contrastive Learning with Viewmaker Networks,Jasmine Bayrooti; Noah D. Goodman; Alex Tamkin,,,pbvs2023.txt
+19,2023,paper,Spectral Transfer Guided Active Domain Adaptation For Thermal Imagery,Berkcan Ustun; Ahmet Kagan Kaya; Ezgi Cakir Ayerden; Fazil Altinel,,,pbvs2023.txt
+19,2023,paper,Thermal Infrared Single Image Dehazing and Blind Image Quality Assessment,Fabian Erlenbusch; Constanze Merkt; Bernardo de Oliveira; Alexander Gatter; Friedhelm Schwenker; Ulrich Klauck; Michael Teutsch,,,pbvs2023.txt
+19,2023,paper,Thermal Image Super-Resolution Challenge Results - PBVS 2023,Rafael E. Rivadeneira; Angel Domingo Sappa; Boris Xavier Vintimilla; Chenyang Wang; Junjun Jiang; Xianming Liu; Zhiwei Zhong; Dai Bin; Li Ruodi; Shengye Li,,,pbvs2023.txt
+19,2023,paper,A Three-Stage Framework with Reliable Sample Pool for Long-Tailed Classification,Feng Cai; Keyu Wu; Haipeng Wang; Feng Wang,,,pbvs2023.txt
+19,2023,paper,DeepMAO: Deep Multi-scale Aware Overcomplete Network for Building Segmentation in Satellite Imagery,Aniruddh Sikdar; Sumanth Udupa; Prajwal Gurunath; Suresh Sundaram,,,pbvs2023.txt
+19,2023,paper,MoundCount: A detection-based approach for automatic counting of planting microsites on UAV images,Ahmed Zgaren; Wassim Bouachir; Nizar Bouguila; Riad I. Hammoud,,,pbvs2023.txt
+19,2023,paper,CoReFusion: Contrastive Regularized Fusion for Guided Thermal Super-Resolution,Aditya Kasliwal; Pratinav Seth; Sriya Rallabandi; Sanchit Singhal,,,pbvs2023.txt
+19,2023,paper,Multi-modal Aerial View Image Challenge: Translation from Synthetic Aperture Radar to Electro-Optical Domain Results - PBVS 2023,Spencer Low; Oliver Nina; Angel Domingo Sappa; Erik Blasch; Nathan Inkawhich,,,pbvs2023.txt
+19,2023,paper,Seeing Through the Data: A Statistical Evaluation of Prohibited Item Detection Benchmark Datasets for X-ray Security Screening,Brian K. S. Isaac-Medina; Seyma Yucer; Neelanjan Bhowmik; Toby P. Breckon,,,pbvs2023.txt
+19,2023,paper,Appearance Label Balanced Triplet Loss for Multi-modal Aerial View Object Classification,Raghunath Sai Puttagunta; Zhu Li; Shuvra S. Bhattacharyya; George York,,,pbvs2023.txt
+20,2024,paper,Deep Learning-Based Identification of Arctic Ocean Boundaries and Near-Surface Phenomena in Underwater Echograms,Femina Senjaliya; Melissa Cote; Amanda Dash; Alexandra Branzan Albu; Andrea Niemi; Stéphane Gauthier; Julek Chawarski; Steve Pearce; Kaan Ersahin; Keath Borg,,,pbvs2024.txt
+20,2024,paper,BiMAE - A Bimodal Masked Autoencoder Architecture for Single-Label Hyperspectral Image Classification,Maksim Kukushkin; Martin Bogdan; Thomas Schmid,,,pbvs2024.txt
+20,2024,paper,DaFF: Dual Attentive Feature Fusion for Multispectral Pedestrian Detection,Afnan Althoupety; Li-Yun Wang; Wu-Chi Feng; Banafsheh Rekabdar,,,pbvs2024.txt
+20,2024,paper,HNN: Hierarchical Noise-Deinterlace Net Towards Image Denoising,Amogh Joshi; Nikhil Akalwadi; Chinmayee Mandi; Chaitra Desai; Ramesh Ashok Tabib; Ujwala Patil; Uma Mudenagudi,,,pbvs2024.txt
+20,2024,paper,Seeing the Vibration from Fiber-Optic Cables: Rain Intensity Monitoring using Deep Frequency Filtering,Zhuocheng Jiang; Yangmin Ding; Junhui Zhao; Yue Tian; Shaobo Han; Sarper Ozharar; Ting Wang; James M. Moore,,,pbvs2024.txt
+20,2024,paper,SwinFuSR: an image fusion-inspired model for RGB-guided thermal image super-resolution,Cyprien Arnold; Philippe Jouvet; Lama Seoud,,,pbvs2024.txt
+20,2024,paper,CAFF-DINO: Multi-spectral object detection transformers with cross-attention features fusion,Kevin Helvig; Baptiste Abeloos; Pauline Trouvé-Peloux,,,pbvs2024.txt
+20,2024,paper,Learning Surface Terrain Classifications from Ground Penetrating Radar,Anja Sheppard; Jason Brown; Nilton O. Renno; Katherine A. Skinner,,,pbvs2024.txt
+20,2024,paper,Scattering Prompt Tuning: A Fine-tuned Foundation Model for SAR Object Recognition,Weilong Guo; Shengyang Li; Jian Yang,,,pbvs2024.txt
+20,2024,paper,MvAV-pix2pixHD: Multi-view Aerial View Image Translation,Jun Yu; Keda Lu; Shenshen Du; Lin Xu; Peng Chang; Houde Liu; Bin Lan; Tianyu Liu,,,pbvs2024.txt
+20,2024,paper,Flexible Window-based Self-attention Transformer in Thermal Image Super-Resolution,Hongcheng Jiang; Zhiqiang Chen,,,pbvs2024.txt
+20,2024,paper,Multi-Scale Feature Fusion using Channel Transformers for Guided Thermal Image Super Resolution,Raghunath Sai Puttagunta; Birendra Kathariya; Zhu Li; George York,,,pbvs2024.txt
+20,2024,paper,Multi-modal Aerial View Image Challenge: Sensor Domain Translation,Spencer Low; Oliver Nina; Dylan Bowald; Angel Domingo Sappa; Nathan Inkawhich; Peter Bruns,,,pbvs2024.txt
+20,2024,paper,Multi-modal Aerial View Image Challenge: SAR Classification,Spencer Low; Oliver Nina; Dylan Bowald; Angel Domingo Sappa; Nathan Inkawhich; Peter Bruns,,,pbvs2024.txt
+20,2024,paper,Thermal Image Super-Resolution Challenge Results - PBVS 2024,Rafael E. Rivadeneira; Angel Domingo Sappa; Chenyang Wang; Junjun Jiang; Zhiwei Zhong; Peilin Chen; Shiqi Wang,,,pbvs2024.txt
+20,2024,paper,"Exploring the usage of diffusion models for thermal image super-resolution: a generic, uncertainty-aware approach for guided and non-guided schemes",Carlos Cortés-Mendez; Jean-Bernard Hayet,,,pbvs2024.txt
+20,2024,paper,Narrowing the Synthetic-to-Real Gap for Thermal Infrared Semantic Image Segmentation Using Diffusion-based Conditional Image Synthesis,Christian Mayr; Christian Kübler; Norbert Haala; Michael Teutsch,,,pbvs2024.txt
+20,2024,paper,Performance Evaluation of Segment Anything Model with Variational Prompting for Application to Non-Visible Spectrum Imagery,Yona Falinie A. Gaus; Neelanjan Bhowmik; Brian K. S. Isaac-Medina; Toby P. Breckon,,,pbvs2024.txt
+20,2024,paper,Forward-Forward Algorithm for Hyperspectral Image Classification,Abel A. Reyes; Sidike Paheding,,,pbvs2024.txt
+20,2024,paper,Revisiting pre-trained remote sensing model benchmarks: resizing and normalization matters,Isaac Corley; Caleb Robinson; Rahul Dodhia; Juan M. Lavista Ferres; Peyman Najafirad,,,pbvs2024.txt
+21,2025,paper,A True Hyperspectral Image Super-Resolution Dataset,Alexander Ulrichsen; Thomas De Kerf; David Dunphy; Paul Murray; Steve Vanlanduit; Stephen Marshall,,,pbvs2025.txt
+21,2025,paper,3D Face Reconstruction From Radar Images,Valentin Braeutigam; Vanessa Wirth; Ingrid Ullmann; Christian Schüßler; Martin Vossiek; Matthias Berking; Bernhard Egger,,,pbvs2025.txt
+21,2025,paper,Fusion or Confusion? A Look at Dataset Pooling for Infrared Object Detection,Stefan Becker; Ann-Kristin Grosselfinger; Jens Bayer; David Münch; Wolfgang Hübner; Michael Arens,,,pbvs2025.txt
+21,2025,paper,ToF-360 - A Panoramic Time-of-flight RGB-D Dataset for Single Capture Indoor Semantic 3D Reconstruction,Hideaki Kanayama; Mahdi Chamseddine; Suresh Guttikonda; So Okumura; Soichiro Yokota; Didier Stricker; Jason R. Rambach,,,pbvs2025.txt
+21,2025,paper,RADLER: Radar Object Detection Leveraging Semantic 3D City Models and Self-Supervised Radar-Image Learning,Yuan Luo; Rudolf Hoffmann; Yan Xia; Olaf Wysocki; Benedikt Schwab; Thomas H. Kolbe; Daniel Cremers,,,pbvs2025.txt
+21,2025,paper,Aerial Infrared Health Monitoring of Solar Photovoltaic Farms at Scale,Isaac Corley; Conor Wallace; Sourav Agrawal; Burton Putrah; Jonathan Lwowski,,,pbvs2025.txt
+21,2025,paper,GaussianVideo: Efficient Video Representation and Compression by Gaussian Splatting,Inseo Lee; Youngyoon Choi; Joonseok Lee,,,pbvs2025.txt
+21,2025,paper,XiEff Representation for Interpretable Near-Field Imaging,Vasyl Vasylenko; Ihor Tymchyshyn; Vitalii Tymchyshyn,,,pbvs2025.txt
+21,2025,paper,LangGas: Introducing Language in Selective Zero-Shot Background Subtraction for Semi-Transparent Gas Leak Detection with a New Dataset,Wenqi Guo; Yiyang Du; Shan Du,,,pbvs2025.txt
+21,2025,paper,"Define, Refine, Align: Correspondence-free 3D Line Alignment with Attentional, Equivariant and Rotational Layers",Alberto Pepe; Yuxin Yao; Joan Lasenby,,,pbvs2025.txt
+21,2025,paper,Enhancing Multi-modal Automatic Target Recognition using Out-of-Distribution Exploitation (MATRODE),Hongzhi Guo; Paul T Schrader; Erik Blasch,,,pbvs2025.txt
+21,2025,paper,SmallGS: Gaussian Splatting-based Camera Pose Estimation for Small-Baseline Videos,Yuxin Yao; Yan Zhang; Zhening Huang; Joan Lasenby,,,pbvs2025.txt
+21,2025,paper,S-Band SAR Target Classification via 2D and 3D Deep Learning Methods,Tyler Rust; Michael Pergeorelis; Chandra Kambhamettu; Colin Kelly,,,pbvs2025.txt
+21,2025,paper,A Strong Baseline for Multi-Person Tracking in Thermal Infrared Imagery,Daniel Stadler; Andreas Specker,,,pbvs2025.txt
+21,2025,paper,UPPET: Unified Pedestrian Pose Estimation in Thermal Imaging,Mickael Cormier; Andreas Specker; Jürgen Beyerer,,,pbvs2025.txt
+21,2025,paper,Multi-Spectral Imaging and Data Fusion for Real-Time Bleeding Detection,Ghazal Rouhafzay; Stephen Rowlands; Angel J. Valencia; Shengsong Yang; Pierre Payeur; Haitao Tian; James Dickens,,,pbvs2025.txt
+21,2025,paper,Cross-Spectral Body Recognition with Side Information Embedding: Benchmarks on LLCM and Analyzing Range-Induced Occlusions on IJB-MDF,Anirudh Nanduri; Siyuan Huang; Rama Chellappa,,,pbvs2025.txt
+21,2025,paper,SAGA: Semantic-Aware Gray color Augmentation for Visible-to-Thermal Domain Adaptation across Multi-View Drone and Ground-Based Vision Systems,Manjunath D; Aniruddh Sikdar; Prajwal Gurunath; Sumanth Udupa; Suresh Sundaram,,,pbvs2025.txt
+21,2025,paper,SwinPaste: A Swin Transformer-Based Framework for RGB-Guided Thermal Image Super-Resolution,Hang Zhong; Yu Wang; Shengjie Zhao,,,pbvs2025.txt
+21,2025,paper,Open Dataset and Enhancement Method for Long-wave Thermal Diurnal Material Classification,Michael Pergeorelis; Tyler Rust; Chandra Kambhamettu,,,pbvs2025.txt
+21,2025,paper,Thermal Pedestrian Multiple Object Tracking Challenge (TP-MOT),Wassim A. El Ahmar; Angel Domingo Sappa; Riad I. Hammoud,,,pbvs2025.txt
+21,2025,paper,Dual-Input Frequency-Aware Network for High-Quality Thermal Image Super-Resolution,Priya Kansal; Sabari Nathan,,,pbvs2025.txt
+21,2025,paper,Thermal Image Super-Resolution Challenge Results - PBVS 2025,Rafael E. Rivadeneira; Angel Domingo Sappa; Riad I. Hammoud; Jiyong Rao; Hang Zhong; Yu Wang; Shengjie Zhao; Zhiwei Zhong; Yung-Hui Li; Shiqi Wang; Qiangqiang Shen; Hanzhang Wang; Xuanqi Zhang,,,pbvs2025.txt
+21,2025,paper,4th Multi-modal Aerial View Image Challenge: SAR Classification - PBVS 2025,Nathan Inkawhich; Claire Thorp; Justice Wheelwright; Oliver Nina; Dylan Bowald; Angel Domingo Sappa; Erik Blasch,,,pbvs2025.txt
+21,2025,paper,3rd Multi-modal Aerial View Image Challenge: Sensor Domain Translation - PBVS 2025,Dylan Bowald; Justice Wheelwright; Oliver Nina; Angel Domingo Sappa; Riad I. Hammoud; Erik Blasch; Nathan Inkawhich,,,pbvs2025.txt
+21,2025,paper,Probabilistic Perspective-n-lines for Indoor Camera Pose Estimation,Xiaowei Chen; Guoliang Fan,,,pbvs2025.txt
+21,2025,paper,CSRN: Cross-Sensor Robust Recognition Network for Multi-modal Aerial View Object Classification,Hongli Liu; Wang Yu; Shengjie Zhao,,,pbvs2025.txt
+22,2026,paper,An Annotated Thermal Infrared Dataset for Okra Maturity Stage Detection,Sasithradevi A; Sabari Nathan,,,pbvs2026.txt
+22,2026,paper,Revisiting Radar Perception With Spectral Point Clouds,Hamza Alsharif; Jing Gu; Pavol Jancura; Satish Ravindran; Gijs Dubbelman,,,pbvs2026.txt
+22,2026,paper,Addressing Data Scarcity in Depth-Based Human Action Recognition via Zero-Shot Depth Estimation,Rebeka Angyal; Pedro Hermosilla; Martin Kampel; Irene Ballester,,,pbvs2026.txt
+22,2026,paper,Single-View Seafloor Recovery from Imaging Sonar via Differentiable Rendering,Sevan Brodjian; Michael Hobley; Pietro Perona,,,pbvs2026.txt
+22,2026,paper,Frequency-Guided Fusion For RGB-Thermal Semantic Segmentation,Ismail Emre Canitez; Ozgur Erkent,,,pbvs2026.txt
+22,2026,paper,An End-to-End Trainable Multi-Scale CRF Framework for Decision Fusion in Multi-Modal Remote Sensing Classification,Ushasi Chaudhuri; Papia Mahato; Shailesh Deshpande; Biplab Banerjee,,,pbvs2026.txt
+22,2026,paper,EarthBridge: A Solution for 4th Multi-modal Aerial View Image Challenge Translation Track,Zhenyuan Chen; Yuanshen Guan; Feng Zhang,,,pbvs2026.txt
+22,2026,paper,DIRT-SR38: A Real Paired Cross-Sensor Thermal Sequence Dataset for Super-Resolution in Clinical Dynamic Infrared Thermography,Warre Clarys; Simon Verspeek; Thomas De Kerf; Jan Verstockt; Steve Vanlanduit; Filip Thiessen; Gunther Steenackers,,,pbvs2026.txt
+22,2026,paper,Lightweight and Robust Embedded Radar-based Gesture Recognition with Graph Neural Networks,Manon Dampfhoffer; Umberto Pirovano; Regis Chanal,,,pbvs2026.txt
+22,2026,paper,1st Hyperspectral Image Super-Resolution Challenge - PBVS 2026,Thomas De Kerf; Rafael E. Rivadeneira; Leo Thomas Ramos; Angel Domingo Sappa; Steve Vanlanduit,,,pbvs2026.txt
+22,2026,paper,2nd Thermal Pedestrian Multiple Object Tracking Challenge - PBVS 2026,Wassim El Ahmar; Leo Thomas Ramos; Angel Domingo Sappa; Riad Hammoud,,,pbvs2026.txt
+22,2026,paper,ACCOR: Attention-Enhanced Complex-Valued Contrastive Learning for Occluded Object Classification Using mmWave Radar IQ Signals,Stefan Hägele; Adam Misik; Constantin Patsch; Eckehard Steinbach,,,pbvs2026.txt
+22,2026,paper,Self-supervised Diffusion-guided Hallucination-free Thermal Infrared Image Denoising,Felix Hazebrouck; Alexander Schock-Schmidtke; Norbert Stuhrmann; Johannes Fottner; Michael Teutsch,,,pbvs2026.txt
+22,2026,paper,Approximate or Perish: Spectral MLP-KAN Diffusion with Attentive Function Learning for Unsupervised Hyperspectral Image Restoration,Hongcheng Jiang; Jingtang Ma; Gaoyuan Du; Jingchen Sun; Gengyuan Zhang; Zejun Zhang; Kai Luo,,,pbvs2026.txt
+22,2026,paper,DualSwinFusionSeg: Multimodal Martian Landslide Segmentation via Dual Swin Transformer with Multi-Scale Fusion and UNet++,Shahriar Kabir; Abdullah Muhammed Amimul Ehsan; Istiak Ahmmed Rifti; Md Kaykobad Reza,,,pbvs2026.txt
+22,2026,paper,SSFT: A Lightweight Spectral-Spatial Fusion Transformer for Generic Hyperspectral Classification,Alexander Musiat; Nikolas Ebert; Oliver Wasenmuller,,,pbvs2026.txt
+22,2026,paper,1st Mars Landslide Segmentation Challenge - PBVS 2026,Leo Thomas Ramos; Abel Reyes-Angulo; Sidike Paheding; Angel Domingo Sappa,,,pbvs2026.txt
+22,2026,paper,4th Multi-Modal Aerial View Imagery Challenge: Translation - PBVS 2026,Leo Thomas Ramos; Justice Wheelwright; Oliver Nina; Angel Domingo Sappa; Erik Blasch,,,pbvs2026.txt
+22,2026,paper,5th Multi-modal Aerial View Imagery Challenge: Classification - PBVS 2026,Leo Thomas Ramos; Justice Wheelwright; Oliver Nina; Angel Domingo Sappa; Erik Blasch,,,pbvs2026.txt
+22,2026,paper,TopAX: Topologically Aware Explainability Analysis for Layer Sensitivity in Deep Networks,Navin Ranjan; Alexandra Ciesielka; Andreas Savakis; Paul T Schrader; Erik Blasch,,,pbvs2026.txt
+22,2026,paper,7th Thermal Image Super-Resolution Challenge - PBVS 2026,Rafael E. Rivadeneira; Angel Domingo Sappa; Leo Thomas Ramos; Riad Hammoud; Siqing Wu; Hang Zhong; Yu Wang; Shengjie Zhao; Dawei Fan; Zeyu Li; Xiongxin Tang,,,pbvs2026.txt
+22,2026,paper,SCR-Guided Difficulty-Aware Optimization for Infrared Small Target Detection,Yunus Sevim; Behçet Uğur Töreyin,,,pbvs2026.txt
+22,2026,paper,HUNTS: Hybrid Unfolded Networks for Fast and Accurate Multi-Camera Thermal Super-Resolution,Abdullahi Sani Shuaibu; Zhihe Lu; Ali Safa,,,pbvs2026.txt
+22,2026,paper,A Hybrid Data-Centric Framework for Thermal Multiple-Object Tracking with Complex Motion Patterns,Duong Nguyen-Ngoc Tran; Long Hoang Pham; Quoc Pham-Nam Ho; Chi Dai Tran; Ngoc Doan-Minh Huynh; Huy-Hung Nguyen; Jae Wook Jeon,,,pbvs2026.txt
+22,2026,paper,Zero-Shot X-ray Security Image Synthesis Via Cross-modal Diffusion,Zijiao Wang; Qiang Li; Zheng Hu; Gang Fu; Li Zhang,,,pbvs2026.txt

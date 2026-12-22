@@ -1,0 +1,24 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrew-teoh-beng-jin-dblptxandrewteohbengjin, dblp: "t/AndrewTeohBengJin"}
+  - {id: name:anil-k-jain-dblpjxanilkjain, dblp: "j/AnilKJain"}
+  - {id: name:fernando-de-la-torre-dblpdxfernandodelatorre, dblp: "d/FernandoDelaTorre"}
+  - {id: name:frederic-dufaux-dblpbfxdbhc, dblp: "15/3172"}
+  - {id: name:latanya-sweeney-dblpsxlatanyasweeney, dblp: "s/LatanyaSweeney"}
+  - {id: name:pranab-k-mohanty-dblpbhcxhigi, dblp: "172/7868"}
+  - {id: name:ralph-gross-dblpadxche, dblp: "03/274"}
+  - {id: name:rangachar-kasturi-dblpkxrangacharkasturi, dblp: "k/RangacharKasturi"}
+  - {id: name:simon-baker-dblpifxcfdj, dblp: "85/2539"}
+  - {id: name:sudeep-sarkar-dblphcxdeha, dblp: "72/3470"}
+  - {id: name:touradj-ebrahimi-dblphcxgjgf, dblp: "72/6965"}
+  - {id: name:umut-uludag-dblpffxiac, dblp: "55/802"}

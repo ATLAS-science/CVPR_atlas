@@ -1,0 +1,13 @@
+# Event Mining 2003, held with CVPR 2003
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Time-dependent HMMs for visual intrusion detection | Vera M. Kettnaker {Vera M. Kettnaker Dblpfdxchij}
+Estimating Tracking Sources and Sinks | Chris Stauffer {Chris Stauffer Dblpjexcbgj}
+Generic Event Detection in Sports Video using Cinematic Features | Ahmet Ekin {Ahmet Ekin Dblphexbgfb}; A. Murat Tekalp {A. Murat Tekalp Dblpaaxfacj}
+Principal Video Shot: Linking Low-Level Perceptional Features to Semantic Video Events | Jianping Fan {Jianping Fan Dblpgjxcdga}; Hangzai Luo {Hangzai Luo Dblpfixdgea}
+ARGMode - Activity Recognition using Graphical Models | Raffay Hamid {Raffay Hamid Dblpdixfb}; Yan Huang {Yan Huang Dblphfxgedeybh}; Irfan A. Essa {Irfan A. Essa Dblpexirfanaessa}
+Hierarchical Language-based Representation of Events in Video Streams | Ram Nevatia {Ram Nevatia Dblpnxramakantnevatia}; Tao Zhao {Tao Zhao Dblpgcxghhgyb}; Somboon Hongeng {Somboon Hongeng Dblpaaxdcbh}
+P-Net: A Representation for Partially-Sequenced, Multi-stream Activity | Yifan Shi {Yifan Shi Dblpjbxbchiyg}; Aaron F. Bobick {Aaron F. Bobick Dblpbxaaronfbobick}
+A Factorization Approach for Activity Recognition | Amit K. Roy-Chowdhury {Amit K. Roy-Chowdhury Dblpcxamitkroychowdhury}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+A Video Event Detection and Mining Framework | Sadiye Guler {Sadiye Guler Dblpiaxfbad}; Winnie H. Liang {Winnie H. Liang Dblpbhixffbi}; Ian A. Pushee {Ian A. Pushee Dblpcjxdhjd}

@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abder-rahman-ali-dblpbegxigaj, dblp: "146/8609"}
+  - {id: name:adeseye-m-akinsete-dblpdfexjagf, dblp: "354/9065"}
+  - {id: name:alexander-wong-dblpfcxeeab, dblp: "52/4401"}
+  - {id: name:anowarul-habib-dblpccexdfji, dblp: "224/3598"}
+  - {id: name:anthony-e-samir-dblpcaixcghg, dblp: "208/2676"}
+  - {id: name:atinuke-uwajeh-dblpdfexiief, dblp: "354/8845"}
+  - {id: name:ayush-somani-dblpcigxhiib, dblp: "286/7881"}
+  - {id: name:blake-vanberlo-dblpchexgigi, dblp: "274/6868"}
+  - {id: name:brian-li-dblpjhxfdeb, dblp: "97/5341"}
+  - {id: name:charles-b-delahunt-dblpbhcxeiei, dblp: "172/4848"}
+  - {id: name:courosh-mehanian-dblpicxcafb, dblp: "82/2051"}
+  - {id: name:daniel-e-shea-dblpcgfxgagd, dblp: "265/6063"}
+  - {id: name:dilip-k-prasad-dblpjdxiieb, dblp: "93/8841"}
+  - {id: name:dipayan-banik-dblpbiaxbdfi, dblp: "180/1358"}
+  - {id: name:fen-wang-dblpedxeigg, dblp: "43/4866"}
+  - {id: name:jesse-hoey-dblpdfxbccc, dblp: "35/1222"}
+  - {id: name:krishna-agarwal-dblpdbxcgg, dblp: "31/266"}
+  - {id: name:manu-rastogi-dblpagxdfjb, dblp: "06/3591"}
+  - {id: name:martha-marie-s-mehanian-dblpdfexjbah, dblp: "354/9107"}
+  - {id: name:matteo-ravasi-dblpcefxiief, dblp: "245/8845"}
+  - {id: name:matthew-p-horning-dblpbhcxehca, dblp: "172/4720"}
+  - {id: name:meihua-zhu-dblpccgxfcia, dblp: "226/5280"}
+  - {id: name:nick-luiken-dblpcgbxbicb, dblp: "261/1821"}
+  - {id: name:peng-guo-dblpddxig, dblp: "33/86"}
+  - {id: name:pragyan-banerjee-dblpdfexiabd, dblp: "354/8013"}
+  - {id: name:rachel-millin-dblpccjxjibi, dblp: "229/9818"}
+  - {id: name:robert-arntfield-dblpdcixdaif, dblp: "328/3085"}
+  - {id: name:sourabh-kulhare-dblpbjixjdcj, dblp: "198/9329"}
+  - {id: name:travis-ostbye-dblpcbdxebha, dblp: "213/4170"}
+  - {id: name:xinliang-zheng-dblphexfiba, dblp: "74/5810"}
+  - {id: name:ye-ji-dblpbjxdadg, dblp: "19/3036"}
+  - {id: name:zohreh-laverriere-dblpdfexideb, dblp: "354/8341"}

@@ -1,0 +1,10 @@
+# Biometrics 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/Biometrics (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Group Leakage Overestimates Performance: A Case Study in Keystroke Dynamics | Blaine Ayotte {Blaine Ayotte Dblpcfaxfehj}; Mahesh K. Banavar {Mahesh K. Banavar Dblpdcxhfbc}; Daqing Hou {Daqing Hou Dblpicxcgcj}; Stephanie Schuckers {Stephanie Schuckers Dblpsxstephanieacschuckers}
+Toe Prints: An Application Study for Biometric Verification in Adults | Syed Sadaf Ali {Syed Sadaf Ali Dblpcdaxcaia}; Vivek Singh Baghel {Vivek Singh Baghel Dblpcdexaejf}; Iyyakutti Iyappan Ganapathi {Iyyakutti Iyappan Ganapathi Dblpcbjxejbd}; Surya Prakash {Surya Prakash Dblpggxedjcyb}; Ngoc-Son Vu {Ngoc-Son Vu Dblpbbxibaj}; Naoufel Werghi {Naoufel Werghi Dblpdgxfbbf}
+Differential Morph Face Detection Using Discriminative Wavelet Sub-Bands | Baaria Chaudhary {Baaria Chaudhary Dblpciaxabhi}; Poorya Aghdaie {Poorya Aghdaie Dblpcjfxiici}; Sobhan Soleymani {Sobhan Soleymani Dblpbjexdbbg}; Jeremy M. Dawson {Jeremy M. Dawson Dblpbfjxahje}; Nasser M. Nasrabadi {Nasser M. Nasrabadi Dblpefxeiie}
+Indirect Synthetic Attack on Thermal Face Biometric Systems via Visible-to-Thermal Spectrum Conversion | Khawla Mallat {Khawla Mallat Dblpcbjxegci}; Jean-Luc Dugelay {Jean-Luc Dugelay Dblpjgxgecj}
+Multistage Fusion of Face Matchers | Sergey Tulyakov {Sergey Tulyakov Dblpeaxgbbf}; Nishant Sankaran {Nishant Sankaran Dblpbhbxfgcc}; Deen Dayal Mohan {Deen Dayal Mohan Dblpceexibje}; Srirangaraj Setlur {Srirangaraj Setlur Dblpiaxbdii}; Venu Govindaraju {Venu Govindaraju Dblpgxvenugovindaraju}
+A Deep Adversarial Framework for Visually Explainable Periocular Recognition | João Brito {João Brito Dblpcexbfib}; Hugo Proença {Hugo Proença Dblphcxdhhg}

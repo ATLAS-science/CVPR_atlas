@@ -1,0 +1,8 @@
+# FedVision 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/FedVision (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Adaptive Differential Filters for Fast and Communication-Efficient Federated Learning | Daniel Becking {Daniel Becking Dblpcgcxddgi}; Heiner Kirchhoffer {Heiner Kirchhoffer Dblpahxieb}; Gerhard Tech {Gerhard Tech Dblpbaxiiee}; Paul Haase {Paul Haase Dblpcebxgbgd}; Karsten Müller {Karsten Müller Dblpedxfaiyb}; Heiko Schwarz {Heiko Schwarz Dblpjbxdehe}; Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+Communication-Efficient Federated Data Augmentation on Non-IID Data | Hui Wen {Hui Wen Dblphixhcdayf}; Yue Wu {Yue Wu Dblpebxfjhj}; Jingjing Li {Jingjing Li Dblpgfxegjjyb}; Hancong Duan {Hancong Duan Dblpabxbeac}
+Does Federated Dropout actually work? | Gary Cheng {Gary Cheng Dblpciaxbcch}; Zachary Charles {Zachary Charles Dblpcbdxdgcc}; Zachary Garrett {Zachary Garrett Dblpcffxfejd}; Keith Rush {Keith Rush Dblpcejxibdf}
+MPAF: Model Poisoning Attacks to Federated Learning based on Fake Clients | Xiaoyu Cao {Xiaoyu Cao Dblpbegxjbaa}; Neil Zhenqiang Gong {Neil Zhenqiang Gong Dblpadxjedh}

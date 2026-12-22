@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Learning Data-Adaptive Interest Points through Epipolar Adaptation,Guandao Yang; Tomasz Malisiewicz; Serge J. Belongie,,,imw2019.txt
+1,2019,paper,Boosting Local Matches with Convolutional Co-Segmentation,Erez Farhan,,,imw2019.txt
+1,2019,paper,An End-to-end Deep Convolutional Neural Network for a Multi-scale Image Matching and Localization Problem,Sungsoo Ha; Yuewei Lin; Xiaojing Huang; Hanfei Yan; Wei Xu,,,imw2019.txt
+2,2020,paper,Two-stage Discriminative Re-ranking for Large-scale Landmark Retrieval,Shuhei Yokoo; Kohei Ozaki; Edgar Simo-Serra; Satoshi Iizuka,,,imw2020.txt
+2,2020,paper,Match or No Match: Keypoint Filtering based on Matching Probability,Alexandra I. Papadaki; Ronny Hänsch,,,imw2020.txt
+3,2021,paper,Perceptual Loss for Robust Unsupervised Homography Estimation,Daniel Koguciuk; Elahe Arani; Bahram Zonooz,,,imw2021.txt
+3,2021,paper,DFM: A Performance Baseline for Deep Feature Matching,Ufuk Efe; Kutalmis Gokalp Ince; A. Aydin Alatan,,,imw2021.txt
+4,2022,paper,Unstructured Object Matching using Co-Salient Region Segmentation,Ioana-Sabina Stoian; Ionut-Catalin Sandu; Daniel Voinea; Alin-Ionut Popa,,,imw2022.txt
+4,2022,paper,Nerfels: Renderable Neural Codes for Improved Camera Pose Estimation,Gil Avraham; Julian Straub; Tianwei Shen; Tsun-Yi Yang; Hugo Germain; Chris Sweeney; Vasileios Balntas; David Novotný; Daniel DeTone; Richard A. Newcombe,,,imw2022.txt
+4,2022,paper,Feature Query Networks: Neural Surface Description for Camera Pose Refinement,Hugo Germain; Daniel DeTone; Geoffrey Pascoe; Tanner Schmidt; David Novotný; Richard A. Newcombe; Chris Sweeney; Richard Szeliski; Vasileios Balntas,,,imw2022.txt
+4,2022,paper,Learning Co-segmentation by Segment Swapping for Retrieval and Discovery,Xi Shen; Alexei A. Efros; Armand Joulin; Mathieu Aubry,,,imw2022.txt
+4,2022,paper,DA-AE: Disparity-Alleviation Auto-Encoder Towards Categorization of Heritage Images for Aggrandized 3D Reconstruction,Dikshit Hegde; Tejas Anvekar; Ramesh Ashok Tabib; Uma Mudengudi,,,imw2022.txt
+4,2022,paper,Detecting and Suppressing Marine Snow for Underwater Visual SLAM,Lars Martin Hodne; Eirik Leikvoll; Mauhing Yip; Andreas Langeland Teigen; Annette Stahl; Rudolf Mester,,,imw2022.txt
+4,2022,paper,A case for using rotation invariant features in state of the art feature matchers,Georg Bökman; Fredrik Kahl,,,imw2022.txt
+5,2023,paper,Language Guided Local Infiltration for Interactive Image Retrieval,Fuxiang Huang; Lei Zhang,,,imw2023.txt
+5,2023,paper,"ZippyPoint: Fast Interest Point Detection, Description, and Matching through Mixed Precision Discretization",Menelaos Kanakis; Simon Maurer; Matteo Spallanzani; Ajad Chhatkuli; Luc Van Gool,,,imw2023.txt
+5,2023,paper,Geometry Enhanced Reference-based Image Super-resolution,Han Zou; Liang Xu; Takayuki Okatani,,,imw2023.txt
+5,2023,paper,SphereGlue: Learning Keypoint Matching on High Resolution Spherical Images,Christiano Couto Gava; Vishal Mukunda; Tewodros Habtegebrial; Federico Raue; Sebastian Palacio; Andreas Dengel,,,imw2023.txt
+5,2023,paper,Multi-scale Local Implicit Keypoint Descriptor for Keypoint Matching,JongMin Lee; Eunhyeok Park; Sungjoo Yoo,,,imw2023.txt
+5,2023,paper,Are Local Features All You Need for Cross-Domain Visual Place Recognition?,Giovanni Barbarani; Mohamad Mostafa; Hajali Bayramov; Gabriele Trivigno; Gabriele Moreno Berton; Carlo Masone; Barbara Caputo,,,imw2023.txt
+5,2023,paper,Learning Multi-scale Representations with Single-stream Network for Video Retrieval,Chia-Hui Wang; Yu-Chee Tseng; Ting-Hui Chiang; Yan-Ann Chen,,,imw2023.txt
+5,2023,paper,Structured Epipolar Matcher for Local Feature Matching,Jiahao Chang; Jiahuan Yu; Tianzhu Zhang,,,imw2023.txt
+5,2023,paper,ConVol-E: Continuous Volumetric Embeddings for Human-Centric Dense Correspondence Estimation,Amogh Tiwari; Pranav Manu; Nakul Rathore; Astitva Srivastava; Avinash Sharma,,,imw2023.txt
+5,2023,paper,Find My Astronaut Photo: Automated Localization and Georectification of Astronaut Photography,Alex Stoken; Kenton Fisher,,,imw2023.txt
+6,2024,paper,DeDoDe v2: Analyzing and Improving the DeDoDe Keypoint Detector,Johan Edstedt; Georg Bökman; Zhenjun Zhao,,,imw2024.txt
+6,2024,paper,Affine-based Deformable Attention and Selective Fusion for Semi-dense Matching,Hongkai Chen; Zixin Luo; Yurun Tian; Xuyang Bai; Ziyu Wang; Lei Zhou; Mingmin Zhen; Tian Fang; David McKinnon; Yanghai Tsin; Long Quan,,,imw2024.txt
+6,2024,paper,EarthMatch: Iterative Coregistration for Fine-grained Localization of Astronaut Photography,Gabriele Moreno Berton; Gabriele Goletto; Gabriele Trivigno; Alex Stoken; Barbara Caputo; Carlo Masone,,,imw2024.txt
+6,2024,paper,XoFTR: Cross-modal Feature Matching Transformer,Önder Tuzcuoglu; Aybora Köksal; Bugra Sofu; Sinan Kalkan; A. Aydin Alatan,,,imw2024.txt
+6,2024,paper,Are Deep Learning Models Pre-trained on RGB Data Good Enough for RGB-Thermal Image Retrieval?,Amulya Pendota; Sumohana S. Channappayya,,,imw2024.txt
+7,2025,paper,Less Biased Noise Scale Estimation for Threshold-Robust RANSAC,Johan Edstedt,,,imw2025.txt
+7,2025,paper,Outlier-Robust Multi-Model Fitting on Quantum Annealers,Saurabh Pandey; Luca Magri; Federica Arrigoni; Vladislav Golyanik,,,imw2025.txt
+7,2025,paper,Learning Optical Flow Field via Neural Ordinary Differential Equation,Leyla Mirvakhabova; Hong Cai; Jisoo Jeong; Hanno Ackermann; Farhad G. Zanjani; Fatih Porikli,,,imw2025.txt
+7,2025,paper,Detector-free Image Matching with Lightweight Backbone and Feature Filtering,Xiaolong Guo; Min Wang; Hui Wu; Wengang Zhou; Houqiang Li,,,imw2025.txt
+7,2025,paper,To Match or Not to Match: Revisiting Image Matching for Reliable Visual Place Recognition,Davide Sferrazza; Gabriele Moreno Berton; Gabriele Trivigno; Carlo Masone,,,imw2025.txt
+7,2025,paper,MegaLoc: One Retrieval to Place Them All,Gabriele Moreno Berton; Carlo Masone,,,imw2025.txt
+8,2026,paper,Are Pretrained Image Matchers Good Enough for SAR-Optical Satellite Registration?,Isaac Corley; Alex Stoken; Gabriele Berton,,,imw2026.txt
+8,2026,paper,Turntable-Constrained Camera Pose Estimation,Norio Kosaka; Shinichi Higashino; Shuji Yamaguchi,,,imw2026.txt
+8,2026,paper,Who Handles Orientation? Investigating Invariance in Feature Matching,David Nordstrom; Johan Edstedt; Fredrik Kahl; Georg Bökman,,,imw2026.txt
+8,2026,paper,RetailGlue: Semantic Product-Level Image Stitching for Retail Shelf Panoramas,Arda Oztuner; Ayberk Celik; Ibrahim Samil Yalciner; Server Calap,,,imw2026.txt
+8,2026,paper,Privacy-Preserving Structureless Visual Localization via Image Obfuscation,Vojtech Panek; Patrik Beliansky; Zuzana Kukelova; Torsten Sattler,,,imw2026.txt
+8,2026,paper,Can we make NeRF-based visual localization privacy-preserving?,Maxime Pietrantoni; Martin Humenberger; Torsten Sattler; Gabriela Csurka,,,imw2026.txt
+8,2026,paper,GOOP-PnPL: Global optimization of orthogonal projection error based PnPL,Yasuyuki Sugaya; Fumiya Okamoto; Norio Kosaka; Sakiko Nishi; Kazuhiro Ninomiya,,,imw2026.txt
+8,2026,paper,Covisibility-Aware Token Pruning for Scalable Semi-Dense Image Matching,Keisuke Toida; Kazuhiro Hotta,,,imw2026.txt
+8,2026,paper,DeepShapeMatchingKit: Accelerated Functional Map Solver and Shape Matching Pipelines Revisited,Yizheng Xie; Lennart Bastian; Congyue Deng; Thomas W. Mitchel; Maolin Gao; Daniel Cremers,,,imw2026.txt

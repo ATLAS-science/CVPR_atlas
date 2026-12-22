@@ -1,0 +1,10 @@
+# Learning 3D Generative Models 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w17 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+VoronoiNet : General Functional Approximators with Local Support | Francis Williams {Francis Williams Dblpbjfxiaaf}; Jérôme Parent-Lévesque {Jérôme Parent-Lévesque Dblpcgcxabhj}; Derek Nowrouzezahrai {Derek Nowrouzezahrai Dblpdaxeccf}; Daniele Panozzo {Daniele Panozzo Dblpehxfghj}; Kwang Moo Yi {Kwang Moo Yi Dblpdaxfaic}; Andrea Tagliasacchi {Andrea Tagliasacchi Dblpegxffbe}
+Deep Octree-based CNNs with Output-Guided Skip Connections for 3D Shape and Scene Completion | Peng-Shuai Wang {Peng-Shuai Wang Dblpbhbxgibh}; Yang Liu {Yang Liu Dblpfbxdhbaybe}; Xin Tong {Xin Tong Dblpigxcbhgyb}
+Generalized Autoencoder for Volumetric Shape Generation | Yanran Guan {Yanran Guan Dblpcfjxigbd}; Tansin Jahan {Tansin Jahan Dblpchbxhdig}; Oliver van Kaick {Oliver van Kaick Dblphcxcfda}
+Topology-Aware Single-Image 3D Shape Reconstruction | Qimin Chen {Qimin Chen Dblpchbxhfgg}; Vincent Nguyen {Vincent Nguyen Dblpdaxigbe}; Feng Han {Feng Han Dblpfixcabcyb}; Raimondas Kiveris {Raimondas Kiveris Dblpbfjxgceg}; Zhuowen Tu {Zhuowen Tu Dblptxztu}
+Geometry to the Rescue: 3D Instance Reconstruction from a Cluttered Scene | Lin Li {Lin Li Dblphdxccfc}; Salman H. Khan {Salman H. Khan Dblpdcxbbfdfyb}; Nick Barnes {Nick Barnes Dblpebxcjae}
+Mesh Variational Autoencoders with Edge Contraction Pooling | Yu-Jie Yuan {Yu-Jie Yuan Dblpcegxeeij}; Yu-Kun Lai {Yu-Kun Lai Dblpgaxejdc}; Jie Yang {Jie Yang Dblpbcxbbjiydi}; Qi Duan {Qi Duan Dblpigxfbff}; Hongbo Fu {Hongbo Fu Dblpbjxfhfcyb}; Lin Gao {Lin Gao Dblpjcxcideye}

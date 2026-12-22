@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,LNTransformer: Lung Nodule Transformer for Sparse CT Segmentation,Hooman Ramezani; Charlotte Vedrines; Dionne M. Aleman; Daniel Létourneau,,,cvdd2025.txt
+1,2025,paper,HCS-DFC: A Diffusion Classifier for Mode of Action Prediction Using Morphological Profiles,Jakub Kosciukiewicz; Dawid Rymarczyk; Bartosz Zielinski,,,cvdd2025.txt
+1,2025,paper,Revolutionizing Drug Discovery: Integrating Spatial Transcriptomics with Advanced Computer Vision Techniques,Zichao Li; Shiqing Qiu; Zong Ke,,,cvdd2025.txt
+1,2025,paper,Towards exploring continual learning for toxicologic pathology in pharmaceutical drug discovery,Arijit Patra; Jinge Wu; Honghan Wu; Anshul Thakur,,,cvdd2025.txt
+1,2025,paper,Drug Discovery Agent: An Automated Vision Detection System for Drug-Cell Interactions,Adib Bazgir; Yuwen Zhang,,,cvdd2025.txt
+1,2025,paper,Bridging Self-Supervision and Mechanism of Action Discovery in Morphological Profiling,Syed Sameed Husain; Jan Bober; Amaia Irizar; Miroslaw Bober,,,cvdd2025.txt
+1,2025,paper,Segment AnyNeuron,Taha Razzaq; Ahmed Rashid Qazi; Asim Iqbal,,,cvdd2025.txt
+1,2025,paper,Bridging Morphology and Molecular Signatures: Multi-Task Deep Learning for Multi-Omics Prediction from Histopathology,Fatemeh Dashtiahangar; Jiann-Shiun Yuan,,,cvdd2025.txt
+1,2025,paper,CellRep: A Multichannel Image Representation Learning Model,Lawrence Phillips; Rory M. Donovan-Maiye,,,cvdd2025.txt

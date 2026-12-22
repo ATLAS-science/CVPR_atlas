@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Multi-Object Tracking by Self-supervised Learning Appearance Model,Kaer Huang; Kanokphan Lertniphonphan; Feng Chen; Jian Li; Zhepeng Wang,,,e2ead2023.txt
+1,2023,paper,An Improved Association Pipeline for Multi-Person Tracking,Daniel Stadler; Jürgen Beyerer,,,e2ead2023.txt
+1,2023,paper,Pixel-level Contrastive Learning of Driving Videos with Optical Flow,Tomoya Takahashi; Shingo Yashima; Kohta Ishikawa; Ikuro Sato; Rio Yokota,,,e2ead2023.txt
+1,2023,paper,Benchmarking the Robustness of LiDAR-Camera Fusion for 3D Object Detection,Kaicheng Yu; Tang Tao; Hongwei Xie; Zhiwei Lin; Tingting Liang; Bing Wang; Peng Chen; Dayang Hao; Yongtao Wang; Xiaodan Liang,,,e2ead2023.txt
+1,2023,paper,LDFA: Latent Diffusion Face Anonymization for Self-driving Applications,Marvin Klemp; Kevin Rösch; Royden Wagner; Jannik Quehl; Martin Lauer,,,e2ead2023.txt
+1,2023,paper,Integrated Perception and Planning for Autonomous Vehicle Navigation: An Optimization-based Approach,Shubham Kedia; Yu Zhou; Sambhu H. Karumanchi,,,e2ead2023.txt
+1,2023,paper,Correlation Pyramid Network for 3D Single Object Tracking,Mengmeng Wang; Teli Ma; Xingxing Zuo; Jiajun Lv; Yong Liu,,,e2ead2023.txt
+1,2023,paper,Contrastive Learning for Depth Prediction,Rizhao Fan; Matteo Poggi; Stefano Mattoccia,,,e2ead2023.txt
+1,2023,paper,DynStatF: An Efficient Feature Fusion Strategy for LiDAR 3D Object Detection,Yao Rong; Xiangyu Wei; Tianwei Lin; Yueyu Wang; Enkelejda Kasneci,,,e2ead2023.txt
+1,2023,paper,Lanelet2 for nuScenes: Enabling Spatial Semantic Relationships and Diverse Map-based Anchor Paths,Alexander Naumann; Felix Hertlein; Daniel Grimm; Maximilian Zipfl; Steffen Thoma; Achim Rettinger; Lavdim Halilaj; Juergen Luettin; Stefan Schmid; Holger Caesar,,,e2ead2023.txt

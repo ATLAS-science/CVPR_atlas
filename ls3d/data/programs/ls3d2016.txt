@@ -1,0 +1,8 @@
+# Large Scale 3D Data 2016, held with CVPR 2016
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2016_workshops/CVPR2016_W17 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fast and Accurate Registration of Structured Point Clouds with Small Overlaps | Yanxin Ma {Yanxin Ma Dblpbfbxhjjb}; Yulan Guo {Yulan Guo Dblpbchxaehh}; Jian Zhao {Jian Zhao Dblphaxcjdcyg}; Min Lu {Min Lu Dblpdexdfebyb}; Jun Zhang {Jun Zhang Dblpcjxebjayee}; Jianwei Wan {Jianwei Wan Dblpafxihgd}
+Comprehensive Automated 3D Urban Environment Modelling Using Terrestrial Laser Scanning Point Cloud | Pouria Babahajiani {Pouria Babahajiani Dblpbgbxahhh}; Lixin Fan {Lixin Fan Dblpdgxdbbb}; Joni-Kristian Kamarainen {Joni-Kristian Kamarainen Dblpkxjonikristiankamarainen}; Moncef Gabbouj {Moncef Gabbouj Dblpaixgfjh}
+RGBD Datasets: Past, Present and Future | Michael Firman {Michael Firman Dblpfaxbaddf}
+Real Time Complete Dense Depth Reconstruction for a Monocular Camera | Xiaoshui Huang {Xiaoshui Huang Dblpbghxjfjj}; Lixin Fan {Lixin Fan Dblpdgxdbbb}; Jian Zhang {Jian Zhang Dblpahxdbeyc}; Qiang Wu {Qiang Wu Dblpihxcfddyb}; Chun Yuan {Chun Yuan Dblpaaxefhcyd}

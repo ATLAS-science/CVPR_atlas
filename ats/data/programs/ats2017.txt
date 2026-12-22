@@ -1,0 +1,13 @@
+# Automatic Traffic Surveillance 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W9 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Large and Diverse Dataset for Improved Vehicle Make and Model Recognition | Faezeh Tafazzoli {Faezeh Tafazzoli Dblpggxigdi}; Hichem Frigui {Hichem Frigui Dblpghxdgjb}; Keishin Nishiyama {Keishin Nishiyama Dblpcafxdjah}
+Evaluating State-of-the-Art Object Detector on Challenging Traffic Light Data | Morten B. Jensen {Morten B. Jensen Dblpbfexjagf}; Kamal Nasrollahi {Kamal Nasrollahi Dblpacxeigb}; Thomas B. Moeslund {Thomas B. Moeslund Dblpbcxghib}
+Slot Cars: 3D Modelling for Improved Visual Traffic Analytics | Eduardo R. Corral-Soto {Eduardo R. Corral-Soto Dblpehxbbbib}; James H. Elder {James H. Elder Dblpcbxcjhh}
+A Cost-Effective Framework for Automated Vehicle-Pedestrian Near-Miss Detection Through Onboard Monocular Vision | Ruimin Ke {Ruimin Ke Dblpbiixahid}; Jerome Lutin {Jerome Lutin Dblpcafxdjfa}; Jerry Spears {Jerry Spears Dblpcafxdjgf}; Yinhai Wang {Yinhai Wang Dblpbfxjbeh}
+EDeN: Ensemble of Deep Networks for Vehicle Classification | Rajkumar Theagarajan {Rajkumar Theagarajan Dblpbjcxehhe}; Federico Pala {Federico Pala Dblpbdcxccha}; Bir Bhanu {Bir Bhanu Dblpbxbirbhanu}
+Vehicle Type Classification Using Bagging and Convolutional Neural Network on Multi View Surveillance Image | Pyong-Kun Kim {Pyong-Kun Kim Dblpcafxdjhc}; Kil-Taek Lim {Kil-Taek Lim Dblpchxbgdc}
+Deep Learning-Based Vehicle Classification Using an Ensemble of Local Expert and Global Networks | Jong Taek Lee {Jong Taek Lee Dblpdixhhci}; Yunsu Chung {Yunsu Chung Dblpedxfhje}
+Efficient Scene Layout Aware Object Detection for Traffic Surveillance | Tao Wang {Tao Wang Dblpbcxfidiyeh}; Xuming He {Xuming He Dblpadxecda}; Songzhi Su {Songzhi Su Dblpdgxhibf}; Yin Guan {Yin Guan Dblpcafxdijh}
+ResNet-Based Vehicle Classification and Localization in Traffic Surveillance Systems | Heechul Jung {Heechul Jung Dblpjexbacac}; Min-Kook Choi {Min-Kook Choi Dblpbcjxdghf}; Jihun Jung {Jihun Jung Dblpdaxccbd}; Jin-Hee Lee {Jin-Hee Lee Dblpbaxjbjg}; Soon Kwon {Soon Kwon Dblpabxgbde}; Woo Young Jung {Woo Young Jung Dblphhxicg}

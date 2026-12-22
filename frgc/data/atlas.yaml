@@ -1,0 +1,24 @@
+# Settings of the FRGC atlas. It has no repository of its own: it lives in
+# the folder frgc/ of the CVPR atlas, and its page is docs/frgc/
+# (build: ATLAS_SUB=frgc). Made by tools/import_workshops.py.
+id: frgc
+short: "FRGC"
+name: "IEEE Workshop on Face Recognition Grand Challenge Experiments"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/frgc/
+intro: >-
+  Every circle is a person who gave a paper at FRGC, the IEEE Workshop on Face Recognition Grand Challenge Experiments.
+  It is about a large joint test of face recognition methods.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2005), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

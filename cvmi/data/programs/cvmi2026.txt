@@ -1,0 +1,10 @@
+# CVMI 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/CVMI (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Sampling-Aware 3D Spatial Analysis in Multiplexed Imaging | Ido Harlev {Ido Harlev Dblpedfxbhhb}; Tamar Oukhanov {Tamar Oukhanov Dblpedfxahha}; Raz Ben Uri {Raz Ben Uri Dblpedfxaibb}; Leeat Keren {Leeat Keren Dblpbffxcfji}; Shai Bagon {Shai Bagon Dblpghxdiej}
+Cross-Modal Knowledge Distillation from Spatial Transcriptomics to Histology | Arbel Hizmi {Arbel Hizmi Dblpedfxaifa}; Artemii Bakulin {Artemii Bakulin Dblpedfxagce}; Shai Bagon {Shai Bagon Dblpghxdiej}; Nir Yosef {Nir Yosef Dblpaixbjjd}
+Is Realism Enough? Evaluating Generative Models in Cell Microscopy | Duway Nicolas Lesmes-Leon {Duway Nicolas Lesmes-Leon Dblpdicxefab}; Fabian Schmeisser {Fabian Schmeisser Dblpdccxffdf}; Gillian Lovell {Gillian Lovell Dblpdicxejhh}; Andreas Dengel; Sheraz Ahmed {Sheraz Ahmed Dblpibxbaeaa}
+Bridging Foundation Models and ASTM Metallurgical Standards for Automated Grain Size Estimation from Microscopy Images | Abdul Mueez {Abdul Mueez Dblpebexjahg}; Shruti Vyas {Shruti Vyas Dblpejxibba}
+Multimodal for Cervical Cancer Histopathology Classification and Automated Diagnostic Report Generation | Rose Nakasi {Rose Nakasi Dblpbifxahcj}; Cosmas Wamozo; Solomon Nsumba {Solomon Nsumba Dblpcegxfbhe}; Benjamin Rukundo {Benjamin Rukundo Dblpbeixdifa}; Tonny Okecha; Byron Mubiru
+Physics-Informed Spectral Reconstruction for Low-SNR Raman Spectroscopy with Peak-Preserving Constraints | Tanvi Ranga {Tanvi Ranga Dblpecaxadjh}; Davoud Adinehloo; Nalini Ratha {Nalini Ratha Dblpebhxcacf}; Varun Chandola {Varun Chandola Dblphexcaih}
+Automated Membrane Detection and Subtraction for Structure Determination of Membrane Proteins in Cryogenic Electron Microscopy | Anna Starynska {Anna Starynska Dblpcbbxibdg}; Christopher J.F. Cameron {Christopher J.F. Cameron Dblpdjxbaahd}; Frederick J. Sigworth; Hemant D. Tagare {Hemant D. Tagare Dblpicxccde}

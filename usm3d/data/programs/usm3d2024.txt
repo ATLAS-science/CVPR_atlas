@@ -1,0 +1,9 @@
+# USM3D 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/USM (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+AsymFormer: Asymmetrical Cross-Modal Representation Learning for Mobile Platform Real-Time RGB-D Semantic Segmentation | Siqi Du {Siqi Du Dblpfixhjdi}; Weixi Wang {Weixi Wang Dblpbgbxjjcj}; Renzhong Guo {Renzhong Guo Dblpdcxceff}; Ruisheng Wang {Ruisheng Wang Dblpecxfcbbyb}; Shengjun Tang {Shengjun Tang Dblpbiixgghh}
+SimpliCity: Reconstructing Buildings with Simple Regularized 3D Models | Jean-Philippe Bauchet {Jean-Philippe Bauchet Dblpcdaxbcgh}; Raphael Sulzer {Raphael Sulzer Dblpcjhxeieb}; Florent Lafarge {Florent Lafarge Dblpihxgjg}; Yuliya Tarabalka {Yuliya Tarabalka Dblphbxfcdj}
+ECLAIR: A High-Fidelity Aerial LiDAR Dataset for Semantic Segmentation | Iaroslav Melekhov {Iaroslav Melekhov Dblpbjfxfhbi}; Anand Umashankar {Anand Umashankar Dblpdhfxbigg}; Hyeong-Jin Kim {Hyeong-Jin Kim Dblpbhhxajdd}; Vladislav Serkov {Vladislav Serkov Dblpdhfxbfge}; Dusty Argyle {Dusty Argyle Dblpdhfxbgcf}
+uTRAND: Unsupervised Anomaly Detection in Traffic Trajectories | Giacomo D'Amicantonio {Giacomo D'Amicantonio Dblpdfdxfjbj}; Egor Bondarau {Egor Bondarau Dblpdfdxgahh}; Peter H. N. de With {Peter H. N. de With Dblpwxpeterhndewith}
+OpenTrench3D: A Photogrammetric 3D Point Cloud Dataset for Semantic Segmentation of Underground Utilities | Lasse H. Hansen {Lasse H. Hansen Dblpdaexjcfi}; Simon Buus Jensen {Simon Buus Jensen Dblpddjxhbjj}; Mark P. Philipsen {Mark P. Philipsen Dblpbfexjahh}; Andreas Møgelmose {Andreas Møgelmose Dblpbccxdead}; Lars Bodum {Lars Bodum Dblpgaxhbdb}; Thomas B. Moeslund {Thomas B. Moeslund Dblpbcxghib}

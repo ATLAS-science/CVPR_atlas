@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-ion-dblpdixdjch, dblp: "38/3927"}
+  - {id: name:changchang-wu-dblpbhxbjjg, dblp: "17/1996"}
+  - {id: name:charles-v-stewart-dblpedxehb, dblp: "43/471"}
+  - {id: name:diego-rother-dblpfhxgcfi, dblp: "57/6258"}
+  - {id: name:feng-tang-dblpagxfjgg, dblp: "06/5966"}
+  - {id: name:friedrich-fraundorfer-dblpgaxccde, dblp: "60/2234"}
+  - {id: name:gabriel-peyre-dblpgfxbhfj, dblp: "65/1759"}
+  - {id: name:guillermo-sapiro-dblpicxfbhf, dblp: "82/5175"}
+  - {id: name:hai-tao-dblpcfxbhba, dblp: "25/1710"}
+  - {id: name:hao-tang-dblpahxfhfbybb, dblp: "07/5751-11"}
+  - {id: name:ian-n-robinson-dblpgjxfeii, dblp: "69/5488"}
+  - {id: name:iman-aganj-dblpjixfifj, dblp: "98/5859"}
+  - {id: name:jan-michael-frahm-dblpbjxgabb, dblp: "19/6011"}
+  - {id: name:kedar-a-patwardhan-dblpdaxghcd, dblp: "30/6723"}
+  - {id: name:laurent-d-cohen-dblpcxlaurentdcohen, dblp: "c/LaurentDCohen"}
+  - {id: name:marc-pollefeys-dblppxmarcpollefeys, dblp: "p/MarcPollefeys"}
+  - {id: name:martial-hebert-dblphxmartialhebert, dblp: "h/MartialHebert"}
+  - {id: name:michael-harville-dblpdfxfdbj, dblp: "35/5319"}
+  - {id: name:mona-mahmoudi-dblpaexdgcd, dblp: "04/3623"}
+  - {id: name:nicole-m-artner-dblpffxbjid, dblp: "55/1983"}
+  - {id: name:ranjith-unnikrishnan-dblpajxbjdd, dblp: "09/1933"}
+  - {id: name:richard-j-radke-dblpcbxdfg, dblp: "21/356"}
+  - {id: name:salvador-b-lopez-marmol-dblpddxdhge, dblp: "33/3764"}
+  - {id: name:theodore-c-yapo-dblpaaxcaig, dblp: "00/2086"}
+  - {id: name:walter-g-kropatsch-dblphcxdaac, dblp: "72/3002"}
+  - {id: name:zhigang-zhu-dblpbdxdhhbyb, dblp: "13/3771-1"}

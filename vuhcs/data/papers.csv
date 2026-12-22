@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Human Activity Recognition Using Combinatorial Deep Belief Networks,Shreyank N. Gowda,,,vuhcs2017.txt
+1,2017,paper,Self-Supervised Neural Aggregation Networks for Human Parsing,Jian Zhao; Jianshu Li; Xuecheng Nie; Fang Zhao; Yunpeng Chen; Zhecan Wang; Jiashi Feng; Shuicheng Yan,,,vuhcs2017.txt
+2,2018,paper,Adaptation and Re-Identification Network: An Unsupervised Deep Transfer Learning Approach to Person Re-Identification,Yu-Jhe Li; Fu-En Yang; Yen-Cheng Liu; Yu-Ying Yeh; Xiaofei Du; Yu-Chiang Frank Wang,,,vuhcs2018.txt
+2,2018,paper,Attention in Multimodal Neural Networks for Person Re-Identification,Aske R. Lejbølle; Benjamin Krogh; Kamal Nasrollahi; Thomas B. Moeslund,,,vuhcs2018.txt
+2,2018,paper,Pose Encoding for Robust Skeleton-Based Action Recognition,Girum G. Demisse; Konstantinos Papadopoulos; Djamila Aouada; Björn E. Ottersten,,,vuhcs2018.txt
+2,2018,paper,An Aggregated Multicolumn Dilated Convolution Network for Perspective-Free Counting,Diptodip Deb; Jonathan Ventura,,,vuhcs2018.txt
+2,2018,paper,Learning to Refine Human Pose Estimation,Mihai Fieraru; Anna Khoreva; Leonid Pishchulin; Bernt Schiele,,,vuhcs2018.txt
+2,2018,paper,Crowd Activity Change Point Detection in Videos via Graph Stream Mining,Meng Yang; Lida Rashidi; Sutharshan Rajasegarar; Christopher Leckie; Aravinda S. Rao; Marimuthu Palaniswami,,,vuhcs2018.txt
+3,2019,paper,Skepxels: Spatio-temporal Image Representation of Human Skeleton Joints for Action Recognition,Jian Liu; Naveed Akhtar; Ajmal Mian,,,vuhcs2019.txt
+3,2019,paper,Unpaired Pose Guided Human Image Generation,Xu Chen; Jie Song; Otmar Hilliges,,,vuhcs2019.txt
+3,2019,paper,Infant Contact-less Non-Nutritive Sucking Pattern Quantification via Facial Gesture Analysis,Xiaofei Huang; Alaina Martens; Emily Zimmerman; Sarah Ostadabbas,,,vuhcs2019.txt
+3,2019,paper,On the Robustness of Human Pose Estimation,Naman Jain; Sahil Shah; Abhishek Kumar; Arjun Jain,,,vuhcs2019.txt
+3,2019,paper,What Elements are Essential to Recognize Human Actions?,Yachun Li; Yong Liu; Chi Zhang,,,vuhcs2019.txt
+3,2019,paper,Multi-scale Aggregation R-CNN for 2D Multi-person Pose Estimation,Gyeongsik Moon; Ju Yong Chang; Kyoung Mu Lee,,,vuhcs2019.txt
+3,2019,paper,Towards Real-time Sign Language Interpreting Robot: Evaluation of Non-manual Components on Recognition Accuracy,Arman Sabyrov; Medet Mukushev; Vadim Kimmelman,,,vuhcs2019.txt
+3,2019,paper,Patch-based 3D Human Pose Refinement,Qingfu Wan; Weichao Qiu; Alan L. Yuille,,,vuhcs2019.txt
+3,2019,paper,Exploiting Offset-guided Network for Pose Estimation and Tracking,Rui Zhang; Zheng Zhu; Peng Li; Rui Wu; Chaoxu Guo; Guan Huang; Hailun Xia,,,vuhcs2019.txt
+4,2020,paper,LightTrack: A Generic Framework for Online Top-Down Human Pose Tracking,Guanghan Ning; Jian Pei; Heng Huang,,,vuhcs2020.txt
+4,2020,paper,Epipolar Transformer for Multi-view Human Pose Estimation,Yihui He; Rui Yan; Katerina Fragkiadaki; Shoou-I Yu,,,vuhcs2020.txt
+4,2020,paper,Yoga-82: A New Dataset for Fine-grained Classification of Human Poses,Manisha Verma; Sudhakar Kumawat; Yuta Nakashima; Shanmuganathan Raman,,,vuhcs2020.txt
+4,2020,paper,Fine grained pointing recognition for natural drone guidance,O. L. Barbed; Pablo Azagra; Lucas Teixeira; Margarita Chli; Javier Civera; Ana Cristina Murillo,,,vuhcs2020.txt
+4,2020,paper,The MTA Dataset for Multi Target Multi Camera Pedestrian Tracking by Weighted Distance Aggregation,Philipp Köhl; Andreas Specker; Arne Schumann; Jürgen Beyerer,,,vuhcs2020.txt
+4,2020,paper,Reposing Humans by Warping 3D Features,Markus Knoche; István Sárándi; Bastian Leibe,,,vuhcs2020.txt

@@ -1,0 +1,7 @@
+# VOCVALC 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/VISOD (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Camera Motion Estimation from RGB-D-Inertial Scene Flow | Samuel Cerezo {Samuel Cerezo Dblpdhgxiigj}; Javier Civera {Javier Civera Dblpfdxicg}
+BAA-NGP: Bundle-Adjusting Accelerated Neural Graphics Primitives | Sainan Liu {Sainan Liu Dblpfaxhhhf}; Shan Lin {Shan Lin Dblpbcxdjbcyd}; Jingpei Lu {Jingpei Lu Dblpceixiaif}; Alexey Supikov {Alexey Supikov Dblpbicxgcag}; Michael C. Yip {Michael C. Yip Dblphixhece}
+Weakly Supervised End2End Deep Visual Odometry | Amin Abouee {Amin Abouee Dblpdigxjhdd}; Ashwanth Ravi {Ashwanth Ravi Dblpdigxiiib}; Lars Hinneburg {Lars Hinneburg Dblpddgxgbih}; Mateusz Dziwulski {Mateusz Dziwulski Dblpdigxjdgc}; Florian Ölsner {Florian Ölsner Dblpciaxecjd}; Jürgen Hess {Jürgen Hess Dblpdigxjgei}; Stefan Milz {Stefan Milz Dblpfaxeeea}; Patrick Mäder {Patrick Mäder Dblpmxpatrickmader}

@@ -1,0 +1,13 @@
+# HAU3D 2011, held with CVPR 2011
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Real-time hybrid ToF multi-camera rig fusion system for depth map enhancement | Frederic Garcia {Frederic Garcia Dblphixiief}; Djamila Aouada {Djamila Aouada Dblpcaxhihc}; Bruno Mirbach {Bruno Mirbach Dblpbfxdidj}; Thomas Solignac {Thomas Solignac Dblpbbjxbgdi}; Björn E. Ottersten {Björn E. Ottersten Dblpefxcjad}
+Connected operators on 3D data for human body analysis | Marcel Alcoverro {Marcel Alcoverro Dblpdjxgejd}; Adolfo López-Mendez {Adolfo López-Mendez Dblpicxcjjc}; Montse Pardàs {Montse Pardàs Dblpfbxfbbh}; Josep R. Casas {Josep R. Casas Dblpdfxgejg}
+Human detection using depth information by Kinect | Lu Xia {Lu Xia Dblpcexjgci}; Chia-Chih Chen {Chia-Chih Chen Dblpbfxchid}; Jake K. Aggarwal {J. K. Aggarwal Dblpaxjakekaggarwal}
+Real-time tracking of unconstrained full-body motion using Niching Swarm Filtering combined with local optimization | Zheng Zhang {Zheng Zhang Dblpbibxcgcbyea}; Hock Soon Seah {Hock Soon Seah Dblpsxseahhocksoon}
+3D Pose tracking of walker users' lower limb with a structured-light camera on a moving platform | Richard Zhi-Ling Hu {Richard Zhi-Ling Hu Dblpdggxagia}; Adam Hartfiel {Adam Hartfiel Dblpdggxagjd}; James Yungjen Tung {James Yungjen Tung Dblpedxbaija}; Adel H. Fakih {Adel H. Fakih Dblphbxccie}; Jesse Hoey {Jesse Hoey Dblpdfxbccc}; Pascal Poupart {Pascal Poupart Dblpcgxcbcc}
+Multi-object detection and behavior recognition from motion 3D data | Kyungnam Kim {Kyungnam Kim Dblpdbxbah}; Michael Cao {Michael Cao Dblpcicxgedh}; Shankar Rao {Shankar Rao Dblpcbaxaghg}; Jiejun Xu {Jiejun Xu Dblpdjxhfee}; Swarup Medasani {Swarup Medasani Dblpicxfdia}; Yuri Owechko {Yuri Owechko Dblpgdxchjc}
+Pedestrian sensing using time-of-flight range camera | Xue Wei {Xue Wei Dblpcdxiedi}; Son Lam Phung {Son Lam Phung Dblpjdxhdh}; Abdesselam Bouzerdoum {Abdesselam Bouzerdoum Dblpaaxfecb}
+3D Human pose and shape estimation from multi-view imagery | Atul Kanaujia {Atul Kanaujia Dblpdixcgii}; Niels Haering {Niels Haering Dblpicxfafa}; Geoffrey Taylor {Geoffrey Taylor Dblpddxegjh}; Christoph Bregler {Christoph Bregler Dblpbxchristophbregler}
+Viewpoint invariants from three-dimensional data: The role of reflection in human activity understanding | Ramakrishna Kakarala {Ramakrishna Kakarala Dblpcexefaa}; Prabhu Kaliamoorthi {Prabhu Kaliamoorthi Dblpibxbbcgf}; Wanqing Li {Wanqing Li Dblpfhxddda}

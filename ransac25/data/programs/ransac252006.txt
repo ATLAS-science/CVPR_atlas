@@ -1,0 +1,10 @@
+# 25 Years of RANSAC 2006, held with CVPR 2006
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+When Occlusions are Outliers | Siome Goldenstein {Siome Goldenstein Dblpgxsiomegoldenstein}; Christian Vogler {Christian Vogler Dblpfhxcibi}
+Robust Statistical Estimation and Segmentation of Multiple Subspaces | Allen Y. Yang {Allen Y. Yang Dblpyxallenyyang}; Shankar R. Rao {Shankar R. Rao Dblpbdxccee}; Yi Ma {Yi Ma Dblpgjxbbbcyb}
+Ensemble Method for Robust Motion Estimation | Wei Zhang {Wei Zhang Dblpbaxeggbybi}; Jana Kosecka {Jana Kosecka Dblpjxjanakosecka}
+Beyond RANSAC: User Independent Robust Regression | Raghav Subbarao {Raghav Subbarao Dblpjfxeaeh}; Peter Meer {Peter Meer Dblpgaxgcja}
+Robust Estimation in the Presence of Spatially Coherent Outliers | Rik Fransens {Rik Fransens Dblpehxbadc}; Christoph Strecha {Christoph Strecha Dblpchxdgad}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Genetic Algorithm SAmple Consensus (GASAC) - A Parallel Strategy for Robust Parameter Estimation | Volker Rodehorst {Volker Rodehorst Dblpiixdbge}; Olaf Hellwich {Olaf Hellwich Dblpidxdfhc}

@@ -1,0 +1,13 @@
+# All Group and Crowd Behavior workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop in the open archive (or the dblp page of the conference)
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2015, dates: "June 7-12, 2015", place: "Boston, MA, USA", web: "https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W4", program: "groupcrowd2015.txt", checked: true, host: cvpr}

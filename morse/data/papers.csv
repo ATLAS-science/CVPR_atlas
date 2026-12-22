@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,PAN-RSVQA: Vision Foundation Models as Pseudo-ANnotators for Remote Sensing Visual Question Answering,Christel Chappuis; Gencer Sümbül; Syrielle Montariol; Sylvain Lobry; Devis Tuia,,,morse2025.txt
+1,2025,paper,Efficient Self-Supervised Learning for Earth Observation via Dynamic Dataset Curation,Thomas Kerdreux; Alexandre Tuel; Quentin Febvre; Alexis Mouche; Bertrand Chapron,,,morse2025.txt
+1,2025,paper,Foundation Models for Remote Sensing: An Analysis of MLLMs for Object Localization,Darryl Hannan; John Cooper; Dylan White; Timothy Doster; Henry Kvinge; Yijing Watkins,,,morse2025.txt
+1,2025,paper,Deep Diffusion Models and Unsupervised Hyperspectral Unmixing for Realistic Abundance Map Synthesis,Martina Pastorino; Michael Alibani; Nicola Acito; Gabriele Moser,,,morse2025.txt
+1,2025,paper,A Sensor Agnostic Domain Generalization Framework for Leveraging Geospatial Foundation Models: Enhancing Semantic Segmentation via Synergistic Pseudo-Labeling and Generative Learning,Anan Yaghmour; Melba M. Crawford; Saurabh Prasad,,,morse2025.txt
+1,2025,paper,Bridging the Modality Gap: Training-free Adaptation of Vision-Language Models for Remote Sensing via Visual Prototypes,Clément Barbier; Baptiste Abeloss; Stéphane Herbin,,,morse2025.txt
+1,2025,paper,MESA: Text-Driven Terrain Generation Using Latent Diffusion and Global Copernicus Data,Paul Borne-Pons; Mikolaj Czerkawski; Rosalie Martin; Romain Rouffet,,,morse2025.txt
+1,2025,paper,Dynamic State-Control Modeling for Generalized Remote Sensing Image Super-Resolution,Chenyu Li; Zhaojie Pan; Danfeng Hong,,,morse2025.txt
+1,2025,paper,COP-GEN-Beta: Unified Generative Modelling of COPernicus Imagery Thumbnails,Miguel Espinosa; Valerio Marsocci; Yuru Jia; Elliot Crowley; Mikolaj Czerkawski,,,morse2025.txt
+1,2025,paper,Towards Efficient Benchmarking of Foundation Models in Remote Sensing: A Capabilities Encoding Approach,Pierre Adorni; Minh-Tan Pham; Stéphane May; Sébastien Lefèvre,,,morse2025.txt
+2,2026,paper,Effective-Dimension Control of b in Dirichlet b-VAE for Blind Hyperspectral Unmixing,Delphine Doutsas; Bruno Figliuzzi,,,morse2026.txt
+2,2026,paper,Asynchronous Remote Sensing Time-Series Fusion for Cloud Removal and Anytime Reconstruction,Forouzan Fallah; Chia-Yu Hsu; Wenwen Li; Anna Liljedahl; Yezhou Yang,,,morse2026.txt
+2,2026,paper,DINO Soars: DINOv3 for Open-Vocabulary Semantic Segmentation of Remote Sensing Imagery,Ryan Faulkenberry; Saurabh Prasad,,,morse2026.txt
+2,2026,paper,GeoMeld: Toward Semantically Grounded Foundation Models for Remote Sensing,Maram Hasan; Md Aminur Hossain; Savitra Roy; Souparna Bhowmik; Ayush V. Patel; Mainak Singha; Subhasis Chaudhuri; Muhammad Haris Khan; Biplab Banerjee,,,morse2026.txt
+2,2026,paper,VP-GIS: Zero-Shot Spatiotemporal Land Cover Change Detection via Physical-Guided Visual Prompting,Muhamad Iqbal Januadi Putra; Atika Gustini; Muhammad Chaidir Haris; Edy Irwansyah; Raka Admiral Abdurrahman; Supriatna Supriatna; Vincent Alexander,,,morse2026.txt
+2,2026,paper,Open-Vocabulary Change Detection via Synthetic Examples and Grounded Visual Models,Sudipan Saha,,,morse2026.txt
+2,2026,paper,Improving Visual Grounding in Remote Sensing Via Cluster-Guided Refinement and Model Ensemble Voting,Panav Shah; Geet Sethi; Ashutosh Gandhe,,,morse2026.txt
+2,2026,paper,Geometry-Aware Coresets for Efficient Spatial Reasoning with Foundation Models in Low-Resource Remote Sensing,Tushar Shinde,,,morse2026.txt
+2,2026,paper,VegSAM: Vegetation-aware Adapter for Segment Anything Model in Urban Tree Segmentation,Chenxiang Wu; Chenyu Li; Danfeng Hong,,,morse2026.txt

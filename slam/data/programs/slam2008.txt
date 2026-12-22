@@ -1,0 +1,14 @@
+# SLAM 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Robust detection of semantically equivalent visually dissimilar objects | Taeil Goh {Taeil Goh Dblpbhcxcbid}; Ryan West {Ryan West Dblpcbxdheh}; Kazunori Okada {Kazunori Okada Dblpidxefih}
+Learning a scene contextual model for tracking and abnormality detection | Benjamin Z. Yao {Benjamin Z. Yao Dblpbdexhbgc}; Liang Wang {Liang Wang Dblpfgxeejj}; Song-Chun Zhu {Song-Chun Zhu Dblpbaxbadbd}
+A hierarchical framework for movie content analysis: Let computers watch films like humans | Anan Liu {Anan Liu Dblpibxfhgf}; Sheng Tang {Sheng Tang Dblpgcxbgeh}; Yongdong Zhang {Yongdong Zhang Dblpzxyongdongzhang}; Yan Song {Yan Song Dblpajxbdjiye}; Jintao Li {Jintao Li Dblplxjintaoliyb}; Zhaoxuan Yang {Zhaoxuan Yang Dblpggxbiaa}
+A Probabilistic Fusion Approach to human age prediction | Guodong Guo {Guodong Guo Dblpjcxefca}; Yun Fu {Yun Fu Dblpaaxfibfyb}; Charles R. Dyer {Charles R. Dyer Dblpdxcharlesrdyer}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Learning the abstract motion semantics of verbs from captioned videos | Stefan Mathe {Stefan Mathe Dblpbjxcjgb}; Afsaneh Fazly {Afsaneh Fazly Dblpiexbjgj}; Sven J. Dickinson {Sven J. Dickinson Dblpdxsvenjdickinson}; Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+Integration of multiple contextual information for image segmentation using a Bayesian Network | Lei Zhang {Lei Zhang Dblpgexfgggybb}; Qiang Ji {Qiang Ji Dblpecxdfig}
+The randomized approximating graph algorithm for image annotation refinement problem | Yohan Jin {Yohan Jin Dblpdcxcfdb}; Kibum Jin {Kibum Jin Dblpbhcxcbhh}; Latifur Khan {Latifur Khan Dblpkxlatifurkhan}; B. Prabhakaran {B. Prabhakaran Dblppxbprabhakaran}
+Playing games as a way to improve automatic image annotation | Rui Jesus {Rui Jesus Dblphcxcideyb}; Duarte Gonçalves {Duarte Gonçalves Dblpbfxfaed}; Arnaldo J. Abrantes {Arnaldo J. Abrantes Dblpcjxeibc}; Nuno Correia {Nuno Correia Dblpjjxcbbb}
+A study of query by semantic example | Nikhil Rasiwasia {Nikhil Rasiwasia Dblpicxddf}; Nuno Vasconcelos {Nuno Vasconcelos Dblphixeiag}
+Discovery of social relationships in consumer photo collections using Markov Logic | Parag Singla {Parag Singla Dblpbexbgh}; Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}; Jiebo Luo {Jiebo Luo Dblpcfxffef}; Andrew C. Gallagher {Andrew C. Gallagher Dblphdxcfj}

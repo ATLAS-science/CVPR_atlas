@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,"SciTextures: Collecting and Connecting Visual Patterns, Models, and Code Across Science and Art",Sagi Eppel; Alona Strugatski,,,a4vm2026.txt
+1,2026,paper,StoryNodes: Human-AI Co-Creation for Multimodal Media Generation Using an Agentic Node-Based Interface,Alexander Htet Kyaw; Lenin Ravindranath Sivalingam,,,a4vm2026.txt
+1,2026,paper,MAP-VD: Cross Match-Guided Video Diffusion for AM Anomaly Detection,Sosmita Paul; Krishna Roy,,,a4vm2026.txt
+1,2026,paper,Test-time Conditional Text-to-Image Synthesis Using Diffusion Models,Tripti Shukla; Srikrishna Karanam; Balaji Vasan Srinivasan,,,a4vm2026.txt
+1,2026,paper,From Task-Specific Models to Agentic Systems: Progress and Challenges of Agents in Image Restoration,Weixiong Sun; Xiang Yin; Chao Dong,,,a4vm2026.txt
+1,2026,paper,Can Nano Banana 2 Replace Traditional Image Restoration Models? An Evaluation of Its Performance on Image Restoration Tasks,Weixiong Sun; Xiang Yin; Chao Dong,,,a4vm2026.txt
+1,2026,paper,Banana100: Breaking NR-IQA Metrics by 100 Iterative Image Replications with Nano Banana Pro,Kenan Tang; Praveen Arunshankar; Andong Hua; Anthony Yang; Yao Qin,,,a4vm2026.txt
+1,2026,paper,TeDiO: Temporal Diagonal Optimization for Training-Free Coherent Video Diffusion,Nurislam Tursynbek; Zhiqiang Lao; Heather Yu; Gedas Bertasius; Marc Niethammer,,,a4vm2026.txt
+1,2026,paper,Consensus Matrix: A Role-Specialized Multi-Agent Framework for Structured Collaborative Decision-Making in Agentic Visual Media Workflows,Bingli Zhang; Xinyu Wang; Hsiang Kao; Guozhong Zhang; Chenkai Gao; Yifan Wang; Zhengda Da; Zhen Tian; Ning Lyu; Kaijie Chen,,,a4vm2026.txt

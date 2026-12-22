@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,SwarmDiff: Swarm Robotic Trajectory Planning in Cluttered Environments via Diffusion Transformer,Kang Ding; Chunxuan Jiao; Yunze Hu; Kangjie Zhou; Pengying Wu; Yao Mu; Chang Liu,,,meis2025.txt
+1,2025,paper,Efficient Task-specific Conditional Diffusion Policies: Shortcut Model Acceleration and SO(3) Optimization,Haiyong Yu; Yanqiong Jin; Yonghao He; Wei Sui,,,meis2025.txt
+1,2025,paper,AI Hiring with LLMs: A Context-Aware and Explainable Multi-Agent Framework for Resume Screening,Frank Po Wen Lo; Jianing Qiu; Zeyu Wang; Haibao Yu; Yeming Chen; Gao Zhang; Benny P. L. Lo,,,meis2025.txt
+1,2025,paper,Multi-Agent Systems for Robotic Autonomy with LLMs,Junhong Chen; Ziqi Yang; Haoyuan G. Xu; Dandan Zhang; George P. Mylonas,,,meis2025.txt
+1,2025,paper,An LLM-enabled Multi-Agent Autonomous Mechatronics Design Framework,Zeyu Wang; Frank Po Wen Lo; Qian Chen; Yongqi Zhang; Chen Lin; Xu Chen; Zhenhua Yu; Alexander J. Thompson; Eric M. Yeatman; Benny P. L. Lo,,,meis2025.txt
+1,2025,paper,Deciding the Path: Leveraging Multi-Agent Systems for Solving Complex Tasks,Iman Abbasnejad; Xuefeng Liu; Atanu Roy,,,meis2025.txt
+1,2025,paper,LangCoop: Collaborative Driving with Language,Xiangbo Gao; Yuheng Wu; Rujia Wang; Chenxi Liu; Yang Zhou; Zhengzhong Tu,,,meis2025.txt
+2,2026,paper,Diverse Yet Consistent: Context-Guided Diffusion with Energy-Based Joint Refinement for Multi-Agent Motion Prediction,Lei Chu; Yuhuan zhao,,,meis2026.txt
+2,2026,paper,HeckNav: Interpretable Heuristic Knowledge Navigation via Bayesian Probabilistic Inference,Xianshun Jiang; Yao Xiong; Xiangbo Gao; Yanjia Huang; Zhengzhong Tu,,,meis2026.txt
+2,2026,paper,Bridging the Pretrain-to-Real Gap: Alignment Challenges in Deploying Generalist VLA Models for Additive Manufacturing,Zhugang Liu; Kaichuang Zhang; Qi Lu; Efren Saenz; Martha Asare; Maxim Ermolinsky; Jose Hernandez; Jinghao Yang,,,meis2026.txt
+2,2026,paper,CoSA-3D: Vision-Only Automatic 3D Annotation for Cooperative Perception,Chenyang Lu; Jiahao Wang; Mingda Yu; Dianqiao Lei; Shaobing Xu; Jianqiang Wang,,,meis2026.txt
+2,2026,paper,Fine-Tuning Large Language Models for Cooperative Tactical Deconfliction of Small Unmanned Aerial Systems,Iman Sharifi; Alex Zongo; Peng Wei,,,meis2026.txt
+2,2026,paper,Mitigating Multi-Module Errors for Reliable Navigation in Dynamic Environments via Online Trajectory Refinement,Qi Yin; Yangming Shi,,,meis2026.txt
+2,2026,paper,Multi-Agent Video Prediction: Self-Correcting Conditional Frames for Dynamic Scene Forecasting,Qixin Zhang; Ajay Kumar Gurumadaiah; Zhi-Li Zhang,,,meis2026.txt

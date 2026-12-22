@@ -1,0 +1,24 @@
+# Settings of the A3DISS atlas. It has no repository of its own: it lives in
+# the folder a3diss/ of the CVPR atlas, and its page is docs/a3diss/
+# (build: ATLAS_SUB=a3diss). Made by tools/import_workshops.py.
+id: a3diss
+short: "A3DISS"
+name: "IEEE Workshop on Advanced 3D Imaging for Safety and Security"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/a3diss/
+intro: >-
+  Every circle is a person who gave a paper at A3DISS, the IEEE Workshop on Advanced 3D Imaging for Safety and Security.
+  It is about 3D images for safety and security.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2005), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

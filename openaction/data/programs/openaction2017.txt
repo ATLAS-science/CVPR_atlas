@@ -1,0 +1,10 @@
+# Open Domain Action Recognition 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W14 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Deep Local Video Feature for Action Recognition | Zhen-Zhong Lan {Zhen-Zhong Lan Dblpchxdhia}; Yi Zhu {Yi Zhu Dblpghxejhcyb}; Alexander G. Hauptmann {Alexander G. Hauptmann Dblphxalexanderghauptmann}; Shawn D. Newsam {Shawn D. Newsam Dblpedxfaha}
+Video Action Recognition Based on Deeper Convolution Networks with Pair-Wise Frame Motion Concatenation | Yamin Han {Yamin Han Dblpcafxdjfj}; Peng Zhang {Peng Zhang Dblpcbxbaeiyf}; Tao Zhuo {Tao Zhuo Dblpbfdxcddg}; Wei Huang {Wei Huang Dblpibxggifybd}; Yanning Zhang {Yanning Zhang Dblpbexggff}
+Hand-Object Interaction Detection with Fully Convolutional Networks | Matthias Schröder {Matthias Schröder Dblpbcxhabayc}; Helge J. Ritter {Helge J. Ritter Dblprxhritter}
+Object State Recognition for Automatic AR-Based Maintenance Guidance | Pavel Dvorak {Pavel Dvorak Dblpbcfxfige}; Radovan Josth {Radovan Josth Dblpaaxgcjc}; Elisabetta Delponte {Elisabetta Delponte Dblpgbxghej}
+When Kernel Methods Meet Feature Learning: Log-Covariance Network for Action Recognition From Skeletal Data | Jacopo Cavazza {Jacopo Cavazza Dblpbhjxcbdj}; Pietro Morerio {Pietro Morerio Dblpbbjxifcd}; Vittorio Murino {Vittorio Murino Dblpgcxghja}
+Fast Simplex-HMM for One-Shot Learning Activity Recognition | Mario Rodríguez {Mario Rodríguez Dblpaaxcdhc}; Carlos Orrite {Carlos Orrite Dblpoxcarlosorrite}; Carlos Medrano {Carlos Medrano Dblpacxccb}; Dimitrios Makris {Dimitrios Makris Dblpifxegfhyb}

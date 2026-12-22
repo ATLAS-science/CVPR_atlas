@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Persistent People Tracking and Face Capture over a Wide Area,Gérard G. Medioni; Yinghao Cai,,,ltdt2014.txt
+1,2014,paper,Tracklet Association in Detect-Then-Track Paradigm for Long-Term Multi-person Tracking,Bing Wang; Gang Wang; Kap Luk Chan; Li Wang,,,ltdt2014.txt
+1,2014,paper,On Fast Trackers that are Robust to Partial Occlusions,Lu Zhang; Hamdi Dibeklioglu; Laurens van der Maaten,,,ltdt2014.txt
+1,2014,paper,The Matrioska Tracking Algorithm on LTDT2014 Dataset,Mario Edoardo Maresca; Alfredo Petrosino,,,ltdt2014.txt
+1,2014,paper,On-Line Video Motion Estimation by Invariant Receptive Inputs,Marco Gori; Marco Lippi; Marco Maggini; Stefano Melacci,,,ltdt2014.txt

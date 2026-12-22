@@ -1,0 +1,30 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,MedficientSAM: A Robust Medical Segmentation Model with Optimized Inference Pipeline for Limited Clinical Settings,Bao-Hiep Le; Dang-Khoa Nguyen-Vu; Trong-Hieu Nguyen Mau; Hai-Dang Nguyen; Minh-Triet Tran,,,medsam2024.txt
+1,2024,paper,DAFT: Data-Aware Fine-Tuning of Foundation Models for Efficient and Effective Medical Image Segmentation,Alexander Pfefferle; Lennart Purucker; Frank Hutter,,,medsam2024.txt
+1,2024,paper,"Filters, Thresholds, and Geodesic Distances for Scribble-Based Interactive Segmentation of Medical Images",Zdravko Marinov; Alexander Jaus; Jens Kleesiek; Rainer Stiefelhagen,,,medsam2024.txt
+1,2024,paper,Rep-MedSAM: Towards Real-Time and Universal Medical Image Segmentation,Muxin Wei; Shuqing Chen; Silin Wu; Dabin Xu,,,medsam2024.txt
+1,2024,paper,Swin-LiteMedSAM: A Lightweight Box-Based Segment Anything Model for Large-Scale Medical Image Datasets,Ruochen Gao; Donghang Lyu; Marius Staring,,,medsam2024.txt
+1,2024,paper,A Light-Weight Universal Medical Segmentation Network for Laptops Based on Knowledge Distillation,Songxiao Yang; Yizhou Li; Ye Chen; Zhuofeng Wu; Masatoshi Okutomi,,,medsam2024.txt
+1,2024,paper,Taking a Step Back: Revisiting Classical Approaches for Efficient Interactive Segmentation of Medical Images,Zdravko Marinov; Alexander Jaus; Jens Kleesiek; Rainer Stiefelhagen,,,medsam2024.txt
+1,2024,paper,ExpertsMedSAM: Faster Medical Image Segment Anything with Mixture-of-Experts,Li Zhi; Yaqi Wang; Shuai Wang,,,medsam2024.txt
+1,2024,paper,Efficient Quantization-Aware Training on Segment Anything Model in Medical Images and Its Deployment,Haisheng Lu; Yujie Fu; Fan Zhang; Le Zhang,,,medsam2024.txt
+1,2024,paper,Lite Class-Prompt Tiny-VIT for Multi-modality Medical Image Segmentation,Haotian Guan; Bingze Dai; Jiajing Zhang,,,medsam2024.txt
+1,2024,paper,Segment Anything in Medical Images with nnUNet,Raphael Stock; Yannick Kirchhoff; Maximilian Rokuss; Ashis Ravindran; Klaus H. Maier-Hein,,,medsam2024.txt
+1,2024,paper,SwiftMedSAM: An Ultra-lightweight Prompt-Based Universal Medical Image Segmentation Model for Highly Constrained Environments,Youngbin Kong; Kwangtai Kim; Seoi Jeong; Kyu Eun Lee; Hyoun-Joong Kong,,,medsam2024.txt
+1,2024,paper,RepViT-MedSAM: Efficient Segment Anything in the Medical Images,Qasim Ali; Yuhao Chen; Alexander Wong,,,medsam2024.txt
+1,2024,paper,U-MedSAM: Uncertainty-Aware MedSAM for Medical Image Segmentation,Xin Wang; Xiaoyu Liu; Peng Huang; Pu Huang; Shu Hu; Hongtu Zhu,,,medsam2024.txt
+1,2024,paper,Modality-Specific Strategies for Medical Image Segmentation Using Lightweight SAM Architectures,Thuy Thanh Dao; Xincheng Ye; Joshua D. Scarsbrook; Balarupan Gowrienanthan; Fernanda L. Ribeiro; Steffen Bollmann,,,medsam2024.txt
+1,2024,paper,Gray's Anatomy for Segment Anything Model: Optimizing Grayscale Medical Images for Fast and Lightweight Segmentation,In Kyu Lee; Jonghoe Ku; Younghwan Choi,,,medsam2024.txt
+2,2025,paper,Exploring Foundation Model Adaptations for 3D Medical Imaging: Prompt-Based Segmentation with xLSTM Network,Abdul Qayyum; Moona Mazher; Steven A. Niederer,,,medsam2025.txt
+2,2025,paper,ENSAM: An Efficient Foundation Model for Interactive Segmentation of 3D Medical Images,Elias Stenhede; Agnar Martin Bjørnstad; Arian Ranjbar,,,medsam2025.txt
+2,2025,paper,"GAMT: A Geometry-Aware, Multi-view, Training-Free Segmentation Framework for Foundation Models in Medical Imaging",Sun Jo; Ahjin Choi; Je Hyeong Hong,,,medsam2025.txt
+2,2025,paper,Five Models for Five Modalities: Open-Vocabulary Segmentation in Medical Imaging,Lavsen Dahal; Yubraj Bhandari; William Paul Segars; Joseph Y. Lo,,,medsam2025.txt
+2,2025,paper,Medal S: Spatio-Textual Prompt Model for Medical Segmentation,Pengcheng Shi; Jiawei Chen; Jiaqi Liu; Xinglin Zhang; Tao Chen; Lei Li,,,medsam2025.txt
+2,2025,paper,From Single-Round to Sequential: Building Stateful Interactive Medical Image Segmentation with SegVol and GRU Corrector,Chuanyi Huang; Jinlong Huang; Lisheng Wang,,,medsam2025.txt
+2,2025,paper,BiomedParse-V: Scaling Foundation Model for Universal Text-Guided Volumetric Biomedical Image Segmentation,Theodore Zhao; Ho Hin Lee; Alberto Santamaría-Pang; Noel C. F. Codella; Sid Kiblawi; Yu Gu; Yu Fang; Wen Xuan Teng; Naiteek Sangani; Ivan Tarapov; Matthew P. Lungren; Matthias Blondeel; Tristan Naumann; Naoto Usuyama; Sheng Wang; Paul Vozila; Hoifung Poon; Mu Wei,,,medsam2025.txt
+2,2025,paper,Enhancing a 3D Foundation Model with Gaussian Sampling for Interactive Biomedical Image Segmentation,Jianhang Ji; Tingyi Lin; Junchen Xiong; Tao Han,,,medsam2025.txt
+2,2025,paper,Dynamic Prompt Generation for Interactive 3D Medical Image Segmentation Training,Tidiane Camaret Ndir; Alexander Pfefferle; Robin Tibor Schirrmeister,,,medsam2025.txt
+2,2025,paper,iMedSTAM: Interactive Segmentation and Tracking Anything in 3D Medical Images and Videos,Tobias Friedetzki; Lorenz Haberzettl; Ricarda Buttmann; Frank Puppe; Adrian Krenzer,,,medsam2025.txt
+2,2025,paper,Text3DSAM: Text-Guided 3D Medical Image Segmentation Using SAM-Inspired Architecture,Yu Xin; Gorkem Can Ates; Wei Shao,,,medsam2025.txt
+2,2025,paper,Rethinking RoI Strategy in Interactive 3D Segmentation for Medical Images,Ziyu Zhang; Yi Yu; Yuan Xue,,,medsam2025.txt
+2,2025,paper,Intensity-Based Prompt Generation for Multi-modality 3D Medical Image Segmentation,Viraj Aher; Sebastián A. Cajas Ordóñez; Laura García; Eliana Salas Villa; Luis Torres; Vinay K. Verma,,,medsam2025.txt

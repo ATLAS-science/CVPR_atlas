@@ -1,0 +1,10 @@
+# Any-to-Any 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/A2A-MML (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Neural Surface Reconstruction from Sparse Views Using Epipolar Geometry | Xinhai Chang {Xinhai Chang Dblpdjdxgfje}; Kaichen Zhou {Kaichen Zhou Dblpchfxhafj}
+On The Application of Linear Attention in Multimodal Transformers | Armin Gerami {Armin Gerami Dblpdgixhdfj}; Seyedehanita Madani {Seyedehanita Madani Dblpecbxjcgi}; Ramani Duraiswami {Ramani Duraiswami Dblpdxramaniduraiswami}
+VeRVE: Versatile Retrieval for Videos via Unified Embeddings | Shaunak Halbe {Shaunak Halbe Dblpdejxhgcf}; Bhagyashree Puranik {Bhagyashree Puranik Dblpbjfxfgda}; Jayakrishnan Unnikrishnan {Jayakrishnan Unnikrishnan Dblpjexgddg}; Kushan Thakkar {Kushan Thakkar Dblpebcxhjbg}; Vimal Bhat {Vimal Bhat Dblpcjbxdhih}; Toufiq Parag {Toufiq Parag Dblpcbxcccb}
+Purify-then-Align: Towards Robust Human Sensing under Modality Missing with Knowledge Distillation from Noisy Multimodal Teacher | Pengcheng Weng {Pengcheng Weng Dblpeacxbijj}; Yanyu Qian {Yanyu Qian Dblpechxihhf}; Yangxin Xu {Yangxin Xu Dblpcdhxiijg}; Fei Wang {Fei Wang Dblpfcxdbje}
+Multimodal ELBO with Diffusion Decoders | Daniel Wesego {Daniel Wesego Dblpdeixfcdb}; Pedram Rooshenas {Pedram Rooshenas Dblpbdhxeice}
+Beyond Vision: Holistic World Models | Qianwen Yang {Qianwen Yang Dblpjjxdbhc}; Yanni Kang {Yanni Kang Dblpcdbxfaah}; Guangkai Ren; Qingwen Yang {Qingwen Yang Dblpdeaxjgjg}; Nan Li
+CODA-Mask: Contrastive and Adaptive Mask Aware Open-set Semantic Segmentation | Keying Zhang {Keying Zhang Dblpgbxifjf}; Jiguang Zhao {Jiguang Zhao Dblpcaxhbda}

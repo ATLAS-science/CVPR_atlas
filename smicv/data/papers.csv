@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Learning prototypical shapes for object categories,Nhon H. Trinh; Benjamin B. Kimia,,,smicv2010.txt
+1,2010,paper,Discriminative models for static human-object interactions,Chaitanya Desai; Deva Ramanan; Charless C. Fowlkes,,,smicv2010.txt
+1,2010,paper,Multiple pose context trees for estimating human pose in object context,Vivek Kumar Singh; Furqan Muhammad Khan; Ram Nevatia,,,smicv2010.txt
+1,2010,paper,Learning class-specific image transformations with higher-order Boltzmann machines,Gary B. Huang; Erik G. Learned-Miller,,,smicv2010.txt

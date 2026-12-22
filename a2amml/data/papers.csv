@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Neural Surface Reconstruction from Sparse Views Using Epipolar Geometry,Xinhai Chang; Kaichen Zhou,,,a2amml2026.txt
+1,2026,paper,On The Application of Linear Attention in Multimodal Transformers,Armin Gerami; Seyedehanita Madani; Ramani Duraiswami,,,a2amml2026.txt
+1,2026,paper,VeRVE: Versatile Retrieval for Videos via Unified Embeddings,Shaunak Halbe; Bhagyashree Puranik; Jayakrishnan Unnikrishnan; Kushan Thakkar; Vimal Bhat; Toufiq Parag,,,a2amml2026.txt
+1,2026,paper,Purify-then-Align: Towards Robust Human Sensing under Modality Missing with Knowledge Distillation from Noisy Multimodal Teacher,Pengcheng Weng; Yanyu Qian; Yangxin Xu; Fei Wang,,,a2amml2026.txt
+1,2026,paper,Multimodal ELBO with Diffusion Decoders,Daniel Wesego; Pedram Rooshenas,,,a2amml2026.txt
+1,2026,paper,Beyond Vision: Holistic World Models,Qianwen Yang; Yanni Kang; Guangkai Ren; Qingwen Yang; Nan Li,,,a2amml2026.txt
+1,2026,paper,CODA-Mask: Contrastive and Adaptive Mask Aware Open-set Semantic Segmentation,Keying Zhang; Jiguang Zhao,,,a2amml2026.txt

@@ -1,0 +1,5 @@
+# GenSign 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/GenSign (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The Impact of VAE Design on Latent Pose Representations for Diffusion-based Sign Language Production | Guilhem Fauré {Guilhem Fauré Dblpeajxfhjf}; Mostafa Sadeghi {Mostafa Sadeghi Dblpbdbxgfij}; Sam Bigeard {Sam Bigeard Dblpdebxbieg}; Slim Ouni {Slim Ouni Dblpagxffde}
+Toward Phonology-Guided Sign Language Motion Generation: A Diffusion Baseline and Conditioning Analysis | Rui Hong {Rui Hong Dblpfgxjgcg}; Jana Kosecka {Jana Kosecka Dblpjxjanakosecka}

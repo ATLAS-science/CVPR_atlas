@@ -1,0 +1,46 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aastha-jain-dblpggxdcfh, dblp: "66/3257"}
+  - {id: name:abbas-rafii-dblpabxgfhj, dblp: "01/6579"}
+  - {id: name:alberto-broggi-dblpdjxgbaa, dblp: "39/6100"}
+  - {id: name:aveek-das-dblpcbxhgfj, dblp: "21/7659"}
+  - {id: name:ben-southall-dblpggxfbbi, dblp: "66/5118"}
+  - {id: name:bhaskar-d-rao-dblpdcxbeia, dblp: "32/1480"}
+  - {id: name:christian-duchow-dblpgbxefah, dblp: "61/4507"}
+  - {id: name:christian-hoffmann-dblpccxghhbye, dblp: "22/6771-4"}
+  - {id: name:christopher-rasmussen-dblphfxehaa, dblp: "75/4700"}
+  - {id: name:claudio-caraffi-dblpcgxbbjd, dblp: "26/1193"}
+  - {id: name:david-j-hirvonen-dblpejxghei, dblp: "49/6748"}
+  - {id: name:david-p-wipf-dblpibxgecb, dblp: "81/6421"}
+  - {id: name:fatih-murat-porikli-dblppxfatihmuratporikli, dblp: "p/FatihMuratPorikli"}
+  - {id: name:george-bebis-dblpdixgcab, dblp: "38/6201"}
+  - {id: name:joel-c-mccall-dblphjxcdgd, dblp: "79/2363"}
+  - {id: name:juhua-zhu-dblpaexggfb, dblp: "04/6651"}
+  - {id: name:junxian-wang-dblpebxdcba, dblp: "41/3210"}
+  - {id: name:mayank-bansal-dblpaixgeja, dblp: "08/6490"}
+  - {id: name:mohan-m-trivedi-dblptxmohanmtrivedi, dblp: "t/MohanMTrivedi"}
+  - {id: name:oncel-tuzel-dblphdxcjed, dblp: "73/2943"}
+  - {id: name:paolo-grisleri-dblpajxghff, dblp: "09/6755"}
+  - {id: name:peng-chang-dblpffxb, dblp: "55/1"}
+  - {id: name:peter-meer-dblpgaxgcja, dblp: "60/6290"}
+  - {id: name:rean-isabella-fedriga-dblphhxbjhf, dblp: "77/1975"}
+  - {id: name:ronald-miller-dblpabxdjhb, dblp: "01/3971"}
+  - {id: name:s-burak-goktuk-dblpbhcxhiec, dblp: "172/7842"}
+  - {id: name:suchendra-m-bhandarkar-dblpbxsuchendrambhandarkar, dblp: "b/SuchendraMBhandarkar"}
+  - {id: name:tarak-gandhi-dblpfcxijj, dblp: "52/899"}
+  - {id: name:thao-dang-dblpaexcbyb, dblp: "04/21-1"}
+  - {id: name:theodore-camus-dblpjexjbia, dblp: "94/9180"}
+  - {id: name:thommen-korah-dblpijxbgie, dblp: "89/1684"}
+  - {id: name:visvanathan-ramesh-dblpabxejag, dblp: "01/4906"}
+  - {id: name:xingzhi-luo-dblphbxcfic, dblp: "71/2582"}
+  - {id: name:ying-zhu-dblpabxcaicyg, dblp: "01/2082-6"}

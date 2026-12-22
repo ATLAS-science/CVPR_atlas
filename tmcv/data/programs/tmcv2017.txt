@@ -1,0 +1,9 @@
+# Tensor Methods 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W29 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Exploration of Social and Web Image Search Results Using Tensor Decomposition | Liuqing Yang {Liuqing Yang Dblpfcxgjbi}; Evangelos E. Papalexakis {Evangelos E. Papalexakis Dblpeixjace}
+Graph-Regularized Generalized Low-Rank Models | Mihir Paradkar {Mihir Paradkar Dblpcafxdjai}; Madeleine Udell {Madeleine Udell Dblpbfdxcbgg}
+Exploring the Granularity of Sparsity in Convolutional Neural Networks | Huizi Mao {Huizi Mao Dblpbgjxjigd}; Song Han {Song Han Dblpiaxiagyd}; Jeff Pool {Jeff Pool Dblpaexbfdf}; Wenshuo Li {Wenshuo Li Dblpbiixadbi}; Xingyu Liu {Xingyu Liu Dblpiixbabibyb}; Yu Wang {Yu Wang Dblpwxyuwangc}; William J. Dally {William J. Dally Dblpdxwjdally}
+Human Action Recognition Using Tensor Dynamical System Modeling | Chan-Su Lee {Chan-Su Lee Dblpjaxfbcc}
+Tensor Contraction Layers for Parsimonious Deep Nets | Jean Kossaifi {Jean Kossaifi Dblpbffxghgg}; Aran Khanna {Aran Khanna Dblpcacxcbbi}; Zachary C. Lipton {Zachary C. Lipton Dblpbecxcidj}; Tommaso Furlanello {Tommaso Furlanello Dblpbfexggeg}; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}

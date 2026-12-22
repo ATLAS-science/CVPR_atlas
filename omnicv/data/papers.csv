@@ -1,0 +1,48 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Toward Real-world Panoramic Image Enhancement,Yupeng Zhang; Hengzhi Zhang; Daojing Li; Liyan Liu; Hong Yi; Wei Wang; Hiroshi Suitoh; Makoto Odamaki,,,omnicv2020.txt
+1,2020,paper,A Deep Physical Model for Solar Irradiance Forecasting with Fisheye Images,Vincent Le Guen; Nicolas Thome,,,omnicv2020.txt
+1,2020,paper,Upright and Stabilized Omnidirectional Depth Estimation for Wide-baseline Multi-camera Inertial Systems,Changhee Won; Hochang Seok; Jongwoo Lim,,,omnicv2020.txt
+1,2020,paper,ArUcOmni: detection of highly reliable fiducial markers in panoramic images,Jaouad Hajjami; Jordan Caracotte; Guillaume Caron; Thibault Napoléon,,,omnicv2020.txt
+1,2020,paper,RAPiD: Rotation-Aware People Detection in Overhead Fisheye Images,Zhihao Duan; Mustafa Ozan Tezcan; Hayato Nakamura; Prakash Ishwar; Janusz Konrad,,,omnicv2020.txt
+1,2020,paper,Unsupervised Learning of Metric Representations with Slow Features from Omnidirectional Views,Mathias Franzius; Benjamin Metka; Muhammad Haris; Ute Bauer-Wersing,,,omnicv2020.txt
+1,2020,paper,Deep Lighting Environment Map Estimation from Spherical Panoramas,Vasileios Gkitsas; Nikolaos Zioulis; Federico Alvarez; Dimitrios Zarpalas; Petros Daras,,,omnicv2020.txt
+2,2021,paper,3D Object Detection From a Single Fisheye Image Without a Single Fisheye Training Image,Elad Plaut; Erez Ben-Yaacov; Bat El Shlomo,,,omnicv2021.txt
+2,2021,paper,Fast Solvers for Minimal Radial Distortion Relative Pose Problems,Magnus Oskarsson,,,omnicv2021.txt
+2,2021,paper,OmniFlow: Human Omnidirectional Optical Flow,Roman Seidel; Andre Apitzsch; Gangolf Hirtz,,,omnicv2021.txt
+2,2021,paper,Detecting Low-Rank Regions in Omnidirectional Images,Zoltan Kato; Gabor Nagy; Martin Humenberger; Gabriela Csurka,,,omnicv2021.txt
+2,2021,paper,Evaluating the Impact of Wide-Angle Lens Distortion on Learning-Based Depth Estimation,Julie Buquet; Jinsong Zhang; Patrice Roulet; Simon Thibault; Jean-François Lalonde,,,omnicv2021.txt
+2,2021,paper,Scaled 360 Layouts: Revisiting Non-Central Panoramas,Bruno Berenguel-Baeta; Jesus Bermudez-Cameo; José Jesús Guerrero,,,omnicv2021.txt
+2,2021,paper,OmniLayout: Room Layout Reconstruction From Indoor Spherical Panoramas,Shivansh Rao; Vikas Kumar; Daniel Kifer; C. Lee Giles; Ankur Mali,,,omnicv2021.txt
+2,2021,paper,PanoDR: Spherical Panorama Diminished Reality for Indoor Scenes,Vasileios Gkitsas; Vladimiros Sterzentsenko; Nikolaos Zioulis; Georgios Albanis; Dimitrios Zarpalas,,,omnicv2021.txt
+2,2021,paper,Pano3D: A Holistic Benchmark and a Solid Baseline for 360deg Depth Estimation,Georgios Albanis; Nikolaos Zioulis; Petros Drakoulis; Vasileios Gkitsas; Vladimiros Sterzentsenko; Federico Alvarez; Dimitrios Zarpalas; Petros Daras,,,omnicv2021.txt
+3,2022,paper,Rethinking Supervised Depth Estimation for 360° Panoramic Imagery,Lu He; Bing Jian; Yangming Wen; Haichao Zhu; Kelin Liu; Weiwei Feng; Shan Liu,,,omnicv2022.txt
+3,2022,paper,SPIN: Simplifying Polar Invariance for Neural networks Application to vision-based irradiance forecasting,Quentin Paletta; Anthony Hu; Guillaume Arbod; Philippe Blanc; Joan Lasenby,,,omnicv2022.txt
+3,2022,paper,3D Room Layout Recovery Generalizing across Manhattan and Non-Manhattan Worlds,Haijing Jia; Hong Yi; Hirochika Fujiki; Hengzhi Zhang; Wei Wang; Makoto Odamaki,,,omnicv2022.txt
+3,2022,paper,Pose Estimation for Two-View Panoramas based on Keypoint Matching: a Comparative Study and Critical Analysis,Jeffri Murrugarra-Llerena; Thiago Lopes Trugillo da Silveira; Cláudio R. Jung,,,omnicv2022.txt
+3,2022,paper,HiMODE: A Hybrid Monocular Omnidirectional Depth Estimation Model,Masum Shah Junayed; Arezoo Sadeghzadeh; Md Baharul Islam; Lai-Kuan Wong; Tarkan Aydin,,,omnicv2022.txt
+3,2022,paper,A New Non-central Model for Fisheye Calibration,Radka Tezaur; Avinash Kumar; Oscar Nestares,,,omnicv2022.txt
+3,2022,paper,Photometric Visual Gyroscope for Full-View Spherical Camera,Antoine N. André; Guillaume Caron,,,omnicv2022.txt
+4,2023,paper,Human Pose Estimation in Monocular Omnidirectional Top-View Images,Jingrui Yu; Tobias Scheck; Roman Seidel; Yukti Adya; Dipankar Nandi; Gangolf Hirtz,,,omnicv2023.txt
+4,2023,paper,Applications of Deep Learning for Top-View Omnidirectional Imaging: A Survey,Jingrui Yu; Ana Cecilia Pérez Grassi; Gangolf Hirtz,,,omnicv2023.txt
+4,2023,paper,FishDreamer: Towards Fisheye Semantic Completion via Unified Image Outpainting and Segmentation,Hao Shi; Yu Li; Kailun Yang; Jiaming Zhang; Kunyu Peng; Alina Roitberg; Yaozu Ye; Huajian Ni; Kaiwei Wang; Rainer Stiefelhagen,,,omnicv2023.txt
+4,2023,paper,Visual Gyroscope: Combination of Deep Learning Features and Direct Alignment for Panoramic Stabilization,Bruno Berenguel-Baeta; Antoine N. André; Guillaume Caron; Jesus Bermudez-Cameo; José Jesús Guerrero,,,omnicv2023.txt
+4,2023,paper,PanoPoint: Self-Supervised Feature Points Detection and Description for 360° Panorama,Hengzhi Zhang; Hong Yi; Haijing Jia; Wei Wang; Makoto Odamaki,,,omnicv2023.txt
+4,2023,paper,Graph-CoVis: GNN-based Multi-view Panorama Global Pose Estimation,Negar Nejatishahidin; Will Hutchcroft; Manjunath Narayana; Ivaylo Boyadzhiev; Yuguang Li; Naji Khosravan; Jana Kosecká; Sing Bing Kang,,,omnicv2023.txt
+4,2023,paper,GPR-Net: Multi-view Layout Estimation via a Geometry-aware Panorama Registration Network,Jheng-Wei Su; Chi-Han Peng; Peter Wonka; Hung-Kuo Chu,,,omnicv2023.txt
+4,2023,paper,A System for Dense Monocular Mapping with a Fisheye Camera,Louis Gallagher; Ganesh Sistu; Jonathan Horgan; John B. McDonald,,,omnicv2023.txt
+4,2023,paper,ODIN: An OmniDirectional INdoor dataset capturing Activities of Daily Living from multiple synchronized modalities,Siddharth Ravi; Pau Climent-Pérez; Théo Morales; Carlo Huesca-Spairani; Kooshan Hashemifard; Francisco Flórez-Revuelta,,,omnicv2023.txt
+4,2023,paper,Self-supervised Interest Point Detection and Description for Fisheye and Perspective Images,Marcela Mera-Trujillo; Shivang Patel; Yu Gu; Gianfranco Doretto,,,omnicv2023.txt
+5,2024,paper,Sensor Equivariance: A Framework for Semantic Segmentation with Diverse Camera Models,Hannes Reichert; Manuel Hetzel; Andreas Hubert; Konrad Doll; Bernhard Sick,,,omnicv2024.txt
+5,2024,paper,Estimating Depth of Monocular Panoramic Image with Teacher-Student Model Fusing Equirectangular and Spherical Representations,Jingguo Liu; Yijun Xu; Shigang Li; Jianfeng Li,,,omnicv2024.txt
+5,2024,paper,BGDNet: Background-guided Indoor Panorama Depth Estimation,Jiajing Chen; Zhiqiang Wan; Manjunath Narayana; Yuguang Li; Will Hutchcroft; Senem Velipasalar; Sing Bing Kang,,,omnicv2024.txt
+5,2024,paper,DQ-HorizonNet: Enhancing Door Detection Accuracy in Panoramic Images via Dynamic Quantization,Cing-Jia Lin; Jheng-Wei Su; Kai-Wen Hsiao; Ting-Yu Yen; Chih-Yuan Yao; Hung-Kuo Chu,,,omnicv2024.txt
+5,2024,paper,Cross-Domain Synthetic-to-Real In-the-Wild Depth and Normal Estimation for 3D Scene Understanding,Jay Bhanushali; Manivannan Muniyandi; Praneeth Chakravarthula,,,omnicv2024.txt
+5,2024,paper,Impact of Video Compression Artifacts on Fisheye Camera Visual Perception Tasks,Madhumitha Sakthi; Louis Kerofsky; Varun Ravi Kumar; Senthil Kumar Yogamani,,,omnicv2024.txt
+5,2024,paper,MultiPanoWise: holistic deep architecture for multi-task dense prediction from a single panoramic image,Uzair Shah; Muhammad Tukur; Mahmood Alzubaidi; Giovanni Pintore; Enrico Gobbetti; Mowafa S. Househ; Jens Schneider; Marco Agus,,,omnicv2024.txt
+5,2024,paper,Multi-scale Attention-Based Inclination Angles Estimation for Panoramic Camera,Yuhao Shan; Heyu Chen; Jiaying Zhang; Shigang Li; Jianfeng Li,,,omnicv2024.txt
+5,2024,paper,FisheyeBEVSeg: Surround View Fisheye Cameras based Bird's-Eye View Segmentation for Autonomous Driving,Senthil Kumar Yogamani; David Unger; Venkatraman Narayanan; Varun Ravi Kumar,,,omnicv2024.txt
+5,2024,paper,Exploring the Limits: Applying State-of-the-Art Stereo Matching Algorithms to Rectified Ultra-Wide Stereo,Filip Slezak; Morten Stigaard Laursen; Thomas B. Moeslund,,,omnicv2024.txt
+6,2026,paper,FishRoPE: Projective Rotary Position Embeddings for Omnidirectional Visual Perception,Rahul Ahuja; Mudit Jain; Bala Murali Manoghar Sai Sudhakar; Venkatraman Narayanan; Pratik Likhar; Varun Ravi Kumar; Senthil Kumar Yogamani,,,omnicv2026.txt
+6,2026,paper,MCPDepth: Practical Omnidirectional Depth Estimation from Multiple Cylindrical Panoramas via Stereo Matching,Feng Qiao; Zhexiao Xiong; Xinge Zhu; Yuexin Ma; Qiumeng He; Nathan Jacobs,,,omnicv2026.txt
+6,2026,paper,An Omnidirectional Rasterizer for Differentiable Irradiance Rendering from 360-degree HDR RGB-D Images,Qian Zhang; Min H. Kim; James Tompkin,,,omnicv2026.txt
+6,2026,paper,Fisheye Absolute Pose and Focal Length Estimation Revisited,Xinyue Zhang; Laurent Kneip; Zuzana Kukelova; Viktor Larsson,,,omnicv2026.txt

@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Vehicle Re-identification for Automatic Video Traffic Surveillance,Dominik Zapletal; Adam Herout,,,ats2016.txt
+1,2016,paper,Semantic Depth Map Fusion for Moving Vehicle Detection in Aerial Video,Mahdieh Poostchi; Hadi Aliakbarpour; Raphael Viguier; Filiz Bunyak; Kannappan Palaniappan; Guna Seetharaman,,,ats2016.txt
+1,2016,paper,Towards Semantic Understanding of Surrounding Vehicular Maneuvers: A Panoramic Vision-Based Framework for Real-World Highway Studies,Miklas S. Kristoffersen; Jacob V. Dueholm; Ravi Kumar Satzoda; Mohan M. Trivedi; Andreas Møgelmose; Thomas B. Moeslund,,,ats2016.txt
+1,2016,paper,"The Counting App, or How to Count Vehicles in 500 Hours of Video",Adrien Lessard; François Bélisle; Guillaume-Alexandre Bilodeau; Nicolas Saunier,,,ats2016.txt
+1,2016,paper,Analyzing Wheels of Vehicles in Motion Using Laser Scanning,Andreas Møgelmose; Thomas B. Moeslund,,,ats2016.txt
+1,2016,paper,Fast Classification of Empty and Occupied Parking Spaces Using Integral Channel Features,Martin Ahrnbom; Kalle Åström; Mikael G. Nilsson,,,ats2016.txt
+2,2017,paper,A Large and Diverse Dataset for Improved Vehicle Make and Model Recognition,Faezeh Tafazzoli; Hichem Frigui; Keishin Nishiyama,,,ats2017.txt
+2,2017,paper,Evaluating State-of-the-Art Object Detector on Challenging Traffic Light Data,Morten B. Jensen; Kamal Nasrollahi; Thomas B. Moeslund,,,ats2017.txt
+2,2017,paper,Slot Cars: 3D Modelling for Improved Visual Traffic Analytics,Eduardo R. Corral-Soto; James H. Elder,,,ats2017.txt
+2,2017,paper,A Cost-Effective Framework for Automated Vehicle-Pedestrian Near-Miss Detection Through Onboard Monocular Vision,Ruimin Ke; Jerome Lutin; Jerry Spears; Yinhai Wang,,,ats2017.txt
+2,2017,paper,EDeN: Ensemble of Deep Networks for Vehicle Classification,Rajkumar Theagarajan; Federico Pala; Bir Bhanu,,,ats2017.txt
+2,2017,paper,Vehicle Type Classification Using Bagging and Convolutional Neural Network on Multi View Surveillance Image,Pyong-Kun Kim; Kil-Taek Lim,,,ats2017.txt
+2,2017,paper,Deep Learning-Based Vehicle Classification Using an Ensemble of Local Expert and Global Networks,Jong Taek Lee; Yunsu Chung,,,ats2017.txt
+2,2017,paper,Efficient Scene Layout Aware Object Detection for Traffic Surveillance,Tao Wang; Xuming He; Songzhi Su; Yin Guan,,,ats2017.txt
+2,2017,paper,ResNet-Based Vehicle Classification and Localization in Traffic Surveillance Systems,Heechul Jung; Min-Kook Choi; Jihun Jung; Jin-Hee Lee; Soon Kwon; Woo Young Jung,,,ats2017.txt

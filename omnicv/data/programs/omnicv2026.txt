@@ -1,0 +1,7 @@
+# OmniCV 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/OMNICV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+FishRoPE: Projective Rotary Position Embeddings for Omnidirectional Visual Perception | Rahul Ahuja {Rahul Ahuja Dblpcdcxfjfg}; Mudit Jain {Mudit Jain Dblpbefxcchg}; Bala Murali Manoghar Sai Sudhakar {Bala Murali Manoghar Sai Sudhakar Dblpedfxafhf}; Venkatraman Narayanan {Venkatraman Narayanan Dblpbbhxeijf}; Pratik Likhar {Pratik Likhar Dblpcigxcdhg}; Varun Ravi Kumar {Varun Ravi Kumar Dblpcbhxcaib}; Senthil Yogamani {Senthil Kumar Yogamani Dblpbebxbdai}
+MCPDepth: Practical Omnidirectional Depth Estimation from Multiple Cylindrical Panoramas via Stereo Matching | Feng Qiao {Feng Qiao Dblpfexfccyb}; Zhexiao Xiong {Zhexiao Xiong Dblpddfxdccd}; Xinge Zhu {Xinge Zhu Dblpcaexdaac}; Yuexin Ma {Yuexin Ma Dblpcajxfjcf}; Qiumeng He {Qiumeng He Dblpbhhxbgbd}; Nathan Jacobs {Nathan Jacobs Dblpicxdbea}
+An Omnidirectional Rasterizer for Differentiable Irradiance Rendering from 360-degree HDR RGB-D Images | Qian Zhang; Min H. Kim {Min H. Kim Dblpjcxfbec}; James Tompkin {James Tompkin Dblpjfxhgih}
+Fisheye Absolute Pose and Focal Length Estimation Revisited | Xinyue Zhang {Xinyue Zhang Dblpbecxdgfb}; Laurent Kneip {Laurent Kneip Dblpcexhhde}; Zuzana Kukelova {Zuzana Kukelova Dblpbhxefid}; Viktor Larsson {Viktor Larsson Dblpbegxdahb}

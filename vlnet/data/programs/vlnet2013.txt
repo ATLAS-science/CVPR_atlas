@@ -1,0 +1,9 @@
+# V&L Net 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W6 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Not Everybody's Special: Using Neighbors in Referring Expressions with Uncertain Attributes | Amir Sadovnik {Amir Sadovnik Dblpecxbagjj}; Andrew C. Gallagher {Andrew C. Gallagher Dblphdxcfj}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+Cardiff Conversation Database (CCDb): A Database of Natural Dyadic Conversations | Andrew J. Aubrey {Andrew J. Aubrey Dblpbhxjgag}; A. David Marshall {A. David Marshall Dblpmxadavidmarshall}; Paul L. Rosin {Paul L. Rosin Dblprxpaullrosin}; Jason Vandeventer {Jason Vandeventer Dblpdjxiiff}; Douglas W. Cunningham {Douglas W. Cunningham Dblpcfxedae}; Christian Wallraven {Christian Wallraven Dblpjgxfej}
+Automatic Signer Diarization - The Mover Is the Signer Approach | Binyam Gebrekidan Gebre {Binyam Gebrekidan Gebre Dblpbcgxigga}; Peter Wittenburg {Peter Wittenburg Dblphjxbjah}; Tom Heskes {Tom Heskes Dblpadxbbef}
+Generating Image Descriptions Using Semantic Similarities in the Output Space | Yashaswi Verma {Yashaswi Verma Dblpbbhxeihc}; Ankush Gupta {Ankush Gupta Dblpegxihj}; Prashanth Mannem {Prashanth Mannem Dblphbxgefi}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}
+Sentence-Based Image Description with Scalable, Explicit Models | Micah Hodosh {Micah Hodosh Dblpbdfxacbi}; Julia Hockenmaier {Julia Hockenmaier Dblpgexceei}

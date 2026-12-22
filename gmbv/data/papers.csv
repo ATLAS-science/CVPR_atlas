@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Wedgelet Enhanced Appearance Models,Sune Darkner; Rasmus Larsen; Mikkel B. Stegmann; Bjarne K. Ersbøll,,,gmbv2004.txt
+1,2004,paper,Learning Generative Visual Models from Few Training Examples: An Incremental Bayesian Approach Tested on 101 Object Categories,Li Fei-Fei; Rob Fergus; Pietro Perona,,,gmbv2004.txt
+1,2004,paper,Fast Unsupervised Greedy Learning of Multiple Objects and Parts from Video,Michalis K. Titsias; Christopher K. I. Williams,,,gmbv2004.txt
+1,2004,paper,Shape Matching with Belief Propagation: Using Dynamic Quantization to Accomodate Occlusion and Clutter,James M. Coughlan; Huiying Shen,,,gmbv2004.txt
+1,2004,paper,A Statistical Approach to Large Deformation Diffeomorphisms,Bo Markussen,,,gmbv2004.txt
+1,2004,paper,Nonlinear Generative Models for Dynamic Shape and Dynamic Appearance,Ahmed M. Elgammal,,,gmbv2004.txt
+1,2004,paper,Stochastic Diffusion for Correspondence Estimation and Objects Segmentation,Sang Hwa Lee; Nam Ik Cho; Jong-Il Park,,,gmbv2004.txt
+1,2004,paper,Interpretation of Complex Scenes Using Generative Dynamic-Structure Models,Sinisa Todorovic; Michael C. Nechyba,,,gmbv2004.txt
+1,2004,paper,A Probabilistic Approach to Linear Subspace Fitting for Computer Vision Problems,Takayuki Okatani,,,gmbv2004.txt
+1,2004,paper,3D Periodic Human Motion Reconstruction from 2D Motion Sequences,Zonghua Zhang; Nikolaus F. Troje,,,gmbv2004.txt
+1,2004,paper,Object Class Recognition with Many Local Features,Scott Helmer; David G. Lowe,,,gmbv2004.txt
+1,2004,paper,Modeling Images of Natural 3D Surfaces: Overview and Potential Applications,André Jalobeanu; Frank O. Kuehnel; John C. Stutz,,,gmbv2004.txt
+1,2004,paper,Visual Hand Tracking Using Nonparametric Belief Propagation,Erik B. Sudderth; Michael I. Mandel; William T. Freeman; Alan S. Willsky,,,gmbv2004.txt
+1,2004,paper,3D Tracking of Morphable Objects Using Conditionally Gaussian Nonlinear Filters,Tim K. Marks; John R. Hershey; J. Cooper Roddey; Javier R. Movellan,,,gmbv2004.txt
+1,2004,paper,A Probabilistic Approach to Optical Flow based Super-Resolution,Rik Fransens; Christoph Strecha; Luc Van Gool,,,gmbv2004.txt
+1,2004,paper,Bayesian Stereo Matching,Li Cheng; Terry Caelli,,,gmbv2004.txt
+1,2004,paper,Information Scaling Laws in Natural Scenes,Cheng-en Guo; Ying Nian Wu; Song Chun Zhu,,,gmbv2004.txt

@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Introduction to the First IEEE Workshop on Face Processing in Video,Dmitry O. Gorodnichy,,,fpiv2004.txt
+1,2004,paper,Biologically-Inspired Face Detection: Non-Brute-Force-Search Approach,Christian Siagian; Laurent Itti,,,fpiv2004.txt
+1,2004,paper,Tracking a Detected Face with Dynamic Programming,Zhengrong Yao; Haibo Li,,,fpiv2004.txt
+1,2004,paper,Detecting Faces from Color Video by Using Paired Wavelet Features,Szu-Hao Huang; Shang-Hong Lai,,,fpiv2004.txt
+1,2004,paper,Face Tracking by Means of Continuous Detection,Bernhard Fröba; Christian Küblbeck,,,fpiv2004.txt
+1,2004,paper,Learning with Cascade for Classification of Non-Convex Manifolds,Xiangsheng Huang; Stan Z. Li; Yangsheng Wang,,,fpiv2004.txt
+1,2004,paper,Eye Center Localization Using Adaptive Templates,Jürgen Rurainsky; Peter Eisert,,,fpiv2004.txt
+1,2004,paper,Towards Automatic Retrieval of Blink-Based Lexicon for Persons Suffered from Brain-Stem Injury using Video Cameras,Dmitry O. Gorodnichy,,,fpiv2004.txt
+1,2004,paper,Using Eye Region Biometrics to Reveal Affective and Cognitive States,Ric Heishman; Zoran Duric; Harry Wechsler,,,fpiv2004.txt
+1,2004,paper,A Particle Filter without Dynamics for Robust 3D Face Tracking,Le Lu; Xiangtian Dai; Gregory D. Hager,,,fpiv2004.txt
+1,2004,paper,A Real Time Face Tracking And Animation System,Xiaozhou Wei; Zhiwei Zhu; Lijun Yin; Qiang Ji,,,fpiv2004.txt
+1,2004,paper,Constructing and Fitting Active Appearance Models With Occlusion,Ralph Gross; Iain A. Matthews; Simon Baker,,,fpiv2004.txt
+1,2004,paper,Real Time 3D Face Pose Tracking From an Uncalibrated Camera,Zhiwei Zhu; Qiang Ji,,,fpiv2004.txt
+1,2004,paper,Is A Magnetic Sensor Capable of Evaluating A Vision-Based Face Tracking System?,Zhengrong Yao; Haibo Li,,,fpiv2004.txt
+1,2004,paper,Delaunay Triangulation based 3D Human Face Modeling from Uncalibrated Images,Reza Hassanpour; Volkan Atalay,,,fpiv2004.txt
+1,2004,paper,Direct Image Matching by Dynamic Warping,Hansheng Lei; Venu Govindaraju,,,fpiv2004.txt
+1,2004,paper,Mobile Face Capture for Virtual Face Videos,Chandan K. Reddy; George C. Stockman; Jannick P. Rolland; Frank A. Biocca,,,fpiv2004.txt
+1,2004,paper,From Stills to Video: Face Recognition Using a Probabilistic Approach,Yongbin Zhang; Aleix M. Martinez,,,fpiv2004.txt
+1,2004,paper,Using Associative Memory Principles to Enhance Perceptual Ability of Vision Systems,Dmitry O. Gorodnichy; Oleg P. Gorodnichy,,,fpiv2004.txt
+1,2004,paper,Dynamics of Facial Expression Extracted Automatically from Video,Gwen Littlewort; Marian Stewart Bartlett; Ian R. Fasel; Joshua M. Susskind; Javier R. Movellan,,,fpiv2004.txt
+1,2004,paper,Manifold Based Analysis of Facial Expression,Changbo Hu; Ya Chang; Rogério Schmidt Feris; Matthew Turk,,,fpiv2004.txt
+1,2004,paper,Evaluation of Face Resolution for Expression Analysis,Ying-li Tian,,,fpiv2004.txt
+1,2004,paper,Tracking Head Yaw by Interpolation of Template Responses,Mario Romero; Aaron F. Bobick,,,fpiv2004.txt
+1,2004,paper,Exploring Face Space,Terence Sim; Sheng Zhang,,,fpiv2004.txt
+1,2004,paper,Component-Based Face Recognition with 3D Morphable Models,B. Weyrauch; Bernd Heisele; Jennifer Huang; Volker Blanz,,,fpiv2004.txt
+1,2004,paper,Development of a Face Recognition System on an Image Processing LSI Chip,Tatsuo Kozakaya; Hiroaki Nakai,,,fpiv2004.txt
+1,2004,paper,Boosting Local Feature Based Classifiers for Face Recognition,Lei Zhang; Stan Z. Li; Zhi Yi Qu; Xiangsheng Huang,,,fpiv2004.txt
+1,2004,paper,Face Recognition from Face Motion Manifolds using Robust Kernel Resistor-Average Distance,Ognjen Arandjelovic; Roberto Cipolla,,,fpiv2004.txt
+1,2004,paper,The Symbiotic Relationship of Parts and Monolithic Face Representations in Verification,Simon Lucey,,,fpiv2004.txt
+1,2004,paper,Automatic Databases for Unsupervised Face Recognition,Dengpan Mou; Rainer Schweer; Albrecht Rothermel,,,fpiv2004.txt
+1,2004,paper,Cross-Modality Automatic Face Model Training from Large Video Databases,Xiaodan Song; Ching-Yung Lin; Ming-Ting Sun,,,fpiv2004.txt

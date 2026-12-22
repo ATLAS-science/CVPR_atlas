@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,HP-GAN: Probabilistic 3D Human Motion Prediction via GAN,Emad Barsoum; John R. Kender; Zicheng Liu,,,jdtp2018.txt
+1,2018,paper,Fusion of Head and Full-Body Detectors for Multi-Object Tracking,Roberto Henschel; Laura Leal-Taixé; Daniel Cremers; Bodo Rosenhahn,,,jdtp2018.txt
+1,2018,paper,Re-Identification for Online Person Tracking by Modeling Space-Time Continuum,Neeti Narayan; Nishant Sankaran; Srirangaraj Setlur; Venu Govindaraju,,,jdtp2018.txt
+1,2018,paper,DIY Human Action Dataset Generation,Mehran Khodabandeh; Hamid Reza Vaezi Joze; Ilya Zharkov; Vivek Pradeep,,,jdtp2018.txt
+1,2018,paper,Joint Detection and Online Multi-Object Tracking,Hilke Kieritz; Wolfgang Hübner; Michael Arens,,,jdtp2018.txt
+1,2018,paper,Convolutional Social Pooling for Vehicle Trajectory Prediction,Nachiket Deo; Mohan M. Trivedi,,,jdtp2018.txt

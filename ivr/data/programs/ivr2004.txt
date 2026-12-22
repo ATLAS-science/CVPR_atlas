@@ -1,0 +1,17 @@
+# IVR 2004, held with CVPR 2004
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Generating Mosaics with Minimum Distortions | Doron Feldman {Doron Feldman Dblpcaxig}; Assaf Zomet {Assaf Zomet Dblpeixcaih}
+Mosaicing with Parallax using Time Warping | Alex Rav-Acha {Alex Rav-Acha Dblpjaxcbcb}; Yael Shor {Yael Shor Dblpigxbhha}; Shmuel Peleg {Shmuel Peleg Dblppxshmuelpeleg}
+The Dense Estimation of Motion and Appearance in Layers | Hulya Yalcin {Hulya Yalcin Dblpabxeihf}; Michael J. Black {Michael J. Black Dblpbxmichaeljblack}; Ronan Fablet {Ronan Fablet Dblpfhxfgee}
+Motion Segmentation by EM Clustering of Good Features | King Yuen Wong {King Yuen Wong Dblpgixci}; Minas E. Spetsakis {Minas E. Spetsakis Dblphhxbjdj}
+Hybrid Image Registration based on Configural Matching of Scale-Invariant Salient Region Features | Xiaolei Huang {Xiaolei Huang Dblpcjdxijhe}; Yiyong Sun {Yiyong Sun Dblpggxfjgj}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}; Frank Sauer {Frank Sauer Dblphexeifj}; Chenyang Xu {Chenyang Xu Dblpicxfgfiyb}
+Automated Registration of High Resolution Images from Slide Presentation and Whiteboard Handwriting via a Video Camera | Weihong Li {Weihong Li Dblpgcxdcgc}; Hao Tang {Hao Tang Dblpahxfhfbybb}; Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}
+A Shadow Based Method for Image to Model Registration | Alejandro J. Troccoli {Alejandro J. Troccoli Dblpggxgdbe}; Peter K. Allen {Peter K. Allen Dblpaxpeterkallen}
+Boundary Matting for View Synthesis | Samuel W. Hasinoff {Samuel W. Hasinoff Dblpdgxgjib}; Sing Bing Kang {Sing Bing Kang Dblpkxsingbingkang}; Richard Szeliski {Richard Szeliski Dblpegxcbig}
+Easy Camera Calibration From Inter-Image Homographies | Xiaochun Cao {Xiaochun Cao Dblpdjxdgjf}; Hassan Foroosh {Hassan Foroosh Dblpffxbbbj}
+A Mathematical Comparison of Point Detectors | Marco Zuliani {Marco Zuliani Dblphbxdfjj}; Charles S. Kenney {Charles S. Kenney Dblpbaxfecj}; B. S. Manjunath {B. S. Manjunath Dblpmxbsmanjunath}
+Class-Based Matching of Object Parts | Evgeniy Bart {Evgeniy Bart Dblphbxdche}; Shimon Ullman {Shimon Ullman Dblpjdxcbfi}
+Robust Registration and Tracking Using Kernel Density Correlation | Maneesh Singh {Maneesh Singh Dblpcgdxjcafyb}; Himanshu Arora {Himanshu Arora Dblpiixbabe}; Narendra Ahuja {Narendra Ahuja Dblpdaxdfhc}
+Precise Simultaneous Estimation of Image Deformation Parameters | Masao Shimizu {Masao Shimizu Dblpbbxhacb}; Takahiro Yano {Takahiro Yano Dblpbgxeahc}; Masatoshi Okutomi {Masatoshi Okutomi Dblpbhxffif}

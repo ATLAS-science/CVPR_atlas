@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,On the Suitability of Reinforcement Fine-Tuning to Visual Tasks,Xiaxu Chen; Wei Li; Chunxu Liu; Chi Xie; Xiaoyan Hu; Chengqian Ma; Feng Zhu; Rui Zhao,,,viscale2025.txt
+1,2025,paper,Scaling Test-Time Compute can Outperform Larger Architectures in Computer Vision,Erfan Darzi; Dylan Nguyen; George Cheng,,,viscale2025.txt
+1,2025,paper,TTGen: Incorporating Test-time Scaling to Diffusion Models,Yuming Qiao; Yuechen Wang; Xudong Zhang; Dan Meng,,,viscale2025.txt
+1,2025,paper,Get a GRIP on Test Time Adaptation! - Group Robust Inference-Time Policy Optimization for Vision Models,Prabhav Sanga; Jaskaran Singh; Tapabrata Chakraborti,,,viscale2025.txt
+2,2026,paper,Rethinking Dense Optical Flow without Test-Time Scaling,Praroop Chanda; Suryansh Kumar,,,viscale2026.txt
+2,2026,paper,EmbodiedEval: Evaluate Multimodal LLMs as Embodied Agents,Zhili Cheng; Ran Li; Jinyi Hu; Yuge Tu; Shiqi Dai; Shengding Hu; Yang Shi; Lei Shi; Maosong Sun,,,viscale2026.txt
+2,2026,paper,ProFuse: Efficient Open-Vocabulary 3D Gaussian Splatting with Early-Saturating Semantic Uplifting,Yen-Jen Chiou,,,viscale2026.txt
+2,2026,paper,IMA & TMA: Efficient Test-Time Adaptation for VLMs via Linear Transformation in Embedding Space,Rishik Vamshi Rohith Vempati; Eswar Venkata Sai Kadava; Konda Reddy Mopuri,,,viscale2026.txt
+2,2026,paper,"Understanding the Limits of Vision Test-Time Scaling: Path Redundancy, Instance Difficulty, and Adaptive Compute",Youla Yang,,,viscale2026.txt
+2,2026,paper,TreeReasoner: Reinforcing Tool-Augmented Tree-of-Videos Reasoning,Hongcheng Gao; Jingyi Tang; Zihao Huang; Liang Li; Li Su; Qingming Huang,,,viscale2026.txt
+2,2026,paper,MetaWorld: Skill Transfer and Composition in a Hierarchical World Model for Grounding High-Level Instructions,Yutong Shen; Hangxu Liu; Kailin Pei; Ruizhe Xia; Tongtong Feng,,,viscale2026.txt
+2,2026,paper,SA-TTS: Stress-Aware Test-Time Scaling for Vision Models,Youla Yang,,,viscale2026.txt
+2,2026,paper,Mind over Space: Can Multimodal Large Language Models Mentally Navigate?,Qihui Zhu; Shouwei Ruan; Xiao Yang; Hao Jiang; Yao Huang; Shiji Zhao; Hanwei Fan; Hang Su; Xingxing Wei,,,viscale2026.txt

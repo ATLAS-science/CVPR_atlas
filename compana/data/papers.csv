@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Regularized Mixed Dimensionality and Density Learning in Computer Vision,Gloria Haro; Gregory Randall; Guillermo Sapiro,,,compana2007.txt
+1,2007,paper,The Hierarchical Isometric Self-Organizing Map for Manifold Representation,Haiying Guan; Matthew Turk,,,compana2007.txt
+1,2007,paper,Manifold Learning Techniques in Image Analysis of High-dimensional Diffusion Tensor Magnetic Resonance Images,Parmeshwar Khurd; Sajjad Baloch; Ruben C. Gur; Christos Davatzikos; Ragini Verma,,,compana2007.txt
+1,2007,paper,A Graph Cut Approach to Image Segmentation in Tensor Space,James G. Malcolm; Yogesh Rathi; Allen R. Tannenbaum,,,compana2007.txt
+1,2007,paper,Nonnegative Tucker Decomposition,Yong-Deok Kim; Seungjin Choi,,,compana2007.txt
+1,2007,paper,A linear estimation method for 3D pose and facial animation tracking,José Alonso Ybáñez Zepeda; Franck Davoine; Maurice Charbit,,,compana2007.txt
+1,2007,paper,Estimating Cluster Overlap on Manifolds and its Application to Neuropsychiatric Disorders,Peng Wang; Christian Köhler; Ragini Verma,,,compana2007.txt
+1,2007,paper,Dimensionality Reduction and Clustering on Statistical Manifolds,Sang-Mook Lee; A. Lynn Abbott; Philip A. Araman,,,compana2007.txt
+1,2007,paper,Sparse Kernels for Bayes Optimal Discriminant Analysis,Onur C. Hamsici; Aleix M. Martinez,,,compana2007.txt
+1,2007,paper,Conformal Embedding Analysis with Local Graph Modeling on the Unit Hypersphere,Yun Fu; Ming Liu; Thomas S. Huang,,,compana2007.txt
+1,2007,paper,Optimal Dimensionality Discriminant Analysis and Its Application to Image Recognition,Feiping Nie; Shiming Xiang; Yangqiu Song; Changshui Zhang,,,compana2007.txt

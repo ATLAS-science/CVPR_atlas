@@ -1,0 +1,10 @@
+# ACVHL 2010, held with CVPR 2010
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The benefits and challenges of collecting richer object annotations | Ian Endres {Ian Endres Dblpjixhgfi}; Ali Farhadi {Ali Farhadi Dblpdhxficg}; Derek Hoiem {Derek Hoiem Dblpaixgjei}; David A. Forsyth {David A. Forsyth Dblpfxdavidaforsyth}
+The HPU | James E. Davis {James E. Davis Dblpjixbjee}; Joan Arderiu {Joan Arderiu Dblpbhcxdadg}; Hungyu Henry Lin {Hungyu Henry Lin Dblphdxjjag}; Zeb Nevins {Zeb Nevins Dblpbhcxddcj}; Sebastian Schuon {Sebastian Schuon Dblpihxhgfi}; Orazio Gallo {Orazio Gallo Dblpjcxdhde}; Ming-Hsuan Yang {Ming-Hsuan Yang Dblphjxdhbb}
+Hands by hand: Crowd-sourced motion tracking for gesture annotation | Ian Spiro {Ian Spiro Dblpcdxgdab}; Geoffrey Taylor {Geoffrey Taylor Dblpddxegjh}; George Williams {George Williams Dblpdgxcchb}; Christoph Bregler {Christoph Bregler Dblpbxchristophbregler}
+Online crowdsourcing: Rating annotators and obtaining cost-effective labels | Peter Welinder {Peter Welinder Dblphgxibah}; Pietro Perona {Pietro Perona Dblppxpietroperona}
+Interactive semantic camera coverage determination using 3D floorplans | Ish Rishabh {Ish Rishabh Dblpeaxbcde}; Ramesh C. Jain {Ramesh C. Jain Dblpjxrameshjain}
+Indoor-outdoor classification with human accuracies: Image or edge gist? | Christina Pavlopoulou {Christina Pavlopoulou Dblpacxfihf}; Stella X. Yu {Stella X. Yu Dblpfixfaij}

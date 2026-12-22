@@ -1,0 +1,12 @@
+# S3D 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Multi-scale interest regions from unorganized point clouds | Ranjith Unnikrishnan {Ranjith Unnikrishnan Dblpajxbjdd}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
+Three-dimensional point cloud recognition via distributions of geometric distances | Mona Mahmoudi {Mona Mahmoudi Dblpaexdgcd}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}
+3D shape matching by geodesic eccentricity | Adrian Ion {Adrian Ion Dblpdixdjch}; Nicole M. Artner {Nicole M. Artner Dblpffxbjid}; Gabriel Peyré {Gabriel Peyré Dblpgfxbhfj}; Salvador B. López Mármol {Salvador B. López Mármol Dblpddxdhge}; Walter G. Kropatsch {Walter G. Kropatsch Dblphcxdaac}; Laurent D. Cohen {Laurent D. Cohen Dblpcxlaurentdcohen}
+A probabilistic representation of LiDAR range data for efficient 3D object detection | Theodore C. Yapo {Theodore C. Yapo Dblpaaxcaig}; Charles V. Stewart {Charles V. Stewart Dblpedxehb}; Richard J. Radke {Richard J. Radke Dblpcbxdfg}
+3D priors for scene learning from a single view | Diego Rother {Diego Rother Dblpfhxgcfi}; Kedar A. Patwardhan {Kedar A. Patwardhan Dblpdaxghcd}; Iman Aganj {Iman Aganj Dblpjixfifj}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}
+Exploiting local and global scene constraints in modeling large-scale dynamic 3D scenes from aerial video | Hao Tang {Hao Tang Dblpahxfhfbybb}; Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}
+Fusion of local appearance with stereo depth for object tracking | Feng Tang {Feng Tang Dblpagxfjgg}; Michael Harville {Michael Harville Dblpdfxfdbj}; Hai Tao {Hai Tao Dblpcfxbhba}; Ian N. Robinson {Ian N. Robinson Dblpgjxfeii}
+3D model search and pose estimation from single images using VIP features | Changchang Wu {Changchang Wu Dblpbhxbjjg}; Friedrich Fraundorfer {Friedrich Fraundorfer Dblpgaxccde}; Jan-Michael Frahm {Jan-Michael Frahm Dblpbjxgabb}; Marc Pollefeys {Marc Pollefeys Dblppxmarcpollefeys}

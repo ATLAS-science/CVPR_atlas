@@ -1,0 +1,5 @@
+# IPA 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/IPA (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Gesture2Music: A Low-Latency Real-Time Framework for Continuous Gesture-Driven Music Generation | Rathinaraja Jeyaraj {Rathinaraja Jeyaraj Dblpcccxdedb}; Barathi Subramanian {Barathi Subramanian Dblpcifxfjbj}; Kapilya Gangadharan {Kapilya Gangadharan Dblpdgixhbcj}; Anand Paul
+Learning Physical Principles from Interaction with Test-Time Memory | Haoyang Li; Yang You; Hao Su; Leonidas Guibas

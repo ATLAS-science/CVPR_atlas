@@ -1,0 +1,11 @@
+# O-DRUM 2022, held with CVPR 2022
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2022_workshops/ODRUM (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Good, Better, Best: Textual Distractors Generation for Multiple-Choice Visual Question Answering via Reinforcement Learning | Jiaying Lu {Jiaying Lu Dblpgbxjiadyb}; Xin Ye {Xin Ye Dblpgjxdjjc}; Yi Ren {Yi Ren Dblphfxgfgi}; Yezhou Yang {Yezhou Yang Dblphixheff}
+Cross-modal Target Retrieval for Tracking by Natural Language | Yihao Li {Yihao Li Dblpbbhxfejc}; Jun Yu {Jun Yu Dblpfaxfhfeyb}; Zhongpeng Cai {Zhongpeng Cai Dblpdbbxccag}; Yuwen Pan {Yuwen Pan Dblpbhxgcgc}
+Deep Normalized Cross-Modal Hashing with Bi-Direction Relation Reasoning | Changchang Sun {Changchang Sun Dblpcefxbhhj}; Hugo Latapie {Hugo Latapie Dblpbicxbjdf}; Gaowen Liu {Gaowen Liu Dblpbdgxbaah}; Yan Yan {Yan Yan Dblpbdxdjfdyc}
+Embedding Arithmetic of Multimodal Queries for Image Retrieval | Guillaume Couairon {Guillaume Couairon Dblpdahxddah}; Matthijs Douze {Matthijs Douze Dblpgexfiab}; Matthieu Cord {Matthieu Cord Dblpgixdbbh}; Holger Schwenk {Holger Schwenk Dblpjcxgdcc}
+Conditioned and composed image retrieval combining and partially fine-tuning CLIP-based features | Alberto Baldrati {Alberto Baldrati Dblpdbaxfffa}; Marco Bertini {Marco Bertini Dblphaxbbhdyb}; Tiberio Uricchio {Tiberio Uricchio Dblphexbbfdd}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}
+Object Prior Embedded Network for Query-Agnostic Image Retrieval | Yikang Li {Yikang Li Dblpbhexgicjyb}; Jenhao Hsiao {Jenhao Hsiao Dblpbidxaaja}; Chiuman Ho {Chiuman Ho Dblpdahxiidh}
+Deep Image Retrieval is not Robust to Label Noise | Stanislav Dereka {Stanislav Dereka Dblpdbdxjihe}; Ivan Karpukhin {Ivan Karpukhin Dblpdbdxjdah}; Sergey Kolesnikov {Sergey Kolesnikov Dblpbjbxbjef}

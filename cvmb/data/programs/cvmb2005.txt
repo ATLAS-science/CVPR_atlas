@@ -1,0 +1,16 @@
+# CVMB 2005, held with CVPR 2005
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Extended-Regular Sequence for Automated Analysis of Microarray Images | Hee-Jeong Jin {Hee-Jeong Jin Dblpcdxcaeg}; Bong-Kyung Chun {Bong-Kyung Chun Dblpaexccdj}; Hwan-Gue Cho {Hwan-Gue Cho Dblphaxeie}
+Reliable Tracking of Large Scale Dense Antiparallel Particle Motion for Fluorescence Live Cell Imaging | Ge Yang {Ge Yang Dblpeixefgb}; Alexandre Matov {Alexandre Matov Dblpffxjeeh}; Gaudenz Danuser {Gaudenz Danuser Dblpgfxceb}
+Pattern Recognition Method to Detect Vulnerable Spots in an RNA Sequence for Bacterial Resistance to the Antibiotic Spectinomycin | Alexander Churkin {Alexander Churkin Dblpccxigg}; Danny Barash {Danny Barash Dblpegxfibg}
+Gene Selection via a Spectral Approach | Lior Wolf {Lior Wolf Dblpidxebad}; Amnon Shashua {Amnon Shashua Dblpehxbejc}; Sayan Mukherjee {Sayan Mukherjee Dblpfcxfdhfyb}
+Tracking Single Quantum Dots in Live Cells with Minimal Paths | Stephane Bonneau {Stephane Bonneau Dblpgjxbhed}; Maxime Dahan {Maxime Dahan Dblpiixfjbd}; Laurent D. Cohen {Laurent D. Cohen Dblpcxlaurentdcohen}
+Tracking Cell Signals in Fluorescent Images | Victoria Gor {Victoria Gor Dblpgfxghda}; Michael B. Elowitz {Michael B. Elowitz Dblpgexbajji}; Tigran Bacarian {Tigran Bacarian Dblpbhcxhibc}; Eric Mjolsness {Eric Mjolsness Dblphbxchei}
+Discovery of Prokaryotic Relationships through Latent Structure of Correlated Nucleotide Sequences | Natalya Muzinich {Natalya Muzinich Dblpbhcxhhhj}
+Identifying Genes with The Concept of Customization | Dong Hua {Dong Hua Dblpdgxcea}; Dechang Chen {Dechang Chen Dblpgaxgjaj}; Abdou Youssef {Abdou Youssef Dblpeixeg}
+Classification of Proteomic Data with Logistic Kernel Partial Least Squares Algorithm | Zhenqiu Liu {Zhenqiu Liu Dblpehxceie}; Dechang Chen {Dechang Chen Dblpgaxgjaj}; Jianjun Paul Tian {Jianjun Paul Tian Dblpafxggeg}
+Protein Interaction Inference as a MAX-SAT Problem | Ya Zhang {Ya Zhang Dblpifxdhbeyc}; Hongyuan Zha {Hongyuan Zha Dblpzxhongyuanzha}; Chao-Hsien Chu {Chao-Hsien Chu Dblpacxedcj}; Xiang Ji {Xiang Ji Dblpegxcfgdyb}
+An Overview of DNA Microarray Image Requirements for Automated Processing | Peter Bajcsy {Peter Bajcsy Dblpeaxbcfa}
+The Wavelet Transformation for Temporal Gene Expression Analysis | Jiuzhou Z. Song {Jiuzhou Z. Song Dblpaixegbd}; Kan-Ming Duan {Kan-Ming Duan Dblpcgxjccf}; Michael G. Surette {Michael G. Surette Dblphhxgeij}

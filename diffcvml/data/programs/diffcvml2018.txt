@@ -1,0 +1,15 @@
+# Diff-CVML 2018, held with CVPR 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W10 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+The Riemannian Geometry of Deep Generative Models | Hang Shao {Hang Shao Dblpddxbbeecye}; Abhishek Kumar {Abhishek Kumar Dblpghxgbiiyb}; P. Thomas Fletcher {P. Thomas Fletcher Dblpcaxfeg}
+Elastic Handling of Predictor Phase in Functional Regression Models | Kyungmin Ahn {Kyungmin Ahn Dblpcdaxbjhi}; J. Derek Tucker {J. Derek Tucker Dblpdgxicac}; Wei Wu {Wei Wu Dblpjfxgjifyg}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
+Geodesic Discriminant Analysis for Manifold-Valued Data | Maxime Louis {Maxime Louis Dblpcafxfdjf}; Benjamin Charlier {Benjamin Charlier Dblpbeexheci}; Stanley Durrleman {Stanley Durrleman Dblphfxgedf}
+A Mixture Model for Aggregation of Multiple Pre-Trained Weak Classifiers | Rudrasis Chakraborty {Rudrasis Chakraborty Dblpigxbafid}; Chun-Hao Yang {Chun-Hao Yang Dblpgexfgad}; Baba C. Vemuri {Baba C. Vemuri Dblpjdxbieh}
+Temporal Alignment Improves Feature Quality: An Experiment on Activity Recognition With Accelerometer Data | Hongjun Choi {Hongjun Choi Dblpbifxbgaj}; Qiao Wang {Qiao Wang Dblpcfxbfjd}; Meynard John Toledo {Meynard John Toledo Dblpbiixdijh}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}; Matthew P. Buman {Matthew P. Buman Dblpbcjxcbhg}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
+Locally-Weighted Elastic Comparison of Planar Shapes | Justin D. Strait {Justin D. Strait Dblpdccxjbaf}; Sebastian Kurtek {Sebastian Kurtek Dblpbjxfjjh}; Steven N. MacEachern {Steven N. MacEachern Dblpcdexiifh}
+Covariance Pooling for Facial Expression Recognition | Dinesh Acharya {Dinesh Acharya Dblpbjfxdgjbyb}; Zhiwu Huang {Zhiwu Huang Dblpehxhhbb}; Danda Pani Paudel {Danda Pani Paudel Dblpbfbxiidg}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Image Segmentation by Deep Learning of Disjunctive Normal Shape Model Shape Representation | Mehran Javanmardi {Mehran Javanmardi Dblpbiaxfhjd}; Ricardo Bigolin Lanfredi {Ricardo Bigolin Lanfredi Dblpcdaxcdfe}; Müjdat Çetin {Müjdat Çetin Dblpgaxhcb}; Tolga Tasdizen {Tolga Tasdizen Dblpbhxedcc}
+Predicting Dynamical Evolution of Human Activities From a Single Image | Suhas Lohit {Suhas Lohit Dblpbgjxjajh}; Ankan Bansal {Ankan Bansal Dblpbggxbfjf}; Nitesh Shroff {Nitesh Shroff Dblphhxigfc}; Jaishanker K. Pillai {Jaishanker K. Pillai Dblpibxihgb}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+Covariance Matrices Encoding Based on the Log-Euclidean and Affine Invariant Riemannian Metrics | Ioana Ilea {Ioana Ilea Dblpbfxbajbg}; Lionel Bombrun {Lionel Bombrun Dblpegxijgc}; Salem Said {Salem Said Dblpdcxdahd}; Yannick Berthoumieu {Yannick Berthoumieu Dblphbxbgch}
+Principal Curvature Guided Surface Geometry Aware Global Shape Representation | Somenath Das {Somenath Das Dblpeexffhe}; Suchendra M. Bhandarkar {Suchendra M. Bhandarkar Dblpbxsuchendrambhandarkar}

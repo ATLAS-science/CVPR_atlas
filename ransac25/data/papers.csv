@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,When Occlusions are Outliers,Siome Goldenstein; Christian Vogler,,,ransac252006.txt
+1,2006,paper,Robust Statistical Estimation and Segmentation of Multiple Subspaces,Allen Y. Yang; Shankar R. Rao; Yi Ma,,,ransac252006.txt
+1,2006,paper,Ensemble Method for Robust Motion Estimation,Wei Zhang; Jana Kosecka,,,ransac252006.txt
+1,2006,paper,Beyond RANSAC: User Independent Robust Regression,Raghav Subbarao; Peter Meer,,,ransac252006.txt
+1,2006,paper,Robust Estimation in the Presence of Spatially Coherent Outliers,Rik Fransens; Christoph Strecha; Luc Van Gool,,,ransac252006.txt
+1,2006,paper,Genetic Algorithm SAmple Consensus (GASAC) - A Parallel Strategy for Robust Parameter Estimation,Volker Rodehorst; Olaf Hellwich,,,ransac252006.txt

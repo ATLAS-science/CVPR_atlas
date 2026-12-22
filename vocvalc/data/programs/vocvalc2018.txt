@@ -1,0 +1,12 @@
+# VOCVALC 2018, held with CVPR 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W30 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Drone-View Building Identification by Cross-View Visual Learning and Relative Spatial Estimation | Chun-Wei Chen {Chun-Wei Chen Dblpfgxbcea}; Yin-Hsi Kuo {Yin-Hsi Kuo Dblpbcxhefi}; Tang Lee {Tang Lee Dblpcajxdecd}; Cheng-Han Lee {Cheng-Han Lee Dblpfhxiafg}; Winston H. Hsu {Winston H. Hsu Dblpbgxfggi}
+Integration of Absolute Orientation Measurements in the KinectFusion Reconstruction Pipeline | Silvio Giancola {Silvio Giancola Dblpbhdxdfhb}; Jens Schneider {Jens Schneider Dblpffxfchfyc}; Peter Wonka {Peter Wonka Dblpjixffcc}; Bernard Ghanem {Bernard Ghanem Dblpdhxcfbg}
+Optimal Linear Attitude Estimator for Alignment of Point Clouds | Xue Iuan Wong {Xue Iuan Wong Dblpcafxdjfi}; Taewook Lee {Taewook Lee Dblpcabxjgig}; Puneet Singla {Puneet Singla Dblpedxbeci}; Manoranjan Majji {Manoranjan Majji Dblpbfixggea}
+Multi-Scale Voxel Hashing and Efficient 3D Representation for Mobile Augmented Reality | Yi Xu {Yi Xu Dblpbexffia}; Yuzhang Wu {Yuzhang Wu Dblpjixgdei}; Hui Zhou {Hui Zhou Dblpffxbidc}
+A Deep CNN-Based Framework for Enhanced Aerial Imagery Registration With Applications to UAV Geolocalization | Ahmed Nassar {Ahmed Nassar Dblpgdxbacjb}; Karim Amer {Karim Amer Dblpcbdxdjjg}; Reda ElHakim {Reda ElHakim Dblpbixiccb}; Mohamed ElHelw {Mohamed El-Helw Dblpbhxiccb}
+Automated Virtual Navigation and Monocular Localization of Indoor Spaces From Videos | Qiong Wu {Qiong Wu Dblpfexebfi}; Ambrose Li {Ambrose Li Dblpcjxdiab}
+Deep Visual Teach and Repeat on Path Networks | Tristan Swedish {Tristan Swedish Dblpbggxbbdc}; Ramesh Raskar {Ramesh Raskar Dblprxrameshraskar}
+Semantic Metric 3D Reconstruction for Concrete Inspection | Liang Yang {Liang Yang Dblpafxdjdd}; Bing Li {Bing Li Dblpbdxcgjcyi}; Wei Li {Wei Li Dblpgexgacf}; Biao Jiang {Biao Jiang Dblpdixehjc}; Jizhong Xiao {Jizhong Xiao Dblpjhxcabd}

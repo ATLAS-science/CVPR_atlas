@@ -1,0 +1,24 @@
+# Settings of the Minds vs. Machines atlas. It has no repository of its own: it lives in
+# the folder mvm/ of the CVPR atlas, and its page is docs/mvm/
+# (build: ATLAS_SUB=mvm). Made by tools/import_workshops.py.
+id: mvm
+short: "Minds vs. Machines"
+name: "Workshop on Minds vs. Machines: How Far Are We from the Common Sense of a Toddler?"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/mvm/
+intro: >-
+  Every circle is a person who gave a paper at Minds vs. Machines, the Workshop on Minds vs. Machines: How Far Are We from the Common Sense of a Toddler?.
+  It is about how a child understands the world and what machines still lack.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2020), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

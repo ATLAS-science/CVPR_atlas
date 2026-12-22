@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,What Makes Multimodal In-Context Learning Work?,Folco Bertini Baldassini; Mustafa Shukor; Matthieu Cord; Laure Soulier; Benjamin Piwowarski,,,pvision2024.txt
+1,2024,paper,Conv-Adapter: Exploring Parameter Efficient Transfer Learning for ConvNets,Hao Chen; Ran Tao; Han Zhang; Yidong Wang; Xiang Li; Wei Ye; Jindong Wang; Guosheng Hu; Marios Savvides,,,pvision2024.txt
+1,2024,paper,Enhancing Visual Question Answering through Question-Driven Image Captions as Prompts,Övgü Özdemir; Erdem Akagündüz,,,pvision2024.txt
+1,2024,paper,AAPL: Adding Attributes to Prompt Learning for Vision-Language Models,Gahyeon Kim; Sohee Kim; Seokju Lee,,,pvision2024.txt
+1,2024,paper,Prompting Foundational Models for Omni-supervised Instance Segmentation,Arnav M. Das; Ritwick Chaudhry; Kaustav Kundu; Davide Modolo,,,pvision2024.txt
+1,2024,paper,Low-Rank Few-Shot Adaptation of Vision-Language Models,Maxime Zanella; Ismail Ben Ayed,,,pvision2024.txt
+1,2024,paper,PointPrompt: A Multi-modal Prompting Dataset for Segment Anything Model,Jorge Quesada; Mohammad Alotaibi; Mohit Prabhushankar; Ghassan AlRegib,,,pvision2024.txt
+1,2024,paper,Uncovering the Hidden Cost of Model Compression,Diganta Misra; Muawiz Chaudhary; Agam Goyal; Bharat Runwal; Pin-Yu Chen,,,pvision2024.txt

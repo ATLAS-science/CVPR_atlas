@@ -1,0 +1,7 @@
+# RHOBIN 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/Rhobin (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+MoCap-to-Visual Domain Adaptation for Efficient Human Mesh Estimation from 2D Keypoints | Bedirhan Uguz {Bedirhan Uguz Dblpdhfxdahc}; Ozhan Suat {Ozhan Suat Dblpdhfxdadc}; Batuhan Karagöz {Batuhan Karagöz Dblpbcjxbdhj}; Emre Akbas {Emre Akbas Dblphixbbad}
+V-VIPE: Variational View Invariant Pose Embedding | Mara Levy {Mara Levy Dblpcjfxigjh}; Abhinav Shrivastava {Abhinav Shrivastava Dblpgfxbafhc}
+A Survey on 3D Egocentric Human Pose Estimation | Md Mushfiqur Azam {Md Mushfiqur Azam Dblpdhcxghcd}; Kevin Desai {Kevin Desai Dblpbhhxhifj}

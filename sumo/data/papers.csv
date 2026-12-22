@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Convolutions on Spherical Images,Marc Eder; Jan-Michael Frahm,,,sumo2019.txt
+1,2019,paper,Kernel Transformer Networks for Compact Spherical Convolution,Yu-Chuan Su; Kristen Grauman,,,sumo2019.txt
+1,2019,paper,Learning Single-View 3D Reconstruction with Limited Pose Supervision,Guandao Yang; Yin Cui; Serge J. Belongie; Bharath Hariharan,,,sumo2019.txt
+1,2019,paper,Multi-planar Monocular Reconstruction of Manhattan Indoor Scenes,Seongdo Kim; Roberto Manduchi,,,sumo2019.txt
+1,2019,paper,Multi-layer Depth and Epipolar Feature Transformers for 3D Scene Reconstruction,Daeyun Shin; Zhile Ren; Erik B. Sudderth; Charless C. Fowlkes,,,sumo2019.txt
+1,2019,paper,Efficient Plane-Based Optimization of Geometry and Texture for Indoor RGB-D Reconstruction,Chao Wang; Xiaohu Guo,,,sumo2019.txt

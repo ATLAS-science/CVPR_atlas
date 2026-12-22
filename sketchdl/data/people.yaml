@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adriana-kovashka-dblpfbxigfc, dblp: "51/8652"}
+  - {id: name:anibal-fuentes-dblpcjaxjdgg, dblp: "290/9366"}
+  - {id: name:chengkai-ren-dblpdchxdhii, dblp: "327/3788"}
+  - {id: name:gaoang-wang-dblpbhgxhfcd, dblp: "176/7523"}
+  - {id: name:hang-chu-dblpgexbaeeg, dblp: "64/10446"}
+  - {id: name:haoran-tang-dblpbjaxhhad, dblp: "190/7703"}
+  - {id: name:hongwei-wang-dblpbdxfgebyb, dblp: "13/5641-1"}
+  - {id: name:jaan-aru-dblpbghxdgid, dblp: "167/3683"}
+  - {id: name:javier-morales-dblpgfxdajh, dblp: "65/3097"}
+  - {id: name:jian-zhang-dblpahxdbeyid, dblp: "07/314-83"}
+  - {id: name:jose-m-saavedra-dblphbxieie, dblp: "71/8484"}
+  - {id: name:joseph-g-lambourne-dblpchgxabdc, dblp: "276/0132"}
+  - {id: name:kadi-tulver-dblpdchxddfj, dblp: "327/3359"}
+  - {id: name:kaihong-yan-dblpdchxddai, dblp: "327/3308"}
+  - {id: name:karl-d-d-willis-dblpicxbcb, dblp: "82/121"}
+  - {id: name:kemal-tugrul-yesilbek-dblpbghxggib, dblp: "167/6681"}
+  - {id: name:narges-honarvar-nazari-dblpcicxggga, dblp: "282/6660"}
+  - {id: name:nils-murrugarra-llerena-dblpbgaxeeha, dblp: "160/4470"}
+  - {id: name:pablo-torres-dblpciaxfhig, dblp: "280/5786"}
+  - {id: name:pradeep-kumar-jayaraman-dblpbfdxccji, dblp: "153/2298"}
+  - {id: name:pradyumna-reddy-dblpbeixigjj, dblp: "148/8699"}
+  - {id: name:sheng-cheng-dblpdcxcccf, dblp: "32/2225"}
+  - {id: name:t-metin-sezgin-dblpjdxjfjc, dblp: "93/9592"}
+  - {id: name:taavi-luik-dblpdchxdbga, dblp: "327/3160"}
+  - {id: name:tarun-khajuria-dblpbhaxejcg, dblp: "170/4926"}
+  - {id: name:yewen-pu-dblpfdxbadcc, dblp: "53/10322"}
+  - {id: name:yezhou-yang-dblphixheff, dblp: "78/7455"}
+  - {id: name:yi-ren-dblphfxgfgi, dblp: "75/6568"}
+  - {id: name:ying-zhang-dblpbdxghgj, dblp: "13/6769"}

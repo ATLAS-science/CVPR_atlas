@@ -1,0 +1,8 @@
+# UG2+ 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/UG2 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+UAV-Rain1k: A Benchmark for Raindrop Removal from UAV Aerial Imagery | Wenhui Chang {Wenhui Chang Dblpdixifdi}; Hongming Chen {Hongming Chen Dblpjjxeichye}; Xin He {Xin He Dblpgjxbhjiyh}; Xiang Chen {Xiang Chen Dblpgexdagcybf}; Liangduo Shen {Liangduo Shen Dblpdcbxdcbe}
+Feature Corrective Transfer Learning: End-to-End Solutions to Object Detection in Non-Ideal Visual Conditions | Chuheng Wei {Chuheng Wei Dblpdcgxiiie}; Guoyuan Wu {Guoyuan Wu Dblpbcaxagdc}; Matthew J. Barth {Matthew J. Barth Dblpaexbaje}
+Source-Free Domain Adaptation of Weakly-Supervised Object Localization Models for Histology | Alexis Guichemerre {Alexis Guichemerre Dblpdfdxaibe}; Soufiane Belharbi {Soufiane Belharbi Dblpbgcxaagc}; Tsiry Mayet {Tsiry Mayet Dblpcjfxfefh}; Shakeeb Murtaza {Shakeeb Murtaza Dblpcdcxhhdd}; Pourya Shamsolmoali {Pourya Shamsolmoali Dblpbfexiehh}; Luke McCaffrey {Luke McCaffrey Dblpcefxjgjj}; Eric Granger {Eric Granger Dblpigxcdag}
+Mobile Aware Denoiser Network (MADNet) for Quad Bayer Images | Pavan C. Madhusudana {Pavan C. Madhusudana Dblpbhaxedeh}; Jing Li {Jing Li Dblpbibxcica}; Zeeshan Nadir {Zeeshan Nadir Dblpbfixjfhb}; Hamid R. Sheikh {Hamid R. Sheikh Dblpbhxbgij}; Seok-Jun Lee {Seok-Jun Lee Dblpjgxdffi}

@@ -1,0 +1,22 @@
+# Diff-CVML 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w50 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Representations, Metrics and Statistics for Shape Analysis of Elastic Graphs | Xiaoyang Guo {Xiaoyang Guo Dblpbidxfgaf}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
+PI-Net: A Deep Learning Approach to Extract Topological Persistence Images | Anirudh Som {Anirudh Som Dblpbiixcjcd}; Hongjun Choi {Hongjun Choi Dblpbifxbgaj}; Karthikeyan Natesan Ramamurthy {Karthikeyan Natesan Ramamurthy Dblpfixhiaa}; Matthew P. Buman {Matthew P. Buman Dblpbcjxcbhg}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}
+Hierarchical Image Classification using Entailment Cone Embeddings | Ankit Dhall {Ankit Dhall Dblpbgixigjc}; Anastasia Makarova {Anastasia Makarova Dblpceexccah}; Octavian Ganea {Octavian Ganea Dblpbgixicec}; Dario Pavllo {Dario Pavllo Dblpcbixfdca}; Michael Greeff {Michael Greeff Dblpcgcxddci}; Andreas Krause {Andreas Krause Dblpihxbidbyb}
+AMC-Loss: Angular Margin Contrastive Loss for Improved Explainability in Image Classification | Hongjun Choi {Hongjun Choi Dblpbifxbgaj}; Anirudh Som {Anirudh Som Dblpbiixcjcd}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}
+Smooth Summaries of Persistence Diagrams and Texture Classification | Yu-Min Chung {Yu-Min Chung Dblpgfxgeiiyc}; Michael Hull {Michael Hull Dblpcjxfhha}; Austin Lawson {Austin Lawson Dblpcdexciac}
+Gromov-Wasserstein Averaging in a Riemannian Framework | Samir Chowdhury {Samir Chowdhury Dblpfcxjhecyb}; Tom Needham {Tom Needham Dblpccdxfijb}
+The Weighted Euler Curve Transform for Shape and Image Analysis | Qitong Jiang {Qitong Jiang Dblpcgdxhdae}; Sebastian Kurtek {Sebastian Kurtek Dblpbjxfjjh}; Tom Needham {Tom Needham Dblpccdxfijb}
+An Interface between Grassmann manifolds and vector spaces | Lincon Sales de Souza {Lincon Sales de Souza Dblpbjgxgbjd}; Naoya Sogi {Naoya Sogi Dblpccaxfghc}; Bernardo B. Gatto {Bernardo B. Gatto Dblpcadxdcfa}; Takumi Kobayashi {Takumi Kobayashi Dblpfhxedjyb}; Kazuhiro Fukui {Kazuhiro Fukui Dblpabxbeif}
+Simplifying Transformations for a Family of Elastic Metrics on the Space of Surfaces | Zhe Su {Zhe Su Dblpbffxhfcd}; Martin Bauer {Martin Bauer Dblpgcxeiahye}; Eric Klassen {Eric Klassen Dblpecxfcdh}; Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}
+Metric Learning with A-based Scalar Product for Image-set Recognition | Naoya Sogi {Naoya Sogi Dblpccaxfghc}; Lincon Sales de Souza {Lincon Sales de Souza Dblpbjgxgbjd}; Bernardo B. Gatto {Bernardo B. Gatto Dblpcadxdcfa}; Kazuhiro Fukui {Kazuhiro Fukui Dblpabxbeif}
+A Geometric ConvNet on 3D Shape Manifold for Gait Recognition | Nadia Hosni {Nadia Hosni Dblpcdbxbidc}; Boulbaba Ben Amor {Boulbaba Ben Amor Dblpbgxfif}
+A generic unfolding algorithm for manifolds estimated by local linear approximations | Jonas Nordhaug Myhre {Jonas Nordhaug Myhre Dblpbecxebhj}; Matineh Shaker {Matineh Shaker Dblpbfexedji}; Mustafa Devrim Kaba {Mustafa Devrim Kaba Dblpbfexecji}; Robert Jenssen {Robert Jenssen Dblpefxfibd}; Deniz Erdogmus {Deniz Erdogmus Dblpfhxdcie}
+Persistent Homology-based Projection Pursuit | Oleg Kachan {Oleg Kachan Dblpchbxhfch}
+Curvature: A signature for Action Recognition in Video Sequences | He Chen {He Chen Dblpfexcddf}; Gregory S. Chirikjian {Gregory S. Chirikjian Dblpcbxghfb}
+Coarse-to-Fine Hamiltonian Dynamics of Hierarchical Flows in Computational Anatomy | Michael I. Miller {Michael I. Miller Dblpmxmichaelimiller}; Daniel Jacob Tward {Daniel Jacob Tward Dblpgfxbageg}; Alain Trouvé {Alain Trouvé Dblpgbxdijj}
+Infinitesimal Drift Diffeomorphometry Models for Population Shape Analysis | Brian C. Lee {Brian C. Lee Dblpcfaxhadh}; Daniel Jacob Tward {Daniel Jacob Tward Dblpgfxbageg}; Zhiyi Hu {Zhiyi Hu Dblpcdbxgjih}; Alain Trouvé {Alain Trouvé Dblpgbxdijj}; Michael I. Miller {Michael I. Miller Dblpmxmichaelimiller}
+Deep Low-Rank Subspace Clustering | Mohsen Kheirandishfard {Mohsen Kheirandishfard Dblpbjbxbffg}; Fariba Zohrizadeh {Fariba Zohrizadeh Dblpbjbxbeid}; Farhad Kamangar {Farhad Kamangar Dblpkxfakamangar}
+Deep Learning of Warping Functions for Shape Analysis | Elvis Nunez {Elvis Nunez Dblpchbxhbgb}; Shantanu H. Joshi {Shantanu H. Joshi Dblpjxshantanuhjoshi}

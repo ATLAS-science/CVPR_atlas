@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Exploration of Social and Web Image Search Results Using Tensor Decomposition,Liuqing Yang; Evangelos E. Papalexakis,,,tmcv2017.txt
+1,2017,paper,Graph-Regularized Generalized Low-Rank Models,Mihir Paradkar; Madeleine Udell,,,tmcv2017.txt
+1,2017,paper,Exploring the Granularity of Sparsity in Convolutional Neural Networks,Huizi Mao; Song Han; Jeff Pool; Wenshuo Li; Xingyu Liu; Yu Wang; William J. Dally,,,tmcv2017.txt
+1,2017,paper,Human Action Recognition Using Tensor Dynamical System Modeling,Chan-Su Lee,,,tmcv2017.txt
+1,2017,paper,Tensor Contraction Layers for Parsimonious Deep Nets,Jean Kossaifi; Aran Khanna; Zachary C. Lipton; Tommaso Furlanello; Anima Anandkumar,,,tmcv2017.txt

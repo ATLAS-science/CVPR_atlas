@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Walking and talking: A bilinear approach to multi-label action recognition,Sameh Khamis; Larry S. Davis,,,groupcrowd2015.txt
+1,2015,paper,Discovering human interactions in videos with limited data labeling,Mehran Khodabandeh; Arash Vahdat; Guang-Tong Zhou; Hossein Hajimirsadeghi; Mehrsan Javan Roshtkhari; Greg Mori; Stephen Se,,,groupcrowd2015.txt
+1,2015,paper,"MuseumVisitors: A dataset for pedestrian and group detection, gaze estimation and behavior understanding",Federico Bartoli; Giuseppe Lisanti; Lorenzo Seidenari; Svebor Karaman; Alberto Del Bimbo,,,groupcrowd2015.txt
+1,2015,paper,Subject centric group feature for person re-identification,Li Wei; Shishir K. Shah,,,groupcrowd2015.txt
+1,2015,paper,The GRODE metrics: Exploring the performance of group detection approaches,Francesco Setti; Marco Cristani,,,groupcrowd2015.txt
+1,2015,paper,Learning to identify leaders in crowd,Francesco Solera; Simone Calderara; Rita Cucchiara,,,groupcrowd2015.txt
+1,2015,paper,A comparison of crowd commotion measures from generative models,Sadegh Mohammadi; Hamed Kiani; Alessandro Perina; Vittorio Murino,,,groupcrowd2015.txt
+1,2015,paper,Real-time anomaly detection and localization in crowded scenes,Mohammad Sabokrou; Mahmood Fathy; Mojtaba Hosseini; Reinhard Klette,,,groupcrowd2015.txt
+1,2015,paper,Dominant flow extraction and analysis in traffic surveillance videos,Srinivas S. Kruthiventi; R. Venkatesh Babu,,,groupcrowd2015.txt

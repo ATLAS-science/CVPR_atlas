@@ -1,0 +1,10 @@
+# MAI 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/MobileAI (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+VideoMatt: A Simple Baseline for Accessible Real-Time Video Matting | Jiachen Li {Jiachen Li Dblpbdhxidbgyd}; Marianna Ohanyan {Marianna Ohanyan Dblpcigxfajf}; Vidit Goel {Vidit Goel Dblpcgexabeg}; Shant Navasardyan {Shant Navasardyan Dblpcigxfdbf}; Yunchao Wei {Yunchao Wei Dblpbbixfdje}; Humphrey Shi {Humphrey Shi Dblpbhgxffbg}
+QuickSRNet: Plain Single-Image Super-Resolution Architecture for Faster Inference on Mobile Platforms | Guillaume Berger {Guillaume Berger Dblpcbixfibh}; Manik Dhingra {Manik Dhingra Dblpdecxegcg}; Antoine Mercier {Antoine Mercier Dblpdecxegdb}; Yashesh Savani {Yashesh Savani Dblpdecxdhci}; Sunny Panchal {Sunny Panchal Dblpdecxdjad}; Fatih Porikli {Fatih Porikli Dblppxfatihmuratporikli}
+Real-time Segmenting Human Portrait at Anywhere | Ruifeng Yuan {Ruifeng Yuan Dblpcdxgggc}; Yuhao Cheng {Yuhao Cheng Dblpcecxecef}; Yiqiang Yan {Yiqiang Yan Dblpdfexiiaj}; Haiyan Liu {Haiyan Liu Dblpigxbecc}
+High-efficiency Device-Cloud Collaborative Transformer Model | Penghao Jiang {Penghao Jiang Dblpddixjaeb}; Ke Xin {Ke Xin Dblpbgixibdf}; Chunxi Li {Chunxi Li Dblpdfxgbgd}; Yinsi Zhou {Yinsi Zhou Dblpdeaxihhh}
+MobileViG: Graph-Based Sparse Attention for Mobile Vision Applications | Mustafa Munir {Mustafa Munir Dblpcjfxdchg}; William Avery {William Avery Dblpbhixfeih}; Radu Marculescu {Radu Marculescu Dblpiixdeje}
+DIFT: Dynamic Iterative Field Transforms for Memory Efficient Optical Flow | Risheek Garrepalli {Risheek Garrepalli Dblpcccxjiha}; Jisoo Jeong {Jisoo Jeong Dblpcaaxifab}; Rajeswaran C. Ravindran {Rajeswaran C. Ravindran Dblpdejxagdh}; Jamie Menjay Lin {Jamie Menjay Lin Dblpcgaxacbi}; Fatih Porikli {Fatih Porikli Dblppxfatihmuratporikli}

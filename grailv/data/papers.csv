@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,"HIVE: Query, Hypothesize, Verify -- A LLM Framework for Multimodal Reasoning-Intensive Retrieval",Mahmoud Abdalla; Mahmoud SalahEldin Kasem; Mohamed Mahmoud; Mostafa Farouk Senussi; Abdelrahman Abdallah; Hyun-Soo Kang,,,grailv2026.txt
+1,2026,paper,Towards Context-Aware Image Anonymization with Multi-Agent Reasoning,Robert Aufschläger; Jakob Folz; Gautam Savaliya; Manjitha D Vidanalage; Michael Heigl; Martin Schramm,,,grailv2026.txt
+1,2026,paper,LLM-Guided Agentic Floor Plan Parsing for Accessible Indoor Navigation of Blind and Low-Vision People,Aydin Ayanzadeh; Tim Oates,,,grailv2026.txt
+1,2026,paper,Neural-Symbolic Intention Refinement with User Feedback for Text-to-Image Retrieval,Yu Bai; Lei Zhang; Xiaoyan Hu; Feng Zhu; Rui Zhao,,,grailv2026.txt
+1,2026,paper,Towards Robust Zero-Shot Video Temporal Grounding,Nutthadech Banditakkarakul; Bo Chen; Stephen Gould,,,grailv2026.txt
+1,2026,paper,DualProc: Dual-Process Prompting Reduces Confident Errors in Vision-Language Models for Grounded Retrieval and Agentic Pipelines,Aayam Bansal; Ishaan Gangwani,,,grailv2026.txt
+1,2026,paper,Emotional Vocabulary as Semantic Grounding: How Language Register Affects Diffusion Efficiency in Image-to-Video Generation,Scott Boudreaux,,,grailv2026.txt
+1,2026,paper,CropVLM: Learning to Zoom for Fine-Grained Vision-Language Perception,Miguel Carvalho; Hélder Dias; Bruno Martins,,,grailv2026.txt
+1,2026,paper,ChatUMM: Robust Context Tracking for Conversational Interleaved Generation,Wenxun Dai; Zhiyuan Zhao; Yule Zhong; Yiji Cheng; Jianwei Zhang; Linqing Wang; Shiyi Zhang; Yunlong Lin; Runze He; Fellix Song; Wayne Zhuang; Yong Liu; Haoji Zhang; Yansong Tang; Chunyu Wang,,,grailv2026.txt
+1,2026,paper,ViSS-R1: Self-Supervised Reinforcement Video Reasoning,Bo Fang; YuXin Song; Haoyuan Sun; Xinyao Zhang; Qiangqiang Wu; Wenhao Wu; Antoni B. Chan,,,grailv2026.txt
+1,2026,paper,CompAgent: An Agentic Framework for Visual Compliance Verification,Rahul Ghosh; Baishali Chaudhury; Hari Prasanna Das; Meghana Ashok; Ryan Razkenari; Long Chen; Sungmin Hong; Chun-Hao Liu,,,grailv2026.txt
+1,2026,paper,CMAG: Concept-Scaffolded Retrieval for Marketplace Avatar Generation,Rajeev Goel; Jason Ding; Phani Harish Wajjala; Pavan Turaga; Tejaswi Gowda; Krishna C. Garikipati,,,grailv2026.txt
+1,2026,paper,RePlan-Bot: Multi-Level Replanning for Embodied Instruction Following,Xicheng Gong; Guozheng Sun; Peiran Xu; Yadong Mu,,,grailv2026.txt
+1,2026,paper,SlotVTG: Object-Centric Adapter for Generalizable Video Temporal Grounding,Jiwook Han; Geo Ahn; Youngrae Kim; Jinwoo Choi,,,grailv2026.txt
+1,2026,paper,EFSA: Episodic Few-Shot Adaptation for Text-to-Image Retrieval,Muhammad Huzaifa; Yova Kementchedjhieva,,,grailv2026.txt
+1,2026,paper,EVICT: Evidence-Sufficiency Verification via Counterfactual Dropout for Visually-Grounded Selective Question Answering,Varun Kotte,,,grailv2026.txt
+1,2026,paper,Seeing without Looking: Do Vision-Language Benchmarks Really Test Vision?,Zixuan Lan; Luzhe Sun; Matthew R Walter; Jiawei Zhou,,,grailv2026.txt
+1,2026,paper,Investigating VLM Hallucination from a Cognitive Psychology Perspective: A First Step Toward Interpretation with Intriguing Observations,Xiangrui Liu; Man Luo; Agneet Chatterjee; Hua Wei; Chitta Baral; Yezhou Yang,,,grailv2026.txt
+1,2026,paper,Lightweight and Production-Ready PDF Visual Element Parsing,Meizhu Liu; Yassi Abbasi; Matthew Rowe; Michael Avendi; Paul Li,,,grailv2026.txt
+1,2026,paper,A Sanity Check on Composed Image Retrieval,Yikun Liu; Jiangchao Yao; Weidi Xie; Yanfeng Wang,,,grailv2026.txt
+1,2026,paper,Knowledge or Action? Automation Boundary Prediction with Intent Discovery and Knowledge Use-Case Enablement for Agentic Enterprise Support,Kumar Mayank; Ipseeta Sahu; Sajeetha Jaganathan,,,grailv2026.txt
+1,2026,paper,BRIDGE: Multimodal-to-Text Retrieval via Reinforcement-Learned Query Alignment,Mohamed Darwish Mounis; Mohamed Mahmoud; Shaimaa Sedek; Mahmoud Abdalla; Mahmoud SalahEldin Kasem; Abdelrahman Abdallah; Hyun-Soo Kang,,,grailv2026.txt
+1,2026,paper,SHOE - Semantic HOI Open-vocabulary Evaluation metric,Maja Noack; Qinqian Lei; Taipeng Tian; Bihan Dong; Robby T. Tan; Yixin Chen; John Young; Saijun Zhang; Bo Wang,,,grailv2026.txt
+1,2026,paper,Gaze-Regularized Vision-Language-Action Models for Robotic Manipulation,Anupam Pani; Yanchao Yang,,,grailv2026.txt
+1,2026,paper,CoCoA-DVC: Consistency and Concept Aware Training for Dense Video Captioning,Jay Paranjape; Yue Guo; sankar venkataraman; Vishal M. Patel; Nataraj Jammalamadaka,,,grailv2026.txt
+1,2026,paper,Negation Matters: Training-Free Negation-Aware Image Retrieval,Aashish Pokhrel; Shivanand Venkanna Sheshappanavar,,,grailv2026.txt
+1,2026,paper,HTEF: Holistic Brand-Theme Alignment Scoring as a Catalog Gate for Grounded Conversational Recommendation,Mahmudur Rahman; Dhruv Garg; Rishabh Rathod; Sanket Bindle,,,grailv2026.txt
+1,2026,paper,CALIBRA: Calibration-Aware Multi-Agent Verification for Contactless Physiological Monitoring,Shadman Sakib; Gaurav Shinde; Nirmalya Roy,,,grailv2026.txt
+1,2026,paper,RAGENT: Robust Optimization for Grounded Vision-Language Retrieval,Sarthak Srivastava; Kathy Wu,,,grailv2026.txt
+1,2026,paper,A Multi-Agent Framework for Grounding Medical AI in Expert Clinical Knowledge beyond Textual Retrieval,Midhat Urooj; Ayan Banerjee; Sandeep Gupta,,,grailv2026.txt

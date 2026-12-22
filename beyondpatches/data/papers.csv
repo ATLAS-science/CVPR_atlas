@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Reinforcement Matching Using Region Context,Hongli Deng; Eric N. Mortensen; Linda G. Shapiro; Thomas G. Dietterich,,,beyondpatches2006.txt
+1,2006,paper,Discriminative Patch Selection using Combinatorial and Statistical Models for Patch-Based Object Recognition,Akshay Vashist; Zhipeng Zhao; Ahmed M. Elgammal; Ilya B. Muchnik; Casimir A. Kulikowski,,,beyondpatches2006.txt
+1,2006,paper,Local Features and Kernels for Classification of Texture and Object Categories: A Comprehensive Study,Jianguo Zhang; Marcin Marszalek; Svetlana Lazebnik; Cordelia Schmid,,,beyondpatches2006.txt
+1,2006,paper,Integrating Co-Occurrence and Spatial Contexts on PatchBased Scene Segmentation,Florent Monay; Pedro Quelhas; Jean-Marc Odobez; Daniel Gatica-Perez,,,beyondpatches2006.txt
+1,2006,paper,Example Based 3D Reconstruction from Single 2D Images,Tal Hassner; Ronen Basri,,,beyondpatches2006.txt
+1,2006,paper,Semantic-Shift for Unsupervised Object Detection,David Liu; Tsuhan Chen,,,beyondpatches2006.txt
+1,2006,paper,Models for Patch Based Image Restoration,Mithun Das Gupta; Shyamsundar Rajaram; Nemanja Petrovic; Thomas S. Huang,,,beyondpatches2006.txt
+1,2006,paper,Evaluation of Intensity and Color Corner Detectors for Affine Invariant Salient Regions,Nicu Sebe; Theo Gevers; Sietse Dijkstra; Joost van de Weijer,,,beyondpatches2006.txt
+1,2006,paper,"Using Spatio-Temporal Patches for Simultaneous Estimation of Edge Strength, Orientation, and Motion",Andrew N. Stein; Martial Hebert,,,beyondpatches2006.txt
+1,2006,paper,Morse Functions for Activity Classification Using Spatiotemporal Volumes,Naresh P. Cuntoor,,,beyondpatches2006.txt
+1,2006,paper,Integrating Spatial and Discriminant Strength for Feature Selection and Linear Dimensionality Reduction,Qi Li; Chandra Kambhamettu; Jieping Ye,,,beyondpatches2006.txt
+1,2006,paper,Strangeness Based Feature Selection for Part Based Recognition,Fayin Li; Jana Kosecka; Harry Wechsler,,,beyondpatches2006.txt
+1,2006,paper,Combining Regions and Patches for Object Class Localization,Caroline Pantofaru; Gyuri Dorkó; Cordelia Schmid; Martial Hebert,,,beyondpatches2006.txt
+1,2006,paper,Learning an Interest Operator from Human Eye Movements,Wolf Kienzle; Felix A. Wichmann; Bernhard Schölkopf; Matthias O. Franz,,,beyondpatches2006.txt
+1,2006,paper,A Wavelet-Based Approach to Image Feature Stability Assessment,Antonio Robles-Kelly; Roland Goecke,,,beyondpatches2006.txt
+2,2007,paper,Using Multiple Patches for 3D Object Recognition,Andrea Salgian,,,beyondpatches2007.txt
+2,2007,paper,Extraction of 3D Transform and Scale Invariant Patches from Range Scans,Erdem Akagündüz; Ilkay Ulusoy,,,beyondpatches2007.txt
+2,2007,paper,Invariant Features of Local Texturesa rotation invariant local texture descriptor,Pranam Janney; Zhenghua Yu,,,beyondpatches2007.txt
+2,2007,paper,The effective resolution of correlation filters applied to natural scenes,Michel Vidal-Naquet; Manabu Tanifuji,,,beyondpatches2007.txt
+2,2007,paper,Modelling Objects using Distribution and Topology of Multiscale Region Pairs,Himanshu Arora; Narendra Ahuja,,,beyondpatches2007.txt
+2,2007,paper,Unsupervised Learning of Hierarchical Semantics of Objects (hSOs),Devi Parikh; Tsuhan Chen,,,beyondpatches2007.txt
+2,2007,paper,Adaptive Patch Features for Object Class Recognition with Learned Hierarchical Models,Fabien Scalzo; Justus H. Piater,,,beyondpatches2007.txt
+2,2007,paper,Complex Salient Regions for Computer Vision Problems,Sergio Escalera; Petia Radeva; Oriol Pujol,,,beyondpatches2007.txt
+2,2007,paper,Patch-based Image Correlation with Rapid Filtering,Guodong Guo; Charles R. Dyer,,,beyondpatches2007.txt
+2,2007,paper,Toward A Discriminative Codebook: Codeword Selection across Multi-resolution,Lei Wang,,,beyondpatches2007.txt
+2,2007,paper,Scene Classification Using Bag-of-Regions Representations,Demir Gokalp; Selim Aksoy,,,beyondpatches2007.txt

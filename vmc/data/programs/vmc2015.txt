@@ -1,0 +1,8 @@
+# Vision Meets Cognition 2015, held with CVPR 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W6 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+3D human motion capture from monocular image sequences | Bastian Wandt {Bastian Wandt Dblpbgjxjbdf}; Hanno Ackermann {Hanno Ackermann Dblpbaxbdcc}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}
+Multinomial processing models in visual cognitive effort diagnostics | Joshua D. Elkins {Joshua D. Elkins Dblpbgjxjbdd}; Gahangir Hossain {Gahangir Hossain Dblpdexigjf}
+Action classification in still images using human eye movements | Gary Ge {Gary Ge Dblpbgjxjbbg}; Kiwon Yun {Kiwon Yun Dblpjaxeidd}; Dimitris Samaras {Dimitris Samaras Dblpsxdimitrissamaras}; Gregory J. Zelinsky {Gregory J. Zelinsky Dblpgcxcdeb}
+Semantically-enriched 3D models for common-sense knowledge | Manolis Savva {Manolis Savva Dblpcbxjjce}; Angel X. Chang {Angel X. Chang Dblpegxbaeij}; Pat Hanrahan {Pat Hanrahan Dblphxpathanrahan}

@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,TOF imaging in Smart room environments towards improved people tracking,Sigurjón Árni Guðmundsson; Rasmus Larsen; Henrik Aanaes; Montse Pardàs; Josep Ramon Casas,,,tofcv2008.txt
+1,2008,paper,Tracking objects in 6D for reconstructing static scenes,Agnes Swadzba; Niklas Beuter; Joachim Schmidt; Gerhard Sagerer,,,tofcv2008.txt
+1,2008,paper,Cluster tracking with Time-of-Flight cameras,Dan Witzner Hansen; Mads Syska Hansen; Martin Kirschmeyer; Rasmus Larsen; Davide Silvestre,,,tofcv2008.txt
+1,2008,paper,Shading constraint improves accuracy of time-of-flight measurements,Martin Böhme; Martin Haker; Thomas Martinetz; Erhardt Barth,,,tofcv2008.txt
+1,2008,paper,Robust non-local denoising of colored depth data,Benjamin Huhle; Timo Schairer; Philipp Jenke; Wolfgang Strasser,,,tofcv2008.txt
+1,2008,paper,ToF-sensors: New dimensions for realism and interactivity,Andreas Kolb; Erhardt Barth; Reinhard Koch,,,tofcv2008.txt
+1,2008,paper,Design and calibration of a multi-view TOF sensor fusion system,Young Min Kim; Derek Chan; Christian Theobalt; Sebastian Thrun,,,tofcv2008.txt
+1,2008,paper,Fusion of range and intensity information for view invariant gesture recognition,Michael B. Holte; Thomas B. Moeslund; Preben Fihl,,,tofcv2008.txt
+1,2008,paper,3-D gesture-based scene navigation in medical imaging applications using Time-of-Flight cameras,Stefan Soutschek; Jochen Penne; Joachim Hornegger; Johannes Kornhuber,,,tofcv2008.txt
+1,2008,paper,Controlled human pose estimation from depth image streams,Youding Zhu; Behzad Dariush; Kikuo Fujimura,,,tofcv2008.txt
+1,2008,paper,System design of time-of-flight range camera for car park assist and backup application,Sunil Acharya; Colin Tracey; Abbas Rafii,,,tofcv2008.txt
+1,2008,paper,Robust curb and ramp detection for safe parking using the Canesta TOF camera,Orazio Gallo; Roberto Manduchi; Abbas Rafii,,,tofcv2008.txt
+1,2008,paper,Standardization of intensity-values acquired by Time-of-Flight-cameras,Michael Stürmer; Jochen Penne; Joachim Hornegger,,,tofcv2008.txt
+1,2008,paper,Pipeline landmark detection for autonomous robot navigation using time-of-flight imagery,Jens T. Thielemann; Gøril M. Breivik; Asbjørn Berge,,,tofcv2008.txt
+1,2008,paper,Incident light related distance error study and calibration of the PMD-range imaging camera,Jochen Radmer; Pol Moser Fuste; Henning Schmidt; Jörg Krüger,,,tofcv2008.txt
+1,2008,paper,Scale-invariant range features for time-of-flight camera applications,Martin Haker; Martin Böhme; Thomas Martinetz; Erhardt Barth,,,tofcv2008.txt
+1,2008,paper,Real-time foreground segmentation via range and color imaging,Ryan Crabb; Colin Tracey; Akshaya Puranik; James E. Davis,,,tofcv2008.txt
+1,2008,paper,High-quality scanning using time-of-flight depth superresolution,Sebastian Schuon; Christian Theobalt; James E. Davis; Sebastian Thrun,,,tofcv2008.txt
+1,2008,paper,New insights into the calibration of ToF-sensors,Marvin Lindner; Andreas Kolb; Thorsten Ringbeck,,,tofcv2008.txt

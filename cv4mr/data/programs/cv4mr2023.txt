@@ -1,0 +1,10 @@
+# CV4MR 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/CV4MR (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+OO-dMVMT: A Deep Multi-view Multi-task Classification Framework for Real-time 3D Hand Gesture Classification and Segmentation | Federico Cunico {Federico Cunico Dblpceixiebh}; Federico Girella {Federico Girella Dblpddaxbica}; Andrea Avogaro {Andrea Avogaro Dblpcjfxdjgf}; Marco Emporio {Marco Emporio Dblpcahxhdja}; Andrea Giachetti {Andrea Giachetti Dblpeaxejfeyb}; Marco Cristani {Marco Cristani Dblpfixcibb}
+Three Recipes for Better 3D Pseudo-GTs of 3D Human Mesh Estimation in the Wild | Gyeongsik Moon {Gyeongsik Moon Dblpbifxgifc}; Hongsuk Choi {Hongsuk Choi Dblpccjxdgij}; Sanghyuk Chun {Sanghyuk Chun Dblpcbdxbajf}; Jiyoung Lee {Jiyoung Lee Dblpcgxebafyf}; Sangdoo Yun {Sangdoo Yun Dblpbcexdaaj}
+3DSAINT Representation for 3D Point Clouds | Chandra Kambhamettu {Chandra Kambhamettu Dblpehxehhd}
+Face Image Lighting Enhancement Using a 3D Model | Qiulin Chen {Qiulin Chen Dblpcahxbaah}; Jan P. Allebach {Jan P. Allebach Dblpddxeea}
+BOP Challenge 2022 on Detection, Segmentation and Pose Estimation of Specific Rigid Objects | Martin Sundermeyer {Martin Sundermeyer Dblpafxhfdh}; Tomás Hodan {Tomas Hodan Dblpbhcxefij}; Yann Labbé {Yann Labbé Dblpcdjxfhji}; Gu Wang {Gu Wang Dblpbgfxcdjfyb}; Eric Brachmann {Eric Brachmann Dblpbbhxjgij}; Bertram Drost {Bertram Drost Dblpihxigfd}; Carsten Rother {Carsten Rother Dblprxcarstenrother}; Jirí Matas {Jiri Matas Dblpmxjirimatas}
+Dual Attention Poser: Dual Path Body Tracking Based on Attention | Xinhan Di {Xinhan Di Dblpbjaxcbbh}; Xiaokun Dai {Xiaokun Dai Dblpdehxdaaj}; Xinkang Zhang {Xinkang Zhang Dblpchbxghbh}; Xinrong Chen {Xinrong Chen Dblpbbgxbeje}

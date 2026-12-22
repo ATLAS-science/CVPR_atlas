@@ -1,0 +1,6 @@
+# SyntaGen 2024, held with CVPR 2024
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2024_workshops/SyntaGen (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+RePoseDM: Recurrent Pose Alignment and Gradient Guidance for Pose Guided Image Synthesis | Anant Khandelwal {Anant Khandelwal Dblpcfgxfeca}
+Is Synthetic Data all We Need? Benchmarking the Robustness of Models Trained with Synthetic Images | Krishnakant Singh {Krishnakant Singh Dblpcedxdbhd}; Thanush Navaratnam {Thanush Navaratnam Dblpdhixfbdh}; Jannik Holmer {Jannik Holmer Dblpdgbxhbed}; Simone Schaub-Meyer {Simone Schaub-Meyer Dblpbgjxejdf}; Stefan Roth {Stefan Roth Dblpcexdefc}

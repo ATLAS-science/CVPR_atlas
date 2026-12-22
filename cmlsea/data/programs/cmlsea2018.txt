@@ -1,0 +1,6 @@
+# Models for Learning Systems 2018, held with CVPR 2018
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W47 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Scaling Handwritten Student Assessments With a Document Image Workflow System | Vijay Rowtula {Vijay Rowtula Dblpcdaxcafc}; Varun Bhargavan {Varun Bhargavan Dblpcdaxcdbg}; Mohan Kumar {Mohan Kumar Dblpgixfbib}; C. V. Jawahar {C. V. Jawahar Dblpjxcvjawahar}
+Teachers' Perception in the Classroom | Ömer Sümer {Ömer Sümer Dblpcafxcebc}; Patricia Goldberg {Patricia Goldberg Dblpccaxebif}; Kathleen Stürmer {Kathleen Stürmer Dblpccaxecii}; Tina Seidel {Tina Seidel Dblpbcjxeeij}; Peter Gerjets {Peter Gerjets Dblpgjxfghi}; Ulrich Trautwein {Ulrich Trautwein Dblpbhbxdjdh}; Enkelejda Kasneci {Enkelejda Kasneci Dblpaixbgba}

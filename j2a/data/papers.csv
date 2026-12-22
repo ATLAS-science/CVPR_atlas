@@ -1,0 +1,3 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,TransAnimate: Taming Layer Diffusion to Generate RGBA Video,Xuewei Chen; Zhimin Chen; Yiren Song,,,j2a2026.txt
+1,2026,paper,CreativeVR: Diffusion-Prior-Guided Approach for Structure and Motion Restoration in Generative and Real Videos,Tejas Panambur; Ishan Rajendrakumar Dave; Chongjian Ge; Ersin Yumer; Xue Bai,,,j2a2026.txt

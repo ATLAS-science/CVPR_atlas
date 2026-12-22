@@ -1,0 +1,84 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Few-Shot Class Incremental Learning Leveraging Self-Supervised Features,Touqeer Ahmad; Akshay Raj Dhamija; Steve Cruz; Ryan Rabinowitz; Chunchun Li; Mohsen Jafarzadeh; Terrance E. Boult,,,l3divu2022.txt
+1,2022,paper,Contrastive Regularization for Semi-Supervised Learning,Doyup Lee; Sungwoong Kim; Ildoo Kim; Yeongjae Cheon; Minsu Cho; Wook-Shin Han,,,l3divu2022.txt
+1,2022,paper,CDAD: A Common Daily Action Dataset with Collected Hard Negative Samples,Wangmeng Xiang; Chao Li; Ke Li; Biao Wang; Xian-Sheng Hua; Lei Zhang,,,l3divu2022.txt
+1,2022,paper,Zero-shot Learning Using Multimodal Descriptions,Utkarsh Mall; Bharath Hariharan; Kavita Bala,,,l3divu2022.txt
+1,2022,paper,TDT: Teaching Detectors to Track without Fully Annotated Videos,Shuzhi Yu; Guanhang Wu; Chunhui Gu; Mohammed E. Fathy,,,l3divu2022.txt
+1,2022,paper,Consistency-based Active Learning for Object Detection,Weiping Yu; Sijie Zhu; Taojiannan Yang; Chen Chen,,,l3divu2022.txt
+1,2022,paper,Towards Open-Set Object Detection and Discovery,Jiyang Zheng; Weihao Li; Jie Hong; Lars Petersson; Nick Barnes,,,l3divu2022.txt
+1,2022,paper,Unsupervised Salient Object Detection with Spectral Cluster Voting,Gyungin Shin; Samuel Albanie; Weidi Xie,,,l3divu2022.txt
+1,2022,paper,Can domain adaptation make object recognition work for everyone?,Viraj Prabhu; Ramprasaath R. Selvaraju; Judy Hoffman; Nikhil Naik,,,l3divu2022.txt
+1,2022,paper,Semantic Pose Verification for Outdoor Visual Localization with Self-supervised Contrastive Learning,Semih Orhan; Josechu J. Guerrero; Yalin Bastanlar,,,l3divu2022.txt
+1,2022,paper,AuxMix: Semi-Supervised Learning with Unconstrained Unlabeled Data,Amin Banitalebi-Dehkordi; Pratik Gujjar; Yong Zhang,,,l3divu2022.txt
+1,2022,paper,Self-Supervised Learning of Pose-Informed Latents,Raphaël Jean; Pierre-Luc St-Charles; Sören Pirk; Simon Brodeur,,,l3divu2022.txt
+1,2022,paper,Uniform Priors for Data-Efficient Learning,Samarth Sinha; Karsten Roth; Anirudh Goyal; Marzyeh Ghassemi; Zeynep Akata; Hugo Larochelle; Animesh Garg,,,l3divu2022.txt
+1,2022,paper,Open-Set Domain Adaptation Under Few Source-Domain Labeled Samples,Sayan Rakshit; S. Balasubramanian; Hmrishav Bandyopadhyay; Piyush Bharambe; Sai Nandan Desetti; Biplab Banerjee; Subhasis Chaudhuri,,,l3divu2022.txt
+1,2022,paper,CFA: Constraint-based Finetuning Approach for Generalized Few-Shot Object Detection,Karim Guirguis; Ahmed Hendawy; George Eskandar; Mohamed Abdelsamad; Matthias Kayser; Jürgen Beyerer,,,l3divu2022.txt
+1,2022,paper,"Faster, Lighter, Robuster: A Weakly-Supervised Crowd Analysis Enhancement Network and A Generic Feature Extraction Framework",Shaokai Wu; Zhaogeng Liu; Wencheng Pei; Jianbo Hong; Zhanshan Li,,,l3divu2022.txt
+1,2022,paper,Transformaly - Two (Feature Spaces) Are Better Than One,Matan Jacob Cohen; Shai Avidan,,,l3divu2022.txt
+1,2022,paper,Self-supervised Video Representation Learning with Cascade Positive Retrieval,Cheng-En Wu; Farley Lai; Yu Hen Hu; Asim Kadav,,,l3divu2022.txt
+1,2022,paper,Black-Box Test-Time Shape REFINEment for Single View 3D Reconstruction,Brandon Leung; Chih-Hui Ho; Nuno Vasconcelos,,,l3divu2022.txt
+1,2022,paper,SaR: Self-adaptive Refinement on Pseudo Labels for Multiclass-Imbalanced Semi-supervised Learning,Zhengfeng Lai; Chao Wang; Sen-Ching S. Cheung; Chen-Nee Chuah,,,l3divu2022.txt
+1,2022,paper,ViTOL: Vision Transformer for Weakly Supervised Object Localization,Saurav Gupta; Sourav Lakhotia; Abhay Rawat; Rahul Tallamraju,,,l3divu2022.txt
+1,2022,paper,What Should Be Equivariant In Self-Supervised Learning,Yuyang Xie; Jianhong Wen; Kin Wai Lau; Yasar Abbas Ur Rehman; Jiajun Shen,,,l3divu2022.txt
+1,2022,paper,Cluster-to-adapt: Few Shot Domain Adaptation for Semantic Segmentation across Disjoint Labels,Tarun Kalluri; Manmohan Chandraker,,,l3divu2022.txt
+1,2022,paper,SCVRL: Shuffled Contrastive Video Representation Learning,Michael Dorkenwald; Fanyi Xiao; Biagio Brattoli; Joseph Tighe; Davide Modolo,,,l3divu2022.txt
+1,2022,paper,Few-Shot Supervised Prototype Alignment for Pedestrian Detection on Fisheye Images,Thaddäus Wiedemer; Stefan Wolf; Arne Schumann; Kaisheng Ma; Jürgen Beyerer,,,l3divu2022.txt
+1,2022,paper,Bootstrapped Representation Learning for Skeleton-Based Action Recognition,Olivier Moliner; Sangxia Huang; Kalle Åström,,,l3divu2022.txt
+1,2022,paper,Attention Consistency on Visual Corruptions for Single-Source Domain Generalization,Ilke Çugu; Massimiliano Mancini; Yanbei Chen; Zeynep Akata,,,l3divu2022.txt
+1,2022,paper,Denoising Pretraining for Semantic Segmentation,Emmanuel Asiedu Brempong; Simon Kornblith; Ting Chen; Niki Parmar; Matthias Minderer; Mohammad Norouzi,,,l3divu2022.txt
+1,2022,paper,Few-Shot Image Classification Along Sparse Graphs,Joseph F. Comer; Philip L. Jacobson; Heiko Hoffmann,,,l3divu2022.txt
+1,2022,paper,CoDo: Contrastive Learning with Downstream Background Invariance for Detection,Bing Zhao; Jun Li; Hong Zhu,,,l3divu2022.txt
+1,2022,paper,Compositional Mixture Representations for Vision and Text,Stephan Alaniz; Marco Federici; Zeynep Akata,,,l3divu2022.txt
+1,2022,paper,Revisiting Vicinal Risk Minimization for Partially Supervised Multi-Label Classification Under Data Scarcity,Nanqing Dong; Jiayi Wang; Irina Voiculescu,,,l3divu2022.txt
+1,2022,paper,Vicinal Counting Networks,Viresh Ranjan; Minh Hoai,,,l3divu2022.txt
+1,2022,paper,Auxiliary Learning for Self-Supervised Video Representation via Similarity-based Knowledge Distillation,Amirhossein Dadashzadeh; Alan L. Whone; Majid Mirmehdi,,,l3divu2022.txt
+1,2022,paper,Efficient Conditional Pre-training for Transfer Learning,Shuvam Chakraborty; Burak Uzkent; Kumar Ayush; Kumar Tanmay; Evan Sheehan; Stefano Ermon,,,l3divu2022.txt
+2,2023,paper,Improving Cross-Domain Detection with Self-Supervised Learning,Kai Li; Curtis Wigington; Chris Tensmeyer; Vlad I. Morariu; Handong Zhao; Varun Manjunatha; Nikolaos Barmpalios; Yun Fu,,,l3divu2023.txt
+2,2023,paper,Self-Supervised Video Similarity Learning,Giorgos Kordopatis-Zilos; Giorgos Tolias; Christos Tzelepis; Ioannis Kompatsiaris; Ioannis Patras; Symeon Papadopoulos,,,l3divu2023.txt
+2,2023,paper,MEnsA: Mix-up Ensemble Average for Unsupervised Multi Target Domain Adaptation on 3D Point Clouds,Ashish Sinha; Jonghyun Choi,,,l3divu2023.txt
+2,2023,paper,HNSSL: Hard Negative-Based Self-Supervised Learning,Wentao Zhu; Jingya Liu; Yufang Huang,,,l3divu2023.txt
+2,2023,paper,Self-supervised 3D Human Pose Estimation from a Single Image,Jose Sosa; David C. Hogg,,,l3divu2023.txt
+2,2023,paper,SimDE: A Simple Domain Expansion Approach for Single-source Domain Generalization,Qinwei Xu; Ruipeng Zhang; Yiyan Wu; Ya Zhang; Ning Liu; Yanfeng Wang,,,l3divu2023.txt
+2,2023,paper,Impact of Pseudo Depth on Open World Object Segmentation with Minimal User Guidance,Robin Schön; Katja Ludwig; Rainer Lienhart,,,l3divu2023.txt
+2,2023,paper,An Effective Crop-Paste Pipeline for Few-shot Object Detection,Shaobo Lin; Kun Wang; Xingyu Zeng; Rui Zhao,,,l3divu2023.txt
+2,2023,paper,Improving Data-Efficient Fossil Segmentation via Model Editing,Indu Panigrahi; Ryan Manzuk; Adam Maloof; Ruth Fong,,,l3divu2023.txt
+2,2023,paper,What Affects Learned Equivariance in Deep Image Recognition Models?,Robert-Jan Bruintjes; Tomasz Motyka; Jan van Gemert,,,l3divu2023.txt
+2,2023,paper,Zero-shot Unsupervised Transfer Instance Segmentation,Gyungin Shin; Samuel Albanie; Weidi Xie,,,l3divu2023.txt
+2,2023,paper,Zero-Shot Action Recognition with Transformer-based Video Semantic Embedding,Keval Doshi; Yasin Yilmaz,,,l3divu2023.txt
+2,2023,paper,"Contrast, Stylize and Adapt: Unsupervised Contrastive Learning Framework for Domain Adaptive Semantic Segmentation",Tianyu Li; Subhankar Roy; Huayi Zhou; Hongtao Lu; Stéphane Lathuilière,,,l3divu2023.txt
+2,2023,paper,"OWL (Observe, Watch, Listen): Audiovisual Temporal Context for Localizing Actions in Egocentric Videos",Merey Ramazanova; Victor Escorcia; Fabian Caba Heilbron; Chen Zhao; Bernard Ghanem,,,l3divu2023.txt
+2,2023,paper,Mutual Exclusive Modulator for Long-Tailed Recognition,Haixu Long; Xiaolin Zhang; Yanbin Liu; Zongtai Luo; Jianbo Liu,,,l3divu2023.txt
+2,2023,paper,Neural Transformation Network to Generate Diverse Views for Contrastive Learning,Taekyung Kim; Debasmit Das; Seokeon Choi; Minki Jeong; Seunghan Yang; Sungrack Yun; Changick Kim,,,l3divu2023.txt
+2,2023,paper,Posture-based Infant Action Recognition in the Wild with Very Limited Data,Xiaofei Huang; Lingfei Luan; Elaheh Hatamimajoumerd; Michael Wan; Pooria Daneshvar Kakhaki; Rita Obeid; Sarah Ostadabbas,,,l3divu2023.txt
+2,2023,paper,Leveraging triplet loss for unsupervised action segmentation,Elena Belén Bueno-Benito; Biel Tura Vecino; Mariella Dimiccoli,,,l3divu2023.txt
+2,2023,paper,Improving Automatic Target Recognition in Low Data Regime using Semi-Supervised Learning and Generative Data Augmentation,Fadoua Khmaissia; Hichem Frigui,,,l3divu2023.txt
+2,2023,paper,In Defense of Structural Symbolic Representation for Video Event-Relation Prediction,Andrew Lu; Xudong Lin; Yulei Niu; Shih-Fu Chang,,,l3divu2023.txt
+2,2023,paper,Language Models are Causal Knowledge Extractors for Zero-shot Video Question Answering,Hung-Ting Su; Yulei Niu; Xudong Lin; Winston H. Hsu; Shih-Fu Chang,,,l3divu2023.txt
+2,2023,paper,NamedMask: Distilling Segmenters from Complementary Foundation Models,Gyungin Shin; Weidi Xie; Samuel Albanie,,,l3divu2023.txt
+2,2023,paper,LSFSL: Leveraging Shape Information in Few-shot Learning,Deepan Chakravarthi Padmanabhan; Shruthi Gowda; Elahe Arani; Bahram Zonooz,,,l3divu2023.txt
+2,2023,paper,Reliable Student: Addressing Noise in Semi-Supervised 3D Object Detection,Farzad Nozarian; Shashank Agarwal; Farzaneh Rezaeianaran; Danish Shahzad; Atanas Poibrenski; Christian Müller; Philipp Slusallek,,,l3divu2023.txt
+2,2023,paper,Zero-shot Object Classification with Large-scale Knowledge Graph,Kohei Shiba; Yusuke Mukuta; Tatsuya Harada,,,l3divu2023.txt
+2,2023,paper,Stream-Based Active Distillation for Scalable Model Deployment,Dani Manjah; Davide Cacciarelli; Mohamed Benkedadra; Baptiste Standaert; Gauthier Rotsart De Hertaing; Benoît Macq; Stéphane Galland; Christophe De Vleeschouwer,,,l3divu2023.txt
+2,2023,paper,Incorporating Visual Grounding In GCN For Zero-shot Learning Of Human Object Interaction Actions,Chinmaya Devaraj; Cornelia Fermüller; Yiannis Aloimonos,,,l3divu2023.txt
+3,2024,paper,SemiGPC: Distribution-Aware Label Refinement for Imbalanced Semi-Supervised Learning Using Gaussian Processes,Abdelhak Lemkhenter; Manchen Wang; Luca Zancato; Gurumurthy Swaminathan; Paolo Favaro; Davide Modolo,,,l3divu2024.txt
+3,2024,paper,Uncertainty-based Forgetting Mitigation for Generalized Few-Shot Object Detection,Karim Guirguis; George Eskandar; Mingyang Wang; Matthias Kayser; Eduardo Monari; Bin Yang; Jürgen Beyerer,,,l3divu2024.txt
+3,2024,paper,Image-caption difficulty for efficient weakly-supervised object detection from in-the-wild data,Giacomo Nebbia; Adriana Kovashka,,,l3divu2024.txt
+3,2024,paper,Learning Tracking Representations from Single Point Annotations,Qiangqiang Wu; Antoni B. Chan,,,l3divu2024.txt
+3,2024,paper,CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery,Sai Bhargav Rongali; Sarthak Mehrotra; Ankit Jha; Mohamad Hassan N C; Shirsha Bose; Tanisha Gupta; Mainak Singha; Biplab Banerjee,,,l3divu2024.txt
+3,2024,paper,Audio-Visual Generalized Zero-Shot Learning using Pre-Trained Large Multi-Modal Models,David Kurzendörfer; Otniel-Bogdan Mercea; A. Sophia Koepke; Zeynep Akata,,,l3divu2024.txt
+3,2024,paper,Latent-based Diffusion Model for Long-tailed Recognition,Pengxiao Han; Changkun Ye; Jieming Zhou; Jing Zhang; Jie Hong; Xuesong Li,,,l3divu2024.txt
+3,2024,paper,MoDA: Leveraging Motion Priors from Videos for Advancing Unsupervised Domain Adaptation in Semantic Segmentation,Fei Pan; Xu Yin; Seokju Lee; Axi Niu; Sung-Eui Yoon; In So Kweon,,,l3divu2024.txt
+3,2024,paper,Active Transferability Estimation,Tarun Ram Menta; Surgan Jandial; Akash Patil; Saketh Bachu; Vimal K. B.; Balaji Krishnamurthy; Vineeth N. Balasubramanian; Mausoom Sarkar; Chirag Agarwal,,,l3divu2024.txt
+3,2024,paper,What is Point Supervision Worth in Video Instance Segmentation?,Shuaiyi Huang; De-An Huang; Zhiding Yu; Shiyi Lan; Subhashree Radhakrishnan; José M. Álvarez; Abhinav Shrivastava; Anima Anandkumar,,,l3divu2024.txt
+3,2024,paper,UVIS: Unsupervised Video Instance Segmentation,Shuaiyi Huang; Saksham Suri; Kamal Gupta; Sai Saketh Rambhatla; Ser-Nam Lim; Abhinav Shrivastava,,,l3divu2024.txt
+3,2024,paper,Open-world Instance Segmentation: Top-down Learning with Bottom-up Supervision,Tarun Kalluri; Weiyao Wang; Heng Wang; Manmohan Chandraker; Lorenzo Torresani; Du Tran,,,l3divu2024.txt
+3,2024,paper,Weakly-Supervised Temporal Action Localization with Multi-Modal Plateau Transformers,Xin Hu; Kai Li; Deep Patel; Erik Kruus; Martin Renqiang Min; Zhengming Ding,,,l3divu2024.txt
+3,2024,paper,On Accuracy and Speed of Geodesic Regression: Do Geometric Priors Improve Learning on Small Datasets?,Adele Myers; Nina Miolane,,,l3divu2024.txt
+3,2024,paper,Human-in-the-Loop Segmentation of Multi-species Coral Imagery,Scarlett Raine; Ross Marchant; Brano Kusy; Frédéric Maire; Niko Sünderhauf; Tobias Fischer,,,l3divu2024.txt
+3,2024,paper,Zero-Shot Monocular Motion Segmentation in the Wild by Combining Deep Learning with Geometric Motion Model Fusion,Yuxiang Huang; Yuhao Chen; John S. Zelek,,,l3divu2024.txt
+3,2024,paper,Generalized Few-Shot Meets Remote Sensing: Discovering Novel Classes in Land Cover Mapping via Hybrid Semantic Segmentation Framework,Zhuohong Li; Fangxiao Lu; Jiaqi Zou; Lei Hu; Hongyan Zhang,,,l3divu2024.txt
+3,2024,paper,Learnable Prompt for Few-Shot Semantic Segmentation in Remote Sensing Domain,Steve Andreas Immanuel; Hagai Raja Sinulingga,,,l3divu2024.txt
+3,2024,paper,Class Similarity Transition: Decoupling Class Similarities and Imbalance from Generalized Few-shot Segmentation,Shihong Wang; Ruixun Liu; Kaiyu Li; Jiawei Jiang; Xiangyong Cao,,,l3divu2024.txt
+3,2024,paper,"Enrich, Distill and Fuse: Generalized Few-Shot Semantic Segmentation in Remote Sensing Leveraging Foundation Model's Assistance",Tianyi Gao; Wei Ao; Xing-ao Wang; Yuanhao Zhao; Ping Ma; Mengjie Xie; Hang Fu; Jinchang Ren; Zhi Gao,,,l3divu2024.txt
+3,2024,paper,Dynamic Knowledge Adapter with Probabilistic Calibration for Generalized Few-Shot Semantic Segmentation,Jintao Tong; Haichen Zhou; Yicong Liu; Yiman Hu; Yixiong Zou,,,l3divu2024.txt

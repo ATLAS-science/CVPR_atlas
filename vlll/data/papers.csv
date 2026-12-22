@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Activity-aware Attributes for Zero-Shot Driver Behavior Recognition,Simon Reiß; Alina Roitberg; Monica Haurilet; Rainer Stiefelhagen,,,vlll2020.txt
+1,2020,paper,Diagnosing Rarity in Human-object Interaction Detection,Mert Kilickaya; Arnold W. M. Smeulders,,,vlll2020.txt
+1,2020,paper,Pose-Guided Knowledge Transfer for Object Part Segmentation,Shujon Naha; Qingyang Xiao; Prianka Banik; Md. Alimoor Reza; David J. Crandall,,,vlll2020.txt
+1,2020,paper,MA3: Model Agnostic Adversarial Augmentation for Few Shot learning,Rohit Jena; Shirsendu Sukanta Halder; Katia P. Sycara,,,vlll2020.txt
+1,2020,paper,ePillID Dataset: A Low-Shot Fine-Grained Benchmark for Pill Identification,Naoto Usuyama; Natalia Larios Delgado; Amanda K. Hall; Jessica Lundin,,,vlll2020.txt
+1,2020,paper,Image2Audio: Facilitating Semi-supervised Audio Emotion Recognition with Facial Expression Image,Gewen He; Xiaofeng Liu; Fangfang Fan; Jane You,,,vlll2020.txt
+1,2020,paper,Auto-Annotation Quality Prediction for Semi-Supervised Learning with Ensembles,Dror Simon; Miriam Farber; Roman Goldenberg,,,vlll2020.txt
+1,2020,paper,CLAREL: Classification via retrieval loss for zero-shot learning,Boris N. Oreshkin; Negar Rostamzadeh; Pedro O. Pinheiro; Christopher J. Pal,,,vlll2020.txt
+1,2020,paper,Unsupervised Batch Normalization,Mustafa Taha Koçyigit; Laura Sevilla-Lara; Timothy M. Hospedales; Hakan Bilen,,,vlll2020.txt
+1,2020,paper,Take the Scenic Route: Improving Generalization in Vision-and-Language Navigation,Felix Yu; Zhiwei Deng; Karthik Narasimhan; Olga Russakovsky,,,vlll2020.txt
+1,2020,paper,An Embarrassingly Simple Baseline to One-shot Learning,Chen Liu; Chengming Xu; Yikai Wang; Li Zhang; Yanwei Fu,,,vlll2020.txt
+1,2020,paper,Towards Fine-grained Sampling for Active Learning in Object Detection,Sai Vikas Desai; Vineeth N. Balasubramanian,,,vlll2020.txt
+1,2020,paper,Zero-Shot Learning in the Presence of Hierarchically Coarsened Labels,Colin Samplawski; Erik G. Learned-Miller; Heesung Kwon; Benjamin M. Marlin,,,vlll2020.txt
+1,2020,paper,Cross-Domain Knowledge Transfer for Prediction of Chemosensitivity in Ovarian Cancer Patients,Asfand Yaar; Amina Asif; Shan E Ahmed Raza; Nasir M. Rajpoot; Fayyaz A. Minhas,,,vlll2020.txt
+1,2020,paper,Selecting Auxiliary Data Using Knowledge Graphs for Image Classification with Limited Labels,Elaheh Raisi; Stephen H. Bach,,,vlll2020.txt
+1,2020,paper,Relative Position and Map Networks in Few-shot Learning for Image Classification,Zhiyu Xue; Zhenshan Xie; Zheng Xing; Lixin Duan,,,vlll2020.txt
+1,2020,paper,Any-Shot Sequential Anomaly Detection in Surveillance Videos,Keval Doshi; Yasin Yilmaz,,,vlll2020.txt
+1,2020,paper,Alleviating Semantic-level Shift: A Semi-supervised Domain Adaptation Method for Semantic Segmentation,Zhonghao Wang; Yunchao Wei; Rogério Schmidt Feris; Jinjun Xiong; Wen-Mei W. Hwu; Thomas S. Huang; Honghui Shi,,,vlll2020.txt
+1,2020,paper,Self-Supervised Learning of Local Features in 3D Point Clouds,Ali K. Thabet; Humam Alwassel; Bernard Ghanem,,,vlll2020.txt
+1,2020,paper,A Simple Discriminative Dual Semantic Auto-encoder for Zero-shot Classification,Yang Liu; Jin Li; Xinbo Gao,,,vlll2020.txt
+1,2020,paper,ViSeR: Visual Self-Regularization,Hamid Izadinia; Pierre Garrigues,,,vlll2020.txt
+1,2020,paper,Context-Guided Super-Class Inference for Zero-Shot Detection,Yanan Li; Yilan Shao; Donghui Wang,,,vlll2020.txt
+1,2020,paper,Rethinking Segmentation Guidance for Weakly Supervised Object Detection,Ke Yang; Peng Zhang; Peng Qiao; Zhiyuan Wang; Huadong Dai; Tianlong Shen; Dongsheng Li; Yong Dou,,,vlll2020.txt
+2,2021,paper,ReMP: Rectified Metric Propagation for Few-Shot Learning,Yang Zhao; Chunyuan Li; Ping Yu; Changyou Chen,,,vlll2021.txt
+2,2021,paper,DAMSL: Domain Agnostic Meta Score-Based Learning,John Cai; Bill Cai; Sheng Mei Shen,,,vlll2021.txt
+2,2021,paper,One-Shot GAN: Learning To Generate Samples From Single Images and Videos,Vadim Sushko; Jürgen Gall; Anna Khoreva,,,vlll2021.txt
+2,2021,paper,Efficacy of Bayesian Neural Networks in Active Learning,Vineeth Rakesh; Swayambhoo Jain,,,vlll2021.txt
+2,2021,paper,Rethinking Ensemble-Distillation for Semantic Segmentation Based Unsupervised Domain Adaption,Chen-Hao Chao; Bo-Wun Cheng; Chun-Yi Lee,,,vlll2021.txt
+2,2021,paper,Learning From Incomplete Features by Simultaneous Training of Neural Networks and Sparse Coding,Cesar F. Caiafa; Ziyao Wang; Jordi Solé-Casals; Qibin Zhao,,,vlll2021.txt
+2,2021,paper,Training Deep Generative Models in Highly Incomplete Data Scenarios With Prior Regularization,Edgar A. Bernal,,,vlll2021.txt
+2,2021,paper,Unlocking the Full Potential of Small Data With Diverse Supervision,Ziqi Pang; Zhiyuan Hu; Pavel Tokmakov; Yu-Xiong Wang; Martial Hebert,,,vlll2021.txt
+2,2021,paper,The Role of Data for One-Shot Semantic Segmentation,Timo Lüddecke; Alexander S. Ecker,,,vlll2021.txt
+2,2021,paper,BalaGAN: Cross-Modal Image Translation Between Imbalanced Domains,Or Patashnik; Dov Danon; Hao Zhang; Daniel Cohen-Or,,,vlll2021.txt
+2,2021,paper,Shot in the Dark: Few-Shot Learning With No Base-Class Labels,Zitian Chen; Subhransu Maji; Erik G. Learned-Miller,,,vlll2021.txt
+2,2021,paper,Distill on the Go: Online Knowledge Distillation in Self-Supervised Learning,Prashant Shivaram Bhat; Elahe Arani; Bahram Zonooz,,,vlll2021.txt
+2,2021,paper,Boosting Co-Teaching With Compression Regularization for Label Noise,Yingyi Chen; Xi Shen; Shell Xu Hu; Johan A. K. Suykens,,,vlll2021.txt
+2,2021,paper,A Closer Look at Self-Training for Zero-Label Semantic Segmentation,Giuseppe Pastore; Fabio Cermelli; Yongqin Xian; Massimiliano Mancini; Zeynep Akata; Barbara Caputo,,,vlll2021.txt
+2,2021,paper,Contrastive Learning Improves Model Robustness Under Label Noise,Aritra Ghosh; Andrew S. Lan,,,vlll2021.txt
+2,2021,paper,Improving Semi-Supervised Domain Adaptation Using Effective Target Selection and Semantics,Anurag Singh; Naren Doraiswamy; Sawa Takamuku; Megh Bhalerao; Titir Dutta; Soma Biswas; Aditya Chepuri; Balasubramanian Vengatesan; Naotake Natori,,,vlll2021.txt
+2,2021,paper,Efficient Pre-Trained Features and Recurrent Pseudo-Labeling in Unsupervised Domain Adaptation,Youshan Zhang; Brian D. Davison,,,vlll2021.txt
+2,2021,paper,Learning Unbiased Representations via Mutual Information Backpropagation,Ruggero Ragonesi; Riccardo Volpi; Jacopo Cavazza; Vittorio Murino,,,vlll2021.txt
+2,2021,paper,PLM: Partial Label Masking for Imbalanced Multi-Label Classification,Kevin Duarte; Yogesh S. Rawat; Mubarak Shah,,,vlll2021.txt
+2,2021,paper,Cluster-Driven Graph Federated Learning Over Multiple Domains,Debora Caldarola; Massimiliano Mancini; Fabio Galasso; Marco Ciccone; Emanuele Rodolà; Barbara Caputo,,,vlll2021.txt
+2,2021,paper,Weak Multi-View Supervision for Surface Mapping Estimation,Nishant Rai; Aidas Liaudanskas; Srinivas Rao; Rodrigo Ortiz Cayon; Matteo Munaro; Stefan Holzer,,,vlll2021.txt
+2,2021,paper,Training Rare Object Detection in Satellite Imagery With Synthetic GAN Images,Eric Martinson; Bridget Furlong; Andy Gillies,,,vlll2021.txt
+2,2021,paper,One-Shot Action Recognition in Challenging Therapy Scenarios,Alberto Sabater; Laura Santos; José Santos-Victor; Alexandre Bernardino; Luis Montesano; Ana C. Murillo,,,vlll2021.txt
+2,2021,paper,TAEN: Temporal Aware Embedding Network for Few-Shot Action Recognition,Rami Ben-Ari; Mor Shpigel Nacson; Ophir Azulai; Udi Barzelay; Daniel Rotman,,,vlll2021.txt
+2,2021,paper,Boosting Unconstrained Face Recognition With Auxiliary Unlabeled Data,Yichun Shi; Anil K. Jain,,,vlll2021.txt

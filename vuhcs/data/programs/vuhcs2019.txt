@@ -1,0 +1,13 @@
+# VUHCS 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Augmented_Human_Humancentric_Understanding_and_2D3D_Synthesis (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Skepxels: Spatio-temporal Image Representation of Human Skeleton Joints for Action Recognition | Jian Liu {Jian Liu Dblpdfxcjfybe}; Naveed Akhtar {Naveed Akhtar Dblpbehxchef}; Ajmal Mian {Ajmal Mian Dblpgdxiah}
+Unpaired Pose Guided Human Image Generation | Xu Chen {Xu Chen Dblpidxgddbycf}; Jie Song {Jie Song Dblpajxehfgyg}; Otmar Hilliges {Otmar Hilliges Dblpicxccij}
+Infant Contact-less Non-Nutritive Sucking Pattern Quantification via Facial Gesture Analysis | Xiaofei Huang {Xiaofei Huang Dblphaxehhj}; Alaina Martens {Alaina Martens Dblpcecxhjjb}; Emily Zimmerman {Emily Zimmerman Dblpcecxifbg}; Sarah Ostadabbas {Sarah Ostadabbas Dblpcixbdej}
+On the Robustness of Human Pose Estimation | Naman Jain {Naman Jain Dblpbebxfhbj}; Sahil Shah {Sahil Shah Dblpbejxegfd}; Abhishek Kumar {Abhishek Kumar Dblpghxgbii}; Arjun Jain {Arjun Jain Dblpeixbabc}
+What Elements are Essential to Recognize Human Actions? | Yachun Li {Yachun Li Dblpbdhxiiai}; Yong Liu {Yong Liu Dblpcjxeigh}; Chi Zhang {Chi Zhang Dblpjbxbjf}
+Multi-scale Aggregation R-CNN for 2D Multi-person Pose Estimation | Gyeongsik Moon {Gyeongsik Moon Dblpbifxgifc}; Ju Yong Chang {Ju Yong Chang Dblpjdxcced}; Kyoung Mu Lee {Kyoung Mu Lee Dblpbhxeacj}
+Towards Real-time Sign Language Interpreting Robot: Evaluation of Non-manual Components on Recognition Accuracy | Arman Sabyrov {Arman Sabyrov Dblpcfaxfgef}; Medet Mukushev {Medet Mukushev Dblpcfaxfegf}; Vadim Kimmelman {Vadim Kimmelman Dblpbbgxfaai}
+Patch-based 3D Human Pose Refinement | Qingfu Wan {Qingfu Wan Dblpbicxbide}; Weichao Qiu {Weichao Qiu Dblpbcgxajbi}; Alan L. Yuille {Alan L. Yuille Dblpyxalanlyuille}
+Exploiting Offset-guided Network for Pose Estimation and Tracking | Rui Zhang {Rui Zhang Dblpgaxcfdg}; Zheng Zhu {Zheng Zhu Dblpcjxedbj}; Peng Li {Peng Li Dblpidxgdfd}; Rui Wu {Rui Wu Dblpbaxcghi}; Chaoxu Guo {Chaoxu Guo Dblpccbxjfif}; Guan Huang {Guan Huang Dblpjdxbahgiyd}; Hailun Xia {Hailun Xia Dblphfxbcda}

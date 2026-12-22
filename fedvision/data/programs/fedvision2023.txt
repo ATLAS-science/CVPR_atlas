@@ -1,0 +1,10 @@
+# FedVision 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/FedVision (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+OpenFed: A Comprehensive and Versatile Open-Source Federated Learning Framework | Dengsheng Chen {Dengsheng Chen Dblpcchxdadi}; Vince Junkai Tan {Vince Junkai Tan Dblpdfexjbeb}; Zhilin Lu {Zhilin Lu Dblpdcxbajbyc}; Enhua Wu {Enhua Wu Dblpcaxgfjc}; Jie Hu {Jie Hu Dblpjaxfageybj}
+Federated Learning in Non-IID Settings Aided by Differentially Private Synthetic Data | Huancheng Chen {Huancheng Chen Dblpdacxefea}; Haris Vikalo {Haris Vikalo Dblpcjxfdci}
+Many-Task Federated Learning: A New Problem Setting and A Simple Baseline | Ruisi Cai {Ruisi Cai Dblpdebxbejb}; Xiaohan Chen {Xiaohan Chen Dblpjexdiacyb}; Shiwei Liu {Shiwei Liu Dblpcdexigjhyd}; Jayanth Srinivasa {Jayanth Srinivasa Dblpcifxfaag}; Myungjin Lee {Myungjin Lee Dblpfdxcgej}; Ramana Kompella {Ramana Kompella Dblpjixcdch}; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}
+Mixed Quantization Enabled Federated Learning to Tackle Gradient Inversion Attacks | Pretom Roy Ovi {Pretom Roy Ovi Dblpdadxgeja}; Emon Dey {Emon Dey Dblpcicxegeg}; Nirmalya Roy {Nirmalya Roy Dblphjxbfcg}; Aryya Gangopadhyay {Aryya Gangopadhyay Dblpgxaryyagangopadhyay}
+Asynchronous Federated Continual Learning | Donald Shenaj {Donald Shenaj Dblpdbbxegjf}; Marco Toldo {Marco Toldo Dblpcexbbcgd}; Alberto Rigon {Alberto Rigon Dblpdeexfada}; Pietro Zanuttigh {Pietro Zanuttigh Dblpbixhjh}
+TimelyFL: Heterogeneity-aware Asynchronous Federated Learning with Adaptive Partial Training | Tuo Zhang {Tuo Zhang Dblphixdehj}; Lei Gao {Lei Gao Dblpeexcbdj}; Sunwoo Lee {Sunwoo Lee Dblpfgxhibbyb}; Mi Zhang {Mi Zhang Dblpiexcfbjyc}; Salman Avestimehr {Salman Avestimehr Dblpgdxbjeg}

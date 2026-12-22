@@ -1,0 +1,19 @@
+# CVGPU 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Fast scale invariant feature detection and matching on programmable graphics hardware | Nico Cornelis {Nico Cornelis Dblpajxdahb}; Luc Van Gool {Luc Van Gool Dblpgbxfabh}
+Canny edge detection on NVIDIA CUDA | Yuancheng Luo {Yuancheng Luo Dblphgxhhgg}; Ramani Duraiswami {Ramani Duraiswami Dblpdxramaniduraiswami}
+Fast gain-adaptive KLT tracking on the GPU | Christopher Zach {Christopher Zach Dblpjdxeice}; David Gallup {David Gallup Dblpcixffib}; Jan-Michael Frahm {Jan-Michael Frahm Dblpbjxgabb}
+Realtime phase-based optical flow on the GPU | Karl Pauwels {Karl Pauwels Dblphbxiaf}; Marc M. Van Hulle {Marc M. Van Hulle Dblpgexfdhh}
+Visual cortex on the GPU: Biologically inspired classifier and feature descriptor for rapid recognition | Kris Woodbeck {Kris Woodbeck Dblpbhcxcbic}; Gerhard Roth {Gerhard Roth Dblpdhxfagd}; Huiqiong Chen {Huiqiong Chen Dblpccxgiid}
+Stereo depth with a Unified Architecture GPU | Joel Gibson {Joel Gibson Dblpbcexhbcg}; Oge Marques {Oge Marques Dblpfaxfiac}
+Hardware-based camera calibration and 3D modelling under circular motion | Bo Shu {Bo Shu Dblpccxdefh}; Xianjie Qiu {Xianjie Qiu Dblpdbxfefg}; Zhaoqi Wang {Zhaoqi Wang Dblpfcxdeah}
+Implementation of Advanced Encryption Standard for encryption and decryption of images and text on a GPU | Manoj Seshadrinathan {Manoj Seshadrinathan Dblpcdxbegi}; Kelly L. Dempski {Kelly L. Dempski Dblpjhxcdej}
+CUDA cuts: Fast graph cuts on the GPU | Vibhav Vineet {Vibhav Vineet Dblpacxiagh}; P. J. Narayanan {P. J. Narayanan Dblpnxpjnarayanan}
+A GPU-based implementation of motion detection from a moving platform | Qian Yu {Qian Yu Dblpbgxdhja}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}
+Efficient scan-window based object detection using GPGPU | Li Zhang {Li Zhang Dblpijxfjjc}; Ramakant Nevatia {Ramakant Nevatia Dblpnxramakantnevatia}
+Efficient visual hull computation for real-time 3D reconstruction using CUDA | Alexander Ladikos {Alexander Ladikos Dblpgfxfjjh}; Selim Benhimane {Selim Benhimane Dblphhxdagc}; Nassir Navab {Nassir Navab Dblpnxnassirnavab}
+Fast and exact solution of Total Variation models on the GPU | Thomas Pock {Thomas Pock Dblpeixgeah}; Markus Unger {Markus Unger Dblpfhxbehg}; Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Fast k nearest neighbor search using GPU | Vincent Garcia {Vincent Garcia Dblpeaxdfa}; Eric Debreuve {Eric Debreuve Dblpfixcggd}; Michel Barlaud {Michel Barlaud Dblpbxmichelbarlaud}
+Mutual information computation and maximization using GPU | Yuping Lin {Yuping Lin Dblpicxejge}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}

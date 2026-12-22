@@ -1,0 +1,14 @@
+# PBVS 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Multispectral visible and infrared imaging for face recognition | Hong Chang {Hong Chang Dblpacxcgijyd}; Andreas F. Koschan {Andreas F. Koschan Dblpcaxdefe}; Mongi A. Abidi {Mongi A. Abidi Dblpcbxcdfg}; Seong G. Kong {Seong G. Kong Dblphdxgaa}; Chang-Hee Won {Chang-Hee Won Dblpfaxhbec}
+Detection and velocity estimation of moving vehicles in high-resolution spaceborne synthetic aperture radar data | Stefan Hinz {Stefan Hinz Dblphdxciab}; Diana Weihing {Diana Weihing Dblpjjxjjah}; Steffen Suchandt {Steffen Suchandt Dblpccxijfe}; Richard Bamler {Richard Bamler Dblpdaxeiba}
+People detection in low resolution infrared videos | Roland Miezianko {Roland Miezianko Dblpjaxfcgi}; Dragoljub Pokrajac {Dragoljub Pokrajac Dblphexefba}
+Fuzzy foreground detection for infrared videos | Fida El Baf {Fida El Baf Dblpbfxegdg}; Thierry Bouwmans {Thierry Bouwmans Dblpeixfdgh}; Bertrand Vachon {Bertrand Vachon Dblpacxeegi}
+6-DOF pose estimation from single Ultrasound image using 3D IP models | Bo Zheng {Bo Zheng Dblpddxbgbayb}; Ryoichi Ishikawa {Ryoichi Ishikawa Dblpbhcxcbfa}; Takeshi Oishi {Takeshi Oishi Dblpghxcde}; Jun Takamatsu {Jun Takamatsu Dblphbxhadf}; Katsushi Ikeuchi {Katsushi Ikeuchi Dblpeexehhb}
+Real-time estimation of human attention field in LWIR and color surveillance videos | Alex Leykin {Alex Leykin Dblpifxchbb}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}
+Dealing with occlusion in a probabilistic object tracking method | Nicolás Amézquita Gómez {Nicolás Amézquita Gómez Dblpbcxdeii}; René Alquézar {René Alquézar Dblpccxbgdb}; Francesc Serratosa {Francesc Serratosa Dblpccxbihe}
+Real-time human detection in urban scenes: Local descriptors and classifiers selection with AdaBoost-like algorithms | Julien Begard {Julien Begard Dblpjhxdgjf}; Nicolas Allezard {Nicolas Allezard Dblpiixeaaf}; Patrick Sayd {Patrick Sayd Dblpgbxcjad}
+Integrated target tracking and recognition via joint appearance-motion generative models | Vijay Venkataraman {Vijay Venkataraman Dblpdjxddbc}; Xin Fan {Xin Fan Dblpihxdacb}; Guoliang Fan {Guoliang Fan Dblpdgjxfgfe}
+Detection of buried objects using GPR change detection in polarimetric Huynen spaces | Firooz Sadjadi {Firooz Sadjadi Dblpgixbecc}; Anders Sullivan {Anders Sullivan Dblpdaxicig}; Guillermo C. Gaunaurd {Guillermo C. Gaunaurd Dblpcdxicig}

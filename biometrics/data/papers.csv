@@ -1,0 +1,368 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Liveness Detection for Fingerprint Scanners Based on the Statistics of Wavelet Signal Processing,Bozhao Tan; Stephanie Schuckers,,,biometrics2006.txt
+1,2006,paper,Fingerprint Authentication Device Based on Optical Characteristics Inside a Finger,Emiko Sano; Takuji Maeda; Takahiro Nakamura; Masahiro Shikai; Koji Sakata; Masahito Matsushita; Koichi Sasakawa,,,biometrics2006.txt
+1,2006,paper,Empirical Mode Decomposition Liveness Check in Fingerprint Time Series Captures,Aditya Abhyankar; Stephanie Schuckers,,,biometrics2006.txt
+1,2006,paper,Protecting Face Biometric Data on Smartcard with Reed-Solomon Code,Yi Cheng Feng; Pong Chi Yuen,,,biometrics2006.txt
+1,2006,paper,Automatic Image Quality Assessment with Application in Biometrics,Hartwig Fronthaler; Klaus Kollreider; Josef Bigün,,,biometrics2006.txt
+1,2006,paper,Biometric Verification: Looking Beyond Raw Similarity Scores,Gaurav Aggarwal; Nalini K. Ratha; Ruud M. Bolle,,,biometrics2006.txt
+1,2006,paper,Incorporating Generic Learning to Design Discriminative Classifier Adaptable for Unknown Subject in Face Verification,Qiong Yang; Xiaoqing Ding; Xiaoou Tang,,,biometrics2006.txt
+1,2006,paper,Empirical Studies of the Existence of the Biometric Menagerie in the FRGC 2.0 Color Image Corpus,Michael Wittman; P. Davis; Patrick J. Flynn,,,biometrics2006.txt
+1,2006,paper,Analysis of Local Appearance-Based Face Recognition: Effects of Feature Selection and Feature Normalization,Hazim Kemal Ekenel; Rainer Stiefelhagen,,,biometrics2006.txt
+1,2006,paper,On the Use of SIFT Features for Face Authentication,Manuele Bicego; Andrea Lagorio; Enrico Grosso; Massimo Tistarelli,,,biometrics2006.txt
+1,2006,paper,Estimating Sample Size Requirements for Reliable Personal Authentication Using User-Specific Samples,Jay R. Bhatnagar; Ajay Kumar,,,biometrics2006.txt
+1,2006,paper,Person Verification by Lip-Motion,Maycel Isaac Faraj; Josef Bigün,,,biometrics2006.txt
+1,2006,paper,Particle DynamicsWarping Approach for Offline Signature Recognition,Gady Agam; Suneel Suresh,,,biometrics2006.txt
+1,2006,paper,Keystroke Biometric Recognition Studies on Long-Text Input under Ideal and Application-Oriented Conditions,Mary Villani; Charles C. Tappert; Giang Ngo; Justin Simone; Huguens S. Fort; Sung-Hyuk Cha,,,biometrics2006.txt
+1,2006,paper,Peg-Free Hand Shape Verification Using High Order Zernike Moments,Gholamreza Amayeh; George Bebis; Ali Erol; Mircea Nicolescu,,,biometrics2006.txt
+1,2006,paper,Image Intensification for Low-Light Face Recognition,Diego A. Socolinsky; Lawrence B. Wolff; Andrew J. Lundberg,,,biometrics2006.txt
+1,2006,paper,Illumination Invariant Elastic Bunch Graph Matching for Efficient Face Recognition,Nikunj Kela; Ajita Rattani; Phalguni Gupta,,,biometrics2006.txt
+1,2006,paper,Block Selection in the Local Appearance-based Face Recognition Scheme,Hazim Kemal Ekenel; Rainer Stiefelhagen,,,biometrics2006.txt
+1,2006,paper,Model SelectionWithin a Bayesian Approach to Extraction of Walker Motion,Ziheng Zhou; Robert I. Damper; Adam Prügel-Bennett,,,biometrics2006.txt
+1,2006,paper,Which Reference View is Effective for Gait Identification Using a View Transformation Model?,Yasushi Makihara; Ryusuke Sagawa; Yasuhiro Mukaigawa; Tomio Echigo; Yasushi Yagi,,,biometrics2006.txt
+1,2006,paper,Comparison of Feature Space Methods for Face Recognition,Chunyan Xie; Marios Savvides; B. V. K. Vijaya Kumar,,,biometrics2006.txt
+1,2006,paper,Wavelet Kernel Construction for Kernel Discriminant Analysis on Face Recognition,Wensheng Chen; Pong Chi Yuen; Jian Huang; Jian-Huang Lai,,,biometrics2006.txt
+1,2006,paper,Partial & Holistic Face Recognition on FRGC-II data using Support Vector Machine,Marios Savvides; Ramzi Abiantun; Jingu Heo; S. Park; Chunyan Xie; B. V. K. Vijaya Kumar,,,biometrics2006.txt
+1,2006,paper,Estimating Mixing Factors Simultaneously in Multilinear Tensor Decomposition for Robust Face Recognition and Synthesis,Sung Won Park; Marios Savvides,,,biometrics2006.txt
+1,2006,paper,Human Face Modeling and Recognition Through Multi-View High Resolution Stereopsis,Xin Chen; Timothy C. Faltemier; Patrick J. Flynn; Kevin W. Bowyer,,,biometrics2006.txt
+1,2006,paper,Multispectral Iris Analysis: A Preliminary Study51,Christopher K. Boyce; Arun Ross; Matthew Monaco; Lawrence A. Hornak; Xin Li,,,biometrics2006.txt
+1,2006,paper,Multi-Sensory Face Biometric Fusion (for Personal Identification),Ognjen Arandjelovic; Riad I. Hammoud; Roberto Cipolla,,,biometrics2006.txt
+1,2006,paper,Pose-Invariant Physiological Face Recognition in the Thermal Infrared Spectrum,Pradeep Buddharaju; Ioannis T. Pavlidis; Panagiotis Tsiamyrtzis,,,biometrics2006.txt
+1,2006,paper,"An Indoor and Outdoor, Multimodal, Multispectral and Multi-Illuminant Database for Face Recognition",Hong Chang; Harishwaran Hariharan; Mingzhong Yi; Andreas F. Koschan; Besma R. Abidi; Mongi A. Abidi,,,biometrics2006.txt
+1,2006,paper,Integrating Face and Gait for Human Recognition,Xiaoli Zhou; Bir Bhanu,,,biometrics2006.txt
+1,2006,paper,An Ensemble Approach to Robust Biometrics Fusion,Costin Barbu; Raja Tanveer Iqbal; Jing Peng,,,biometrics2006.txt
+1,2006,paper,A Comparison of 3D Biometric Modalities,Damon L. Woodard; Timothy C. Faltemier; Ping Yan; Patrick J. Flynn; Kevin W. Bowyer,,,biometrics2006.txt
+1,2006,paper,Classifier Combination Types for Biometric Applications,Sergey Tulyakov; Venu Govindaraju,,,biometrics2006.txt
+2,2007,paper,Pose and Illumination Invariant Face Recognition in Video,Yilei Xu; Amit K. Roy-Chowdhury; Keyur Patel,,,biometrics2007.txt
+2,2007,paper,Online Appearance Model Learning for Video-Based Face Recognition,Liang Liu; Yunhong Wang; Tieniu Tan,,,biometrics2007.txt
+2,2007,paper,Face Recognition in Video: Adaptive Fusion of Multiple Matchers,Unsang Park; Anil K. Jain; Arun Ross,,,biometrics2007.txt
+2,2007,paper,Non-intrusive Iris Image Capturing System Using Light Stripe Projection and Pan-Tilt-Zoom Camera,Sowon Yoon; Ho Gi Jung; Jae Kyu Suhr; Jaihie Kim,,,biometrics2007.txt
+2,2007,paper,On the Efficacy of Correcting for Refractive Effects in Iris Recognition,Jeffery R. Price; Timothy F. Gee; Vincent C. Paquit; Kenneth W. Tobin,,,biometrics2007.txt
+2,2007,paper,Automated Individualization of Deformable Eye Region Model and Its Application to Eye Motion Analysis,Tsuyoshi Moriyama; Takeo Kanade,,,biometrics2007.txt
+2,2007,paper,Anonymous and Revocable Fingerprint Recognition,Faisal Farooq; Ruud M. Bolle; Tsai-Yang Jea; Nalini K. Ratha,,,biometrics2007.txt
+2,2007,paper,Real-time Automatic Deceit Detection from Involuntary Facial Expressions,Zhi Zhang; Vartika Singh; Thomas E. Slowe; Sergey Tulyakov; Venu Govindaraju,,,biometrics2007.txt
+2,2007,paper,Using Genetic Algorithms to Improve Matching Performance of Changeable biometrics from Combining PCA and ICA Methods,MinYi Jeong; Jeung-Yoon Choi; Jaihie Kim,,,biometrics2007.txt
+2,2007,paper,Secure Biometric Templates from Fingerprint-Face Features,Yagiz Sutcu; Qiming Li; Nasir D. Memon,,,biometrics2007.txt
+2,2007,paper,"Fusion of Palmprint and Palm Vein Images for Person Recognition Based on ""Laplacianpalm"" Feature",Jian-Gang Wang; Wei-Yun Yau; Andy Suwandy; Eric Sung,,,biometrics2007.txt
+2,2007,paper,A Novel Approach to Improve Biometric Recognition Using Rank Level Fusion,Jay R. Bhatnagar; Ajay Kumar; Nipun Saggar,,,biometrics2007.txt
+2,2007,paper,Multi-modal Person Identification in a Smart Environment,Hazim Kemal Ekenel; Mika Fischer; Qin Jin; Rainer Stiefelhagen,,,biometrics2007.txt
+2,2007,paper,Improving Iris Identification using User Quality and Cohort Information,Arun Passi; Ajay Kumar,,,biometrics2007.txt
+2,2007,paper,Biometric Authentication using Finger-Back Surface,Ch. Ravikanth; Ajay Kumar,,,biometrics2007.txt
+2,2007,paper,A Robust Warping Method for Fingerprint Matching,Dongjin Kwon; Il Dong Yun; Sang Uk Lee,,,biometrics2007.txt
+2,2007,paper,A Component-Based Approach to Hand Verification,Gholamreza Amayeh; George Bebis; Ali Erol; Mircea Nicolescu,,,biometrics2007.txt
+2,2007,paper,Are Digraphs Good for Free-Text Keystroke Dynamics?,Terence Sim; Rajkumar Janakiraman,,,biometrics2007.txt
+2,2007,paper,Facial Expression Biometrics Using Tracker Displacement Features,Sergey Tulyakov; Thomas E. Slowe; Zhi Zhang; Venu Govindaraju,,,biometrics2007.txt
+2,2007,paper,Improving Variance Estimation in Biometric Systems,Ross J. Micheals; Terrance E. Boult,,,biometrics2007.txt
+2,2007,paper,Recognizing Faces of Moving People by Hierarchical Image-Set Matching,Masashi Nishiyama; Mayumi Yuasa; Tomoyuki Shibata; Tomokazu Wakasugi; Tomokazu Kawahara; Osamu Yamaguchi,,,biometrics2007.txt
+2,2007,paper,Robustness of the New Owner-Tester Approach for Face Identification Experiments,Wai Han Ho; Paul Andrew Watters; Dominic R. Verity,,,biometrics2007.txt
+2,2007,paper,Kernel Fukunaga-Koontz Transform Subspaces For Enhanced Face Recognition,Yung-hui Li; Marios Savvides,,,biometrics2007.txt
+2,2007,paper,An Active Illumination and Appearance (AIA) Model for Face Alignment,Fatih Kahraman; Muhittin Gökmen; Sune Darkner; Rasmus Larsen,,,biometrics2007.txt
+2,2007,paper,Robust Face Alignment for Illumination and Pose Invariant Face Recognition,Fatih Kahraman; Binnur Kurt; Muhittin Gökmen,,,biometrics2007.txt
+3,2008,paper,Particle filtering with rendered models: A two pass approach to multi-object 3D tracking with the GPU,Erik Murphy-Chutorian; Mohan M. Trivedi,,,biometrics2008.txt
+3,2008,paper,Likelihood ratio in a SVM framework: Fusing linear and non-linear face classifiers,Mayank Vatsa; Richa Singh; Arun Ross; Afzel Noore,,,biometrics2008.txt
+3,2008,paper,Decision-level fusion strategies for correlated biometric classifiers,Kalyan Veeramachaneni; Lisa Ann Osadciw; Arun Ross; Nisha Srinivas,,,biometrics2008.txt
+3,2008,paper,Comparison of combination methods utilizing T-normalization and second best score model,Sergey Tulyakov; Zhi Zhang; Venu Govindaraju,,,biometrics2008.txt
+3,2008,paper,Hybrid fusion for biometrics: Combining score-level and decision-level fusion,Qian Tao; Raymond N. J. Veldhuis,,,biometrics2008.txt
+3,2008,paper,Multi-parts and multi-feature fusion in face verification,Yan Xiang; Guangda Su,,,biometrics2008.txt
+3,2008,paper,Non-ideal iris segmentation using graph cuts,Shrinivas J. Pundlik; Damon L. Woodard; Stanley T. Birchfield,,,biometrics2008.txt
+3,2008,paper,A new approach for iris segmentation,Jinyu Zuo; Nalini K. Ratha; Jonathan H. Connell,,,biometrics2008.txt
+3,2008,paper,Comparison and combination of iris matchers for reliable personal identification,Ajay Kumar; Arun Passi,,,biometrics2008.txt
+3,2008,paper,Feature transformation of biometric templates for secure biometric systems based on error correcting codes,Yagiz Sutcu; Shantanu Rane; Jonathan S. Yedidia; Stark C. Draper; Anthony Vetro,,,biometrics2008.txt
+3,2008,paper,Biometric binary string generation with detection rate optimized bit allocation,Chun Chen; Raymond N. J. Veldhuis; Tom A. M. Kevenaar; Anton H. M. Akkermans,,,biometrics2008.txt
+3,2008,paper,Fuzzy extractors for asymmetric biometric representations,Qiming Li; Muchuan Guo; Ee-Chien Chang,,,biometrics2008.txt
+3,2008,paper,Template protection for HMM-based on-line signature authentication,Emanuele Maiorana; Marcos Martinez-Diaz; Patrizio Campisi; Javier Ortega-Garcia; Alessandro Neri,,,biometrics2008.txt
+3,2008,paper,Verifying liveness by multiple experts in face biometrics,Klaus Kollreider; Hartwig Fronthaler; Josef Bigün,,,biometrics2008.txt
+3,2008,paper,Capturing large intra-class variations of biometric data by template co-updating,Ajita Rattani; Gian Luca Marcialis; Fabio Roli,,,biometrics2008.txt
+3,2008,paper,On matching latent fingerprints,Anil K. Jain; Jianjiang Feng; Abhishek Nagar; Karthik Nandakumar,,,biometrics2008.txt
+3,2008,paper,Curvature preserving fingerprint ridge orientation smoothing using Legendre polynomials,Surinder Ram; Horst Bischof; Josef A. Birchbauer,,,biometrics2008.txt
+3,2008,paper,Reliable detection of core and delta in fingerprints by using singular candidate method,Tomohiko Ohtsuka; Daisuke Watanabe; Daisuke Tomizawa; Yuta Hasegawa; Hiroyuki Aoki,,,biometrics2008.txt
+3,2008,paper,Spectral minutiae: A fixed-length representation of a minutiae set,Haiyun Xu; Raymond N. J. Veldhuis; Tom A. M. Kevenaar; Anton H. M. Akkermans; Asker M. Bazen,,,biometrics2008.txt
+3,2008,paper,Projected texture for hand geometry based authentication,Avinash Sharma; Nishant Shobhit; Anoop M. Namboodiri,,,biometrics2008.txt
+3,2008,paper,Gender classification from hand shape,Gholamreza Amayeh; George Bebis; Mircea Nicolescu,,,biometrics2008.txt
+3,2008,paper,Face verification on color images using local features,Mauricio Villegas; Roberto Paredes; Alfons Juan; Enrique Vidal,,,biometrics2008.txt
+3,2008,paper,Predicting biometric facial recognition failure with similarity surfaces and support vector machines,Walter J. Scheirer; Abhijit Bendale; Terrance E. Boult,,,biometrics2008.txt
+3,2008,paper,3D Spatio-Temporal face recognition using dynamic range model sequences,Yi Sun; Lijun Yin,,,biometrics2008.txt
+3,2008,paper,HMM-based geometric signatures for compact 3D face representation and matching,Umberto Castellani; Marco Cristani; X. Lu; Vittorio Murino; Anil K. Jain,,,biometrics2008.txt
+3,2008,paper,3D face econstruction from a single 2D face image,Sung Won Park; Jingu Heo; Marios Savvides,,,biometrics2008.txt
+3,2008,paper,Evaluating the quality of super-resolved images for face recognition,Xiaoli Zhou; Bir Bhanu,,,biometrics2008.txt
+3,2008,paper,Estimating pose and illumination direction for frontal face synthesis,Xinyu Huang; Xianwang Wang; Jizhou Gao; Ruigang Yang,,,biometrics2008.txt
+4,2009,paper,Impact of involuntary subject movement on 3D face scans,Chris Boehnen; Patrick J. Flynn,,,biometrics2009.txt
+4,2009,paper,A case for the average-half-face in 2D and 3D for face recognition,Joshua Harguess; Jake K. Aggarwal,,,biometrics2009.txt
+4,2009,paper,Evaluation of spatio-temporal regional features For 3D face analysis,Yi Sun; Lijun Yin,,,biometrics2009.txt
+4,2009,paper,In between 3D Active Appearance Models and 3D Morphable Models,Jingu Heo; Marios Savvides,,,biometrics2009.txt
+4,2009,paper,Face recognition at-a-distance based on sparse-stereo reconstruction,Ham M. Rara; Shireen Y. Elhabian; Asem M. Ali; Mike Miller; Thomas L. Starr; Aly A. Farag,,,biometrics2009.txt
+4,2009,paper,Posture invariant gender classification for 3D human models,Stefanie Wuhrer; Chang Shu; Marc Rioux,,,biometrics2009.txt
+4,2009,paper,Combining 2D and 3D hand geometry features for biometric verification,Vivek Kanhangad; Ajay Kumar; David Zhang,,,biometrics2009.txt
+4,2009,paper,Recognition of walking humans in 3D: Initial results,Koichiro Yamauchi; Bir Bhanu; Hideo Saito,,,biometrics2009.txt
+4,2009,paper,Audio-visual speech synchronization detection using a bimodal linear prediction model,Kshitiz Kumar; Jirí Navrátil; Etienne Marcheret; Vit Libal; Ganesh N. Ramaswamy; Gerasimos Potamianos,,,biometrics2009.txt
+4,2009,paper,Face recognition by fusion of local and global matching scores using DS theory: An evaluation with uni-classifier and multi-classifier paradigm,Dakshina Ranjan Kisku; Massimo Tistarelli; Jamuna Kanta Sing; Phalguni Gupta,,,biometrics2009.txt
+4,2009,paper,Remote audio/video acquisition for human signature detection,Yufu Qu; Tao Wang; Zhigang Zhu,,,biometrics2009.txt
+4,2009,paper,Effect of plastic surgery on face recognition: A preliminary study,Richa Singh; Mayank Vatsa; Afzel Noore,,,biometrics2009.txt
+4,2009,paper,Identifying sensors from fingerprint images,Nick Bartlow; Nathan D. Kalka; Bojan Cukic; Arun Ross,,,biometrics2009.txt
+4,2009,paper,"Biometric data hiding: A 3 factor authentication approach to verify identity with a single image using steganography, encryption and matching",Neha Agrawal; Marios Savvides,,,biometrics2009.txt
+4,2009,paper,A coding scheme for indexing multimodal biometric databases,Aglika Gyaourova; Arun Ross,,,biometrics2009.txt
+4,2009,paper,Square Loss based regularized LDA for face recognition using image sets,Yanlin Geng; Caifeng Shan; Pengwei Hao,,,biometrics2009.txt
+4,2009,paper,Measuring changes in face appearance through aging,Marcos Ortega; Linda Brodo; Manuele Bicego; Massimo Tistarelli,,,biometrics2009.txt
+4,2009,paper,On conversion from color to gray-scale images for face detection,Juwei Lu; Konstantinos N. Plataniotis,,,biometrics2009.txt
+4,2009,paper,Global and local quality measures for NIR iris video,Jinyu Zuo; Natalia A. Schmid,,,biometrics2009.txt
+4,2009,paper,A method for selecting and ranking quality metrics for optimization of biometric recognition systems,Natalia A. Schmid; Francesco Nicolo,,,biometrics2009.txt
+4,2009,paper,Improving face recognition with a quality-based probabilistic framework,Necmiye Ozay; Yan Tong; Frederick W. Wheeler; Xiaoming Liu,,,biometrics2009.txt
+5,2010,paper,Complex spectral minutiae representation for fingerprint recognition,Haiyun Xu; Raymond N. J. Veldhuis,,,biometrics2010.txt
+5,2010,paper,On the utility of extended fingerprint features: A study on pores,Qijun Zhao; Anil K. Jain,,,biometrics2010.txt
+5,2010,paper,Human hand identification with 3D hand pose variations,Vivek Kanhangad; Ajay Kumar; David Zhang,,,biometrics2010.txt
+5,2010,paper,Similarity of iris texture between identical twins,Karen Hollingsworth; Kevin W. Bowyer; Patrick J. Flynn,,,biometrics2010.txt
+5,2010,paper,Block based texture analysis for iris classification and matching,Arun Ross; Manisha Sam Sunder,,,biometrics2010.txt
+5,2010,paper,Group-specific score normalization for biometric systems,Norman Poh; Josef Kittler; Ajita Rattani; Massimo Tistarelli,,,biometrics2010.txt
+5,2010,paper,QPLC: A novel multimodal biometric score fusion method,Jayanta Basak; Kiran Kate; Vivek Tyagi; Nalini K. Ratha,,,biometrics2010.txt
+5,2010,paper,Improving biometric identification through quality-based face and fingerprint biometric fusion,Yan Tong; Frederick W. Wheeler; Xiaoming Liu,,,biometrics2010.txt
+5,2010,paper,Redundancy and diversity measure inspired biometrics fusion,V. Ramakrishnan; Nalini K. Ratha,,,biometrics2010.txt
+5,2010,paper,Scenario-based score fusion for face recognition at a distance,Pedro Tome; Julian Fiérrez; Fernando Alonso-Fernandez; Javier Ortega-Garcia,,,biometrics2010.txt
+5,2010,paper,Quantifying how lighting and focus affect face recognition performance,J. Ross Beveridge; David S. Bolme; Bruce A. Draper; Geof H. Givens; Yui Man Lui; P. Jonathon Phillips,,,biometrics2010.txt
+5,2010,paper,FACE-GRAB: Face recognition with General Region Assigned to Binary operator,Archana Sapkota; Brian C. Parks; Walter J. Scheirer; Terrance E. Boult,,,biometrics2010.txt
+5,2010,paper,Ordinary preserving manifold analysis for human age estimation,Jiwen Lu; Yap-Peng Tan,,,biometrics2010.txt
+5,2010,paper,Boosting dense SIFT descriptors and shape contexts of face images for gender recognition,Jian-Gang Wang; Jun Li; Wei-Yun Yau; Eric Sung,,,biometrics2010.txt
+5,2010,paper,Spectral Regression based age determination,Khoa Luu; Tien Dai Bui; Ching Y. Suen; Karl Ricanek,,,biometrics2010.txt
+5,2010,paper,Ethnicity classification based on gait using multi-view fusion,De Zhang; Yunhong Wang; Bir Bhanu,,,biometrics2010.txt
+5,2010,paper,Spatio-temporal alignment and hyperspherical radon transform for 3D gait recognition in multi-view environments,Cristian Canton-Ferrer; Josep R. Casas; Montse Pardàs,,,biometrics2010.txt
+5,2010,paper,Occlusion detection for ICAO compliant facial photographs,Markus Storer; Martin Urschler; Horst Bischof,,,biometrics2010.txt
+5,2010,paper,Learning from summaries of videos: Applying batch mode active learning to face-based biometrics,Shayok Chakraborty; Vineeth N. Balasubramanian; Sethuraman Panchanathan,,,biometrics2010.txt
+5,2010,paper,Obtaining cryptographic keys using feature level fusion of iris and face biometrics for secure user authentication,Sanjay Ganesh Kanade; Dijana Petrovska-Delacrétaz; Bernadette Dorizzi,,,biometrics2010.txt
+5,2010,paper,Handling high dimensionality in biometric classification with multiple quality measures using Locality Preserving Projection,Krzysztof Kryszczuk; Norman Poh,,,biometrics2010.txt
+5,2010,paper,Illumination invariant representation for privacy preserving face identification,Boaz Moskovich; Margarita Osadchy,,,biometrics2010.txt
+5,2010,paper,Periocular region appearance cues for biometric identification,Damon L. Woodard; Shrinivas J. Pundlik; Jamie R. Lyle; Philip E. Miller,,,biometrics2010.txt
+5,2010,paper,Respiratory rate estimation via simultaneously tracking and segmentation,Lin Yaying; Jianchao Yao; Yap-Peng Tan,,,biometrics2010.txt
+5,2010,paper,HERO: Human Ear Recognition against Occlusions,Maria De Marsico; Michele Nappi; Daniel Riccio,,,biometrics2010.txt
+5,2010,paper,Multilinear projection for face recognition via canonical decomposition,M. Alex O. Vasilescu,,,biometrics2010.txt
+6,2011,paper,Textured 3D face recognition using biological vision-based facial representation and optimized weighted sum fusion,Di Huang; Wael Ben Soltana; Mohsen Ardabilian; Yunhong Wang; Liming Chen,,,biometrics2011.txt
+6,2011,paper,Automated segmentation of iris images using visible wavelength face images,Chun-Wei Tan; Ajay Kumar,,,biometrics2011.txt
+6,2011,paper,Face recognition system using Extended Curvature Gabor classifier bunch for low-resolution face image,Wonjun Hwang; Xiangsheng Huang; Kyungshik Noh; Junmo Kim,,,biometrics2011.txt
+6,2011,paper,Statistical attack against iris-biometric fuzzy commitment schemes,Christian Rathgeb; Andreas Uhl,,,biometrics2011.txt
+6,2011,paper,Making impostor pass rates meaningless: A case of snoop-forge-replay attack on continuous cyber-behavioral verification with keystrokes,Khandaker Abir Rahman; Kiran S. Balagani; Vir V. Phoha,,,biometrics2011.txt
+6,2011,paper,Face recognition in video with closed-loop super-resolution,Jiangang Yu; Bir Bhanu; Ninad Thakoor,,,biometrics2011.txt
+6,2011,paper,Facial curves between keypoints for recognition of 3D faces with missing parts,Stefano Berretti; Alberto Del Bimbo; Pietro Pala,,,biometrics2011.txt
+6,2011,paper,Predicting performance of face recognition systems: An image characterization approach,Gaurav Aggarwal; Soma Biswas; Patrick J. Flynn; Kevin W. Bowyer,,,biometrics2011.txt
+6,2011,paper,Genealogical face recognition based on UB KinFace database,Ming Shao; Si-Yu Xia; Yun Fu,,,biometrics2011.txt
+6,2011,paper,Is there a connection between face symmetry and face recognition?,Joshua Harguess; Jake K. Aggarwal,,,biometrics2011.txt
+6,2011,paper,Patch-based probabilistic image quality assessment for face selection and improved video-based face recognition,Yongkang Wong; Shaokang Chen; Sandra Mau; Conrad Sanderson; Brian C. Lovell,,,biometrics2011.txt
+6,2011,paper,Face recognizability evaluation for ATM applications with exceptional occlusion handling,Sungmin Eum; Jae Kyu Suhr; Jaihie Kim,,,biometrics2011.txt
+6,2011,paper,A cross-sensor evaluation of three commercial iris cameras for iris biometrics,Ryan Connaughton; Amanda Sgroi; Kevin W. Bowyer; Patrick J. Flynn,,,biometrics2011.txt
+6,2011,paper,A computationally efficient approach to 3D ear recognition employing local and holistic features,Jindan Zhou; Steven Cadavid; Mohamed Abdel-Mottaleb,,,biometrics2011.txt
+6,2011,paper,Facial marks as biometric signatures to distinguish between identical twins,Nisha Srinivas; Gaurav Aggarwal; Patrick J. Flynn; Richard W. Vorder Bruegge,,,biometrics2011.txt
+6,2011,paper,Contactless fingerprint identification using level zero features,Ajay Kumar; Yingbo Zhou,,,biometrics2011.txt
+6,2011,paper,Multiple-sample fusion of matching scores in biometric systems,Xi Cheng; Sergey Tulyakov; Venu Govindaraju,,,biometrics2011.txt
+6,2011,paper,Combination of user- and enrollee-specific statistical information in verification systems,Xi Cheng; Sergey Tulyakov; Venu Govindaraju,,,biometrics2011.txt
+6,2011,paper,Indexing fingerprints using minutiae quadruplets,Ogechukwu N. Iloanusi; Aglika Gyaourova; Arun Ross,,,biometrics2011.txt
+6,2011,paper,The Photoface database,Stefanos Zafeiriou; Mark F. Hansen; Gary A. Atkinson; Vasileios Argyriou; Maria Petrou; Melvyn L. Smith; Lyndon N. Smith,,,biometrics2011.txt
+6,2011,paper,Quality assessment based denoising to improve face recognition performance,Samarth Bharadwaj; Himanshu S. Bhatt; Mayank Vatsa; Richa Singh; Afzel Noore,,,biometrics2011.txt
+6,2011,paper,Biometric score fusion through discriminative training,Vivek Tyagi; Nalini K. Ratha,,,biometrics2011.txt
+7,2012,paper,Data insufficiency in sketch versus photo face recognition,Jonghyun Choi; Abhishek Sharma; David W. Jacobs; Larry S. Davis,,,biometrics2012.txt
+7,2012,paper,"Preliminary studies on the Good, the Bad, and the Ugly face recognition challenge problem",Yui Man Lui; David S. Bolme; P. Jonathon Phillips; J. Ross Beveridge; Bruce A. Draper,,,biometrics2012.txt
+7,2012,paper,A passive stereo system for 3D human face reconstruction and recognition at a distance,Mostafa Abdelrahman; Asem M. Ali; Shireen Y. Elhabian; Ham M. Rara; Aly A. Farag,,,biometrics2012.txt
+7,2012,paper,Restoring occluded regions using FW-PCA for face recognition,Tomoki Hosoi; Sei Nagashima; Koji Kobayashi; Koichi Ito; Takafumi Aoki,,,biometrics2012.txt
+7,2012,paper,Face detection at a distance using saliency maps,Ahmed El-Barkouky; Ham M. Rara; Aly A. Farag; Phil Womble,,,biometrics2012.txt
+7,2012,paper,Face verification using sparse representations,Huimin Guo; Ruiping Wang; Jonghyun Choi; Larry S. Davis,,,biometrics2012.txt
+7,2012,paper,Analysis of template aging in iris biometrics,Samuel P. Fenker; Kevin W. Bowyer,,,biometrics2012.txt
+7,2012,paper,Effects of dominance and laterality on iris recognition,Amanda Sgroi; Kevin W. Bowyer; Patrick J. Flynn,,,biometrics2012.txt
+7,2012,paper,Iris recognition using quaternionic sparse orientation code (QSOC),Ajay Kumar; Tak-Shing Chan,,,biometrics2012.txt
+7,2012,paper,Biometric match score fusion using RVM: A case study in multi-unit iris recognition,Hunny Mehrotra; Mayank Vatsa; Richa Singh; Banshidhar Majhi,,,biometrics2012.txt
+7,2012,paper,Fingerprint indexing based on local arrangements of minutiae neighborhoods,Akhil Vij; Anoop M. Namboodiri,,,biometrics2012.txt
+7,2012,paper,Cascaded filtering for fingerprint identification using random projections,Atif Iqbal; Anoop M. Namboodiri,,,biometrics2012.txt
+7,2012,paper,Ground truth and evaluation for latent fingerprint matching,Anna Mikaelyan; Josef Bigün,,,biometrics2012.txt
+7,2012,paper,"""Has this person been encountered before?"": Modeling an anonymous identification system",Brian DeCann; Arun Ross,,,biometrics2012.txt
+7,2012,paper,PRIVV: Private remote iris-authentication with Vaulted Verification,Michael J. Wilber; Walter J. Scheirer; Terrance E. Boult,,,biometrics2012.txt
+7,2012,paper,Vulnerabilities in binary face template,Yi Cheng Feng; Pong Chi Yuen,,,biometrics2012.txt
+7,2012,paper,Utilization of matching score vector similarity measures in biometric systems,Xi Cheng; Sergey Tulyakov; Venu Govindaraju,,,biometrics2012.txt
+7,2012,paper,Keystroke dynamics for user authentication,Yu Zhong; Yunbin Deng; Anil K. Jain,,,biometrics2012.txt
+7,2012,paper,Analysis of user-specific score characteristics for spoof biometric attacks,Ajita Rattani; Norman Poh; Arun Ross,,,biometrics2012.txt
+7,2012,paper,Soft biometric trait classification from real-world face videos conditioned on head pose estimation,Meltem Demirkus; Doina Precup; James J. Clark; Tal Arbel,,,biometrics2012.txt
+7,2012,paper,Lip-motion events analysis and lip segmentation using optical flow,Stefan M. Karlsson; Josef Bigün,,,biometrics2012.txt
+7,2012,paper,Features and fusion for expression recognition - A comparative analysis,Usman Tariq; Thomas S. Huang,,,biometrics2012.txt
+8,2013,paper,An Augmented Linear Discriminant Analysis Approach for Identifying Identical Twins with the Aid of Facial Asymmetry Features,Felix Juefei-Xu; Marios Savvides,,,biometrics2013.txt
+8,2013,paper,Continuous 3D Face Authentication Using RGB-D Cameras,Maurício Pamplona Segundo; Sudeep Sarkar; Dmitry B. Goldgof; Luciano Silva; Olga Regina Pereira Bellon,,,biometrics2013.txt
+8,2013,paper,Fixation and Saccade Based Face Recognition from Single Image per Person with Various Occlusions and Expressions,Xingjie Wei; Chang-Tsun Li,,,biometrics2013.txt
+8,2013,paper,Issues in Rotational (Non-)invariance and Image Preprocessing,Lalit P. Jain; Michael J. Wilber; Terrance E. Boult,,,biometrics2013.txt
+8,2013,paper,A New Metric for Latent Fingerprint Image Preprocessing,Haiying Guan; Andrew M. Dienstfrey; Mary Frances Theofanos,,,biometrics2013.txt
+8,2013,paper,Minutiae-Based Matching State Model for Combinations in Fingerprint Matching System,Xi Cheng; Sergey Tulyakov; Venu Govindaraju,,,biometrics2013.txt
+8,2013,paper,Anti-spoofing in Action: Joint Operation with a Verification System,Ivana Chingovska; André Anjos; Sébastien Marcel,,,biometrics2013.txt
+8,2013,paper,Computationally Efficient Face Spoofing Detection with Motion Magnification,Samarth Bharadwaj; Tejas I. Dhamecha; Mayank Vatsa; Richa Singh,,,biometrics2013.txt
+8,2013,paper,Shape and Texture Based Countermeasure to Protect Face Recognition Systems against Mask Attacks,Neslihan Kose; Jean-Luc Dugelay,,,biometrics2013.txt
+8,2013,paper,"What Is a ""Good"" Periocular Region for Recognition?",Jonathon M. Smereka; B. V. K. Vijaya Kumar,,,biometrics2013.txt
+8,2013,paper,Histogram of Weighted Local Directions for Gait Recognition,Sabesan Sivapalan; Daniel Chen; Simon Denman; Sridha Sridharan; Clinton Fookes,,,biometrics2013.txt
+8,2013,paper,A New Protocol to Evaluate the Resistance of Template Update Systems against Zero-Effort Attacks,Romain Giot; Christophe Rosenberger; Bernadette Dorizzi,,,biometrics2013.txt
+8,2013,paper,Self-Organizing Maps for Fingerprint Image Quality Assessment,Martin Aastrup Olsen; Elham Tabassi; Anton Makarov; Christoph Busch,,,biometrics2013.txt
+8,2013,paper,Quality Assessment for Fingerprints Collected by Smartphone Cameras,Guoqiang Li; Bian Yang; Martin Aastrup Olsen; Christoph Busch,,,biometrics2013.txt
+8,2013,paper,Texture Modeling for Synthetic Fingerprint Generation,Peter Johnson; Fang Hua; Stephanie Schuckers,,,biometrics2013.txt
+8,2013,paper,Image Set-Based Face Recognition: A Local Multi-keypoint Descriptor-Based Approach,Na Liu; Meng-Hui Lim; Pong Chi Yuen; Jian-Huang Lai,,,biometrics2013.txt
+8,2013,paper,General Regression and Representation Model for Face Recognition,Jianjun Qian; Jian Yang,,,biometrics2013.txt
+8,2013,paper,Bacteria Foraging Fusion for Face Recognition across Age Progression,Daksha Yadav; Mayank Vatsa; Richa Singh; Massimo Tistarelli,,,biometrics2013.txt
+8,2013,paper,Similarity Measure Using Local Phase Features and Its Application to Biometric Recognition,Shoichiro Aoyama; Koichi Ito; Takafumi Aoki,,,biometrics2013.txt
+8,2013,paper,Can Combining Demographics and Biometrics Improve De-duplication Performance?,Himanshu S. Bhatt; Richa Singh; Mayank Vatsa,,,biometrics2013.txt
+8,2013,paper,On Controlling Genuine Reject Rate in Multi-stage Biometric Verification,Md. Shafaeat Hossain; Kiran S. Balagani; Vir V. Phoha,,,biometrics2013.txt
+9,2014,paper,Hallucinating the Full Face from the Periocular Region via Dimensionally Weighted K-SVD,Felix Juefei-Xu; Dipan K. Pal; Marios Savvides,,,biometrics2014.txt
+9,2014,paper,Improving 3D Face Details Based on Normal Map of Hetero-source Images,Chang Yang; Jiansheng Chen; Nan Su; Guangda Su,,,biometrics2014.txt
+9,2014,paper,Globality-Locality Preserving Projections for Biometric Data Dimensionality Reduction,Sheng Huang; Ahmed M. Elgammal; Luwen Huangfu; Dan Yang; Xiaohong Zhang,,,biometrics2014.txt
+9,2014,paper,Robust Low-Rank Regularized Regression for Face Recognition with Occlusion,Jianjun Qian; Jian Yang; Fanglong Zhang; Zhouchen Lin,,,biometrics2014.txt
+9,2014,paper,Natural vs Artificial Face Classification Using Uniform Local Directional Patterns and Wavelet Uniform Local Directional Patterns,Darryl D'Souza; Roman V. Yampolskiy,,,biometrics2014.txt
+9,2014,paper,Landmark Based Facial Component Reconstruction for Recognition across Pose,Gee-Sern Jison Hsu; Hsiao-Chia Peng; Kai-Hsiang Chang,,,biometrics2014.txt
+9,2014,paper,Effect of Pupil Dilation and Constriction on the Distribution of Bit Errors within the Iris,Inmaculada Tomeo-Reyes; Vinod Chandran,,,biometrics2014.txt
+9,2014,paper,Optimization of Iris Codes for Improved Recognition,Nitin K. Mahadeo; Andrew P. Paplinski; Sid Ray,,,biometrics2014.txt
+9,2014,paper,Reliable Posterior Probability Estimation for Streaming Face Recognition,Abhijit Bendale; Terrance E. Boult,,,biometrics2014.txt
+9,2014,paper,Learning Minutiae Neighborhoods: A New Binary Representation for Matching Fingerprints,Akhil Vij; Anoop M. Namboodiri,,,biometrics2014.txt
+9,2014,paper,Performance Improvement of Phase-Based Correspondence Matching for Palmprint Recognition,Vincent Roux; Shoichiro Aoyama; Koichi Ito; Takafumi Aoki,,,biometrics2014.txt
+9,2014,paper,A Robust Approach for Singular Point Extraction Based on Complex Polynomial Model,Jin Qi; Suxing Liu,,,biometrics2014.txt
+9,2014,paper,Secure Fingerprint Matching with Generic Local Structures,Matthew Morse; Jesse Hartloff; Thomas Effland; Jim Schuler; Jennifer Cordaro; Sergey Tulyakov; Atri Rudra; Venu Govindaraju,,,biometrics2014.txt
+9,2014,paper,The Value of Multiple Viewpoints in Gesture-Based User Authentication,Jonathan Wu; Janusz Konrad; Prakash Ishwar,,,biometrics2014.txt
+9,2014,paper,Context-Aware Active Authentication Using Smartphone Accelerometer Measurements,Abena Primo; Vir V. Phoha; Rajesh Kumar; Abdul Serwadda,,,biometrics2014.txt
+9,2014,paper,Can We Use Second Minor Finger Knuckle Patterns to Identify Humans?,Ajay Kumar; Zhihuan Xu,,,biometrics2014.txt
+9,2014,paper,"Face Biometrics Under Spoofing Attacks: Vulnerabilities, Countermeasures, Open Issues, and Research Directions",Abdenour Hadid,,,biometrics2014.txt
+10,2015,paper,TAEF: A cross-distance/environment face recognition method,Chun-Ting Huang; Zhengning Wang; C.-C. Jay Kuo,,,biometrics2015.txt
+10,2015,paper,"Perspective distortion modeling, learning and compensation",Joachim Valente; Stefano Soatto,,,biometrics2015.txt
+10,2015,paper,Locality-constrained discriminative learning and coding,Shuyang Wang; Yun Fu,,,biometrics2015.txt
+10,2015,paper,A preliminary investigation on the sensitivity of COTS face recognition systems to forensic analyst-style face processing for occlusions,Felix Juefei-Xu; Dipan K. Pal; Karanhaar Singh; Marios Savvides,,,biometrics2015.txt
+10,2015,paper,Exploratory analysis of an operational iris recognition dataset from a CBSA border-crossing application,Estefan Ortiz; Kevin W. Bowyer,,,biometrics2015.txt
+10,2015,paper,Evaluation of combined visible/NIR camera for iris authentication on smartphones,Shejin Thavalengal; Petronel Bigioi; Peter M. Corcoran,,,biometrics2015.txt
+10,2015,paper,A preliminary study on identifying sensors from iris images,Nathan D. Kalka; Nick Bartlow; Bojan Cukic; Arun Ross,,,biometrics2015.txt
+10,2015,paper,The emperor's new masks: On demographic differences and disguises,Katherine L. Gibson; Jonathan M. Smith,,,biometrics2015.txt
+10,2015,paper,Latent max-margin metric learning for comparing video face tubes,Gaurav Sharma; Patrick Pérez,,,biometrics2015.txt
+10,2015,paper,Unsupervised learning of overcomplete face descriptors,Juha Ylioinas; Juho Kannala; Abdenour Hadid; Matti Pietikäinen,,,biometrics2015.txt
+10,2015,paper,Person identification from action styles,Igor Kviatkovsky; Ilan Shimshoni; Ehud Rivlin,,,biometrics2015.txt
+10,2015,paper,A facial features detector integrating holistic facial information and part-based model,Eslam A. Mostafa; Asem A. Ali; Ahmed Shalaby; Aly A. Farag,,,biometrics2015.txt
+10,2015,paper,Genetic algorithm attack on minutiae-based fingerprint authentication and protected template fingerprint systems,Andras Rozsa; Albert E. Glock; Terrance E. Boult,,,biometrics2015.txt
+10,2015,paper,Electromyograph and keystroke dynamics for spoof-resistant biometric authentication,Shreyas Venugopalan; Felix Juefei-Xu; Benjamin Cowley; Marios Savvides,,,biometrics2015.txt
+10,2015,paper,A multiple server scheme for fingerprint fuzzy vaults,Jesse Hartloff; Matthew Morse; Bingsheng Zhang; Thomas Effland; Jennifer Cordaro; Jim Schuler; Sergey Tulyakov; Atri Rudra; Venu Govindaraju,,,biometrics2015.txt
+10,2015,paper,Pore-based ridge reconstruction for fingerprint recognition,Maurício Pamplona Segundo; Rubisley de Paula Lemes,,,biometrics2015.txt
+11,2016,paper,What Do You Do When You Know That You Don't Know?,Abhijit Bendale; Terrance E. Boult,,,biometrics2016.txt
+11,2016,paper,Deep Secure Encoding for Face Template Protection,Rohit Kumar Pandey; Yingbo Zhou; Bhargava Urala Kota; Venu Govindaraju,,,biometrics2016.txt
+11,2016,paper,Feature Vector Compression Based on Least Error Quantization,Tomokazu Kawahara; Osamu Yamaguchi,,,biometrics2016.txt
+11,2016,paper,Weakly Supervised Facial Analysis with Dense Hyper-Column Features,Chenchen Zhu; Yutong Zheng; Khoa Luu; T. Hoang Ngan Le; Chandrasekhar Bhagavatula; Marios Savvides,,,biometrics2016.txt
+11,2016,paper,A Comprehensive Analysis of Deep Learning Based Representation for Face Recognition,Mostafa Mehdipour-Ghazi; Hazim Kemal Ekenel,,,biometrics2016.txt
+11,2016,paper,Two-Stream CNNs for Gesture-Based Verification and Identification: Learning User Style,Jonathan Wu; Prakash Ishwar; Janusz Konrad,,,biometrics2016.txt
+11,2016,paper,Deep Tattoo Recognition,Xing Di; Vishal M. Patel,,,biometrics2016.txt
+11,2016,paper,Pooling Faces: Template Based Face Recognition with Pooled Face Images,Tal Hassner; Iacopo Masi; Jungyeon Kim; Jongmoo Choi; Shai Harel; Prem Natarajan; Gérard G. Medioni,,,biometrics2016.txt
+11,2016,paper,DeepGender: Occlusion and Low Resolution Robust Facial Gender Classification via Progressively Trained Convolutional Neural Networks with Attention,Felix Juefei-Xu; Eshan Verma; Parag Goel; Anisha Cherodian; Marios Savvides,,,biometrics2016.txt
+11,2016,paper,Real-Time Face Identification via CNN and Boosted Hashing Forest,Yury Vizilter; Vladimir Gorbatsevich; Andrey Vorotnikov; Nikita Kostromov,,,biometrics2016.txt
+11,2016,paper,Gaussian Conditional Random Fields for Face Recognition,Jonathon M. Smereka; B. V. K. Vijaya Kumar; Andres Rodriguez,,,biometrics2016.txt
+11,2016,paper,Grouper: Optimizing Crowdsourced Face Annotations,Jocelyn C. Adams; Kristen C. Allen; Tim Miller; Nathan D. Kalka; Anil K. Jain,,,biometrics2016.txt
+11,2016,paper,PARAPH: Presentation Attack Rejection by Analyzing Polarization Hypotheses,Ethan M. Rudd; Manuel Günther; Terrance E. Boult,,,biometrics2016.txt
+11,2016,paper,Heterogeneous Face Recognition Using Inter-Session Variability Modelling,Tiago de Freitas Pereira; Sébastien Marcel,,,biometrics2016.txt
+11,2016,paper,A Polarimetric Thermal Database for Face Recognition Research,Shuowen Hu; Nathaniel J. Short; Benjamin S. Riggan; Christopher Gordon; Kristan P. Gurton; Matthew Thielke; Prudhvi Gurram; Alex L. Chan,,,biometrics2016.txt
+11,2016,paper,CALIPER: Continuous Authentication Layered with Integrated PKI Encoding Recognition,Ethan M. Rudd; Terrance E. Boult,,,biometrics2016.txt
+11,2016,paper,Frequency Map by Structure Tensor in Logarithmic Scale Space and Forensic Fingerprints,Josef Bigün; Anna Mikaelyan,,,biometrics2016.txt
+11,2016,paper,Latent Fingerprint Image Segmentation Using Fractal Dimension Features and Weighted Extreme Learning Machine Ensemble,Jude Ezeobiejesi; Bir Bhanu,,,biometrics2016.txt
+11,2016,paper,GMM-SVM Fingerprint Verification Based on Minutiae Only,Berkay Topcu; Yusuf Ziya Isik; Hakan Erdogan,,,biometrics2016.txt
+11,2016,paper,A Comparison of Human and Automated Face Verification Accuracy on Unconstrained Image Sets,Austin Blanton; Kristen C. Allen; Tim Miller; Nathan D. Kalka; Anil K. Jain,,,biometrics2016.txt
+11,2016,paper,"Soft-Margin Learning for Multiple Feature-Kernel Combinations with Domain Adaptation, for Recognition in Surveillance Face Datasets",Samik Banerjee; Sukhendu Das,,,biometrics2016.txt
+11,2016,paper,Simultaneous Semi-Coupled Dictionary Learning for Matching RGBD Data,Nilotpal Das; Devraj Mandal; Soma Biswas,,,biometrics2016.txt
+11,2016,paper,Offline Signature Verification Based on Bag-of-VisualWords Model Using KAZE Features and Weighting Schemes,Manabu Okawa,,,biometrics2016.txt
+11,2016,paper,Implementation of Fixed-Length Template Protection Based on Homomorphic Encryption with Application to Signature Biometrics,Marta Gomez-Barrero; Julian Fiérrez; Javier Galbally; Emanuele Maiorana; Patrizio Campisi,,,biometrics2016.txt
+12,2017,paper,Age Estimation Guided Convolutional Neural Network for Age-Invariant Face Recognition,Tianyue Zheng; Weihong Deng; Jiani Hu,,,biometrics2017.txt
+12,2017,paper,Deep LDA-Pruned Nets for Efficient Facial Gender Classification,Qing Tian; Tal Arbel; James J. Clark,,,biometrics2017.txt
+12,2017,paper,Adaptive Deep Metric Learning for Identity-Aware Facial Expression Recognition,Xiaofeng Liu; B. V. K. Vijaya Kumar; Jane You; Ping Jia,,,biometrics2017.txt
+12,2017,paper,GaitGAN: Invariant Gait Feature Extraction Using Generative Adversarial Networks,Shiqi Yu; Haifeng Chen; Edel B. García Reyes; Norman Poh,,,biometrics2017.txt
+12,2017,paper,Component Biologically Inspired Features with Moving Segmentation for Age Estimation,Gee-Sern Jison Hsu; Yi-Tseng Cheng; Choon-Ching Ng; Moi Hoon Yap,,,biometrics2017.txt
+12,2017,paper,Face Recognition Performance under Aging,Debayan Deb; Lacey Best-Rowden; Anil K. Jain,,,biometrics2017.txt
+12,2017,paper,Predicting Face Recognition Performance in Unconstrained Environments,P. Jonathon Phillips; Amy N. Yates; J. Ross Beveridge; Geof H. Givens,,,biometrics2017.txt
+12,2017,paper,Person Re-identification for Improved Multi-person Multi-camera Tracking by Continuous Entity Association,Neeti Narayan; Nishant Sankaran; Devansh Arpit; Karthik Dantu; Srirangaraj Setlur; Venu Govindaraju,,,biometrics2017.txt
+12,2017,paper,Toward Open-Set Face Recognition,Manuel Günther; Steve Cruz; Ethan M. Rudd; Terrance E. Boult,,,biometrics2017.txt
+12,2017,paper,Investigating Nuisance Factors in Face Recognition with DCNN Representation,Claudio Ferrari; Giuseppe Lisanti; Stefano Berretti; Alberto Del Bimbo,,,biometrics2017.txt
+12,2017,paper,IARPA Janus Benchmark-B Face Dataset,Cameron Whitelam; Emma Taborsky; Austin Blanton; Brianna Maze; Jocelyn C. Adams; Tim Miller; Nathan D. Kalka; Anil K. Jain; James A. Duncan; Kristen C. Allen; Jordan Cheney; Patrick Grother,,,biometrics2017.txt
+12,2017,paper,Efficient Image Set Classification Using Linear Regression Based Image Reconstruction,Syed Afaq Ali Shah; Uzair Nadeem; Mohammed Bennamoun; Ferdous Ahmed Sohel; Roberto Togneri,,,biometrics2017.txt
+12,2017,paper,"Deep Convolutional Neural Network Using Triplets of Faces, Deep Ensemble, and Score-Level Fusion for Face Recognition",Bong-Nam Kang; Yonghyun Kim; Daijin Kim,,,biometrics2017.txt
+12,2017,paper,Transfer Learning Based Evolutionary Algorithm for Composite Face Sketch Recognition,Tarang Chugh; Maneet Singh; Shruti Nagpal; Richa Singh; Mayank Vatsa,,,biometrics2017.txt
+12,2017,paper,"Analysis, Comparison, and Assessment of Latent Fingerprint Image Preprocessing",Haiying Guan; Paul Lee; Andrew M. Dienstfrey; Mary Frances Theofanos; Curtis Lamp; Brian C. Stanton; Matthew T. Schwarz,,,biometrics2017.txt
+12,2017,paper,Parsimonious Coding and Verification of Offline Handwritten Signatures,Elias N. Zois; Ilias Theodorakopoulos; Dimitrios Tsourounis; George Economou,,,biometrics2017.txt
+12,2017,paper,Robust Verification With Subsurface Fingerprint Recognition Using Full Field Optical Coherence Tomography,Kiran B. Raja; Egidijus Auksorius; Ramachandra Raghavendra; A. Claude Boccara; Christoph Busch,,,biometrics2017.txt
+12,2017,paper,Iris Super-Resolution Using Iterative Neighbor Embedding,Fernando Alonso-Fernandez; Reuben A. Farrugia; Josef Bigün,,,biometrics2017.txt
+12,2017,paper,Iris Liveness Detection by Relative Distance Comparisons,Federico Pala; Bir Bhanu,,,biometrics2017.txt
+12,2017,paper,Face Presentation Attack Detection by Exploring Spectral Signatures,Ramachandra Raghavendra; Kiran B. Raja; Sushma Venkatesh; Christoph Busch,,,biometrics2017.txt
+13,2018,paper,Toward More Realistic Face Recognition Evaluation Protocols for the YouTube Faces Database,Yoanna Martínez-Díaz; Heydi Méndez-Vázquez; Leyanis López-Avila; Leonardo Chang; Luis Enrique Sucar; Massimo Tistarelli,,,biometrics2018.txt
+13,2018,paper,Dict Layer: A Structured Dictionary Layer,Yefei Chen; Jianbo Su,,,biometrics2018.txt
+13,2018,paper,Hierarchical Dictionary Learning and Sparse Coding for Static Signature Verification,Elias N. Zois; Marianna Papagiannopoulou; Dimitrios Tsourounis; George Economou,,,biometrics2018.txt
+13,2018,paper,Realtime Quality Assessment of Iris Biometrics Under Visible Light,Mohsen Jenadeleh; Marius Pedersen; Dietmar Saupe,,,biometrics2018.txt
+13,2018,paper,Multi-Frame Super Resolution for Ocular Biometrics,Narsi Reddy; Dewan Fahim Noor; Zhu Li; Reza Derakhshani,,,biometrics2018.txt
+13,2018,paper,Face Template Protection Using Deep Convolutional Neural Network,Arun Kumar Jindal; Srinivas Chalamala; Santosh Kumar Jami,,,biometrics2018.txt
+13,2018,paper,Incorporating Touch Biometrics to Mobile One-Time Passwords: Exploration of Digits,Ruben Tolosana; Rubén Vera-Rodríguez; Julian Fiérrez; Javier Ortega-Garcia,,,biometrics2018.txt
+13,2018,paper,Identity Aware Synthesis for Cross Resolution Face Recognition,Maneet Singh; Shruti Nagpal; Mayank Vatsa; Richa Singh; Angshul Majumdar,,,biometrics2018.txt
+13,2018,paper,GenLR-Net: Deep Framework for Very Low Resolution Face and Object Recognition With Generalization to Unseen Categories,Sivaram Prasad Mudunuri; Soubhik Sanyal; Soma Biswas,,,biometrics2018.txt
+13,2018,paper,Attribute-Centered Loss for Soft-Biometrics Guided Face Sketch-Photo Recognition,Hadi Kazemi; Sobhan Soleymani; Ali Dabouei; Seyed Mehdi Iranmanesh; Nasser M. Nasrabadi,,,biometrics2018.txt
+13,2018,paper,Latent Fingerprint Image Quality Assessment Using Deep Learning,Jude Ezeobiejesi; Bir Bhanu,,,biometrics2018.txt
+13,2018,paper,Unconstrained Fingerphoto Database,Shaan Chopra; Aakarsh Malhotra; Mayank Vatsa; Richa Singh,,,biometrics2018.txt
+13,2018,paper,Hybrid User-Independent and User-Dependent Offline Signature Verification With a Two-Channel CNN,Mustafa Berkay Yilmaz; Kagan Öztürk,,,biometrics2018.txt
+13,2018,paper,It Takes Two to Tango: Cascading Off-the-Shelf Face Detectors,Siqi Yang; Arnold Wiliem; Brian C. Lovell,,,biometrics2018.txt
+13,2018,paper,Time Analysis of Pulse-Based Face Anti-Spoofing in Visible and NIR,Javier Hernandez-Ortega; Julian Fiérrez; Aythami Morales; Pedro Tome,,,biometrics2018.txt
+13,2018,paper,A Deep Face Identification Network Enhanced by Facial Attributes Prediction,Fariborz Taherkhani; Nasser M. Nasrabadi; Jeremy M. Dawson,,,biometrics2018.txt
+13,2018,paper,Gait Recognition by Deformable Registration,Yasushi Makihara; Daisuke Adachi; Chi Xu; Yasushi Yagi,,,biometrics2018.txt
+13,2018,paper,Fusion of Handcrafted and Deep Learning Features for Large-Scale Multiple Iris Presentation Attack Detection,Daksha Yadav; Naman Kohli; Akshay Agarwal; Mayank Vatsa; Richa Singh; Afzel Noore,,,biometrics2018.txt
+13,2018,paper,Hierarchical Network for Facial Palsy Detection,Gee-Sern Jison Hsu; Wen-Fong Huang; Jiunn-Horng Kang,,,biometrics2018.txt
+14,2019,paper,Segmentation-Less and Non-Holistic Deep-Learning Frameworks for Iris Recognition,Hugo Proença; João C. Neves,,,biometrics2019.txt
+14,2019,paper,MobileTouchDB: Mobile Touch Character Database in the Wild and Biometric Benchmark,Ruben Tolosana; Javier Gismero-Trujillo; Rubén Vera-Rodríguez; Julian Fiérrez; Javier Ortega-Garcia,,,biometrics2019.txt
+14,2019,paper,Facial Soft Biometrics Detection on Low Power Devices,Manolis Vasileiadis; Georgios Stavropoulos; Dimitrios Tzovaras,,,biometrics2019.txt
+14,2019,paper,Hierarchical Feature-Pair Relation Networks for Face Recognition,Bong-Nam Kang; Yonghyun Kim; Bongjin Jun; Daijin Kim,,,biometrics2019.txt
+14,2019,paper,Detecting Textured Contact Lens in Uncontrolled Environment Using DensePAD,Daksha Yadav; Naman Kohli; Mayank Vatsa; Richa Singh; Afzel Noore,,,biometrics2019.txt
+14,2019,paper,Person Re-Identification From Gait Using an Autocorrelation Network,Cassandra Carley; Ergys Ristani; Carlo Tomasi,,,biometrics2019.txt
+14,2019,paper,Revisiting Depth-Based Face Recognition From a Quality Perspective,Zhenguo Hu; Qijun Zhao; Feng Liu,,,biometrics2019.txt
+14,2019,paper,Exploring Factors for Improving Low Resolution Face Recognition,Omid Abdollahi Aghdam; Behzad Bozorgtabar; Hazim Kemal Ekenel; Jean-Philippe Thiran,,,biometrics2019.txt
+14,2019,paper,Face Synthesis and Recognition Using Disentangled Representation-Learning Wasserstein GAN,Gee-Sern Jison Hsu; Chia-Hao Tang; Moi Hoon Yap,,,biometrics2019.txt
+14,2019,paper,Fast Continuous User Authentication Using Distance Metric Fusion of Free-Text Keystroke Data,Blaine Ayotte; Jiaju Huang; Mahesh K. Banavar; Daqing Hou; Stephanie Schuckers,,,biometrics2019.txt
+14,2019,paper,Significant Feature Based Representation for Template Protection,Deen Dayal Mohan; Nishant Sankaran; Sergey Tulyakov; Srirangaraj Setlur; Venu Govindaraju,,,biometrics2019.txt
+14,2019,paper,Subsurface and Layer Intertwined Template Protection Using Inherent Properties of Full-Field Optical Coherence Tomography Fingerprint Imaging,Kiran B. Raja; Ramachandra Raghavendra; Egidijus Auksorius; Christoph Busch,,,biometrics2019.txt
+14,2019,paper,Face Hallucination Revisited: An Exploratory Study on Dataset Bias,Klemen Grm; Martin Pernus; Leo Cluzel; Walter J. Scheirer; Simon Dobrisek; Vitomir Struc,,,biometrics2019.txt
+14,2019,paper,Multimodal Age and Gender Classification Using Ear and Profile Face Images,Dogucan Yaman; Fevziye Irem Eyiokur; Hazim Kemal Ekenel,,,biometrics2019.txt
+14,2019,paper,Synthesizing Iris Images Using RaSGAN With Application in Presentation Attack Detection,Shivangi Yadav; Cunjian Chen; Arun Ross,,,biometrics2019.txt
+15,2020,paper,On Improving the Generalization of Face Recognition in the Presence of Occlusions,Xiang Xu; Nikolaos Sarafianos; Ioannis A. Kakadiaris,,,biometrics2020.txt
+15,2020,paper,Latent Fingerprint Image Enhancement Based on Progressive Generative Adversarial Network,Xijie Huang; Peng Qian; Manhua Liu,,,biometrics2020.txt
+15,2020,paper,Domain Agnostic Feature Learning for Image and Video Based Face Anti-spoofing,Suman Saha; Wenhao Xu; Menelaos Kanakis; Stamatios Georgoulis; Yuhua Chen; Danda Pani Paudel; Luc Van Gool,,,biometrics2020.txt
+15,2020,paper,Triple-GAN: Progressive Face Aging with Triple Translation Loss,Han Fang; Weihong Deng; Yaoyao Zhong; Jiani Hu,,,biometrics2020.txt
+15,2020,paper,Plastic Surgery: An Obstacle for Deep Face Recognition?,Christian Rathgeb; Didem Dogan; Fabian Stockhardt; Maria De Marsico; Christoph Busch,,,biometrics2020.txt
+15,2020,paper,Offline Signature Verification on Real-World Documents,Deniz Engin; Alperen Kantarci; Seçil Arslan; Hazim Kemal Ekenel,,,biometrics2020.txt
+15,2020,paper,FEHash: Full Entropy Hash for Face Template Protection,Thao M. Dang; Lam Tran; Thuc Dinh Nguyen; Deokjai Choi,,,biometrics2020.txt
+15,2020,paper,Defending Black Box Facial Recognition Classifiers Against Adversarial Attacks,Rajkumar Theagarajan; Bir Bhanu,,,biometrics2020.txt
+15,2020,paper,Adversarial Light Projection Attacks on Face Recognition Systems: A Feasibility Study,Dinh-Luan Nguyen; Sunpreet S. Arora; Yuhang Wu; Hao Yang,,,biometrics2020.txt
+15,2020,paper,Seamless Payment System Using Face And Low-Energy Bluetooth,Yeongnam Chae; Kelvin Cheng; Pankaj Wasnik; Björn Stenger,,,biometrics2020.txt
+15,2020,paper,Seeing Red: PPG Biometrics Using Smartphone Cameras,Giulio Lovisotto; Henry Turner; Simon Eberz; Ivan Martinovic,,,biometrics2020.txt
+15,2020,paper,Quality Guided Sketch-to-Photo Image Synthesis,Uche Osahor; Hadi Kazemi; Ali Dabouei; Nasser M. Nasrabadi,,,biometrics2020.txt
+15,2020,paper,An a-contrario Biometric Fusion Approach,Luis D. Di Martino; Javier Preciozzi; Rafael Grompone von Gioi; Guillermo Garella; Alicia Fernández; Federico Lecumberry,,,biometrics2020.txt
+15,2020,paper,Class-Balanced Training for Deep Face Recognition,Yaobin Zhang; Weihong Deng,,,biometrics2020.txt
+15,2020,paper,A Comprehensive Study on Loss Functions for Cross-Factor Face Recognition,Gee-Sern Jison Hsu; Hung-Yi Wu; Moi Hoon Yap,,,biometrics2020.txt
+15,2020,paper,Fold Electrocardiogram Into a Fingerprint,Po-Ya Hsu; Po-Han Hsu; Hsin-Li Liu,,,biometrics2020.txt
+15,2020,paper,When Person Re-identification Meets Changing Clothes,Fangbin Wan; Yang Wu; Xuelin Qian; Yixiong Chen; Yanwei Fu,,,biometrics2020.txt
+16,2021,paper,Group Leakage Overestimates Performance: A Case Study in Keystroke Dynamics,Blaine Ayotte; Mahesh K. Banavar; Daqing Hou; Stephanie Schuckers,,,biometrics2021.txt
+16,2021,paper,Toe Prints: An Application Study for Biometric Verification in Adults,Syed Sadaf Ali; Vivek Singh Baghel; Iyyakutti Iyappan Ganapathi; Surya Prakash; Ngoc-Son Vu; Naoufel Werghi,,,biometrics2021.txt
+16,2021,paper,Differential Morph Face Detection Using Discriminative Wavelet Sub-Bands,Baaria Chaudhary; Poorya Aghdaie; Sobhan Soleymani; Jeremy M. Dawson; Nasser M. Nasrabadi,,,biometrics2021.txt
+16,2021,paper,Indirect Synthetic Attack on Thermal Face Biometric Systems via Visible-to-Thermal Spectrum Conversion,Khawla Mallat; Jean-Luc Dugelay,,,biometrics2021.txt
+16,2021,paper,Multistage Fusion of Face Matchers,Sergey Tulyakov; Nishant Sankaran; Deen Dayal Mohan; Srirangaraj Setlur; Venu Govindaraju,,,biometrics2021.txt
+16,2021,paper,A Deep Adversarial Framework for Visually Explainable Periocular Recognition,João Brito; Hugo Proença,,,biometrics2021.txt
+17,2022,paper,Towards a Deeper Understanding of Skeleton-based Gait Recognition,Torben Teepe; Johannes Gilg; Fabian Herzog; Stefan Hörmann; Gerhard Rigoll,,,biometrics2022.txt
+17,2022,paper,ElasticFace: Elastic Margin Loss for Deep Face Recognition,Fadi Boutros; Naser Damer; Florian Kirchbuchner; Arjan Kuijper,,,biometrics2022.txt
+17,2022,paper,Residual Feature Pyramid Network for Enhancement of Vascular Patterns,Ketan Kotwal; Sébastien Marcel,,,biometrics2022.txt
+17,2022,paper,True Black-Box Explanation in Facial Analysis,Domingo Mery,,,biometrics2022.txt
+17,2022,paper,Privacy-friendly Synthetic Data for the Development of Face Morphing Attack Detectors,Naser Damer; César Augusto Fontanillo López; Meiling Fang; Noémie Spiller; Minh Vu Pham; Fadi Boutros,,,biometrics2022.txt
+17,2022,paper,On the Effect of Atmospheric Turbulence in the Feature Space of Deep Face Recognition,Wes Robbins; Terrance E. Boult,,,biometrics2022.txt
+17,2022,paper,MinNet: Minutia Patch Embedding Network for Automated Latent Fingerprint Recognition,Halil Ibrahim Öztürk; Berkay Selbes; Yusuf Artan,,,biometrics2022.txt
+18,2023,paper,Exposing Fine-Grained Adversarial Vulnerability of Face Anti-Spoofing Models,Songlin Yang; Wei Wang; Chenye Xu; Ziwen He; Bo Peng; Jing Dong,,,biometrics2023.txt
+18,2023,paper,Robust Partial Fingerprint Recognition,Yufei Zhang; Rui Zhao; Ziyi Zhao; Naveen Ramakrishnan; Manoj Aggarwal; Gérard G. Medioni; Qiang Ji,,,biometrics2023.txt
+18,2023,paper,PIC-Score: Probabilistic Interpretable Comparison Score for Optimal Matching Confidence in Single- and Multi-Biometric Face Recognition,Pedro C. Neto; Ana Filipa Sequeira; Jaime S. Cardoso; Philipp Terhörst,,,biometrics2023.txt
+18,2023,paper,Gait Recognition from Fisheye Images,Chi Xu; Yasushi Makihara; Xiang Li; Yasushi Yagi,,,biometrics2023.txt
+18,2023,paper,Face Recognition Accuracy Across Demographics: Shining a Light Into the Problem,Haiyu Wu; Vítor Albiero; K. S. Krishnapriya; Michael C King; Kevin W. Bowyer,,,biometrics2023.txt
+18,2023,paper,BeCAPTCHA-Type: Biometric Keystroke Data Generation for Improved Bot Detection,Daniel DeAlcala; Aythami Morales; Ruben Tolosana; Alejandro Acien; Julian Fiérrez; Santiago Hernandez; Miguel A. Ferrer; Moisés Díaz,,,biometrics2023.txt
+18,2023,paper,SynthASpoof: Developing Face Presentation Attack Detection Based on Privacy-friendly Synthetic Data,Meiling Fang; Marco Huber; Naser Damer,,,biometrics2023.txt
+18,2023,paper,The Universal Face Encoder: Learning Disentangled Representations Across Different Attributes,Sandipan Banerjee; Ajjen Joshi; Jay Turcot,,,biometrics2023.txt
+18,2023,paper,A Closer Look at Geometric Temporal Dynamics for Face Anti-Spoofing,Chih-Jung Chang; Yaw-Chern Lee; Shih-Hsuan Yao; Min-Hung Chen; Chien-Yi Wang; Shang-Hong Lai; Trista Pei-Chun Chen,,,biometrics2023.txt
+19,2024,paper,3D Kinematics Estimation from Video with a Biomechanical Model and Synthetic Training Data,Zhi-Yi Lin; Bofan Lyu; Judith Cueto Fernandez; Eline van der Kruk; Ajay Seth; Xucong Zhang,,,biometrics2024.txt
+19,2024,paper,Outsmarting Biometric Imposters: Enhancing Iris-Recognition System Security through Physical Adversarial Example Generation and PAD Fine-Tuning,Yuka Ogino; Kazuya Kakizaki; Takahiro Toizumi; Atsushi Ito,,,biometrics2024.txt
+19,2024,paper,FIQA-FAS: Face Image Quality Assessment Based Face Anti-Spoofing,Ya-Chi Liang; Min-Xuan Qiu; Shang-Hong Lai,,,biometrics2024.txt
+19,2024,paper,Adversarial Identity Injection for Semantic Face Image Synthesis,Giuseppe Tarollo; Tomaso Fontanini; Claudio Ferrari; Guido Borghi; Andrea Prati,,,biometrics2024.txt
+19,2024,paper,Confidence-Aware RGB-D Face Recognition via Virtual Depth Synthesis,Zijian Chen; Mei Wang; Weihong Deng; Hongzhi Shi; Dongchao Wen; Yingjie Zhang; Xingchen Cui; Jian Zhao,,,biometrics2024.txt
+19,2024,paper,GraFIQs: Face Image Quality Assessment Using Gradient Magnitudes,Jan Niklas Kolf; Naser Damer; Fadi Boutros,,,biometrics2024.txt
+19,2024,paper,One Embedding to Predict Them All: Visible and Thermal Universal Face Representations for Soft Biometric Estimation via Vision Transformers,Nélida Mirabet-Herranz; Chiara Galdi; Jean-Luc Dugelay,,,biometrics2024.txt
+19,2024,paper,Generalized Single-Image-Based Morphing Attack Detection Using Deep Representations from Vision Transformer,Haoyu Zhang; Ramachandra Raghavendra; Kiran B. Raja; Christoph Busch,,,biometrics2024.txt
+19,2024,paper,Can the accuracy bias by facial hairstyle be reduced through balancing the training data?,Kagan Öztürk; Haiyu Wu; Kevin W. Bowyer,,,biometrics2024.txt
+19,2024,paper,TattTRN: Template Reconstruction Network for Tattoo Retrieval,Lázaro Janier González-Soler; Maciej Salwowski; Christian Rathgeb; Daniel Fischer,,,biometrics2024.txt
+20,2026,paper,DmsFIQA: Dms-Specific Face Image Quality Assessment for In-Cabin Driver Monitoring System,Qiushi Guo; Zhiye Lin; Yuanqing Luo; Lin Luo; Jason Rambach,,,biometrics2026.txt
+20,2026,paper,DiffClean: Diffusion-based Makeup Removal for Accurate Age Estimation,Ekta Gavas; Sudipta Banerjee; Chinmay Hegde; Nasir D. Memon,,,biometrics2026.txt
+20,2026,paper,When One Sense Fails: Towards Multi-Modal Gait Recognition Framework Bridging Vision and Structural Vibration Sensing,Mainak Chakraborty; Bodhibrata Mukhopadhyay; Subrat Kar,,,biometrics2026.txt
+20,2026,paper,The BRIAR Dataset: A Comprehensive Whole-Body Biometric Recognition Benchmark at Extreme Distances and Altitudes (Collections 1-6),Youngrock Yoon; Gavin Jager; Ryan Shivers; Gavin Glenn; David Bolme; Deniz Aykac; Leanne Thompson; Nick Burchfield; Jairus Hines; Christi Johnson; Scott Dolvin; Joel Brogan; Joe Hoskins; Carl Dukes; Andrew Duncan; Jim Goddard; Bart Murphy; Sean Pharris; Austin Garrett; Alina Peluso; Regina Ferrell; Gio Pascascio; Matthew Yohe; David Cornett,,,biometrics2026.txt
+20,2026,paper,Ridge Scale Aligned Diffusion for Identity Preserving and Style Controllable Fingerprint Synthesis,Mao-Hsiu Hsu; Yi-Jheng Li; Kai-Hong Chen; Yu Ting Hsu,,,biometrics2026.txt
+20,2026,paper,DCMorph: Face Morphing via Dual-Stream Cross-Attention Diffusion,Tahar Chettaoui; Eduarda Caldeira; Guray Ozgur; Ramachandra Raghavendra; Fadi Boutros; Naser Damer,,,biometrics2026.txt
+20,2026,paper,Benchmarking Vision Foundation Models for Domain-Generalizable Face Anti-Spoofing,Mika Feng; Pierre Gallin-Martel; Koichi Ito; Takafumi Aoki,,,biometrics2026.txt
+20,2026,paper,Rank-1 Identity Consistency: Gallery Membership Classification for Operational 1:N Contexts,Gabriella Pangelinan; Aman Bhatta; Michael C King; Kevin W. Bowyer,,,biometrics2026.txt
+20,2026,paper,PreFIQs: Face Image Quality Is What Survives Pruning,Jan Niklas Kolf; Guray Ozgur; Andrea Atzori; Žiga Babnik; Vitomir Struc; Naser Damer; Fadi Boutros,,,biometrics2026.txt

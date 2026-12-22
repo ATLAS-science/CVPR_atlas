@@ -1,0 +1,10 @@
+# CDW 2014, held with CVPR 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W12 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+CDnet 2014: An Expanded Change Detection Benchmark Dataset | Yi Wang {Yi Wang Dblpbhxccbycf}; Pierre-Marc Jodoin {Pierre-Marc Jodoin Dblpbgxgbij}; Fatih Murat Porikli {Fatih Murat Porikli Dblppxfatihmuratporikli}; Janusz Konrad {Janusz Konrad Dblpbhxcdib}; Yannick Benezeth {Yannick Benezeth Dblpcdxedh}; Prakash Ishwar {Prakash Ishwar Dblpgbxfgdh}
+A Fast Self-Tuning Background Subtraction Algorithm | Bin Wang {Bin Wang Dblpbdxbiji}; Piotr Dudek {Piotr Dudek Dblpicxddfj}
+Spectral-360: A Physics-Based Technique for Change Detection | Mohamed H. Sedky {Mohamed H. Sedky Dblpgexhgci}; Mansour Moniri {Mansour Moniri Dblpcdxicb}; Claude C. Chibelushi {Claude C. Chibelushi Dblpadxeffc}
+Change Detection with Weightless Neural Networks | Massimo De Gregorio {Massimo De Gregorio Dblphcxcddc}; Maurizio Giordano {Maurizio Giordano Dblphgxgceg}
+Flexible Background Subtraction with Self-Balanced Local Sensitivity | Pierre-Luc St-Charles {Pierre-Luc St-Charles Dblpbehxchfc}; Guillaume-Alexandre Bilodeau {Guillaume-Alexandre Bilodeau Dblpjaxcafe}; Robert Bergevin {Robert Bergevin Dblpihxbada}
+Static and Moving Object Detection Using Flux Tensor with Split Gaussian Models | Rui Wang {Rui Wang Dblpagxccjd}; Filiz Bunyak {Filiz Bunyak Dblpagxdbhc}; Guna Seetharaman {Guna Seetharaman Dblpdixfajj}; Kannappan Palaniappan {Kannappan Palaniappan Dblpcbxhaa}

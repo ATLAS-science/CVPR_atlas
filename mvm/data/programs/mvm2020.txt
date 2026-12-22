@@ -1,0 +1,12 @@
+# Minds vs. Machines 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w26 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Learning Intuitive Physics by Explaining Surprise | Hung Nguyen {Hung Nguyen Dblpaaxfbeh}; Jay Patravali {Jay Patravali Dblpcadxiedb}; Fuxin Li {Fuxin Li Dblpadxchid}; Alan Fern {Alan Fern Dblpejxghge}
+Story Completion with Explicit Modeling of Commonsense Knowledge | Mingda Zhang {Mingda Zhang Dblpcfxbabdd}; Keren Ye {Keren Ye Dblpcadxifai}; Rebecca Hwa {Rebecca Hwa Dblpcjxdcah}; Adriana Kovashka {Adriana Kovashka Dblpfbxigfc}
+Visual Commonsense Representation Learning via Causal Inference | Tan Wang {Tan Wang Dblpbixgidj}; Jianqiang Huang {Jianqiang Huang Dblpcahxbjabyb}; Hanwang Zhang {Hanwang Zhang Dblphjxibbg}; Qianru Sun {Qianru Sun Dblpbchxgbdc}
+SomethingFinder: Localizing undefined regions using referring expressions | Sungmin Eum {Sungmin Eum Dblpecxbaifj}; David K. Han {David K. Han Dblpbcxfgjc}; Gordon Briggs {Gordon Briggs Dblpabxjhha}
+Response Time Analysis for Explainability of Visual Processing in CNNs | J. Eric Taylor {J. Eric Taylor Dblpchixcehd}; Shashank Shekhar {Shashank Shekhar Dblpbixgdgiyf}; Graham W. Taylor {Graham W. Taylor Dblpbhxbgdd}
+Hierarchical Color Learning in Convolutional Neural Networks | Chris Hickey {Chris Hickey Dblpcbhxeddd}; Byoung-Tak Zhang {Byoung-Tak Zhang Dblpajxfgic}
+Understanding Knowledge Gaps in Visual Question Answering: Implications for Gap Identification and Testing | Goonmeet Bajaj {Goonmeet Bajaj Dblpcahxiaad}; Bortik Bandyopadhyay {Bortik Bandyopadhyay Dblpbifxbdbd}; Daniel Schmidt {Daniel Schmidt Dblpccxbjgfyi}; Pranav Maneriker {Pranav Maneriker Dblpbiixhaai}; Christopher Myers {Christopher Myers Dblpadxgafj}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}
+3DQ-Nets: Visual Concepts Emerge in Pose Equivariant 3D Quantized Neural Scene Representations | Mihir Prabhudesai {Mihir Prabhudesai Dblpcejxjcbe}; Shamit Lal {Shamit Lal Dblpcbfxjjbe}; Hsiao-Yu Fish Tung {Hsiao-Yu Fish Tung Dblpbjjxbggb}; Adam W. Harley {Adam W. Harley Dblpbfjxcahh}; Shubhankar Potdar {Shubhankar Potdar Dblpchbxhcdi}; Katerina Fragkiadaki {Katerina Fragkiadaki Dblpcbxihia}

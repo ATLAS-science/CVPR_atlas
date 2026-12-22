@@ -1,0 +1,28 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-wong-dblpfcxeeab, dblp: "52/4401"}
+  - {id: name:andreas-wendel-dblpjcxieid, dblp: "92/8483"}
+  - {id: name:anil-m-cheriyadat-dblpcexdgcg, dblp: "24/3626"}
+  - {id: name:arnold-irschara-dblpjgxfbbd, dblp: "96/5113"}
+  - {id: name:chia-chih-chen-dblpbfxchid, dblp: "15/2783"}
+  - {id: name:christof-hoppe-dblpjbxehai, dblp: "91/4708"}
+  - {id: name:gerard-g-medioni-dblpacxdabg, dblp: "02/3016"}
+  - {id: name:holger-meuel-dblpagxbbfdc, dblp: "06/11532"}
+  - {id: name:horst-bischof-dblpgjxdhjd, dblp: "69/3793"}
+  - {id: name:jake-k-aggarwal-dblpaxjakekaggarwal, dblp: "a/JakeKAggarwal"}
+  - {id: name:jan-prokaj-dblpfcxfgah, dblp: "52/5607"}
+  - {id: name:jong-taek-lee-dblpdixhhci, dblp: "38/7728"}
+  - {id: name:jorn-ostermann-dblpoxjornostermann, dblp: "o/JornOstermann"}
+  - {id: name:m-duchaineau-dblpbhcxccch, dblp: "172/2227"}
+  - {id: name:marco-munderloh-dblpajxiiec, dblp: "09/8842"}
+  - {id: name:stefan-kluckner-dblpacxggaj, dblp: "02/6609"}

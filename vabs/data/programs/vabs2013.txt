@@ -1,0 +1,7 @@
+# Visual Analysis beyond Semantics 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W23 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+No-reference Harmony-Guided Quality Assessment | Christel Chamaret {Christel Chamaret Dblpebxehia}; Fabrice Urban {Fabrice Urban Dblpjjxfaj}
+Predicting Functional Regions on Objects | Chaitanya Desai {Chaitanya Desai Dblpdbxhdh}; Deva Ramanan {Deva Ramanan Dblpejxeii}
+Visual Attention-Driven Spatial Pooling for Image Memorability | Bora Celikkale {Bora Celikkale Dblpbebxbdah}; Aykut Erdem {Aykut Erdem Dblpaexbidc}; Erkut Erdem {Erkut Erdem Dblphjxgfgj}

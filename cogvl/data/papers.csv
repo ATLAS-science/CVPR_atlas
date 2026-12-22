@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Multimodal Graph-of-Thoughts: Hypothesis-Verification Graphs for Multimodal Reasoning in Vision-Language Models,Irina Belyaeva,,,cogvl2026.txt
+1,2026,paper,Action Without Interaction: Probing the Physical Foundations of Video LMMs via Contact-Release Detection,Daniel Harari; Michael Sidorov; Chen Shterental; Liel David; Abrham Kahsay Gebreselasie; Muhammad Haris Khan,,,cogvl2026.txt
+1,2026,paper,Latent-Stability Gated SAM: Detecting Hallucinated Segmentations under Domain Shift,Muhammad Imran; Yugyung Lee,,,cogvl2026.txt
+1,2026,paper,Can Vision-Language Models Count? A Synthetic Benchmark and Analysis of Attention-Based Interventions,Saurav Sengupta; Nazanin Moradinasab; Jiebei Liu; Donald E Brown,,,cogvl2026.txt
+1,2026,paper,MEBench: A Novel Benchmark for Understanding Mutual Exclusivity Bias in Vision-Language Models,Anh Thai; Stefan Stojanov; Zixuan Huang; Bikram Boote; James M. Rehg,,,cogvl2026.txt
+1,2026,paper,Vision-Language Pretraining with Structured Distractor Augmentation,Prasanth Yadla,,,cogvl2026.txt

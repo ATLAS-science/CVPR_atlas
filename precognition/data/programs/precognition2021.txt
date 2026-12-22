@@ -1,0 +1,10 @@
+# Precognition 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/Precognition (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+End-to-End Interactive Prediction and Planning With Optical Flow Distillation for Autonomous Driving | Hengli Wang {Hengli Wang Dblpcfbxhgdi}; Peide Cai {Peide Cai Dblpcfexgedb}; Rui Fan {Rui Fan Dblpadxbiafyb}; Yuxiang Sun {Yuxiang Sun Dblphfxbbbcyc}; Ming Liu {Ming Liu Dblpcaxcadjyb}
+Long-Term Head Pose Forecasting Conditioned on the Gaze-Guiding Prior | Shentong Mo {Shentong Mo Dblpcibxhbei}; Miao Xin {Miao Xin Dblpbhfxigfg}
+Multi-Modal Temporal Convolutional Network for Anticipating Actions in Egocentric Videos | Olga Zatsarynna {Olga Zatsarynna Dblpcffxgeeg}; Yazan Abu Farha {Yazan Abu Farha Dblpcbixfejg}; Juergen Gall {Juergen Gall Dblpbdxgjca}
+Glaucoma Precognition Based on Confocal Scanning Laser Ophthalmoscopy Images of the Optic Disc Using Convolutional Neural Network | Krati Gupta {Krati Gupta Dblpbhcxjfij}; Michael H. Goldbaum {Michael H. Goldbaum Dblphjxcbac}; Siamak Yousefi {Siamak Yousefi Dblpaaxfji}
+Spatio-Temporal Predictive Network for Videos With Physical Properties | Yuka Aoyagi {Yuka Aoyagi Dblpdaaxhbeb}; Noboru Murata {Noboru Murata Dblpiixicc}; Hidetomo Sakaino {Hidetomo Sakaino Dblpgdxgf}
+Panoptic Segmentation Forecasting | Colin Graber {Colin Graber Dblpcbdxdehd}; Grace Tsai {Grace Tsai Dblpcixfde}; Michael Firman {Michael Firman Dblpfaxbaddf}; Gabriel J. Brostow {Gabriel J. Brostow Dblpebxcib}; Alexander G. Schwing {Alexander G. Schwing Dblphjxjhhf}

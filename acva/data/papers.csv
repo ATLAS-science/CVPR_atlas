@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Fast Fragment Assemblage Using Boundary Line and Surface Matching,Georgios Papaioannou; Theoharis Theoharis,,,acva2003.txt
+1,2003,paper,Archaeological Fragment Reconstruction Using Curve-Matching,Jonah C. McBride; Benjamin B. Kimia,,,acva2003.txt
+1,2003,paper,Profile-based Pottery Reconstruction,Martin Kampel; Robert Sablatnig,,,acva2003.txt
+1,2003,paper,Accurately Estimating Sherd 3D Surface Geometry with Application to Pot Reconstruction,Andrew R. Willis; Xavier Orriols; David B. Cooper,,,acva2003.txt
+1,2003,paper,Deformable Model Based Shape Analysis Stone Tool Application,Kyoungju Park; April Nowell; Dimitris N. Metaxas,,,acva2003.txt
+1,2003,paper,Automatic 3D modeling of archaeological objects,Marco Andreetto; Nicola Brusco; Guido M. Cortelazzo,,,acva2003.txt
+1,2003,paper,Design and Use of an In-Museum System for Artifact Capture,Holly E. Rushmeier; José Gomes; Frank Giordano; Hisham El-Shishiny; Karen A. Magerlein; Fausto Bernardini,,,acva2003.txt
+1,2003,paper,Low-Overlap Range Image Registration for Archaeological Applications,Luciano Silva; Olga R. P. Bellon; Kim L. Boyer; Paulo F. U. Gotardo,,,acva2003.txt
+1,2003,paper,The Beauvais Cathedral Project,Peter K. Allen; Alejandro J. Troccoli; Benjamin Smith; Ioannis Stamos; Stephen Murray,,,acva2003.txt
+1,2003,paper,Laser range imaging in archaeology: issues and results,Guy Godin; François Blais; Luc Cournoyer; J.-Angelo Beraldin; Jacques Domey; John Taylor; Marc Rioux; Sabry F. El-Hakim,,,acva2003.txt
+1,2003,paper,Creating Virtual Buddha Statues through Observation,Katsushi Ikeuchi; Atsushi Nakazawa; Ko Nishino; Takeshi Oishi,,,acva2003.txt
+1,2003,paper,"Image-based Automated Reconstruction of the Great Buddha of Bamiyan, Afghanistan",Armin Gruen; Fabio Remondino; Li Zhang,,,acva2003.txt
+1,2003,paper,Realistic Textures for Virtual Anastylosis,Alexey Zalesny; Dominik Auf der Maur; Rupert Paget; Maarten Vergauwen; Luc Van Gool,,,acva2003.txt
+1,2003,paper,Drawing Accurate Ground Plans Using Optical Triangulation Data,Kevin Cain; Philippe Martinez,,,acva2003.txt
+1,2003,paper,A photogrammetric process driven by an Expert System: A new approach for underwater archaeological surveying applied to the 'Grand Ribaud F' Etruscan wreck,Pierre Drap; Julien Seinturier; Luc Long,,,acva2003.txt
+2,2010,paper,REVEAL intermediate report,Eben Gay; David B. Cooper; Benjamin B. Kimia; Gabriel Taubin; Daniel Cabrini; Suman Karumuri; Will Doutre; Shubao Liu; Katharina Galor; Donald Sanders; Andrew R. Willis,,,acva2010.txt
+2,2010,paper,Virtual reconstruction of archaeological vessels using expert priors & surface markings,Fernand S. Cohen; Ezgi Taslidere; Zexi Liu; Glen Muschio,,,acva2010.txt
+2,2010,paper,Robust one-shot 3D scanning using loopy belief propagation,Ali O. Ulusoy; Fatih Calakli; Gabriel Taubin,,,acva2010.txt
+2,2010,paper,Teleimmersive 3D collaborative environment for cyberarchaeology,Gregorij Kurillo; Maurizio Forte; Ruzena Bajcsy,,,acva2010.txt
+2,2010,paper,"A complete, automatic procedure for pottery documentation and analysis",Avshalom Karasik,,,acva2010.txt
+2,2010,paper,An integrated image and sketching environment for archaeological sites,Xuejin Chen; Yann Morvan; Yu He; Julie Dorsey; Holly E. Rushmeier,,,acva2010.txt
+2,2010,paper,Estimating Gothic facade architecture from imagery,Andrew R. Willis; Yunfeng Sui; Katharina Galor; Donald Sanders,,,acva2010.txt
+2,2010,paper,Classification of archaeological ceramic fragments using texture and color descriptors,Patrick Smith; Dmitriy Bespalov; Ali Shokoufandeh; Patrice Jeppson,,,acva2010.txt
+2,2010,paper,Virtual reconstruction of archaeological vessels using convex hulls of surface markings,Fernand S. Cohen; Zhongchuan Zhang; Patrice Jeppson,,,acva2010.txt
+2,2010,paper,HINDSITE: A user-interactive framework for fragment assembly,Benjamin B. Kimia; H. Can Aras,,,acva2010.txt
+2,2010,paper,Photometric stereo using graph cut and M-estimation for a virtual tumulus in the presence of highlights and shadows,Daisuke Miyazaki; Katsushi Ikeuchi,,,acva2010.txt

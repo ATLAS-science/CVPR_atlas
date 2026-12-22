@@ -1,0 +1,6 @@
+# VUHCS 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W19 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Human Activity Recognition Using Combinatorial Deep Belief Networks | Shreyank N. Gowda {Shreyank N. Gowda Dblpbjbxbfjd}
+Self-Supervised Neural Aggregation Networks for Human Parsing | Jian Zhao {Jian Zhao Dblphaxcjdcyg}; Jianshu Li {Jianshu Li Dblpbecxijii}; Xuecheng Nie {Xuecheng Nie Dblpbcexjbdj}; Fang Zhao {Fang Zhao Dblphcxeijiyg}; Yunpeng Chen {Yunpeng Chen Dblpbfgxhice}; Zhecan Wang {Zhecan Wang Dblpbghxecfb}; Jiashi Feng {Jiashi Feng Dblpfgxichi}; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan}

@@ -1,0 +1,14 @@
+# MIV 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/HOW (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+LogitDynamics: Reliable ViT Error Detection from Layerwise Logit Trajectories | Ido Beigelman {Ido Beigelman Dblpedfxacja}; Moti Freiman {Moti Freiman Dblphcxdgcb}
+Simple Localized Counterfactuals for Visual Explanation | David Carlyn {David Carlyn Dblpdeexbabb}; Jianyang Gu {Jianyang Gu Dblpcebxhddc}; Wei-Lun Chao {Wei-Lun Chao Dblpgexiiec}
+Why CNN Features Are not Gaussian: A Statistical Anatomy of Deep Representations | David Chapman {David Chapman Dblpaaxgebyb}; Parniyan Farvardin {Parniyan Farvardin Dblpdhgxcefb}
+MIMIC: Multimodal Inversion for Model Interpretation and Conceptualization | Animesh Jain {Animesh Jain Dblpbfexcjfj}; Alexandros Stergiou {Alexandros Stergiou Dblpcahxaehh}
+Concept Spaces in the Residual Stream of Diffusion Transformers | Riyasat Ohib {Riyasat Ohib Dblpcffxfabj}; Meera Hahn {Meera Hahn Dblpbhdxfcad}; Mani Malek {Mani Malek Dblpbjxdajh}
+Zero-Ablation Overstates Register Content Dependence in DINO Vision Transformers | Felipe Parodi {Felipe Parodi Dblpdfexgbhj}; Jordan K Matelsky {Jordan K Matelsky Dblpcafxddbc}; Melanie Segado {Melanie Segado Dblpbjhxdcbd}
+Toward Faithful Segmentation Attribution via Benchmarking and Dual-Evidence Fusion | Abu Noman Md Sakib {Abu Noman Md Sakib Dblpcigxeeej}; OFM Riaz Rahman Aranya {OFM Riaz Rahman Aranya Dblpecjxchih}; Kevin Desai {Kevin Desai Dblpbhhxhifj}; Zijie Zhang {Zijie Zhang Dblpgdxidddyb}
+Faithful Attribution in Vision Transformers via Feature-Gradient Gating | Julius Šula {Julius Šula Dblpdefxbjcb}; Thomas Lukasiewicz {Thomas Lukasiewicz Dblplxthomaslukasiewicz}; Bayar Menzat {Bayar Menzat Dblpdicxggdi}
+I Walk the Line: Examining the Role of Gestalt Continuity in Object Binding for Vision Transformers | Alexa R. Tartaglini {Alexa R. Tartaglini Dblpdbexfehi}; Michael A Lepori {Michael A Lepori Dblpcgcxabgc}
+Differences in Detection: Explainability Where it Matters | Johannes Theodoridis {Johannes Theodoridis Dblpdddxdaij}; Johannes Maucher {Johannes Maucher Dblpfcxfjia}; Andreas Schilling {Andreas Schilling Dblpbexcjgh}
+When Geometry Reverses Topological Conclusions: Evaluating Persistent Homology in Sparse Autoencoders | Teresa Zhang {Teresa Zhang Dblpecaxjgci}

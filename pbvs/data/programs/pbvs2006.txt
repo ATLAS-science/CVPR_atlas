@@ -1,0 +1,20 @@
+# PBVS 2006, held with CVPR 2006
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Sequential Vehicle Classifier for Infrared Video using Multinomial Pattern Matching | Mark W. Koch {Mark W. Koch Dblpecxfjbg}; Kevin T. Malone {Kevin T. Malone Dblpjbxbbecc}
+Multi-Sensory Face Biometric Fusion (for Personal Identification) | Ognjen Arandjelovic {Ognjen Arandjelovic Dblpjixfhbi}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}
+Multiresolution Approach for Non-Contact Measurements of Arterial Pulse using Thermal Imaging | Sergey Y. Chekmenev {Sergey Y. Chekmenev Dblpfexbeha}; Aly A. Farag {Aly A. Farag Dblpffxgeba}; Edward A. Essock {Edward A. Essock Dblpegxchfg}
+3D Target Scale Estimation and Motion Segmentation for Size Preserving Tracking in PTZ Video | Yi Yao {Yi Yao Dblpfjxbhj}; Besma R. Abidi {Besma R. Abidi Dblpegxdbhi}; Mongi A. Abidi {Mongi A. Abidi Dblpcbxcdfg}
+Robust Moving Object Detection at Distance in the Visible Spectrum and Beyond Using A Moving Camera | Yan Zhang {Yan Zhang Dblpaexddei}; Stephen J. Kiselewich {Stephen J. Kiselewich Dblpbhcxfafd}; William A. Bauson {William A. Bauson Dblpbehxiibb}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}
+A Class of Detection Filters for Targets and Anomalies in Multispectral / Hyperspectral Imagery | Stefan A. Robila {Stefan A. Robila Dblpidxcgee}
+Moving Object Localization in Thermal Imagery by Forward-backward MHI | Zhaozheng Yin {Zhaozheng Yin Dblpijxegdh}; Robert T. Collins {Robert T. Collins Dblphgxciag}
+Coalitional Tracking in Facial Infrared Imaging and Beyond | Jonathan Dowdall {Jonathan Dowdall Dblpdfxfjee}; Ioannis T. Pavlidis {Ioannis T. Pavlidis Dblpdexdigj}; Panagiotis Tsiamyrtzis {Panagiotis Tsiamyrtzis Dblpajxejge}
+A Robust Video Object Tracking by Using Active Contours | Mohand Saïd Allili {Mohand Saïd Allili Dblpdaxiih}; Djemel Ziou {Djemel Ziou Dblphhxdabb}
+Robust Multi-Pedestrian Tracking in Thermal-Visible Surveillance Videos | Alex Leykin {Alex Leykin Dblpifxchbb}; Riad I. Hammoud {Riad I. Hammoud Dblpidxh}
+Robust Video-Based Surveillance by Integrating Target Detection with Tracking | Junxian Wang {Junxian Wang Dblpebxdcba}; George Bebis {George Bebis Dblpdixgcab}; Ronald Miller {Ronald Miller Dblpabxdjhb}
+A Comparative Study of Boosted and Adaptive Particle Filters for Affine-Invariant Target Detection and Tracking | Guoliang Fan {Guoliang Fan Dblpdgjxfgfeyb}; Vijay Venkataraman {Vijay Venkataraman Dblpdjxddbc}; Li Tang {Li Tang Dblpjbxeica}; Joseph P. Havlicek {Joseph P. Havlicek Dblphxjosephphavlicek}
+Feature-level Fusion for Object Segmentation using Mutual Information | Vinay Sharma {Vinay Sharma Dblpjfxed}; James W. Davis {James W. Davis Dblphcxfghj}
+Invariant Object Material Identification via Discriminant Learning on Absorption Features | Zhouyu Fu {Zhouyu Fu Dblpgdxdbgb}; Antonio Robles-Kelly {Antonio Robles-Kelly Dblpahxdhje}; Robby T. Tan {Robby T. Tan Dblptxrobbyttan}; Terry Caelli {Terry Caelli Dblpcxterrycaelli}
+Invariants of Passive Infrared Polarization Transformations | Firooz A. Sadjadi {Firooz Sadjadi Dblpgixbecc}
+An adaptive clustering for multiple object tracking in sequences in and beyond the visible spectrum | Séverine Dubuisson {Séverine Dubuisson Dblpibxghed}

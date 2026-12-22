@@ -1,0 +1,9 @@
+# Vision Meets Cognition 2014, held with CVPR 2014
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2014_workshops/CVPR2014_W9 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Subject Adaptive Affection Recognition via Sparse Reconstruction | Chenyang Zhang {Chenyang Zhang Dblpagxifabyb}; Yingli Tian {Yingli Tian Dblpfexicfa}
+Robust Pose Features for Action Recognition | Hyungtae Lee {Hyungtae Lee Dblpcfxjjja}; Vlad I. Morariu {Vlad I. Morariu Dblpchxgghb}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Semantic Visual Understanding of Indoor Environments: From Structures to Opportunities for Action | Grace Tsai {Grace Tsai Dblpcixfde}; Collin Johnson {Collin Johnson Dblpbcdxgfjg}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+Understanding Effects of Cognitive Load from Pupillary Responses Using Hilbert Analytic Phase | Gahangir Hossain {Gahangir Hossain Dblpdexigjf}; Mohammed Yeasin {Mohammed Yeasin Dblpehxbfhb}
+Leveraging Cognitive Context for Object Recognition | Wallace E. Lawson {Wallace E. Lawson Dblpcjxcjbh}; Laura M. Hiatt {Laura M. Hiatt Dblpgexcgcg}; J. Gregory Trafton {J. Gregory Trafton Dblpfbxfcga}

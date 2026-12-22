@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Fast and Accurate Registration of Structured Point Clouds with Small Overlaps,Yanxin Ma; Yulan Guo; Jian Zhao; Min Lu; Jun Zhang; Jianwei Wan,,,ls3d2016.txt
+1,2016,paper,Comprehensive Automated 3D Urban Environment Modelling Using Terrestrial Laser Scanning Point Cloud,Pouria Babahajiani; Lixin Fan; Joni-Kristian Kamarainen; Moncef Gabbouj,,,ls3d2016.txt
+1,2016,paper,"RGBD Datasets: Past, Present and Future",Michael Firman,,,ls3d2016.txt
+1,2016,paper,Real Time Complete Dense Depth Reconstruction for a Monocular Camera,Xiaoshui Huang; Lixin Fan; Jian Zhang; Qiang Wu; Chun Yuan,,,ls3d2016.txt

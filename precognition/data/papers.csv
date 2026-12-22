@@ -1,0 +1,50 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Leveraging the Present to Anticipate the Future in Videos,Antoine Miech; Ivan Laptev; Josef Sivic; Heng Wang; Lorenzo Torresani; Du Tran,,,precognition2019.txt
+1,2019,paper,Predicting the What and How - a Probabilistic Semi-Supervised Approach to Multi-Task Human Activity Modeling,Judith Bütepage; Hedvig Kjellström; Danica Kragic,,,precognition2019.txt
+1,2019,paper,Multimodal 2D and 3D for In-The-Wild Facial Expression Recognition,Son Thai Ly; Nhu-Tai Do; Gueesang Lee; Soo-Hyung Kim; Hyung-Jeong Yang,,,precognition2019.txt
+1,2019,paper,Future Event Prediction: If and When,Lukás Neumann; Andrew Zisserman; Andrea Vedaldi,,,precognition2019.txt
+1,2019,paper,Robust Aleatoric Modeling for Future Vehicle Localization,Max Hudnell; True Price; Jan-Michael Frahm,,,precognition2019.txt
+1,2019,paper,Learning to Infer Relations for Future Trajectory Forecast,Chiho Choi; Behzad Dariush,,,precognition2019.txt
+1,2019,paper,Anticipation of Human Actions With Pose-Based Fine-Grained Representations,Sebastian Agethen; Hu-Cheng Lee; Winston H. Hsu,,,precognition2019.txt
+1,2019,paper,Peeking Into the Future: Predicting Future Person Activities and Locations in Videos,Junwei Liang; Lu Jiang; Juan Carlos Niebles; Alexander G. Hauptmann; Li Fei-Fei,,,precognition2019.txt
+1,2019,paper,Social Ways: Learning Multi-Modal Distributions of Pedestrian Trajectories With GANs,Javad Amirian; Jean-Bernard Hayet; Julien Pettré,,,precognition2019.txt
+1,2019,paper,SuperTML: Two-Dimensional Word Embedding for the Precognition on Structured Tabular Data,Baohua Sun; Lin Yang; Wenhan Zhang; Michael Lin; Patrick Dong; Charles Young; Jason Dong,,,precognition2019.txt
+2,2020,paper,Multi-Camera Trajectory Forecasting: Pedestrian Trajectory Prediction in a Network of Cameras,Olly Styles; Tanaya Guha; Victor Sanchez; Alex C. Kot,,,precognition2020.txt
+2,2020,paper,Dynamic Neural Relational Inference for Forecasting Trajectories,Colin Graber; Alexander G. Schwing,,,precognition2020.txt
+2,2020,paper,Glaucoma Precognition: Recognizing Preclinical Visual Functional Signs of Glaucoma,Krati Gupta; Anshul Thakur; Michael H. Goldbaum; Siamak Yousefi,,,precognition2020.txt
+2,2020,paper,A Multimodal Predictive Agent Model for Human Interaction Generation,Murchana Baruah; Bonny Banerjee,,,precognition2020.txt
+2,2020,paper,SILA: An Incremental Learning Approach for Pedestrian Trajectory Prediction,Golnaz Habibi; Nikita Jaipuria; Jonathan P. How,,,precognition2020.txt
+3,2021,paper,End-to-End Interactive Prediction and Planning With Optical Flow Distillation for Autonomous Driving,Hengli Wang; Peide Cai; Rui Fan; Yuxiang Sun; Ming Liu,,,precognition2021.txt
+3,2021,paper,Long-Term Head Pose Forecasting Conditioned on the Gaze-Guiding Prior,Shentong Mo; Miao Xin,,,precognition2021.txt
+3,2021,paper,Multi-Modal Temporal Convolutional Network for Anticipating Actions in Egocentric Videos,Olga Zatsarynna; Yazan Abu Farha; Juergen Gall,,,precognition2021.txt
+3,2021,paper,Glaucoma Precognition Based on Confocal Scanning Laser Ophthalmoscopy Images of the Optic Disc Using Convolutional Neural Network,Krati Gupta; Michael H. Goldbaum; Siamak Yousefi,,,precognition2021.txt
+3,2021,paper,Spatio-Temporal Predictive Network for Videos With Physical Properties,Yuka Aoyagi; Noboru Murata; Hidetomo Sakaino,,,precognition2021.txt
+3,2021,paper,Panoptic Segmentation Forecasting,Colin Graber; Grace Tsai; Michael Firman; Gabriel J. Brostow; Alexander G. Schwing,,,precognition2021.txt
+4,2022,paper,Goal-driven Self-Attentive Recurrent Networks for Trajectory Prediction,Luigi Filippo Chiara; Pasquale Coscia; Sourav Das; Simone Calderara; Rita Cucchiara; Lamberto Ballan,,,precognition2022.txt
+4,2022,paper,Persistent-Transient Duality in Human Behavior Modeling,Hung Tran; Vuong Le; Svetha Venkatesh; Truyen Tran,,,precognition2022.txt
+4,2022,paper,Importance is in your attention: agent importance prediction for autonomous driving,Christopher Hazard; Akshay Bhagat; Balarama Raju Buddharaju; Zhongtao Liu; Yunming Shao; Lu Lu; Sammy Omari; Henggang Cui,,,precognition2022.txt
+4,2022,paper,S2F2: Single-Stage Flow Forecasting for Future Multiple Trajectories Prediction,Yu-Wen Chen; Hsuan-Kung Yang; Chu-Chi Chiu; Chun-Yi Lee,,,precognition2022.txt
+4,2022,paper,HR-STAN: High-Resolution Spatio-Temporal Attention Network for 3D Human Motion Prediction,Omar Medjaouri; Kevin Desai,,,precognition2022.txt
+4,2022,paper,Information Elevation Network for Online Action Detection and Anticipation,Sunah Min; Jinyoung Moon,,,precognition2022.txt
+4,2022,paper,Joint Forecasting of Panoptic Segmentations with Difference Attention,Colin Graber; Cyril Jazra; Wenjie Luo; Liangyan Gui; Alexander G. Schwing,,,precognition2022.txt
+4,2022,paper,Multi-Camera Multiple 3D Object Tracking on the Move for Autonomous Vehicles,Pha A. Nguyen; Kha Gia Quach; Chi Nhan Duong; Ngan Le; Xuan-Bac Nguyen; Khoa Luu,,,precognition2022.txt
+4,2022,paper,Sea Situational Awareness (SeaSAw) Dataset,Parneet Kaur; Arslan Aziz; Darshan Jain; Harshil Patel; Jonathan Hirokawa; Lachlan Townsend; Christoph Reimers; Fiona Hua,,,precognition2022.txt
+4,2022,paper,Unsupervised Domain Adaptation for Cardiac Segmentation: Towards Structure Mutual Information Maximization,Changjie Lu; Shen Zheng; Gaurav Gupta,,,precognition2022.txt
+5,2023,paper,A unified model for continuous conditional video prediction,Xi Ye; Guillaume-Alexandre Bilodeau,,,precognition2023.txt
+5,2023,paper,Best Practices for 2-Body Pose Forecasting,Muhammad Rameez Ur Rahman; Luca Scofano; Edoardo De Matteis; Alessandro Flaborea; Alessio Sampieri; Fabio Galasso,,,precognition2023.txt
+5,2023,paper,3D-IntPhys: Towards More Generalized 3D-grounded Visual Intuitive Physics under Challenging Scenes,Haotian Xue; Antonio Torralba; Joshua B. Tenenbaum; Daniel Yamins; Yunzhu Li; Hsiao-Yu Tung,,,precognition2023.txt
+5,2023,paper,StillFast: An End-to-End Approach for Short-Term Object Interaction Anticipation,Francesco Ragusa; Giovanni Maria Farinella; Antonino Furnari,,,precognition2023.txt
+5,2023,paper,Bush Detection for Vision-based UGV Guidance in Blueberry Orchards: Data Set and Methods,Vladan Filipovic; Dimitrije Stefanovic; Nina Pajevic; Zeljana Grbovic; Nemanja Djuric; Marko Panic,,,precognition2023.txt
+5,2023,paper,DPOSE: Online Keypoint-CAM Guided Inference for Driver Pose Estimation with GMM-based Balanced Sampling,Yuyu Guo; Yancheng Bai; Daiqi Shi; Yan Cai; Wei Bian,,,precognition2023.txt
+5,2023,paper,CIPF: Crossing Intention Prediction Network based on Feature Fusion Modules for Improving Pedestrian Safety,Je-Seok Ham; Dae Hoe Kim; NamKyo Jung; Jinyoung Moon,,,precognition2023.txt
+5,2023,paper,DNA: Deformable Neural Articulations Network for Template-free Dynamic 3D Human Reconstruction from Monocular RGB-D Video,Khoa Vo; Trong-Thang Pham; Kashu Yamazaki; Minh Q. Tran; Ngan Le,,,precognition2023.txt
+6,2024,paper,H3Net: Irregular Posture Detection by Understanding Human Character and Core Structures,Seungha Noh; Kangmin Bae; Yuseok Bae; Byong-Dai Lee,,,precognition2024.txt
+6,2024,paper,CONDA: Continual Unsupervised Domain Adaptation Learning in Visual Perception for Self-Driving Cars,Thanh-Dat Truong; Pierce Helton; Ahmed Moustafa; Jackson David Cothren; Khoa Luu,,,precognition2024.txt
+6,2024,paper,VT-Former: An Exploratory Study on Vehicle Trajectory Prediction for Highway Surveillance through Graph Isomorphism and Transformer,Armin Danesh Pazho; Ghazal Alinezhad Noghre; Vinit Katariya; Hamed Tabkhi,,,precognition2024.txt
+6,2024,paper,VMRNN: Integrating Vision Mamba and LSTM for Efficient and Accurate Spatiotemporal Forecasting,Yujin Tang; Peijie Dong; Zhenheng Tang; Xiaowen Chu; Junwei Liang,,,precognition2024.txt
+6,2024,paper,Exploration of Data Augmentation Techniques for Bush Detection in Blueberry Orchards,Boris Culjak; Nina Pajevic; Vladan Filipovic; Dimitrije Stefanovic; Zeljana Grbovic; Nemanja Djuric; Marko Panic,,,precognition2024.txt
+7,2025,paper,SRVP: Strong Recollection Video Prediction Model Using Attention-Based Spatiotemporal Correlation Fusion,Yuseon Kim; Kyongseok Park,,,precognition2025.txt
+7,2025,paper,PRIMEDrive-CoT: A Precognitive Chain-of-Thought Framework for Uncertainty-Aware Object Interaction in Driving Scene Scenario,Sriram Mandalika; Lalitha V; Athira Nambiar,,,precognition2025.txt
+7,2025,paper,BIMA: Bijective Maximum Likelihood Learning Approach to Hallucination Prediction and Mitigation in Large Vision-Language Models,Huu-Thien Tran; Thanh-Dat Truong; Khoa Luu,,,precognition2025.txt
+7,2025,paper,IGL-DT: Iterative Global-Local Feature Learning with Dual-Teacher Semantic Segmentation Framework under Limited Annotation Scheme,Quan Tran; Hoang-Thien Nguyen; Thanh-Huy Nguyen; Gia-Van To; Tien-Huy Nguyen; Quan Nguyen,,,precognition2025.txt
+7,2025,paper,HDC: Hierarchical Distillation for Multi-level Noisy Consistency in Semi-Supervised Fetal Ultrasound Segmentation,Tran Quoc Khanh Le; Nguyen Lan Vi Vu; Ha-Hieu Pham; Xuan-Loc Huynh; Tien-Huy Nguyen; Minh Huu Nhat Le; Quan Nguyen; Hien D. Nguyen,,,precognition2025.txt

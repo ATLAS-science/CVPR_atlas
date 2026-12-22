@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Metropolis-Hasting techniques for finite-element-based registration,Frédéric J. P. Richard; Adeline M. M. Samson,,,irf2007.txt
+1,2007,paper,Research issues in image registration for remote sensing,Roger D. Eastman; Jacqueline Le Moigne; Nathan S. Netanyahu,,,irf2007.txt
+1,2007,paper,Fourier Methods for Nonparametric Image Registration,Nathan D. Cahill; J. Alison Noble; David J. Hawkes,,,irf2007.txt
+1,2007,paper,Gradient Intensity: A New Mutual Information-Based Registration Method,Ramtin Shams; Parastoo Sadeghi; Rodney A. Kennedy,,,irf2007.txt
+1,2007,paper,Keypoint Descriptors for Matching Across Multiple Image Modalities and Non-linear Intensity Variations,Avi Kelman; Michal Sofka; Charles V. Stewart,,,irf2007.txt
+1,2007,paper,Local Shape Registration Using Boundary-Constrained Match of Skeletons,Yun Zhu; Xenophon Papademetris; Albert J. Sinusas; James S. Duncan,,,irf2007.txt
+1,2007,paper,Map-Enhanced UAV Image Sequence Registration and Synchronization of Multiple Image Sequences,Yuping Lin; Gérard G. Medioni,,,irf2007.txt
+1,2007,paper,Robust Bayesian Estimation and Normalized Convolution for Super-resolution Image Reconstruction,Antonis Katartzis; Maria Petrou,,,irf2007.txt
+1,2007,paper,Real-Time Image Matching Based on Multiple View Kernel Projection,Quan Wang; Suya You,,,irf2007.txt
+1,2007,paper,Multiphase Segmentation of Deformation using Logarithmic Priors,Igor Yanovsky; Paul M. Thompson; Stanley J. Osher; Luminita A. Vese; Alex D. Leow,,,irf2007.txt
+1,2007,paper,Shape matching through particle dynamics warping,Gady Agam; Suneel Suresh,,,irf2007.txt
+1,2007,paper,The Effect of Pixel-Level Fusion on Object Tracking in Multi-Sensor Surveillance Video,Nedeljko Cvejic; Stavri G. Nikolov; Henry D. Knowles; Artur Loza; Alin Achim; David R. Bull; Cedric Nishan Canagarajah,,,irf2007.txt
+1,2007,paper,An Adaptive Focal Connectivity Algorithm for Multifocus Fusion,Harishwaran Hariharan; Andreas F. Koschan; Mongi A. Abidi,,,irf2007.txt

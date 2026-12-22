@@ -1,0 +1,10 @@
+# VUHCS 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w70 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+LightTrack: A Generic Framework for Online Top-Down Human Pose Tracking | Guanghan Ning {Guanghan Ning Dblpbhcxjgfd}; Jian Pei {Jian Pei Dblppxjianpei}; Heng Huang {Heng Huang Dblpadxcib}
+Epipolar Transformer for Multi-view Human Pose Estimation | Yihui He {Yihui He Dblpcbxbagef}; Rui Yan {Rui Yan Dblpbjxceaf}; Katerina Fragkiadaki {Katerina Fragkiadaki Dblpcbxihia}; Shoou-I Yu {Shoou-I Yu Dblpcdxheec}
+Yoga-82: A New Dataset for Fine-grained Classification of Human Poses | Manisha Verma {Manisha Verma Dblpgdxjjch}; Sudhakar Kumawat {Sudhakar Kumawat Dblpcbexcdgf}; Yuta Nakashima {Yuta Nakashima Dblpadxcdcdyb}; Shanmuganathan Raman {Shanmuganathan Raman Dblphaxegii}
+Fine grained pointing recognition for natural drone guidance | O. L. Barbed {O. L. Barbed Dblpchbxhbje}; Pablo Azagra {Pablo Azagra Dblpbfixfhgg}; Lucas Teixeira {Lucas Teixeira Dblpfixgcdh}; Margarita Chli {Margarita Chli Dblpgjxcjje}; Javier Civera {Javier Civera Dblpfdxicg}; Ana Cristina Murillo {Ana Cristina Murillo Dblpfixejhh}
+The MTA Dataset for Multi Target Multi Camera Pedestrian Tracking by Weighted Distance Aggregation | Philipp Köhl {Philipp Köhl Dblpchbxhaha}; Andreas Specker {Andreas Specker Dblpcdfxhegi}; Arne Schumann {Arne Schumann Dblpbbjxiegb}; Jürgen Beyerer {Jürgen Beyerer Dblpaaxfagj}
+Reposing Humans by Warping 3D Features | Markus Knoche {Markus Knoche Dblpceixiigd}; István Sárándi {István Sárándi Dblpcbgxcaae}; Bastian Leibe {Bastian Leibe Dblpebxbcci}

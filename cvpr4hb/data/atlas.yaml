@@ -1,0 +1,24 @@
+# Settings of the CVPR4HB atlas. It has no repository of its own: it lives in
+# the folder cvpr4hb/ of the CVPR atlas, and its page is docs/cvpr4hb/
+# (build: ATLAS_SUB=cvpr4hb). Made by tools/import_workshops.py.
+id: cvpr4hb
+short: "CVPR4HB"
+name: "IEEE Workshop on CVPR for Human Communicative Behavior Analysis"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/cvpr4hb/
+intro: >-
+  Every circle is a person who gave a paper at CVPR4HB, the IEEE Workshop on CVPR for Human Communicative Behavior Analysis.
+  It is about reading human behaviour: faces, gestures, emotions.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2008-2011), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,24 @@
+# Settings of the Diff-CVML atlas. It has no repository of its own: it lives in
+# the folder diffcvml/ of the CVPR atlas, and its page is docs/diffcvml/
+# (build: ATLAS_SUB=diffcvml). Made by tools/import_workshops.py.
+id: diffcvml
+short: "Diff-CVML"
+name: "International Workshop on Differential Geometry in Computer Vision and Machine Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/diffcvml/
+intro: >-
+  Every circle is a person who gave a paper at Diff-CVML, the International Workshop on Differential Geometry in Computer Vision and Machine Learning.
+  It is about the geometry of curved spaces in computer vision.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2016-2018, 2020-2021), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

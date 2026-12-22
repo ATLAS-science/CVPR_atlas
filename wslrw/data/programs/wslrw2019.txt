@@ -1,0 +1,13 @@
+# Weakly Supervised Learning 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_Weakly_Supervised_Learning_for_RealWorld_Computer_Vision_Applications (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Semi-supervised learning based on generative adversarial network: a comparison between good GAN and bad GAN approach | Wenyuan Li {Wenyuan Li Dblpejxdcdyb}; Zichen Wang {Zichen Wang Dblpbbixdfhe}; Jiayun Li {Jiayun Li Dblpbcfxciae}; Jennifer Polson {Jennifer Polson Dblpcebxgdbf}; William Speier {William Speier Dblpeixbabha}; Corey W. Arnold {Corey W. Arnold Dblpfixjcae}
+Utilizing the Instability in Weakly Supervised Object Detection | Boxiao Liu {Boxiao Liu Dblpbiixcche}; Yan Gao {Yan Gao Dblpegxdehjybh}; Nan Guo {Nan Guo Dblpecxgbhyd}; Xiaochun Ye {Xiaochun Ye Dblpccxdbcj}; Fang Wan {Fang Wan Dblpabxiefyb}; Haihang You {Haihang You Dblpijxeeje}; Dongrui Fan {Dongrui Fan Dblpdfxcefg}
+Dense Crowd Counting Convolutional Neural Networks with Minimal Data using Semi-Supervised Dual-Goal Generative Adversarial Networks | Greg Olmschenk {Greg Olmschenk Dblpbfixfhhg}; Jin Chen {Jin Chen Dblpadxfcih}; Hao Tang {Hao Tang Dblpahxfhfbybb}; Zhigang Zhu {Zhigang Zhu Dblpbdxdhhbyb}
+Self-supervised Difference Detection for Refinement CRF and Seed Interpolation | Wataru Shimoda {Wataru Shimoda Dblpbggxgahb}; Keiji Yanai {Keiji Yanai Dblpgaxceba}
+Missing Labels in Object Detection | Mengmeng Xu {Mengmeng Xu Dblpcabxahcjyg}; Yancheng Bai {Yancheng Bai Dblpfdxbagji}; Bernard Ghanem {Bernard Ghanem Dblpdhxcfbg}
+Semantic Part RCNN for Real-World Pedestrian Detection | Mengmeng Xu {Mengmeng Xu Dblpcabxahcjyg}; Yancheng Bai {Yancheng Bai Dblpfdxbagji}; Sally Sisi Qu {Sally Sisi Qu Dblpcfaxffce}; Bernard Ghanem {Bernard Ghanem Dblpdhxcfbg}
+A Dual Attention Network with Semantic Embedding for Few-shot Learning | Shipeng Yan {Shipeng Yan Dblpgdxjcab}; Songyang Zhang {Songyang Zhang Dblpbfcxjcciyb}; Xuming He {Xuming He Dblpadxecda}
+A pairwise learning strategy for video-based face recognition | Meng Zhang {Meng Zhang Dblpaexgjab}; Rujie Liu {Rujie Liu Dblpbixbdfd}; Hajime Nada {Hajime Nada Dblpcbixgceg}; Hidetsugu Uchida {Hidetsugu Uchida Dblpbfixecei}; Tomoaki Matsunami {Tomoaki Matsunami Dblpaixbabdg}; Narishige Abe {Narishige Abe Dblpbfdxafbh}
+Class Subset Selection for Partial Domain Adaptation | Fariba Zohrizadeh {Fariba Zohrizadeh Dblpbjbxbeid}; Mohsen Kheirandishfard {Mohsen Kheirandishfard Dblpbjbxbffg}; Farhad Kamangar {Farhad Kamangar Dblpkxfakamangar}

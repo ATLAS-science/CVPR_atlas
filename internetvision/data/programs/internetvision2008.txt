@@ -1,0 +1,16 @@
+# Internet Vision 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Creating and exploring a large photorealistic virtual space | Josef Sivic {Josef Sivic Dblphbxfaag}; Biliana Kaneva {Biliana Kaneva Dblpahxbjgb}; Antonio Torralba {Antonio Torralba Dblptxantoniobtorralba}; Shai Avidan {Shai Avidan Dblpacxgbh}; William T. Freeman {William T. Freeman Dblpigxggfa}
+Can similar scenes help surface layout estimation? | Santosh Kumar Divvala {Santosh Kumar Divvala Dblpidxhgfi}; Alexei A. Efros {Alexei A. Efros Dblpeaxgbfi}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
+Meta-tag propagation by co-training an ensemble classifier for improving image search relevance | Aayush Sharma {Aayush Sharma Dblpcdxffbe}; Gang Hua {Gang Hua Dblphfxfcaj}; Zicheng Liu {Zicheng Liu Dblplxzichengliu}; Zhengyou Zhang {Zhengyou Zhang Dblphdxfaed}
+Utility data annotation with Amazon Mechanical Turk | Alexander Sorokin {Alexander Sorokin Dblpecxdadb}; David A. Forsyth {David A. Forsyth Dblpfxdavidaforsyth}
+SAVE: A framework for semantic annotation of visual events | Mun Wai Lee {Mun Wai Lee Dblphhxcdaf}; Asaad Hakeem {Asaad Hakeem Dblpddxfcbh}; Niels Haering {Niels Haering Dblpicxfafa}; Song-Chun Zhu {Song-Chun Zhu Dblpbaxbadbd}
+A walk through the web's video clips | Sara Zanetti {Sara Zanetti Dblpbhcxccbd}; Lihi Zelnik-Manor {Lihi Zelnik-Manor Dblpzxlihizelnikmanor}; Pietro Perona {Pietro Perona Dblppxpietroperona}
+Autotagging Facebook: Social network context improves photo annotation | Zak Stone {Zak Stone Dblpbccxebci}; Todd E. Zickler {Todd E. Zickler Dblpddxcchj}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+Effective image database search via dimensionality reduction | Anders Bjorholm Dahl {Anders Bjorholm Dahl Dblpaaxfgdc}; Henrik Aanaes {Henrik Aanaes Dblpfaxchaa}
+Scalable classifiers for Internet vision tasks | Tom Yeh {Tom Yeh Dblpafxgegf}; John J. Lee {John J. Lee Dblpccxdcjjyc}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}
+Computing iconic summaries of general visual concepts | Rahul Raguram {Rahul Raguram Dblpgdxfhdh}; Svetlana Lazebnik {Svetlana Lazebnik Dblpffxfbia}
+Internet video category recognition | Grant Schindler {Grant Schindler Dblpicxeidj}; Larry Zitnick {Larry Zitnick Dblpbaxgiii}; Matthew A. Brown {Matthew A. Brown Dblpjdxjjii}
+Super-resolution texturing for online virtual globes | Diego Rother {Diego Rother Dblpfhxgcfi}; Lance Williams {Lance Williams Dblpajxfhai}; Guillermo Sapiro {Guillermo Sapiro Dblpicxfbhf}

@@ -1,0 +1,10 @@
+# EDGE 2025, held with CVPR 2025
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2025_workshops/EDGE (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Scaling On-Device GPU Inference for Large Generative Models | Jiuqiang Tang {Jiuqiang Tang Dblpbffxabeh}; Raman Sarokin {Raman Sarokin Dblpceexcedh}; Ekaterina Ignasheva {Ekaterina Ignasheva Dblpceexceee}; Grant Jensen {Grant Jensen Dblpdefxbhib}; Lin Chen {Lin Chen Dblpbdxdehj}; Juhyun Lee {Juhyun Lee Dblphexcej}; Andrei Kulik {Andrei Kulik Dblpceexbjda}; Matthias Grundmann {Matthias Grundmann Dblpghxgehcyc}
+ADAPTOR: Adaptive Token Reduction for Video Diffusion Transformers | Elia Peruzzo {Elia Peruzzo Dblpdccxcaaf}; Adil Karjauv {Adil Karjauv Dblpchgxafgh}; Nicu Sebe {Nicu Sebe Dblpcaxdfbj}; Amir Ghodrati {Amir Ghodrati Dblpbbixdcdd}; AmirHossein Habibian {AmirHossein Habibian Dblpgdxieca}
+Latent Patched Efficient Diffusion Model For High Resolution Image Synthesis | Weiyun Jiang {Weiyun Jiang Dblpchhxafif}; Devendra K. Jangid {Devendra K. Jangid Dblpchbxeehj}; Seok-Jun Lee {Seok-Jun Lee Dblpjgxdffi}; Hamid R. Sheikh {Hamid R. Sheikh Dblpbhxbgij}
+LLMPi: Optimizing LLMs for High-Throughput on Raspberry Pi | Mahsa Ardakani {Mahsa Ardakani Dblpdidxacag}; Jinendra Malekar {Jinendra Malekar Dblpdeexcibh}; Ramtin Zand {Ramtin Zand Dblpbggxdafh}
+AdaVid: Adaptive Video-Language Pretraining | Chaitanya Patel {Chaitanya Patel Dblpcehxfggh}; Juan Carlos Niebles {Juan Carlos Niebles Dblpcgxgeh}; Ehsan Adeli {Ehsan Adeli Dblpjdxcjeb}
+Geometric Consistency Refinement for Single Image Novel View Synthesis via Test-Time Adaptation of Diffusion Models | Josef Bengtson {Josef Bengtson Dblpdeixjafb}; David Nilsson {David Nilsson Dblpggxjcai}; Fredrik Kahl {Fredrik Kahl Dblpabxhabd}

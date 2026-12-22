@@ -1,0 +1,24 @@
+# Settings of the LCVPR atlas. It has no repository of its own: it lives in
+# the folder lcvpr/ of the CVPR atlas, and its page is docs/lcvpr/
+# (build: ATLAS_SUB=lcvpr). Made by tools/import_workshops.py.
+id: lcvpr
+short: "LCVPR"
+name: "Workshop on Learning in Computer Vision and Pattern Recognition"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/lcvpr/
+intro: >-
+  Every circle is a person who gave a paper at LCVPR, the Workshop on Learning in Computer Vision and Pattern Recognition.
+  It is about machine learning for computer vision.
+  It was held together with CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2003-2005), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from dblp, which gives every author an id of their own, and from the open archive of the
+  Computer Vision Foundation.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes (sessions, session chairs, invited talks) of the workshops.
+talks_note: >-
+  Demonstrations and posters are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

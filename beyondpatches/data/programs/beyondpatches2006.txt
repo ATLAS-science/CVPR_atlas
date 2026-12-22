@@ -1,0 +1,19 @@
+# Beyond Patches 2006, held with CVPR 2006
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Reinforcement Matching Using Region Context | Hongli Deng {Hongli Deng Dblpaixdbi}; Eric N. Mortensen {Eric N. Mortensen Dblpedxgdf}; Linda G. Shapiro {Linda G. Shapiro Dblpsxlindagshapiro}; Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+Discriminative Patch Selection using Combinatorial and Statistical Models for Patch-Based Object Recognition | Akshay Vashist {Akshay Vashist Dblpiixehdd}; Zhipeng Zhao {Zhipeng Zhao Dblpeaxfich}; Ahmed M. Elgammal {Ahmed M. Elgammal Dblpexahmedmelgammal}; Ilya B. Muchnik {Ilya B. Muchnik Dblpebxcgbd}; Casimir A. Kulikowski {Casimir A. Kulikowski Dblpehxfceg}
+Local Features and Kernels for Classification of Texture and Object Categories: A Comprehensive Study | Jianguo Zhang {Jianguo Zhang Dblpjaxgebfyb}; Marcin Marszalek {Marcin Marszalek Dblpbdxdjc}; Svetlana Lazebnik {Svetlana Lazebnik Dblpffxfbia}; Cordelia Schmid {Cordelia Schmid Dblpsxcordeliaschmid}
+Integrating Co-Occurrence and Spatial Contexts on PatchBased Scene Segmentation | Florent Monay {Florent Monay Dblpjjxgjah}; Pedro Quelhas {Pedro Quelhas Dblpaexbadh}; Jean-Marc Odobez {Jean-Marc Odobez Dblpjixbcai}; Daniel Gatica-Perez {Daniel Gatica-Perez Dblpffxbdci}
+Example Based 3D Reconstruction from Single 2D Images | Tal Hassner {Tal Hassner Dblpgcxg}; Ronen Basri {Ronen Basri Dblpbxronenbasri}
+Semantic-Shift for Unsupervised Object Detection | David Liu {David Liu Dblpajxbibeyb}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+Models for Patch Based Image Restoration | Mithun Das Gupta {Mithun Das Gupta Dblpddxdjah}; Shyamsundar Rajaram {Shyamsundar Rajaram Dblpbhxbh}; Nemanja Petrovic {Nemanja Petrovic Dblppxnemanjapetrovic}; Thomas S. Huang {Thomas S. Huang Dblphxthomasshuang}
+Evaluation of Intensity and Color Corner Detectors for Affine Invariant Salient Regions | Nicu Sebe {Nicu Sebe Dblpcaxdfbj}; Theo Gevers {Theo Gevers Dblpbcxggaa}; Sietse Dijkstra {Sietse Dijkstra Dblpfjxedgj}; Joost van de Weijer {Joost van de Weijer Dblpghxddhj}
+Using Spatio-Temporal Patches for Simultaneous Estimation of Edge Strength, Orientation, and Motion | Andrew N. Stein {Andrew N. Stein Dblpiexccgh}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
+Morse Functions for Activity Classification Using Spatiotemporal Volumes | Naresh P. Cuntoor {Naresh P. Cuntoor Dblpdgxdghh}
+Integrating Spatial and Discriminant Strength for Feature Selection and Linear Dimensionality Reduction | Qi Li {Qi Li Dblplxqili}; Chandra Kambhamettu {Chandra Kambhamettu Dblpehxehhd}; Jieping Ye {Jieping Ye Dblpadxfefe}
+Strangeness Based Feature Selection for Part Based Recognition | Fayin Li {Fayin Li Dblpccxchfj}; Jana Kosecka {Jana Kosecka Dblpjxjanakosecka}; Harry Wechsler {Harry Wechsler Dblpwxharrywechsler}
+Combining Regions and Patches for Object Class Localization | Caroline Pantofaru {Caroline Pantofaru Dblphgxgdcd}; Gyuri Dorkó {Gyuri Dorkó Dblpbgxgdgc}; Cordelia Schmid {Cordelia Schmid Dblpsxcordeliaschmid}; Martial Hebert {Martial Hebert Dblphxmartialhebert}
+Learning an Interest Operator from Human Eye Movements | Wolf Kienzle {Wolf Kienzle Dblpgbxfdjf}; Felix A. Wichmann {Felix A. Wichmann Dblpecxfaej}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Matthias O. Franz {Matthias O. Franz Dblphaxdfad}
+A Wavelet-Based Approach to Image Feature Stability Assessment | Antonio Robles-Kelly {Antonio Robles-Kelly Dblpahxdhje}; Roland Goecke {Roland Goecke Dblpgxrolandgocke}

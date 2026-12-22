@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Disentangling Polysemantic Channels in Convolutional Neural Networks,Robin Hesse; Jonas Fischer; Simone Schaub-Meyer; Stefan Roth,,,miv2025.txt
+1,2025,paper,Naturally Computed Scale Invariance in the Residual Stream of ResNet18,André Longon,,,miv2025.txt
+1,2025,paper,Uncovering Branch-specialization in InceptionV1 using k sparse autoencoders,Matthew Bozoukov,,,miv2025.txt
+1,2025,paper,Embedding Shift Dissection on CLIP: Effects of Augmentations on VLM's Representation Learning,Ashim Dahal; Saydul Akbar Murad; Nick Rahimi,,,miv2025.txt
+1,2025,paper,Decoding Vision Transformers: the Diffusion Steering Lens,Ryota Takatsuki; Sonia Joseph; Ippei Fujisawa; Ryota Kanai,,,miv2025.txt
+1,2025,paper,Visualizing and Controlling Cortical Responses Using Voxel-Weighted Activation Maximization,Matthew W. Shinkle; Mark D. Lescroart,,,miv2025.txt
+1,2025,paper,Wavelet-Based Mechanistic Interpretability of Vision Transformers via Frequency-Aware Ablations,Sophia J. Abraham; Jonathan D. Hauenstein; Walter J. Scheirer,,,miv2025.txt
+1,2025,paper,Analyzing Hierarchical Structure in Vision Models with Sparse Autoencoders,Matthew Lyle Olson; Musashi Hinck; Neale Ratzlaff; Changbai Li; Phillip Howard; Vasudev Lal; Shao-Yen Tseng,,,miv2025.txt
+1,2025,paper,Leveraging Vision-Language Foundation Models to Reveal Hidden Image-Attribute Relationships in Medical Imaging,Amar Kumar; Anita Kriz; Barak Pertzov; Tal Arbel,,,miv2025.txt
+1,2025,paper,Language-Guided Trajectory Traversal in Disentangled Stable Diffusion Latent Space for Factorized Medical Image Generation,Zahra Tehraninasab; Amar Kumar; Tal Arbel,,,miv2025.txt
+1,2025,paper,Investigating Mechanisms for In-Context Vision Language Binding,Darshana Saravanan; Makarand Tapaswi; Vineet Gandhi,,,miv2025.txt
+2,2026,paper,LogitDynamics: Reliable ViT Error Detection from Layerwise Logit Trajectories,Ido Beigelman; Moti Freiman,,,miv2026.txt
+2,2026,paper,Simple Localized Counterfactuals for Visual Explanation,David Carlyn; Jianyang Gu; Wei-Lun Chao,,,miv2026.txt
+2,2026,paper,Why CNN Features Are not Gaussian: A Statistical Anatomy of Deep Representations,David Chapman; Parniyan Farvardin,,,miv2026.txt
+2,2026,paper,MIMIC: Multimodal Inversion for Model Interpretation and Conceptualization,Animesh Jain; Alexandros Stergiou,,,miv2026.txt
+2,2026,paper,Concept Spaces in the Residual Stream of Diffusion Transformers,Riyasat Ohib; Meera Hahn; Mani Malek,,,miv2026.txt
+2,2026,paper,Zero-Ablation Overstates Register Content Dependence in DINO Vision Transformers,Felipe Parodi; Jordan K Matelsky; Melanie Segado,,,miv2026.txt
+2,2026,paper,Toward Faithful Segmentation Attribution via Benchmarking and Dual-Evidence Fusion,Abu Noman Md Sakib; OFM Riaz Rahman Aranya; Kevin Desai; Zijie Zhang,,,miv2026.txt
+2,2026,paper,Faithful Attribution in Vision Transformers via Feature-Gradient Gating,Julius Šula; Thomas Lukasiewicz; Bayar Menzat,,,miv2026.txt
+2,2026,paper,I Walk the Line: Examining the Role of Gestalt Continuity in Object Binding for Vision Transformers,Alexa R. Tartaglini; Michael A Lepori,,,miv2026.txt
+2,2026,paper,Differences in Detection: Explainability Where it Matters,Johannes Theodoridis; Johannes Maucher; Andreas Schilling,,,miv2026.txt
+2,2026,paper,When Geometry Reverses Topological Conclusions: Evaluating Persistent Homology in Sparse Autoencoders,Teresa Zhang,,,miv2026.txt

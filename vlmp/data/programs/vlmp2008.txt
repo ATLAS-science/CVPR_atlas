@@ -1,0 +1,18 @@
+# VLMP 2008, held with CVPR 2008
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Dense linear-time correspondences for tracking | Stepán Obdrzálek {Stepán Obdrzálek Dblpifxddae}; Michal Perdoch {Michal Perdoch Dblphgxdaig}; Jiri Matas {Jiri Matas Dblpmxjirimatas}
+A dual-layer estimator architecture for long-term localization | Anastasios I. Mourikis {Anastasios I. Mourikis Dblpaexfihc}; Stergios I. Roumeliotis {Stergios I. Roumeliotis Dblpffxgijg}
+Camera localization and building reconstruction from single monocular images | Ruisheng Wang {Ruisheng Wang Dblpecxfcbbyb}; Frank P. Ferrie {Frank P. Ferrie Dblpfhxehab}
+Improving the selection and detection of visual landmarks through object tracking | Pablo Espinace {Pablo Espinace Dblpiexggef}; Álvaro Soto {Álvaro Soto Dblpcfxdgic}
+3D tracking in unknown environments using on-line keypoint learning for mobile augmented reality | Gerhard Schall {Gerhard Schall Dblpihxfdba}; Helmut Grabner {Helmut Grabner Dblpcfxbagf}; Michael Grabner {Michael Grabner Dblpihxgigf}; Paul Wohlhart {Paul Wohlhart Dblpcdxbaagi}; Dieter Schmalstieg {Dieter Schmalstieg Dblpsxdieterschmalstieg}; Horst Bischof {Horst Bischof Dblpgjxdhjd}
+Visual map matching and localization using a global feature map | Oliver Pink {Oliver Pink Dblphaxeda}
+Autonomous navigation and mapping using monocular low-resolution grayscale vision | Vidya N. Murali {Vidya N. Murali Dblpibxhjie}; Stanley T. Birchfield {Stanley T. Birchfield Dblpbxstanbirchfield}
+Spatio-temporal consistency and distributivity as qualities of features | Michael Eckmann {Michael Eckmann Dblpihxfgab}; Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+Improving RANSAC for fast landmark recognition | Pablo Márquez-Neila {Pablo Márquez-Neila Dblphexhijj}; Jacobo Garcia Miro {Jacobo Garcia Miro Dblpbhcxccad}; José Miguel Buenaposada {José Miguel Buenaposada Dblpdixfabf}; Luis Baumela {Luis Baumela Dblpeixdibj}
+Incremental estimation without specifying a-priori covariance matrices for the novel parameters | Christian Beder {Christian Beder Dblpbxchristianbeder}; Richard Steffen {Richard Steffen Dblpfjxbbeh}
+Experiments on visual loop closing using vocabulary trees | Ankita Kumar {Ankita Kumar Dblpadxdhgh}; Jean-Philippe Tardif {Jean-Philippe Tardif Dblpeexgjdd}; Roy Anati {Roy Anati Dblpghxbaedc}; Kostas Daniilidis {Kostas Daniilidis Dblpdxkostasdaniilidis}
+Boosting descriptors condensed from video sequences for place recognition | Tat-Jun Chin {Tat-Jun Chin Dblpjfxcadg}; Hanlin Goh {Hanlin Goh Dblpjgxeafh}; Joo-Hwee Lim {Joo-Hwee Lim Dblpfgxedc}
+Visual detection of lintel-occluded doors from a single image | Zhichao Chen {Zhichao Chen Dblpbgxfbeb}; Stanley T. Birchfield {Stanley T. Birchfield Dblpbxstanbirchfield}
+Detecting and locating crosswalks using a camera phone | Volodymyr Ivanchenko {Volodymyr Ivanchenko Dblpfexfjeh}; James M. Coughlan {James M. Coughlan Dblpedxgfaf}; Huiying Shen {Huiying Shen Dblpcixccgc}

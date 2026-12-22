@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,DeepRM: Deep Recurrent Matching for 6D Pose Refinement,Alexander Avery; Andreas E. Savakis,,,rhobin2023.txt
+1,2023,paper,"KBody: Towards general, robust, and aligned monocular whole-body estimation",Nikolaos Zioulis; James F. O'Brien,,,rhobin2023.txt
+1,2023,paper,Pretrained Pixel-Aligned Reference Network for 3D Human Reconstruction,Gee-Sern Hsu; Yu-Hong Lin; Chin-Cheng Chang,,,rhobin2023.txt
+2,2024,paper,MoCap-to-Visual Domain Adaptation for Efficient Human Mesh Estimation from 2D Keypoints,Bedirhan Uguz; Ozhan Suat; Batuhan Karagöz; Emre Akbas,,,rhobin2024.txt
+2,2024,paper,V-VIPE: Variational View Invariant Pose Embedding,Mara Levy; Abhinav Shrivastava,,,rhobin2024.txt
+2,2024,paper,A Survey on 3D Egocentric Human Pose Estimation,Md Mushfiqur Azam; Kevin Desai,,,rhobin2024.txt
+3,2025,paper,CondiMen: Conditional Multi-Person Mesh Recovery,Romain Brégier; Fabien Baradel; Thomas Lucas; Salma Galaaoui; Matthieu Armando; Philippe Weinzaepfel; Grégory Rogez,,,rhobin2025.txt
+3,2025,paper,Physics-based Human Pose Estimation from a Single Moving RGB Camera,Ayce Idil Aytekin; Chuqiao Li; Diogo C. Luvizon; Rishabh Dabral; Martin R. Oswald; Marc Habermann; Christian Theobalt,,,rhobin2025.txt
+3,2025,paper,Short-term 3D Human Mesh Recovery with Virtual Markers Disentanglement,Xiyuan Kang; Yi Yuan; Xu Dong; Muhammad Awais; Lilian Tang; Josef Kittler; Zhenhua Feng,,,rhobin2025.txt
+3,2025,paper,PoseSynViT: Lightweight and Scalable Vision Transformers for Human Pose Estimation,Sonain Jamil,,,rhobin2025.txt

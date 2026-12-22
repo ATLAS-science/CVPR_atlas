@@ -1,0 +1,13 @@
+# Subjective Attributes 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_FFSS-USAD (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+FashionAI: A Hierarchical Dataset for Fashion Understanding | Xingxing Zou {Xingxing Zou Dblpceixjhbf}; Xiangheng Kong {Xiangheng Kong Dblpcfaxffch}; Waikeung Wong {Waikeung Wong Dblpbccxbfdj}; Congde Wang {Congde Wang Dblpcfaxfgdf}; Yuguang Liu {Yuguang Liu Dblpfdxcdif}; Yang Cao {Yang Cao Dblpcfxhaef}
+Ten-Million-Order Human Database for World-Wide Fashion Culture Analysis | Hirokatsu Kataoka {Hirokatsu Kataoka Dblpbcixhfcc}; Yutaka Satoh {Yutaka Satoh Dblpfhxbhgf}; Kaori Abe {Kaori Abe Dblpbiaxffag}; Munetaka Minoguchi {Munetaka Minoguchi Dblpccaxffgg}; Akio Nakamura {Akio Nakamura Dblpeexgdjg}
+Learning Personal Tastes in Choosing Fashion Outfits | Yusan Lin {Yusan Lin Dblpbgaxbfgd}; Maryam Moosaei {Maryam Moosaei Dblpbfaxfaah}; Hao Yang {Hao Yang Dblpfexeaij}
+Study on Fashion Image Retrieval Methods for Efficient Fashion Visual Search | Sanghyuk Park {Sanghyuk Park Dblpibxejdj}; Minchul Shin {Minchul Shin Dblpbbhxhhhc}; Sungho Ham {Sungho Ham Dblpcfaxffgj}; Seungkwon Choe {Seungkwon Choe Dblpcfaxfehf}; Yoohoon Kang {Yoohoon Kang Dblphbxgfjh}
+Modeling Image Composition for Visual Aesthetic Assessment | Dong Liu {Dong Liu Dblpjixbhdh}; Rohit Puri {Rohit Puri Dblpdhxggfi}; Nagendra Kamath {Nagendra Kamath Dblpcefxjcec}; Subhabrata Bhattacharya {Subhabrata Bhattacharya Dblpbhxggcc}
+Fashion-AttGAN: Attribute-Aware Fashion Editing With Multi-Objective GAN | Qing Ping {Qing Ping Dblpbgaxbfhh}; Bing Wu {Bing Wu Dblphfxbjfg}; Wanying Ding {Wanying Ding Dblpbdjxgjbc}; Jiangbo Yuan {Jiangbo Yuan Dblpbbjxbejc}
+Powering Robust Fashion Retrieval With Information Rich Feature Embeddings | Ayush Chopra {Ayush Chopra Dblpbjfxfgac}; Abhishek Sinha {Abhishek Sinha Dblpehxjbhf}; Hiresh Gupta {Hiresh Gupta Dblpcfaxffig}; Mausoom Sarkar {Mausoom Sarkar Dblpedxgcge}; Kumar Ayush {Kumar Ayush Dblpbhaxaace}; Balaji Krishnamurthy {Balaji Krishnamurthy Dblphjxbahg}
+SizeNet: Weakly Supervised Learning of Visual Size and Fit in Fashion Images | Nour Karessli {Nour Karessli Dblpbjaxhhjd}; Romain Guigourès {Romain Guigourès Dblpgaxjagb}; Reza Shirvany {Reza Shirvany Dblphbxihgc}
+A Detect-Then-Retrieve Model for Multi-Domain Fashion Item Retrieval | Michal Kucer {Michal Kucer Dblpcbixjfae}; Naila Murray {Naila Murray Dblpcfxjffi}

@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Efficient Sampling of Disparity Space for Fast And Accurate Matching,Jan Cech; Radim Sára,,,beyondmvg2007.txt
+1,2007,paper,A Quasi-Minimal Model for Paper-Like Surfaces,Mathieu Perriollat; Adrien Bartoli,,,beyondmvg2007.txt
+1,2007,paper,Multiview normal field integration using level set methods,Ju Yong Chang; Kyoung Mu Lee; Sang Uk Lee,,,beyondmvg2007.txt
+1,2007,paper,Constrained Optimization for Retinal Curvature Estimation Using an Affine Camera,Thitiporn Chanwimaluang; Guoliang Fan,,,beyondmvg2007.txt
+1,2007,paper,An MRF and Gaussian Curvature Based Shape Representation for Shape Matching,Pengdong Xiao; Nick Barnes; Tibério S. Caetano; Paulette Lieby,,,beyondmvg2007.txt
+1,2007,paper,Robust Click-Point Linking: Matching Visually Dissimilar Local Regions,Kazunori Okada; Xiaolei Huang,,,beyondmvg2007.txt
+1,2007,paper,"Opti-Acoustic Stereo Imaging, System Calibration and 3-D Reconstruction",Shahriar Negahdaripour; Hicham Sekkati; Hamed Pirsiavash,,,beyondmvg2007.txt
+1,2007,paper,Scene-space Feature Detectors,Yves Jean,,,beyondmvg2007.txt
+1,2007,paper,"Active Visual Object Reconstruction using D-, E-, and T-Optimal Next Best Views",Stefan Wenhardt; Benjamin Deutsch; Elli Angelopoulou; Heinrich Niemann,,,beyondmvg2007.txt
+1,2007,paper,Joint Priors for Variational Shape and Appearance Modeling,Jeremy D. Jackson; Anthony J. Yezzi; Stefano Soatto,,,beyondmvg2007.txt

@@ -1,0 +1,4 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Markov Chain Neural Networks,Maren Awiszus; Bodo Rosenhahn,,,vbsd2018.txt
+1,2018,paper,A Generative Model for Zero Shot Learning Using Conditional Variational Autoencoders,Ashish Mishra; M. Shiva Krishna Reddy; Anurag Mittal; Hema A. Murthy,,,vbsd2018.txt
+1,2018,paper,Endoscope Navigation and 3D Reconstruction of Oral Cavity by Visual SLAM With Mitigated Data Scarcity,Liang Qiu; Hongliang Ren,,,vbsd2018.txt

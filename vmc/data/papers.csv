@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Subject Adaptive Affection Recognition via Sparse Reconstruction,Chenyang Zhang; Yingli Tian,,,vmc2014.txt
+1,2014,paper,Robust Pose Features for Action Recognition,Hyungtae Lee; Vlad I. Morariu; Larry S. Davis,,,vmc2014.txt
+1,2014,paper,Semantic Visual Understanding of Indoor Environments: From Structures to Opportunities for Action,Grace Tsai; Collin Johnson; Benjamin Kuipers,,,vmc2014.txt
+1,2014,paper,Understanding Effects of Cognitive Load from Pupillary Responses Using Hilbert Analytic Phase,Gahangir Hossain; Mohammed Yeasin,,,vmc2014.txt
+1,2014,paper,Leveraging Cognitive Context for Object Recognition,Wallace E. Lawson; Laura M. Hiatt; J. Gregory Trafton,,,vmc2014.txt
+2,2015,paper,3D human motion capture from monocular image sequences,Bastian Wandt; Hanno Ackermann; Bodo Rosenhahn,,,vmc2015.txt
+2,2015,paper,Multinomial processing models in visual cognitive effort diagnostics,Joshua D. Elkins; Gahangir Hossain,,,vmc2015.txt
+2,2015,paper,Action classification in still images using human eye movements,Gary Ge; Kiwon Yun; Dimitris Samaras; Gregory J. Zelinsky,,,vmc2015.txt
+2,2015,paper,Semantically-enriched 3D models for common-sense knowledge,Manolis Savva; Angel X. Chang; Pat Hanrahan,,,vmc2015.txt
+3,2017,paper,What Will I Do Next? The Intention from Motion Experiment,Andrea Zunino; Jacopo Cavazza; Atesh Koul; Andrea Cavallo; Cristina Becchio; Vittorio Murino,,,vmc2017.txt
+3,2017,paper,The Role of Synchronic Causal Conditions in Visual Knowledge Learning,Seng-Beng Ho,,,vmc2017.txt
+3,2017,paper,Joint 3D Human Motion Capture and Physical Analysis from Monocular Videos,Petrissa Zell; Bastian Wandt; Bodo Rosenhahn,,,vmc2017.txt
+3,2017,paper,Attention-Based Natural Language Person Retrieval,Tao Zhou; Muhao Chen; Jie Yu; Demetri Terzopoulos,,,vmc2017.txt
+3,2017,paper,AcFR: Active Face Recognition Using Convolutional Neural Networks,Masaki Nakada; Han Wang; Demetri Terzopoulos,,,vmc2017.txt
+3,2017,paper,Automated Layout Synthesis and Visualization from Images of Interior or Exterior Spaces,Tomer Weiss; Masaki Nakada; Demetri Terzopoulos,,,vmc2017.txt
+3,2017,paper,Inferring Hidden Statuses and Actions in Video by Causal Reasoning,Amy Sue Fire; Song-Chun Zhu,,,vmc2017.txt
+4,2019,paper,Half&Half: New Tasks and Benchmarks for Studying Visual Common Sense,Ashish Singh; Hang Su; SouYoung Jin; Huaizu Jiang; Chetan Manjesh; Geng Luo; Ziwei He; Li Hong; Erik G. Learned-Miller; Rosie Cowell,,,vmc2019.txt
+4,2019,paper,Cooking With Blocks : A Recipe for Visual Reasoning on Image-Pairs,Tejas Gokhale; Shailaja Sampat; Zhiyuan Fang; Yezhou Yang; Chitta Baral,,,vmc2019.txt
+4,2019,paper,On Human-like Performance Artificial Intelligence: A Demonstration Using an Atari Game,Seng-Beng Ho; Xiwen Yang; Therese Quieta; Gangeshwar Krishnamurthy; Fiona Liausvia,,,vmc2019.txt
+4,2019,paper,Visual Similarity from Optimizing Feature and Memory On A Hypersphere,Xinlei Pan; Rudrasis Chakraborty; Stella X. Yu,,,vmc2019.txt
+4,2019,paper,Learning Generalizable Final-State Dynamics of 3D Rigid Objects,Davis Rempe; Srinath Sridhar; He Wang; Leonidas J. Guibas,,,vmc2019.txt
+4,2019,paper,Learning Feature Representations for Look-Alike Images,Ayça Takmaz; Thomas Probst; Danda Pani Paudel; Luc Van Gool,,,vmc2019.txt
+4,2019,paper,Driving Scene Retrieval by Example from Large-Scale Data,Sascha Hornauer; Baladitya Yellapragada; Arian Ranjbar; Stella X. Yu,,,vmc2019.txt

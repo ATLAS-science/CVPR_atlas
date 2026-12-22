@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Fast scale invariant feature detection and matching on programmable graphics hardware,Nico Cornelis; Luc Van Gool,,,cvgpu2008.txt
+1,2008,paper,Canny edge detection on NVIDIA CUDA,Yuancheng Luo; Ramani Duraiswami,,,cvgpu2008.txt
+1,2008,paper,Fast gain-adaptive KLT tracking on the GPU,Christopher Zach; David Gallup; Jan-Michael Frahm,,,cvgpu2008.txt
+1,2008,paper,Realtime phase-based optical flow on the GPU,Karl Pauwels; Marc M. Van Hulle,,,cvgpu2008.txt
+1,2008,paper,Visual cortex on the GPU: Biologically inspired classifier and feature descriptor for rapid recognition,Kris Woodbeck; Gerhard Roth; Huiqiong Chen,,,cvgpu2008.txt
+1,2008,paper,Stereo depth with a Unified Architecture GPU,Joel Gibson; Oge Marques,,,cvgpu2008.txt
+1,2008,paper,Hardware-based camera calibration and 3D modelling under circular motion,Bo Shu; Xianjie Qiu; Zhaoqi Wang,,,cvgpu2008.txt
+1,2008,paper,Implementation of Advanced Encryption Standard for encryption and decryption of images and text on a GPU,Manoj Seshadrinathan; Kelly L. Dempski,,,cvgpu2008.txt
+1,2008,paper,CUDA cuts: Fast graph cuts on the GPU,Vibhav Vineet; P. J. Narayanan,,,cvgpu2008.txt
+1,2008,paper,A GPU-based implementation of motion detection from a moving platform,Qian Yu; Gérard G. Medioni,,,cvgpu2008.txt
+1,2008,paper,Efficient scan-window based object detection using GPGPU,Li Zhang; Ramakant Nevatia,,,cvgpu2008.txt
+1,2008,paper,Efficient visual hull computation for real-time 3D reconstruction using CUDA,Alexander Ladikos; Selim Benhimane; Nassir Navab,,,cvgpu2008.txt
+1,2008,paper,Fast and exact solution of Total Variation models on the GPU,Thomas Pock; Markus Unger; Daniel Cremers; Horst Bischof,,,cvgpu2008.txt
+1,2008,paper,Fast k nearest neighbor search using GPU,Vincent Garcia; Eric Debreuve; Michel Barlaud,,,cvgpu2008.txt
+1,2008,paper,Mutual information computation and maximization using GPU,Yuping Lin; Gérard G. Medioni,,,cvgpu2008.txt

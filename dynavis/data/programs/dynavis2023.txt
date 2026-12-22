@@ -1,0 +1,8 @@
+# DynaVis 2023, held with CVPR 2023
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2023_workshops/DynaVis (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+CAMM: Building Category-Agnostic and Animatable 3D Models from Monocular Videos | Tianshu Kuai {Tianshu Kuai Dblpdbfxjacc}; Akash Karthikeyan {Akash Karthikeyan Dblpdeexgcce}; Yash Kant {Yash Kant Dblpcdexiggh}; Ashkan Mirzaei {Ashkan Mirzaei Dblpdcdxiefh}; Igor Gilitschenski {Igor Gilitschenski Dblpbcjxbcib}
+Unbiased 4D: Monocular 4D Reconstruction with a Neural Deformation Model | Erik C. M. Johnson {Erik C. M. Johnson Dblpdccxgaae}; Marc Habermann {Marc Habermann Dblpcchxchee}; Soshi Shimada {Soshi Shimada Dblpcbhxcjif}; Vladislav Golyanik {Vladislav Golyanik Dblpbiaxgedi}; Christian Theobalt {Christian Theobalt Dblpffxddeg}
+Robust Monocular 3D Human Motion with Lasso-Based Differential Kinematics | Abed Malti {Abed Malti Dblpddxidgf}
+CAT-NeRF: Constancy-Aware Tx2Former for Dynamic Body Modeling | Haidong Zhu {Haidong Zhu Dblpajxbjfb}; Zhaoheng Zheng {Zhaoheng Zheng Dblpchhxjige}; Wanrong Zheng {Wanrong Zheng Dblpceaxeeai}; Ram Nevatia {Ram Nevatia Dblpnxramakantnevatia}

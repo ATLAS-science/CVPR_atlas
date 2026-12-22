@@ -1,0 +1,8 @@
+# UG2+ 2020, held with CVPR 2020
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2020_workshops/CVPR2020_w51 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Focus Longer to See Better: Recursively Refined Attention for Fine-Grained Image Classification | Prateek Shroff {Prateek Shroff Dblpcggxbchj}; Tianlong Chen {Tianlong Chen Dblpgixbafhfyb}; Yunchao Wei {Yunchao Wei Dblpbbixfdje}; Zhangyang Wang {Zhangyang Wang Dblpbbjxeacg}
+Color-Constrained Dehazing Model | Shengdong Zhang {Shengdong Zhang Dblpdixiacg}; Yue Wu {Yue Wu Dblpebxfjhj}; Yuanjie Zhao {Yuanjie Zhao Dblpbcbxjfaj}; Zuomin Cheng {Zuomin Cheng Dblpchbxhgdf}; Wenqi Ren {Wenqi Ren Dblpbcgxdeca}
+VDFlow: Joint Learning for Optical Flow and Video Deblurring | Yanyang Yan {Yanyang Yan Dblpcaixecag}; Qingbo Wu {Qingbo Wu Dblpahxiaahyc}; Bo Xu {Bo Xu Dblpcgxbbje}; Jingang Zhang {Jingang Zhang Dblpcdexbibc}; Wenqi Ren {Wenqi Ren Dblpbcgxdeca}
+A Point Light Source Interference Removal Method for Image Dehazing | Yanyang Yan {Yanyang Yan Dblpcaixecag}; Shengdong Zhang {Shengdong Zhang Dblpdixiacg}; Mingye Ju {Mingye Ju Dblpcacxgfdi}; Wenqi Ren {Wenqi Ren Dblpbcgxdeca}; Rui Wang {Rui Wang Dblpagxccjdydc}; Yuanfang Guo {Yuanfang Guo Dblphixifef}

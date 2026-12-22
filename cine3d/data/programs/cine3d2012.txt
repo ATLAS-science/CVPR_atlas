@@ -1,0 +1,11 @@
+# 3DCINE 2012, held with CVPR 2012
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Keystone correction for stereoscopic cinematography | Feng Liu {Feng Liu Dblphhxbdbiybf}; Yuzhen Niu {Yuzhen Niu Dblpcixheec}; Hailin Jin {Hailin Jin Dblphixbac}
+Perceptual based stereoscopic content analysis using salient information, dense disparity maps, and modified random walk framework | Wei-Jia Huang {Wei-Jia Huang Dblpecxffjd}; An-Chun Luo {An-Chun Luo Dblpbbhxicab}; Wen-Chao Chen {Wen-Chao Chen Dblpihxijjb}; Wei-Hao Huang {Wei-Hao Huang Dblpbjxidbj}
+2D-to-3D image conversion by learning depth from examples | Janusz Konrad {Janusz Konrad Dblpbhxcdib}; Meng Wang {Meng Wang Dblpjdxghgf}; Prakash Ishwar {Prakash Ishwar Dblpgbxfgdh}
+The measurement of eyestrain caused from diverse binocular disparities, viewing time and display sizes in watching stereoscopic 3D content | Sang-Hyun Cho {Sang-Hyun Cho Dblpiixfjei}; Hang-Bong Kang {Hang-Bong Kang Dblpgexbfah}
+Calibration for high-definition camera rigs with marker chessboard | Jianhui Chen {Jianhui Chen Dblpigxghaj}; Karim Benzeroual {Karim Benzeroual Dblpeexgejd}; Robert S. Allison {Robert S. Allison Dblpbixcic}
+Capture considerations for multiview panoramic cameras | Harlyn Baker {Harlyn Baker Dblpdaxdaca}; Gregorij Kurillo {Gregorij Kurillo Dblpfjxeahj}; Zeyu Li {Zeyu Li Dblpcfxcihyc}; Quang-Tuan Luong {Quang-Tuan Luong Dblpfdxchef}; Constantin Papadas {Constantin Papadas Dblpigxdaii}
+3D display size matters: Compensating for the perceptual effects of S3D display scaling | Karim Benzeroual {Karim Benzeroual Dblpeexgejd}; Robert S. Allison {Robert S. Allison Dblpbixcic}; Laurie M. Wilcox {Laurie M. Wilcox Dblpiaxffgh}

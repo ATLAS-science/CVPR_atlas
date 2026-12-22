@@ -1,0 +1,12 @@
+# EarthVision 2019, held with CVPR 2019
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2019_workshops/CVPR2019_EarthVision (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+When a Few Clicks Make All the Difference: Improving Weakly-Supervised Wildlife Detection in UAV Images | Benjamin Kellenberger {Benjamin Kellenberger Dblpcbbxcagc}; Diego Marcos {Diego Marcos Dblpbhbxafbi}; Devis Tuia {Devis Tuia Dblpjjxgag}
+Intrinsic Scene Properties From Hyperspectral Images and LiDAR | Xudong Jin {Xudong Jin Dblpcadxhdhc}; Yanfeng Gu {Yanfeng Gu Dblpeixgcae}
+The Effects of Super-Resolution on Object Detection Performance in Satellite Imagery | Jacob Shermeyer {Jacob Shermeyer Dblpccdxedff}; Adam Van Etten {Adam Van Etten Dblpccaxecia}
+Large-Scale DTM Generation From Satellite Data | Liuyun Duan {Liuyun Duan Dblpbedxcaac}; Mathieu Desbrun {Mathieu Desbrun Dblpjdxbjje}; Anne Giraud {Anne Giraud Dblpcfaxfefc}; Frederic Trastour {Frederic Trastour Dblpcfaxfgac}; Lionel Laurore {Lionel Laurore Dblpcfaxfgbd}
+Urban Semantic 3D Reconstruction From Multiview Satellite Imagery | Matthew J. Leotta {Matthew J. Leotta Dblpdhxccib}; Chengjiang Long {Chengjiang Long Dblpbaxegbh}; Bastien Jacquet {Bastien Jacquet Dblpbdfxeiif}; Matthieu Zins {Matthieu Zins Dblpcfaxfgij}; Dan Lipsa {Dan Lipsa Dblpbcaxeiha}; Jie Shan {Jie Shan Dblpddxejha}; Bo Xu {Bo Xu Dblpcgxbbjeyd}; Zhixin Li {Zhixin Li Dblpicxheagye}; Xu Zhang {Xu Zhang Dblpjixfggaycc}; Shih-Fu Chang {Shih-Fu Chang Dblpcxshihfuchang}; Matthew Purri {Matthew Purri Dblpcdjxffjg}; Jia Xue {Jia Xue Dblpifxgeci}; Kristin J. Dana {Kristin J. Dana Dblpdgxegdg}
+Guided Anisotropic Diffusion and Iterative Learning for Weakly Supervised Change Detection | Rodrigo Caye Daudt {Rodrigo Caye Daudt Dblpccgxcfch}; Bertrand Le Saux {Bertrand Le Saux Dblpegxeabj}; Alexandre Boulch {Alexandre Boulch Dblpehxjdgi}; Yann Gousseau {Yann Gousseau Dblpgfxgffg}
+Late or Earlier Information Fusion From Depth and Spectral Data? Large-Scale Digital Surface Model Refinement by Hybrid-CGAN | Ksenia Bittner {Ksenia Bittner Dblpccjxfibf}; Peter Reinartz {Peter Reinartz Dblpffxfab}; Marco Körner {Marco Körner Dblphixbbcgb}
+Weakly Supervised Fusion of Multiple Overhead Images | Muhammad Usman Rafique {Muhammad Usman Rafique Dblpddxjiae}; Hunter Blanton {Hunter Blanton Dblpcedxfhbe}; Nathan Jacobs {Nathan Jacobs Dblpicxdbea}

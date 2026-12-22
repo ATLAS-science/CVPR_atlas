@@ -1,0 +1,5 @@
+# SINT4CH 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/SINT4CH (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Bag of Bags: Adaptive Visual Vocabularies for Genizah Join Image Retrieval | Sharva Gogawale {Sharva Gogawale Dblpdjaxehii}; Gal Grudka {Gal Grudka Dblpedfxajae}; Daria Vasyutinsky-Shapira {Daria Vasyutinsky-Shapira Dblpchixbddb}; Omer Ventura {Omer Ventura Dblpedfxajie}; Berat Kurar-Barakat {Berat Kurar-Barakat Dblpccbxijgb}; Nachum Dershowitz {Nachum Dershowitz Dblpdxnachumdershowitz}
+Documentation Infrastructure and Ethical Challenges in Spatial AI for Cultural Heritage | Shuyi Yin {Shuyi Yin Dblpchixcbha}

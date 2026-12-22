@@ -1,0 +1,28 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:bharath-hariharan-dblpafxiebc, dblp: "05/8412"}
+  - {id: name:chao-wang-dblpbiixhhfjyii, dblp: "188/7759-88"}
+  - {id: name:charless-c-fowlkes-dblpjaxebfh, dblp: "90/4157"}
+  - {id: name:daeyun-shin-dblpbgjxeibc, dblp: "169/4812"}
+  - {id: name:erik-b-sudderth-dblpccxdjcd, dblp: "22/3923"}
+  - {id: name:guandao-yang-dblpcajxjgce, dblp: "209/9624"}
+  - {id: name:jan-michael-frahm-dblpbjxgabb, dblp: "19/6011"}
+  - {id: name:kristen-grauman-dblpfhxeffd, dblp: "57/4553"}
+  - {id: name:marc-eder-dblpcebxfiic, dblp: "241/5882"}
+  - {id: name:roberto-manduchi-dblpmxrobertomanduchi, dblp: "m/RobertoManduchi"}
+  - {id: name:seongdo-kim-dblpcixcdciyb, dblp: "28/2328-1"}
+  - {id: name:serge-j-belongie-dblpbxsjbelongie, dblp: "b/SJBelongie"}
+  - {id: name:xiaohu-guo-dblpgixfdjg, dblp: "68/5396"}
+  - {id: name:yin-cui-dblpehxiacd, dblp: "47/8023"}
+  - {id: name:yu-chuan-su-dblpfdxgcjj, dblp: "53/6299"}
+  - {id: name:zhile-ren-dblpbdfxejdh, dblp: "135/4937"}

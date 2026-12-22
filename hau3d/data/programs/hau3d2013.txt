@@ -1,0 +1,18 @@
+# HAU3D 2013, held with CVPR 2013
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2013_workshops/CVPR2013_W12 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Joint Angles Similarities and HOG2 for Action Recognition | Eshed Ohn-Bar {Eshed Ohn-Bar Dblpbcbxadaf}; Mohan M. Trivedi {Mohan M. Trivedi Dblptxmohanmtrivedi}
+Bio-inspired Dynamic 3D Discriminative Skeletal Features for Human Action Recognition | Rizwan Chaudhry {Rizwan Chaudhry Dblpgaxhgfj}; Ferda Ofli {Ferda Ofli Dblpbbxcfde}; Gregorij Kurillo {Gregorij Kurillo Dblpfjxeahj}; Ruzena Bajcsy {Ruzena Bajcsy Dblpbxruzenabajcsy}; René Vidal {René Vidal Dblpvxrenevidal}
+Recognizing Actions from Depth Cameras as Weakly Aligned Multi-part Bag-of-Poses | Lorenzo Seidenari {Lorenzo Seidenari Dblpgdxibai}; Vincenzo Varano {Vincenzo Varano Dblpbddxjjhe}; Stefano Berretti {Stefano Berretti Dblpebxfgb}; Alberto Del Bimbo {Alberto Del Bimbo Dblpbxalbertodelbimbo}; Pietro Pala {Pietro Pala Dblpfjxccaj}
+Fusing Spatiotemporal Features and Joints for 3D Action Recognition | Yu Zhu {Yu Zhu Dblpdixfcghyg}; Wenbin Chen {Wenbin Chen Dblpcxwenbinchenb}; Guodong Guo {Guodong Guo Dblpjcxefca}
+Grassmannian Sparse Representations and Motion Depth Surfaces for 3D Action Recognition | Sherif Azary {Sherif Azary Dblpiexihdi}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}
+Edge Enhanced Depth Motion Map for Dynamic Hand Gesture Recognition | Chenyang Zhang {Chenyang Zhang Dblpagxifabyb}; Yingli Tian {Yingli Tian Dblpfexicfa}
+Similarity Measure between Two Gestures Using Triplets | RaviKiran Krishnan {RaviKiran Krishnan Dblpaaxigbf}; Sudeep Sarkar {Sudeep Sarkar Dblphcxdeha}
+Attractor-Shape for Dynamical Analysis of Human Movement: Applications in Stroke Rehabilitation and Action Recognition | Vinay Venkataraman {Vinay Venkataraman Dblpbebxbdad}; Pavan K. Turaga {Pavan K. Turaga Dblpiaxbgic}; Nicole Lehrer {Nicole Lehrer Dblpgcxigjd}; Michael Baran {Michael Baran Dblphbxigjc}; Thanassis Rikakis {Thanassis Rikakis Dblpddxfigi}; Steven L. Wolf {Steven L. Wolf Dblpfdxbajjf}
+Home Monitoring Musculo-skeletal Disorders with a Single 3D Sensor | Ruizhe Wang {Ruizhe Wang Dblpbccxihbfyc}; Gérard G. Medioni {Gérard G. Medioni Dblpacxdabg}; Carolee J. Winstein {Carolee J. Winstein Dblpcixgaib}; Cesar Blanco {Cesar Blanco Dblpbebxbcja}
+Reliable Human Detection and Tracking in Top-View Depth Images | Michael Rauter {Michael Rauter Dblpbbhxicgc}
+A Novel Human Detection Approach Based on Depth Map via Kinect | Yujie Shen {Yujie Shen Dblpedxbaffg}; Zhonghua Hao {Zhonghua Hao Dblpgjxieda}; Pengfei Wang {Pengfei Wang Dblpjaxegjd}; Shiwei Ma {Shiwei Ma Dblpijxdegj}; Wanquan Liu {Wanquan Liu Dblpfdxehbc}
+Part Segmentation of Visual Hull for 3D Human Pose Estimation | Atul Kanaujia {Atul Kanaujia Dblpdixcgii}; Nicholas Kittens {Nicholas Kittens Dblpbebxbchj}; Narayanan Ramanathan {Narayanan Ramanathan Dblpahxegah}
+Content Based 3D Human Document Retrieval Using Latent Semantic Mapping | Yohan Jin {Yohan Jin Dblpdcxcfdb}; Balakrishnan Prabhakaran {Balakrishnan Prabhakaran Dblppxbprabhakaran}
+A Compensation Method of Motion Features with Regression for Deficient Depth Image | Ryo Yumiba {Ryo Yumiba Dblpjjxfbcc}; Yoshiki Agata {Yoshiki Agata Dblpbebxbdbh}; Hironobu Fujiyoshi {Hironobu Fujiyoshi Dblphjxcdae}

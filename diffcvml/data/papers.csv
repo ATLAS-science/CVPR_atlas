@@ -1,0 +1,62 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,The Assignment Manifold: A Smooth Model for Image Labeling,Freddie Åström; Stefania Petra; Bernhard Schmitzer; Christoph Schnörr,,,diffcvml2016.txt
+1,2016,paper,A Statistical Framework for Elastic Shape Analysis of Spatio-Temporal Evolutions of Planar Closed Curves,Chafik Samir; Sebastian Kurtek; Justin D. Strait; Shantanu H. Joshi,,,diffcvml2016.txt
+1,2016,paper,Testing Stationarity of Brain Functional Connectivity Using Change-Point Detection in fMRI Data,Mengyu Dai; Zhengwu Zhang; Anuj Srivastava,,,diffcvml2016.txt
+1,2016,paper,Partial Matchings and Growth Mapped Evolutions in Shape Spaces,Irene Kaltenmark; Alain Trouvé,,,diffcvml2016.txt
+1,2016,paper,Human Object Interaction Recognition Using Rate-Invariant Shape Analysis of Inter Joint Distances Trajectories,Meng Meng; Hassen Drira; Mohamed Daoudi; Jacques Boonaert,,,diffcvml2016.txt
+1,2016,paper,Riemannian Geometric Approaches for Measuring Movement Quality,Anirudh Som; Rushil Anirudh; Qiao Wang; Pavan K. Turaga,,,diffcvml2016.txt
+1,2016,paper,Differential Geometry Boosts Convolutional Neural Networks for Object Detection,Chu Wang; Kaleem Siddiqi,,,diffcvml2016.txt
+1,2016,paper,On Time-Series Topological Data Analysis: New Data and Opportunities,Lee M. Seversky; Shelby Davis; Matthew Berger,,,diffcvml2016.txt
+1,2016,paper,A Riemannian Framework for Statistical Analysis of Topological Persistence Diagrams,Rushil Anirudh; Vinay Venkataraman; Karthikeyan Natesan Ramamurthy; Pavan K. Turaga,,,diffcvml2016.txt
+1,2016,paper,A Survey on Rotation Optimization in Structure from Motion,Roberto Tron; Xiaowei Zhou; Kostas Daniilidis,,,diffcvml2016.txt
+1,2016,paper,Bayesian Model-Based Automatic Landmark Detection for Planar Curves,Justin D. Strait; Sebastian Kurtek,,,diffcvml2016.txt
+1,2016,paper,Consensus-Based Image Segmentation via Topological Persistence,Qian Ge; Edgar J. Lobaton,,,diffcvml2016.txt
+1,2016,paper,Robust Domain Adaptation on the L1-Grassmannian Manifold,Sriram Kumar; Andreas E. Savakis,,,diffcvml2016.txt
+1,2016,paper,Fast Dynamic Programming for Elastic Registration of Curves,Javier Bernal; Günay Dogan; Charles R. Hagwood,,,diffcvml2016.txt
+2,2017,paper,The Square Root Velocity Framework for Curves in a Homogeneous Space,Zhe Su; Eric Klassen; Martin Bauer,,,diffcvml2017.txt
+2,2017,paper,Poisson Disk Sampling on the Grassmannnian: Applications in Subspace Optimization,Rushil Anirudh; Bhavya Kailkhura; Jayaraman J. Thiagarajan; Peer-Timo Bremer,,,diffcvml2017.txt
+2,2017,paper,Riemannian Variance Filtering: An Independent Filtering Scheme for Statistical Tests on Manifold-Valued Data,Ligang Zheng; Hyunwoo J. Kim; Nagesh Adluru; Michael A. Newton; Vikas Singh,,,diffcvml2017.txt
+2,2017,paper,Measuring Glide-Reflection Symmetry in Human Movements Using Elastic Shape Analysis,Qiao Wang; Chaitanya Potaraju; Pavan K. Turaga,,,diffcvml2017.txt
+2,2017,paper,Learning Shape Trends: Parameter Estimation in Diffusions on Shape Manifolds,Valentina Staneva; Laurent Younes,,,diffcvml2017.txt
+2,2017,paper,A Riemannian Framework for Linear and Quadratic Discriminant Analysis on the Tangent Space of Shapes,Susovan Pal; Roger P. Woods; Suchit Panjiyar; Elizabeth R. Sowell; Katherine L. Narr; Shantanu H. Joshi,,,diffcvml2017.txt
+2,2017,paper,Signal Classification in Quotient Spaces via Globally Optimal Variational Calculus,Gregory S. Chirikjian,,,diffcvml2017.txt
+2,2017,paper,Manifold Guided Label Transfer for Deep Domain Adaptation,Breton L. Minnehan; Andreas E. Savakis,,,diffcvml2017.txt
+3,2018,paper,The Riemannian Geometry of Deep Generative Models,Hang Shao; Abhishek Kumar; P. Thomas Fletcher,,,diffcvml2018.txt
+3,2018,paper,Elastic Handling of Predictor Phase in Functional Regression Models,Kyungmin Ahn; J. Derek Tucker; Wei Wu; Anuj Srivastava,,,diffcvml2018.txt
+3,2018,paper,Geodesic Discriminant Analysis for Manifold-Valued Data,Maxime Louis; Benjamin Charlier; Stanley Durrleman,,,diffcvml2018.txt
+3,2018,paper,A Mixture Model for Aggregation of Multiple Pre-Trained Weak Classifiers,Rudrasis Chakraborty; Chun-Hao Yang; Baba C. Vemuri,,,diffcvml2018.txt
+3,2018,paper,Temporal Alignment Improves Feature Quality: An Experiment on Activity Recognition With Accelerometer Data,Hongjun Choi; Qiao Wang; Meynard John Toledo; Pavan K. Turaga; Matthew P. Buman; Anuj Srivastava,,,diffcvml2018.txt
+3,2018,paper,Locally-Weighted Elastic Comparison of Planar Shapes,Justin D. Strait; Sebastian Kurtek; Steven N. MacEachern,,,diffcvml2018.txt
+3,2018,paper,Covariance Pooling for Facial Expression Recognition,Dinesh Acharya; Zhiwu Huang; Danda Pani Paudel; Luc Van Gool,,,diffcvml2018.txt
+3,2018,paper,Image Segmentation by Deep Learning of Disjunctive Normal Shape Model Shape Representation,Mehran Javanmardi; Ricardo Bigolin Lanfredi; Müjdat Çetin; Tolga Tasdizen,,,diffcvml2018.txt
+3,2018,paper,Predicting Dynamical Evolution of Human Activities From a Single Image,Suhas Lohit; Ankan Bansal; Nitesh Shroff; Jaishanker K. Pillai; Pavan K. Turaga; Rama Chellappa,,,diffcvml2018.txt
+3,2018,paper,Covariance Matrices Encoding Based on the Log-Euclidean and Affine Invariant Riemannian Metrics,Ioana Ilea; Lionel Bombrun; Salem Said; Yannick Berthoumieu,,,diffcvml2018.txt
+3,2018,paper,Principal Curvature Guided Surface Geometry Aware Global Shape Representation,Somenath Das; Suchendra M. Bhandarkar,,,diffcvml2018.txt
+4,2020,paper,"Representations, Metrics and Statistics for Shape Analysis of Elastic Graphs",Xiaoyang Guo; Anuj Srivastava,,,diffcvml2020.txt
+4,2020,paper,PI-Net: A Deep Learning Approach to Extract Topological Persistence Images,Anirudh Som; Hongjun Choi; Karthikeyan Natesan Ramamurthy; Matthew P. Buman; Pavan K. Turaga,,,diffcvml2020.txt
+4,2020,paper,Hierarchical Image Classification using Entailment Cone Embeddings,Ankit Dhall; Anastasia Makarova; Octavian Ganea; Dario Pavllo; Michael Greeff; Andreas Krause,,,diffcvml2020.txt
+4,2020,paper,AMC-Loss: Angular Margin Contrastive Loss for Improved Explainability in Image Classification,Hongjun Choi; Anirudh Som; Pavan K. Turaga,,,diffcvml2020.txt
+4,2020,paper,Smooth Summaries of Persistence Diagrams and Texture Classification,Yu-Min Chung; Michael Hull; Austin Lawson,,,diffcvml2020.txt
+4,2020,paper,Gromov-Wasserstein Averaging in a Riemannian Framework,Samir Chowdhury; Tom Needham,,,diffcvml2020.txt
+4,2020,paper,The Weighted Euler Curve Transform for Shape and Image Analysis,Qitong Jiang; Sebastian Kurtek; Tom Needham,,,diffcvml2020.txt
+4,2020,paper,An Interface between Grassmann manifolds and vector spaces,Lincon Sales de Souza; Naoya Sogi; Bernardo B. Gatto; Takumi Kobayashi; Kazuhiro Fukui,,,diffcvml2020.txt
+4,2020,paper,Simplifying Transformations for a Family of Elastic Metrics on the Space of Surfaces,Zhe Su; Martin Bauer; Eric Klassen; Kyle A. Gallivan,,,diffcvml2020.txt
+4,2020,paper,Metric Learning with A-based Scalar Product for Image-set Recognition,Naoya Sogi; Lincon Sales de Souza; Bernardo B. Gatto; Kazuhiro Fukui,,,diffcvml2020.txt
+4,2020,paper,A Geometric ConvNet on 3D Shape Manifold for Gait Recognition,Nadia Hosni; Boulbaba Ben Amor,,,diffcvml2020.txt
+4,2020,paper,A generic unfolding algorithm for manifolds estimated by local linear approximations,Jonas Nordhaug Myhre; Matineh Shaker; Mustafa Devrim Kaba; Robert Jenssen; Deniz Erdogmus,,,diffcvml2020.txt
+4,2020,paper,Persistent Homology-based Projection Pursuit,Oleg Kachan,,,diffcvml2020.txt
+4,2020,paper,Curvature: A signature for Action Recognition in Video Sequences,He Chen; Gregory S. Chirikjian,,,diffcvml2020.txt
+4,2020,paper,Coarse-to-Fine Hamiltonian Dynamics of Hierarchical Flows in Computational Anatomy,Michael I. Miller; Daniel Jacob Tward; Alain Trouvé,,,diffcvml2020.txt
+4,2020,paper,Infinitesimal Drift Diffeomorphometry Models for Population Shape Analysis,Brian C. Lee; Daniel Jacob Tward; Zhiyi Hu; Alain Trouvé; Michael I. Miller,,,diffcvml2020.txt
+4,2020,paper,Deep Low-Rank Subspace Clustering,Mohsen Kheirandishfard; Fariba Zohrizadeh; Farhad Kamangar,,,diffcvml2020.txt
+4,2020,paper,Deep Learning of Warping Functions for Shape Analysis,Elvis Nunez; Shantanu H. Joshi,,,diffcvml2020.txt
+5,2021,paper,A Sheaf and Topology Approach to Detecting Local Merging Relations in Digital Images,Chuan-Shen Hu; Yu-Min Chung,,,diffcvml2021.txt
+5,2021,paper,Uniting Stereo and Depth-From-Defocus: A Thin Lens-Based Variational Framework for Multiview Reconstruction,Robert D. Friedlander; Huizong Yang; Anthony J. Yezzi,,,diffcvml2021.txt
+5,2021,paper,Learning Low Bending and Low Distortion Manifold Embeddings,Juliane Braunsmann; Marko Rajkovic; Martin Rumpf; Benedikt Wirth,,,diffcvml2021.txt
+5,2021,paper,Supervised Deep Learning of Elastic SRV Distances on the Shape Space of Curves,Emmanuel Hartman; Yashil Sukurdeep; Nicolas Charon; Eric Klassen; Martin Bauer,,,diffcvml2021.txt
+5,2021,paper,Geometric Empirical Bayesian Model for Classification of Functional Data Under Diverse Sampling Regimes,James Matuk; Karthik Bharath; Oksana A. Chkrebtii; Sebastian Kurtek,,,diffcvml2021.txt
+5,2021,paper,Deep Spherical Manifold Gaussian Kernel for Unsupervised Domain Adaptation,Youshan Zhang; Brian D. Davison,,,diffcvml2021.txt
+5,2021,paper,GILDA++: Grassmann Incremental Linear Discriminant Analysis,Navya Nagananda; Andreas E. Savakis,,,diffcvml2021.txt
+5,2021,paper,SrvfRegNet: Elastic Function Registration Using Deep Neural Networks,Chao Chen; Anuj Srivastava,,,diffcvml2021.txt
+5,2021,paper,Multi Scale Diffeomorphic Metric Mapping of Spatial Transcriptomics Datasets,Michael I. Miller; Jean Fan; Daniel Jacob Tward,,,diffcvml2021.txt
+5,2021,paper,SrvfNet: A Generative Network for Unsupervised Multiple Diffeomorphic Functional Alignment,Elvis Nunez; Andrew Lizarraga; Shantanu H. Joshi,,,diffcvml2021.txt

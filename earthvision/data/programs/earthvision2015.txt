@@ -1,0 +1,15 @@
+# EarthVision 2015, held with CVPR 2015
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2015_workshops/CVPR2015_W13 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Semantic segmentation of urban scenes by learning local class interactions | Michele Volpi {Michele Volpi Dblpcjxijji}; Vittorio Ferrari {Vittorio Ferrari Dblpbgxdgai}
+Active learning approach to detecting standing dead trees from ALS point clouds combined with aerial infrared imagery | Przemyslaw Polewski {Przemyslaw Polewski Dblpbgjxjbbj}; Wei Yao {Wei Yao Dblphcxeagfyi}; Marco Heurich {Marco Heurich Dblpghxbadhb}; Peter Krzystek {Peter Krzystek Dblpjdxbacha}; Uwe Stilla {Uwe Stilla Dblpsxuwestilla}
+Universality of wavelet-based non-homogeneous hidden Markov chain model features for hyperspectral signatures | Siwei Feng {Siwei Feng Dblpbfixjefd}; Marco F. Duarte {Marco F. Duarte Dblpbfhxiajf}; Mario Parente {Mario Parente Dblpdjxjigg}
+A semi-supervised approach for ice-water classification using dual-polarization SAR satellite imagery | Fan Li {Fan Li Dblphdxcdhyf}; David A. Clausi {David A. Clausi Dblpcxdaclausi}; Lei Wang {Lei Wang Dblpwxleiwangdi}; Linlin Xu {Linlin Xu Dblpbbhxefhb}
+Effective semantic pixel labelling with convolutional networks and Conditional Random Fields | Sakrapee Paisitkriangkrai {Sakrapee Paisitkriangkrai Dblpjexgbhc}; Jamie Sherrah {Jamie Sherrah Dblpaixdcaa}; Pranam Janney {Pranam Janney Dblpdbxbcjj}; Anton van den Hengel {Anton van den Hengel Dblpvxantonvandenhengel}
+Do deep features generalize from everyday objects to remote sensing and aerial scenes domains? | Otávio Augusto Bizetto Penatti {Otávio Augusto Bizetto Penatti Dblpfdxffej}; Keiller Nogueira {Keiller Nogueira Dblpbfcxgdfh}; Jefersson Alex dos Santos {Jefersson Alex dos Santos Dblpfdxjaa}
+Matching Persistent Scatterers to optical oblique images | Lukas Schack {Lukas Schack Dblpbcbxgeac}; Uwe Soergel {Uwe Soergel Dblpajxchhe}
+Simultaneous registration and change detection in multitemporal, very high resolution remote sensing data | Maria Vakalopoulou {Maria Vakalopoulou Dblpbgjxjbai}; Konstantinos Karantzalos {Konstantinos Karantzalos Dblpfaxcggb}; Nikos Komodakis {Nikos Komodakis Dblpafxdhic}; Nikos Paragios {Nikos Paragios Dblppxnikosparagios}
+On the location dependence of convolutional neural network features | Scott Workman {Scott Workman Dblpbdfxejca}; Nathan Jacobs {Nathan Jacobs Dblpicxdbea}
+Oil spill candidate detection from SAR imagery using a thresholding-guided stochastic fully-connected conditional random field model | Linlin Xu {Linlin Xu Dblpbbhxefhb}; Mohammad Javad Shafiee {Mohammad Javad Shafiee Dblpdbxiiec}; Alexander Wong {Alexander Wong Dblpfcxeeab}; Fan Li {Fan Li Dblphdxcdhyf}; Lei Wang {Lei Wang Dblpwxleiwangdi}; David A. Clausi {David A. Clausi Dblpcxdaclausi}
+Detection of incomplete enclosures of rectangular shape in remotely sensed images | Igor Zingman {Igor Zingman Dblpjaxcehi}; Dietmar Saupe {Dietmar Saupe Dblpeaxdhe}; Karsten Lambers {Karsten Lambers Dblpbcbxgjee}

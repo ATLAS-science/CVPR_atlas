@@ -1,0 +1,200 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+pbvs	PBVS (OTCBVS)	IEEE Workshop on Perception Beyond the Visible Spectrum (Object Tracking and Classification in and Beyond the Visible Spectrum, OTCBVS, until 2012)	seeing with other light than the eye does: infrared, thermal and radar cameras
+biometrics	Biometrics	IEEE Computer Society Workshop on Biometrics	recognizing a person by the face, fingerprint, iris, walk or voice
+lcvpr	LCVPR	Workshop on Learning in Computer Vision and Pattern Recognition	machine learning for computer vision
+eventvideo	Event Mining	IEEE Workshop on Event Mining: Detection and Recognition of Events in Video	finding events (a goal, a fall, a meeting) in video
+acva	ACVA	IEEE Workshop on Applications of Computer Vision in Archaeology	computer vision for archaeology: joining broken pots, measuring old buildings
+cvnano	CV for the Nano-Scale	IEEE Workshop on Computer Vision for the Nano-Scale	images of very small things from electron microscopes
+diar	DIAR	IEEE Workshop on Document Image Analysis and Retrieval	reading and searching scanned documents
+sacv	SACV	IEEE Workshop on Statistical Analysis in Computer Vision	statistics in computer vision
+womot	WOMOT	IEEE Workshop on Multi-Object Tracking	following many moving objects at once
+anm	ANM	IEEE Workshop on Articulated and Nonrigid Motion	the motion of bodies with joints and of soft objects
+rt3d	Real-Time 3-D Sensors	IEEE Workshop on Real-Time 3-D Sensors and Their Use	sensors that measure distance to every point at once, in real time
+fpiv	FPIV	IEEE Workshop on Face Processing in Video	faces in video
+ivr	IVR	IEEE Workshop on Image and Video Registration	laying several pictures of one scene exactly over each other
+gmbv	GMBV	IEEE Workshop on Generative-Model Based Vision	vision by models that can draw the picture themselves
+mviv	MVIV	IEEE Workshop on Machine Vision for Intelligent Vehicles	cars that see the road
+a3diss	A3DISS	IEEE Workshop on Advanced 3D Imaging for Safety and Security	3D images for safety and security
+cvmb	CVMB	IEEE Workshop on Computer Vision Methods for Bioinformatics	computer vision methods for biology data
+frgc	FRGC	IEEE Workshop on Face Recognition Grand Challenge Experiments	a large joint test of face recognition methods
+beyondpatches	Beyond Patches	Beyond Patches Workshop	recognizing objects by more than small pieces of the image
+ransac25	25 Years of RANSAC	Workshop in conjunction with CVPR: 25 Years of RANSAC	RANSAC, a method that finds the right model among many wrong measurements
+slam	SLAM (multimedia)	International Workshop on Semantic Learning Applications in Multimedia	teaching computers the meaning of pictures, video and sound
+priv	PRIV	IEEE Workshop on Privacy Research in Vision	computer vision that protects privacy
+cine3d	3DCINE	IEEE Workshop on Three-Dimensional Cinematography	filming in 3D
+beyondmvg	Beyond Multiview Geometry	Workshop Beyond Multiview Geometry: Robust Estimation and Organization of Shapes from Multiple Cues	3D shape from many kinds of hints together
+compana	Component Analysis	IEEE Workshop on Component Analysis Methods for Classification, Clustering, Modeling and Estimation Problems in Computer Vision	finding the few main directions in large data
+irf	Image Registration and Fusion	IEEE Workshop on Image Registration and Fusion	joining several images of one scene into one
+wmsc	WMSC	IEEE Workshop on Multimodal Sentient Computing: Sensors, Algorithms, and Systems	rooms and devices that sense people with cameras, microphones and other sensors
+internetvision	Internet Vision	IEEE Workshop on Internet Vision	using the billions of pictures of the Internet
+tensors	Tensors in Image Processing	IEEE Workshop on Tensors in Image Processing and Computer Vision	tensors (tables of numbers with many directions) in image processing
+wvu	WVU	IEEE Workitorial on Vision of the Unseen	finding hidden messages and hidden traces in pictures
+s3d	S3D	IEEE Workshop on Search in 3D	searching in collections of 3D shapes
+fp3d	3D Face Processing	IEEE Workshop on 3D Face Processing	three-dimensional models of faces
+cvgpu	CVGPU	Workshop on Computer Vision on GPU	computer vision on graphics cards
+vlmp	VLMP	IEEE Workshop on Visual Localization for Mobile Platforms	a robot or a phone finding out where it is from its camera
+tofcv	TOF-CV	Workshop on Time-of-Flight Camera Based Computer Vision	cameras that measure distance by the travel time of light
+cvpr4hb	CVPR4HB	IEEE Workshop on CVPR for Human Communicative Behavior Analysis	reading human behaviour: faces, gestures, emotions
+vclvisu	VCL-ViSU	Joint Workshop on Visual and Contextual Learning from Annotated Images and Videos, and Visual Scene Understanding	understanding a whole scene and learning from labelled pictures
+wfd	Feature Detectors	Workshop on Feature Detectors and Descriptors: The State of the Art and Beyond	the special points of an image by which two images are compared
+sig	Stochastic Image Grammars	IEEE Workshop on Stochastic Image Grammars	describing an image by rules, as a sentence is described by grammar
+acvhl	ACVHL	Workshop on Advancing Computer Vision with Humans in the Loop	people and computers solving vision tasks together
+smicv	SMiCV	Workshop on Structured Models in Computer Vision	models that describe an object by its parts and their places
+sism	SISM	IEEE International Workshop on Socially Intelligent Surveillance and Monitoring	cameras that understand how people behave with each other
+cvcg	CVCG	IEEE International Workshop on Computer Vision for Computer Games	computer vision for games
+cvhri	CVHRI	Workshop on Computer Vision for Human-Robot Interaction	robots that see and understand people
+cnwasa	CNWASA	Workshop on Camera Networks and Wide Area Scene Analysis	many cameras that watch one large area together
+v3d	3D Information from Video	IEEE Workshop on Three Dimensional Information Extraction for Video Analysis and Mining	3D information from ordinary video
+wavp	WAVP	IEEE Workshop on Aerial Video Processing	video taken from the air
+hau3d	HAU3D	International Workshop on Human Activity Understanding from 3D Data	human actions from depth cameras such as Kinect
+gesture	Gesture Recognition	IEEE Workshop on Gesture Recognition (with the ChaLearn gesture challenge 2012)	recognizing gestures and sign language
+wbcv	WBCV	IEEE Workshop on Biologically-Consistent Vision	computer vision built like the eye and the brain
+pcp	Point Cloud Processing	IEEE Workshop on Point Cloud Processing	clouds of points measured by laser scanners
+changedetection	CDW	IEEE Change Detection Workshop	finding what has changed or moved in a video
+actionsim	Action Similarity	Workshop on Action Similarity in Unconstrained Videos	telling whether two videos show the same action
+vlnet	V&L Net	V&L Net Workshop on Language for Vision	joining language and vision
+bags	Behavior Analysis in Games	Workshop on Behavior Analysis in Games and Modern Sensing Devices	the behaviour of players, seen by cameras
+bigdatacv	BDCV	Workshop on Big Data Computer Vision	computer vision with very much data
+splui	Structured Prediction	Workshop on Structured Prediction: Tractability, Learning and Inference	predicting many connected answers at once
+groundtruth	Ground Truth	Workshop on Ground Truth: What is a Good Dataset?	what makes a good collection of test pictures
+vabs	Visual Analysis beyond Semantics	Workshop on Visual Analysis beyond Semantics	what a picture says beyond the names of the objects
+rvli	Registration of Very Large Images	Workshop on Registration of Very Large Images	laying very large images over each other
+vmc	Vision Meets Cognition	Vision Meets Cognition Workshop: Functionality, Physics, Intentionality and Causality	what a scene is for and what will happen in it
+cmsi	CMSI	Workshop on Computational Models for Social Interactions and Behavior	models of how people behave with each other
+deepvision	DeepVision	DeepVision Workshop: Deep Learning in Computer Vision	deep neural networks in computer vision
+ltdt	LTDT	Workshop on Long-Term Detection and Tracking	following an object for a very long time
+groupcrowd	Group and Crowd Behavior	Workshop on Group and Crowd Behavior Analysis and Understanding	how groups and crowds of people move
+si3d	3D from a Single Image	Workshop on 3D from a Single Image	a 3D model from one photo
+earthvision	EarthVision	EarthVision: Large Scale Computer Vision for Remote Sensing Imagery (Looking from Above: When Earth Observation Meets Vision 2015, DeepGlobe challenge 2018)	satellite and aerial pictures of the Earth
+ls3d	Large Scale 3D Data	Workshop on Large Scale 3D Data: Acquisition, Modelling and Analysis	very large 3D measurements
+diffcvml	Diff-CVML	International Workshop on Differential Geometry in Computer Vision and Machine Learning	the geometry of curved spaces in computer vision
+robustfeatures	Robust Features	Workshop on Robust Features for Computer Vision	image features that do not fail in bad conditions
+ats	Automatic Traffic Surveillance	Workshop on Automatic Traffic Surveillance (Traffic Surveillance Workshop and Challenge 2017)	counting and recognizing cars on roads
+cvmi	CVMI	IEEE Workshop on Computer Vision for Microscopy Image Analysis	pictures taken through a microscope
+dlrv	Deep Learning for Robotic Vision	Workshop on Deep Learning for Robotic Vision (Real World Challenges and New Benchmarks 2018)	deep learning for robots that see
+vocvalc	VOCVALC	International Workshop on Visual Odometry and Computer Vision Applications Based on Location Clues	finding one's place and way by a camera
+openaction	Open Domain Action Recognition	Open Domain Action Recognition Challenge Workshop	recognizing any action in video
+cvcops	CV-COPS	Workshop on the Bright and Dark Sides of Computer Vision: Challenges and Opportunities for Privacy and Security	computer vision, privacy and security
+vuhcs	VUHCS (Look Into Person)	Workshop on Visual Understanding of Humans in Crowd Scene and Look Into Person Challenge (Towards Human-Centric Image/Video Synthesis 2020)	people in crowds and the parts of a person in a picture
+lfnat	LFNAT (Light Fields)	Workshop on Light Fields for Computer Vision	pictures that keep the direction of every ray of light
+wmf	WMF	Workshop on Media Forensics	finding forged pictures and videos
+tmcv	Tensor Methods	Workshop on Tensor Methods in Computer Vision	tensors (tables of numbers with many directions) in computer vision
+human3d	Human Pose, Motion, Activities and Shape in 3D	Workshop on Human Pose, Motion, Activities and Shape in 3D	the human body in 3D
+jdtp	Joint Detection, Tracking and Prediction	Workshop on Joint Detection, Tracking, and Prediction in the Wild	finding, following and predicting moving objects
+ecv	ECV	Workshop on Efficient Deep Learning for Computer Vision	neural networks that need little time, memory and energy
+vbsd	VBSD	International Workshop on Vision with Biased or Scarce Data	learning from few or one-sided pictures
+cmlsea	Models for Learning Systems	Workshop on Computational Models for Learning Systems and Educational Assessment	computer vision for schools
+vusad	Subjective Attributes	Workshop on Visual Understanding of Subjective Attributes of Data (Fashion and Subjective Search FFSS-USAD 2019)	beauty, style and mood of pictures
+sightsound	Sight and Sound	Sight and Sound Workshop	video and sound together
+clic	CLIC	Workshop and Challenge on Learned Image Compression	making image files small with neural networks
+precognition	Precognition	Precognition: Seeing through the Future Workshop	predicting what will happen next
+bcmcvai	BCMCVAI	Workshop on Blockchain Meets Computer Vision and Artificial Intelligence	blockchain together with computer vision
+cfs	Fashion and Subjective Search	Workshop on Fashion and Subjective Search	fashion and the search for things by taste
+wslrw	Weakly Supervised Learning	Workshop on Weakly Supervised Learning for Real-World Computer Vision Applications	learning from pictures with few or rough labels
+xai	Explainable AI	Explainable AI Workshop	neural networks that explain their answers
+urdvl	Uncertainty and Robustness	Workshop on Uncertainty and Robustness in Deep Visual Learning	neural networks that know when they are not sure
+sumo	SUMO	Scene Understanding and Modeling Workshop and Challenge	3D models of whole rooms
+v4as	V4AS	Workshop on Vision for All Seasons: Adverse Weather and Lighting Conditions	seeing in rain, snow, fog and at night
+imw	IMW	Workshop on Image Matching: Local Features and Beyond	finding the same points in two pictures
+cv4gc	CV4GC	Workshop on Computer Vision for Global Challenges	computer vision for the problems of the poorer countries
+dynavis	DynaVis	International Workshop on Dynamic Scene Reconstruction	3D models of moving scenes
+widget3d	3D-WiDGET	Workshop on 3D Scene Generation / Data-Driven 3D Geometry (3D-WiDGET)	making 3D scenes with neural networks
+mmlv	MMLV	Workshop on Multi-Modal Learning from Videos	learning from the picture, sound and speech of videos
+ug2	UG2+	Workshop and Prize Challenge: Bridging the Gap between Computational Photography and Visual Recognition	recognizing things in bad pictures: fog, dark, blur
+doai	DOAI	Workshop on Detecting Objects in Aerial Images	finding cars, ships and planes in pictures from the air
+mvm	Minds vs. Machines	Workshop on Minds vs. Machines: How Far Are We from the Common Sense of a Toddler?	how a child understands the world and what machines still lack
+cicv	Compositionality	Workshop on Compositionality in Computer Vision	understanding a whole through its parts
+advml	AdvML (Art of Robustness)	Workshop of Adversarial Machine Learning on Computer Vision (The Art of Robustness)	small changes of a picture that deceive a neural network, and how to resist them
+emotionpromises	Inferring Emotion	Workshop on Challenges and Promises of Inferring Emotion from Images and Video	can a computer see emotions
+tcv	TCV	Workshop on Fair, Data-Efficient and Trusted Computer Vision	computer vision that is fair and can be trusted
+agrivision	Agriculture-Vision	International Workshop and Prize Challenge on Agriculture-Vision: Challenges and Opportunities for Computer Vision in Agriculture	computer vision for farming
+dira	DIRA	Workshop on Diagram Image Retrieval and Analysis: Representation, Learning, and Similarity Metrics	searching drawings and diagrams
+omnicv	OmniCV	Omnidirectional Computer Vision Workshop	cameras that look in all directions at once
+l3dgm	Learning 3D Generative Models	Workshop on Learning 3D Generative Models	neural networks that make 3D shapes
+vlll	VL3 (LLID)	Workshop on Visual Learning with Limited Labels (Learning from Limited or Imperfect Data 2021)	learning from few labelled pictures
+textdoc	Text and Documents	Workshop on Text and Documents in the Deep Learning Era	reading text and documents with neural networks
+auvi	AUVi	Workshop on Affective Understanding in Video	emotions in video
+sketchdl	SketchDL	Workshop on Sketch-Oriented Deep Learning	drawings made by hand
+mai	MAI	Mobile AI Workshop and Challenges	neural networks on phones
+nas	NAS	Workshop on Neural Architecture Search	computers that design neural networks themselves
+fedvision	FedVision	International Workshop on Federated Learning for Computer Vision	learning together without giving away one's own pictures
+rose	RoSe	Workshop on Robustness in Sequential Data	reliable methods for video and other data in time
+l3divu	L3D-IVU	Workshop on Learning with Limited Labelled Data for Image and Video Understanding	learning from few labelled pictures
+hcis	HCIS	Workshop on Human-Centered Intelligent Services: Safe and Trustworthy	safe services built around people
+odrum	O-DRUM	Workshop on Open-Domain Retrieval / Reasoning Under Multi-Modal Settings	answering questions with the help of pictures and texts
+gcv	GCV	Workshop on Generative Models for Computer Vision	pictures made by neural networks as a help for computer vision
+mmcm	MMCM	Workshop on Multimodal Content Moderation	finding harmful pictures and texts
+nfvlr	NFVLR	Workshop and Challenges for New Frontiers in Visual Language Reasoning: Compositionality, Prompts and Causality	thinking with pictures and words
+cv4mr	CV4MR	Workshop on Computer Vision for Mixed Reality	glasses that add pictures to the real world
+vand	VAND	Workshop on Visual Anomaly and Novelty Detection	finding what is unusual in a picture, for example a broken part
+dluia	DL-UIA	Workshop on Deep Learning in Ultrasound Image Analysis	ultrasound pictures
+e2ead	E2EAD	Workshop on End-to-End Autonomous Driving: Perception, Prediction, Planning and Simulation	one neural network that drives the whole car
+civils	CIVILS	Workshop on Capturing, Interpreting and Visualizing Indoor Living Spaces	rooms and flats in 3D
+xai4cv	XAI4CV	Explainable AI for Computer Vision Workshop	neural networks that explain what they see
+rhobin	RHOBIN	Rhobin Workshop and Challenge on Reconstruction of Human-Object Interaction	3D models of people holding and using things
+wfm	WFM	Workshop on Foundation Models	very large neural networks that serve many tasks
+mv3d	3DMV	Workshop for Learning 3D with Multi-View Supervision	3D learned from several views of one thing
+edgegen	EDGE	Workshop on Efficient and On-Device Generation	making pictures quickly, also on a phone
+inrv	INRV	Workshop on Implicit Neural Representation for Vision	a neural network that keeps a picture or a scene inside itself
+mat	MAT	Workshop on Test-Time Adaptation: Model, Adapt Thyself!	neural networks that adjust themselves while they work
+fgvc	FGVC	Workshop on Fine-Grained Visual Categorization	telling very similar things apart, for example kinds of birds
+pvision	Prompting in Vision	Workshop on Prompting in Vision	telling a large neural network what to do by hints
+humogen	HuMoGen	Workshop on Human Motion Generation	computers that make human movements
+dcami	DCAMI	Workshop on Data Curation and Augmentation in Enhancing Medical Imaging Applications	preparing medical pictures for learning
+syntagen	SyntaGen	Workshop on Harnessing Generative Models for Synthetic Visual Datasets	artificial pictures for learning
+nri	NRI	Workshop on Neural Rendering Intelligence	drawing 3D scenes with neural networks
+elvm	eLVM	Workshop on Efficient Large Vision Models	making very large vision models smaller and faster
+mtf	MTF	MetaFood Workshop	food in pictures
+evgenfm	EvGenFM	Workshop on the Evaluation of Generative Foundation Models	how to measure the quality of picture-making models
+nice	NICE	Workshop on New Frontiers for Zero-Shot Image Captioning Evaluation	computers that describe a picture in words
+usm3d	USM3D	Workshop on Urban Scene Modeling: Where Vision Meets Photogrammetry and Graphics	3D models of cities and houses
+ddcv	DD-CV	Workshop on Dataset Distillation for Computer Vision	a very small set of pictures that teaches as much as a large one
+regenai	ReGenAI	Workshop on Responsible Generative AI	making pictures with computers without doing harm
+wrd	Responsible Data	Workshop on Responsible Data	honest and lawful collections of pictures
+beam	BEAM	Workshop on Expanding Horizons in AI Benchmarking: Multimodal Approaches	how to test large models
+tmmow	TMM-OpenWorld	Workshop on Navigating the Future: Ensuring Trustworthiness in Multi-Modal Open-World Intelligence	large models that can be trusted
+ddads	DDADS	Workshop on Data-Driven Autonomous Driving Simulation	artificial roads for testing driverless cars
+morse	MORSE	Workshop on Foundation and Large Vision Models in Remote Sensing	very large models for satellite pictures
+viscale	ViSCALE	Workshop on Test-Time Scaling for Computer Vision	models that think longer to answer better
+ivise	IViSE	International Workshop on Interactive Video Search and Exploration	searching in video by talking with the computer
+pixfoundation	PixFoundation	Workshop on Pixel-Level Understanding with Vision Foundation Models	large models that understand every point of a picture
+meis	MEIS	Workshop on Multi-Agent Embodied Intelligent Systems	several robots or cars that work together
+cvdd	CVDD	Workshop on Computer Vision for Drug Discovery	computer vision that helps to find new medicines
+miv	MIV (HOW)	Workshop on Mechanistic Interpretability for Vision (How Do Vision Models Work? 2026)	what happens inside a neural network that sees
+nexd	NeXD	Workshop on Exploring the Next Generation of Data	the data for the next large models
+dgebf	DG-EBF	Workshop on Domain Generalization: Evolution, Breakthroughs, and Future Horizons	methods that also work on pictures of a new kind
+medsam	MedSAM on Laptop	Workshop and Challenge on Segment Anything in Medical Images (on Laptop 2024, Foundation Models for Interactive 3D Biomedical Image Segmentation 2025)	outlining organs and tumours in medical pictures
+sint4ch	SINT4CH	Workshop on Spatial Intelligence for Cultural Heritage	3D models of monuments and museum objects
+safeforensics	SAFE	Workshop on Synthetic and Adversarial Forensics	finding artificial and forged pictures and sound
+autopilot	AUTOPILOT	Workshop on Autonomous Understanding Through Open-World Perception and Integrated Language Models for On-Road Tasks	language models that help a car to understand the road
+aerohpr	AERO-HPR	Workshop on Human Perception and Recognition in Aerial Surveillance	recognizing people from the air
+embodiedlife	Embodied AI in Life	Workshop From Lab Demos to Daily Tasks: Embodied Intelligence in the Wild	robots that help in daily life
+ipai	IPA	Interactive Physical AI Workshop	artificial intelligence that acts in the real world
+senseofspace	Sense of Space	Workshop on Sense of Space: Multi-Sensory Modeling for Embodied Intelligence	robots that feel the space with many senses
+datamfm	DataMFM	Workshop on Emerging Directions in Data for Multimodal Foundation Models	the data on which large models learn
+gigabrain	GigaBrain Challenge	GigaBrain Challenge Workshop on World Models Empowering Vision Language Action Models	robots that imagine what will happen before they act
+a4vm	A4VM	Workshop on Agentic AI for Visual Media	programs that work on pictures and films by themselves
+scalebot	ScaleBot	Workshop on Scalable Robot Learning Systems	teaching robots on a large scale
+genxrid	GenXR-ID	Workshop on Generative AI for XR and Identity-Based Applications	digital doubles of people for virtual reality
+genrecon3d	GenRecon3D	Workshop on Generative 3D Reconstruction	3D models completed by a computer where the photos show nothing
+lovif	LoViF	Workshop on Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems	making pictures better with the newest methods
+vgbe	VGBE	Workshop on Video Generative Models: Benchmarks and Evaluation	how to compare programs that make video
+cv4chl	CV4CHL	Workshop on Computer Vision for Children	computer vision for children
+physhuman	PhysHuman	Workshop on Physically Grounded Human Perception and Modeling	models of the human body that obey physics
+videoworld	Video World Models	Workshop on Video World Models: Interaction, Memory, and Efficiency	a computer that imagines a world as a video one can act in
+j2a	J2A	Workshop on Journey to the Awards: Generative AI for Movie-Grade Video Production	making films with artificial intelligence
+cv4clinic	CV4Clinic	Workshop on Bridging AI and Medical Reality: Computer Vision for Real-World Clinical Translation	bringing computer vision into hospitals
+medreasoner	Med-Reasoner	Workshop on Medical Reasoning with Vision Language Foundation Models	models that think about medical pictures in words
+a2amml	Any-to-Any	Workshop on Any-to-Any Multimodal Learning	one model that turns pictures, sound and text into each other
+urvis	URVIS	Workshop on Unified Robotic Vision with Cross-Modal Sensing and Alignment	robots that see with many sensors
+muv	MUV	Workshop on Machine Unlearning for Vision	making a neural network forget something
+ai4rwc	AI4RWC	International Workshop on Vision Intelligence for Real-World Challenges	computer vision for real tasks
+cv4aec	CV4AEC	Workshop on Computer Vision for the Built World (Architecture, Engineering and Construction)	computer vision for building
+gensign	GenSign	Workshop on Generative AI for Sign Language	computers that show sign language
+cv4edu	CV4Edu	Workshop on Computer Vision and Education: Multimodal Vision in Classrooms	computer vision in the classroom
+ppmisdet	PPMisDet	Workshop From Perception to Persuasion: Misinformation Detection in Society	false news with pictures
+cogvl	CogVL	Workshop on Cognitive Foundations for Multimodal Models	large models and human thinking
+grailv	GRAIL-V	Workshop on Grounded Retrieval and Agentic Intelligence for Vision-Language	models that look things up before they answer
+vara	VAR	Workshop on Vision-Based Assistants in the Real World	helpers that see what you see and give advice
+regen4d	ReGen4D	Workshop on 4D World Models: Bridging Generation and Reconstruction	moving 3D scenes

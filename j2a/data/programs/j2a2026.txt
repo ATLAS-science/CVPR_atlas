@@ -1,0 +1,5 @@
+# J2A 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/J2A (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+TransAnimate: Taming Layer Diffusion to Generate RGBA Video | Xuewei Chen {Xuewei Chen Dblpbbjxbjcb}; Zhimin Chen {Zhimin Chen Dblpaixgdbi}; Yiren Song {Yiren Song Dblpdbixbhai}
+CreativeVR: Diffusion-Prior-Guided Approach for Structure and Motion Restoration in Generative and Real Videos | Tejas Panambur {Tejas Panambur Dblpcifxhfhh}; Ishan Rajendrakumar Dave {Ishan Rajendrakumar Dave Dblpdbhxfbid}; Chongjian Ge {Chongjian Ge Dblpcihxebjh}; Ersin Yumer {Ersin Yumer Dblpbjbxggib}; Xue Bai {Xue Bai Dblphfxbbai}

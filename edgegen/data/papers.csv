@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,LD-Pruner: Efficient Pruning of Latent Diffusion Models using Task-Agnostic Insights,Thibault Castells; Hyoung-Kyu Song; Bo-Kyeong Kim; Shinkook Choi,,,edgegen2024.txt
+1,2024,paper,EdgeRelight360: Text-Conditioned 360-Degree HDR Image Generation for Real-Time On-Device Video Portrait Relighting,Min-Hui Lin; Mahesh Reddy; Guillaume Berger; Michel Sarkis; Fatih Porikli; Ning Bi,,,edgegen2024.txt
+2,2025,paper,Scaling On-Device GPU Inference for Large Generative Models,Jiuqiang Tang; Raman Sarokin; Ekaterina Ignasheva; Grant Jensen; Lin Chen; Juhyun Lee; Andrei Kulik; Matthias Grundmann,,,edgegen2025.txt
+2,2025,paper,ADAPTOR: Adaptive Token Reduction for Video Diffusion Transformers,Elia Peruzzo; Adil Karjauv; Nicu Sebe; Amir Ghodrati; AmirHossein Habibian,,,edgegen2025.txt
+2,2025,paper,Latent Patched Efficient Diffusion Model For High Resolution Image Synthesis,Weiyun Jiang; Devendra K. Jangid; Seok-Jun Lee; Hamid R. Sheikh,,,edgegen2025.txt
+2,2025,paper,LLMPi: Optimizing LLMs for High-Throughput on Raspberry Pi,Mahsa Ardakani; Jinendra Malekar; Ramtin Zand,,,edgegen2025.txt
+2,2025,paper,AdaVid: Adaptive Video-Language Pretraining,Chaitanya Patel; Juan Carlos Niebles; Ehsan Adeli,,,edgegen2025.txt
+2,2025,paper,Geometric Consistency Refinement for Single Image Novel View Synthesis via Test-Time Adaptation of Diffusion Models,Josef Bengtson; David Nilsson; Fredrik Kahl,,,edgegen2025.txt
+3,2026,paper,DirectFlow: One-Step Posterior Transport Distillation for Blind Face Restoration,Eashan Adhikarla; Brian D Davison,,,edgegen2026.txt
+3,2026,paper,On the Limits of Token Reduction for Efficient Unified Vision Language Training,Siyi Chen; Weiming Zhuang; Jingtao Li; Lingjuan Lv,,,edgegen2026.txt
+3,2026,paper,Training-Free Layout-to-Image Generation with Marginal Attention Constraints,Huancheng Chen; Jingtao Li; Weiming Zhuang; Haris Vikalo; Lingjuan Lyu,,,edgegen2026.txt
+3,2026,paper,Diagonal-Tiled Mixed-Precision Attention for Efficient Low-Bit MXFP Inference,Yifu Ding; Xinhao Zhang; Yinglei Wang; Yuanpei Chen; Jinyang Guo,,,edgegen2026.txt
+3,2026,paper,"A KL Lens on Quantization: Fast, Forward-Only Sensitivity for Mixed-Precision SSM-Transformer Models",Jason Kong; Nilesh Prasad Pandey; Flavio Ponzina; Tajana Rosing,,,edgegen2026.txt
+3,2026,paper,CoReDiT: Spatial Coherence-Guided Token Pruning and Reconstruction for Efficient Diffusion Transformers,Zhuojin Li; Hsin-Pai Cheng; Hong Cai; Shizhong Han; Fatih Porikli,,,edgegen2026.txt
+3,2026,paper,Token-Aligned Hierarchies for Lightweight Super-Resolution,Jinendra Malekar; Lingjia Shi; Peyton Chandarana; Ramtin Zand,,,edgegen2026.txt
+3,2026,paper,ObjectAlign: Neuro-Symbolic Object Consistency Verification and Correction,Mustafa Munir; Harsh Goel; Xiwen Wei; Minkyu Choi; Sahil Shah; Kartikeya Bhardwaj; Paul Whatmough; Sandeep Chinchali; Radu Marculescu,,,edgegen2026.txt
+3,2026,paper,A Spike-Gated Residual Unit for Information Flow Control in Transformers,Kiran Nair; Rodrigue Rizk; KC Santosh,,,edgegen2026.txt

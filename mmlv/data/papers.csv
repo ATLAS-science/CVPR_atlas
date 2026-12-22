@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,The Emotionally Intelligent Robot: Improving Socially-aware Human Prediction in Crowded Environments,Aniket Bera; Tanmay Randhavane; Dinesh Manocha,,,mmlv2019.txt
+1,2019,paper,Adversarial Inference for Multi-Sentence Video Description,Jae Sung Park; Marcus Rohrbach; Trevor Darrell; Anna Rohrbach,,,mmlv2019.txt
+1,2019,paper,Self-Supervised Segmentation and Source Separation on Videos,Andrew Rouditchenko; Hang Zhao; Chuang Gan; Josh H. McDermott; Antonio Torralba,,,mmlv2019.txt
+1,2019,paper,Grounded Video Description,Luowei Zhou; Yannis Kalantidis; Xinlei Chen; Jason J. Corso; Marcus Rohrbach,,,mmlv2019.txt
+1,2019,paper,2.5D Visual Sound,Ruohan Gao; Kristen Grauman,,,mmlv2019.txt

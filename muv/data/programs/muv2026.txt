@@ -1,0 +1,8 @@
+# MUV 2026, held with CVPR 2026
+# source: https://openaccess.thecvf.com/CVPR2026_workshops/MUV (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+TIU-ReID: Target Identity Unlearning for Person Re-Identification | Jingong Chen {Jingong Chen Dblpdigxgddc}; Dongyoun Kim {Dongyoun Kim Dblpgbxfbba}; Chulwoo Pack {Chulwoo Pack Dblpbgfxdhcc}; Jun Huang; Kwanghee Won {Kwanghee Won Dblpcchxgchi}
+Class Unlearning via Depth-Aware Removal of Forget-Specific Directions | Arman Hatami {Arman Hatami Dblpeajxiiij}; Romina Aalishah {Romina Aalishah Dblpeaaxhagf}; Ilya E. Monosov {Ilya E. Monosov Dblpdbbxhagg}
+Evaluating and Enhancing Generative Model Unlearning with LLM World Knowledge | Scott Mahan {Scott Mahan Dblpchbxaddi}; Eric Yeats {Eric Yeats Dblpebcxjbba}; Darryl Hannan {Darryl Hannan Dblpcbaxbaba}; Henry Kvinge {Henry Kvinge Dblpccdxedfg}; Timothy Doster {Timothy Doster Dblpbecxdcbg}; Wilson Fearn {Wilson Fearn Dblpccixffed}
+Machine Unlearning in Computer Vision: Survey of Methods from Discriminative to Generative Foundation Models | Kaveh Safavigerdini {Kaveh Safavigerdini Dblpdcgxfiaf}; Juan Mogollon; Amirreza Daghighi {Amirreza Daghighi Dblpdghxhhfa}; Kannappan Palaniappan {Kannappan Palaniappan Dblpcbxhaa}
+RUB: Evaluating Residual Knowledge in Unlearned Models | Hao Xuan {Hao Xuan Dblpdffxfjij}; Xingyu Li {Xingyu Li Dblpefxcdif}

@@ -1,0 +1,19 @@
+# PBVS 2017, held with CVPR 2017
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2017_workshops/CVPR2017_W3 (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+Infrared Variation Optimized Deep Convolutional Neural Network for Robust Automatic Ground Target Recognition | Sungho Kim {Sungho Kim Dblpaexhhfyd}; Woo-Jin Song {Woo-Jin Song Dblpaexfbdf}; So-Hyun Kim {So-Hyun Kim Dblpbhexbbji}
+RGB-D Scene Labeling with Multimodal Recurrent Neural Networks | Heng Fan {Heng Fan Dblpcaxbabcayb}; Xue Mei {Xue Mei Dblpcjxefcb}; Danil V. Prokhorov {Danil V. Prokhorov Dblphexfbeh}; Haibin Ling {Haibin Ling Dblpjdxdeii}
+Infrared Image Colorization Based on a Triplet DCGAN Architecture | Patricia L. Suarez {Patricia L. Suarez Dblpcafxdjed}; Angel Domingo Sappa {Angel Domingo Sappa Dblpcjxggid}; Boris Xavier Vintimilla {Boris Xavier Vintimilla Dblpdfxfaad}
+An Algorithm for Parallel Reconstruction of Jointly Sparse Tensors with Applications to Hyperspectral Imaging | Qun Li {Qun Li Dblpecxgaggyd}; Edgar A. Bernal {Edgar A. Bernal Dblpbeexhhgj}
+Deep Heterogeneous Face Recognition Networks Based on Cross-Modal Distillation and an Equitable Distance Metric | Christopher Reale {Christopher Reale Dblpbfixjfhd}; Hyungtae Lee {Hyungtae Lee Dblpcfxjjja}; Heesung Kwon {Heesung Kwon Dblpbaxfjeg}
+Aerial Vehicle Tracking by Adaptive Fusion of Hyperspectral Likelihood Maps | Burak Uzkent {Burak Uzkent Dblphdxjdef}; Aneesh Rangnekar {Aneesh Rangnekar Dblpcadxidjg}; Matthew J. Hoffman {Matthew J. Hoffman Dblpbbfxjaic}
+Fully Convolutional Region Proposal Networks for Multispectral Person Detection | Daniel König {Daniel König Dblpbfjxbgei}; Michael Adam {Michael Adam Dblphexijb}; Christian Jarvers {Christian Jarvers Dblpcafxdjif}; Georg Layher {Georg Layher Dblpecxciii}; Heiko Neumann {Heiko Neumann Dblpnxheikoneumann}; Michael Teutsch {Michael Teutsch Dblpijxbaddh}
+A Logarithmic X-Ray Imaging Model for Baggage Inspection: Simulation and Object Detection | Domingo Mery {Domingo Mery Dblpddxgaea}; Aggelos K. Katsaggelos {Aggelos K. Katsaggelos Dblpkxaggeloskaggelos}
+A Fast Approximate Spectral Unmixing Algorithm Based on Segmentation | Jing Ke {Jing Ke Dblpbjcxdifc}; Yi Guo {Yi Guo Dblpcexdfaiyb}; Arcot Sowmya {Arcot Sowmya Dblpidxddbj}
+The First Automatic Method for Mapping the Pothole in Seagrass | Maryam Rahnemoonfar {Maryam Rahnemoonfar Dblpadxbaeaa}; Masoud Yari {Masoud Yari Dblpcafxcadi}; Abdullah Rahman {Abdullah Rahman Dblpcafxdjbd}; Richard Kline {Richard Kline Dblpjcxcdg}
+Face Presentation Attack with Latex Masks in Multispectral Videos | Akshay Agarwal {Akshay Agarwal Dblpbfcxdghcyb}; Daksha Yadav {Daksha Yadav Dblpbebxbdaa}; Naman Kohli {Naman Kohli Dblpbedxcidc}; Richa Singh {Richa Singh Dblphfxdfbc}; Mayank Vatsa {Mayank Vatsa Dblpfixdcd}; Afzel Noore {Afzel Noore Dblpebxghfj}
+Privacy-Preserving Understanding of Human Body Orientation for Smart Meetings | Indrani Bhattacharya {Indrani Bhattacharya Dblpbhcxhhbg}; Noam Eshed {Noam Eshed Dblpcafxdihg}; Richard J. Radke {Richard J. Radke Dblpcbxdfg}
+Selecting an Optimized COTS Filter Set for Multispectral Plenoptic Sensing | Timothy Doster {Timothy Doster Dblpbecxdcbg}; Colin C. Olson {Colin C. Olson Dblpggxiaeg}; Erin F. Fleet {Erin F. Fleet Dblpdhbxedjf}; Michael Yetzbacher {Michael Yetzbacher Dblpcafxdjdj}
+A Novel Detection Paradigm and Its Comparison to Statistical and Kernel-Based Anomaly Detection Algorithms for Hyperspectral Imagery | Colin C. Olson {Colin C. Olson Dblpggxiaeg}; Timothy Doster {Timothy Doster Dblpbecxdcbg}
+Learning Spatiotemporal Features for Infrared Action Recognition with 3D Convolutional Neural Networks | Zhuolin Jiang {Zhuolin Jiang Dblpicxbbga}; Viktor Rozgic {Viktor Rozgic Dblpedxcihb}; Sancar Adali {Sancar Adali Dblpbjaxfgdb}

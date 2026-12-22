@@ -1,0 +1,14 @@
+# Diff-CVML 2021, held with CVPR 2021
+# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://openaccess.thecvf.com/CVPR2021_workshops/DiffCVML (which papers belong to the workshop; read 2026-12-22)
+# GAP: no sessions, session chairs or invited talks yet (programme not read).
+A Sheaf and Topology Approach to Detecting Local Merging Relations in Digital Images | Chuan-Shen Hu {Chuan-Shen Hu Dblpaexiebe}; Yu-Min Chung {Yu-Min Chung Dblpgfxgeiiyc}
+Uniting Stereo and Depth-From-Defocus: A Thin Lens-Based Variational Framework for Multiview Reconstruction | Robert D. Friedlander {Robert D. Friedlander Dblpcbgxeaia}; Huizong Yang {Huizong Yang Dblpdaaxhiee}; Anthony J. Yezzi {Anthony J. Yezzi Dblpyxajyezzi}
+Learning Low Bending and Low Distortion Manifold Embeddings | Juliane Braunsmann {Juliane Braunsmann Dblpcjbxcgcb}; Marko Rajkovic {Marko Rajkovic Dblpcfbxiehc}; Martin Rumpf {Martin Rumpf Dblpjbxcehd}; Benedikt Wirth {Benedikt Wirth Dblpcaxhcd}
+Supervised Deep Learning of Elastic SRV Distances on the Shape Space of Curves | Emmanuel Hartman {Emmanuel Hartman Dblpcidxfhei}; Yashil Sukurdeep {Yashil Sukurdeep Dblpcfgxbgjc}; Nicolas Charon {Nicolas Charon Dblpbbgxcjeb}; Eric Klassen {Eric Klassen Dblpecxfcdh}; Martin Bauer {Martin Bauer Dblpgcxeiahye}
+Geometric Empirical Bayesian Model for Classification of Functional Data Under Diverse Sampling Regimes | James Matuk {James Matuk Dblpchhxhddh}; Karthik Bharath {Karthik Bharath Dblpgixhfba}; Oksana A. Chkrebtii {Oksana A. Chkrebtii Dblpbgaxeeec}; Sebastian Kurtek {Sebastian Kurtek Dblpbjxfjjh}
+Deep Spherical Manifold Gaussian Kernel for Unsupervised Domain Adaptation | Youshan Zhang {Youshan Zhang Dblpccixidic}; Brian D. Davison {Brian D. Davison Dblpjhxfcfhyb}
+GILDA++: Grassmann Incremental Linear Discriminant Analysis | Navya Nagananda {Navya Nagananda Dblpcifxiaie}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}
+SrvfRegNet: Elastic Function Registration Using Deep Neural Networks | Chao Chen {Chao Chen Dblpggxdabj}; Anuj Srivastava {Anuj Srivastava Dblpdcxgibj}
+Multi Scale Diffeomorphic Metric Mapping of Spatial Transcriptomics Datasets | Michael I. Miller {Michael I. Miller Dblpmxmichaelimiller}; Jean Fan {Jean Fan Dblpchaxffac}; Daniel Jacob Tward {Daniel Jacob Tward Dblpgfxbageg}
+SrvfNet: A Generative Network for Unsupervised Multiple Diffeomorphic Functional Alignment | Elvis Nunez {Elvis Nunez Dblpchbxhbgb}; Andrew Lizarraga {Andrew Lizarraga Dblpcjbxdhgj}; Shantanu H. Joshi {Shantanu H. Joshi Dblpjxshantanuhjoshi}

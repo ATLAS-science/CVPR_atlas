@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Engineering Sketch Generation for Computer-Aided Design,Karl D. D. Willis; Pradeep Kumar Jayaraman; Joseph G. Lambourne; Hang Chu; Yewen Pu,,,sketchdl2021.txt
+1,2021,paper,Compact and Effective Representations for Sketch-Based Image Retrieval,Pablo Torres; José M. Saavedra,,,sketchdl2021.txt
+1,2021,paper,Im2Vec: Synthesizing Vector Graphics Without Vector Supervision,Pradyumna Reddy,,,sketchdl2021.txt
+1,2021,paper,Sketch-QNet: A Quadruplet ConvNet for Color Sketch-Based Image Retrieval,Anibal Fuentes; José M. Saavedra,,,sketchdl2021.txt
+1,2021,paper,On Training Sketch Recognizers for New Domains,Kemal Tugrul Yesilbek; T. Metin Sezgin,,,sketchdl2021.txt
+2,2022,paper,The Role of Shape for Domain Generalization on Sparsely-Textured Images,Narges Honarvar Nazari; Adriana Kovashka,,,sketchdl2022.txt
+2,2022,paper,SSR-GNNs: Stroke-based Sketch Representation with Graph Neural Networks,Sheng Cheng; Yi Ren; Yezhou Yang,,,sketchdl2022.txt
+2,2022,paper,Constellations: A novel dataset for studying iterative inference in humans and AI,Tarun Khajuria; Kadi Tulver; Taavi Luik; Jaan Aru,,,sketchdl2022.txt
+2,2022,paper,Leveraging Unlabeled Data for Sketch-based Understanding,Javier Morales; Nils Murrugarra-Llerena; José M. Saavedra,,,sketchdl2022.txt
+2,2022,paper,"Signature Detection, Restoration, and Verification: A Novel Chinese Document Signature Forgery Detection Benchmark",Kaihong Yan; Ying Zhang; Haoran Tang; Chengkai Ren; Jian Zhang; Gaoang Wang; Hongwei Wang,,,sketchdl2022.txt
