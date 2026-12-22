@@ -23,6 +23,8 @@ The papers of every CVPR from 1988 to 2026. The exact numbers of the current bui
   did not get into the main programme), which carry the name of the track.
 - **Demos**: the demonstrations printed in the proceedings of 1998, 2000 and 2005 are shown with a label and
   counted apart from the papers.
+- **Programmes** of 2016-2019 and 2023-2026: the oral sessions with their chairs (2017-2019) or without (2024-2026),
+  keynotes, panels and tutorials with their organizers. Papers shown only as posters stay without a session.
 - **Workshops**: 198 workshops that were held only together with CVPR (2003-2026) are atlases of their own, because
   they have their own organizers and programme committees. Each has a folder here with its data and a page of its
   own: see the list in [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as CVPR papers.
@@ -39,6 +41,8 @@ The first CVPR was in 1983. There was no CVPR in 1984, 1987, 1990, 1995 and 2002
   on 2026-12-22, and the papers dblp lacks were added (`data/sources/extra-cvpr.tsv`: the Findings Track of 2026
   and three single papers of 1997 and 2000).
 
+- The programmes: the printed guides of [2017](https://cvpr2017.thecvf.com/), [2018](https://cvpr2018.thecvf.com/) and
+  [2019](https://cvpr2019.thecvf.com/), and the online programmes of 2023-2026 (https://cvpr.thecvf.com/virtual/2026/).
 - The [open archive of the Computer Vision Foundation](https://openaccess.thecvf.com/): which paper belongs to which
   workshop (2013-2026), and the workshop papers of 2026. The books of 2003-2012 do not name the workshop of a paper:
   there the papers are told apart by their order, pages and topics.
@@ -46,7 +50,8 @@ The first CVPR was in 1983. There was no CVPR in 1984, 1987, 1990, 1995 and 2002
 ## What is missing
 
 - The papers of 1983, 1985 and 1986: they are in no open database.
-- Sessions, session chairs, keynotes and tutorials.
+- The programmes (sessions, session chairs, keynotes, tutorials) of the years before 2016 and of 2020-2022; the oral
+  sessions of 2016 and 2023; the live demonstrations of all years after 2005.
 - The programmes of the workshops (sessions, chairs, invited talks).
 - Seven workshop papers of 2004-2011 whose workshop is not known yet.
 - Eight papers that were withdrawn after the conference are left out: their records no longer name the authors.
@@ -66,6 +71,7 @@ Do you know something that is missing or wrong? Press "Suggestions & corrections
 | `data/sources/workshop-*.tsv`, `extra-workshops.tsv` | the workshops, their papers and pages |
 | `<workshop>/data/`, `docs/<workshop>/` | the data and the page of one workshop |
 | `tools/import_dblp.py` | writes the programme files |
+| `data/programme/`, `tools/add_programme.py` | the programmes, and the tool that adds them to the programme files |
 | `tools/import_workshops.py`, `tools/build_workshops.sh` | write and build the workshops |
 | `tools/build_atlas.py`, `tools/check_atlas.py` | build and check the atlas (the same in all [conference atlases](CONFERENCE-ATLAS.md)) |
 

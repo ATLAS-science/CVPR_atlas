@@ -19,8 +19,9 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the papers of CVPR 1983, 1985 and 1986 (no open database has them), and the sessions,
-  session chairs and invited talks.
+  Not complete yet: the papers of CVPR 1983, 1985 and 1986 (no open database has them), and the programmes
+  (sessions, session chairs, keynotes, tutorials) of the years before 2016 and of 2020-2022. For 2016 only the
+  tutorials are here; for 2023 only the keynotes, panels and tutorials.
 talks_note: >-
-  Demonstrations are shown with a label and counted apart from the papers; choose what to see in the list
-  “Show”.
+  Demonstrations, keynotes, tutorials, panels and session chairs are shown with a label and counted apart from
+  the papers; choose what to see in the list “Show”.

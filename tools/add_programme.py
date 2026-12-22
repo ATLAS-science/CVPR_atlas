@@ -48,7 +48,7 @@ def is_paper_line(line):
 
 def title_of(line):
     t = line.split(" | ")[0]
-    return title_key(t.split(" ", 1)[1] if t.startswith("@") else t)
+    return title_key(t.partition(" ")[2] if t.startswith("@") else t)
 
 
 def matches(prog, proc):
@@ -101,12 +101,17 @@ def main():
                 phd.append(l)
                 owner.append(cur)
         keys = [title_of(l) for l in body + phd]
+        exact = {}
+        for i, kk in enumerate(keys):
+            exact.setdefault(kk, []).append(i)
         used, out, moved, added, dropped = set(), [], 0, 0, []
         for s in prog["sessions"]:
             out.append(f"@session {s['title'].replace('|', '/')} | {'; '.join(s['chairs'])}")
             for it in s["items"]:
                 k = title_key(it["title"])
-                hit = next((i for i, kk in enumerate(keys) if i not in used and kk and matches(k, kk)), None)
+                hit = next((i for i in exact.get(k, ()) if i not in used), None) if k else None     # the same title: quick
+                if hit is None:
+                    hit = next((i for i, kk in enumerate(keys) if i not in used and kk and matches(k, kk)), None)
                 if hit is None and it["kind"] in ("paper", "poster"):
                     who = set((k + " " + title_key(" ".join(re.sub(r"\{.*?\}", "", a) for a in it["authors"]))).split())
                     hit = next((i for i, kk in enumerate(keys) if i not in used and kk
