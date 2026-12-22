@@ -1,0 +1,26 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: cvpr                       # short id, lower case; ids of papers start with it ("cvpr2025:004")
+short: CVPR
+name: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/CVPR_atlas
+site: https://atlas-science.github.io/CVPR_atlas/
+intro: >-
+  Every circle is a person who took part in CVPR (the IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition), the largest yearly conference on computer vision: how a computer can understand photos and
+  videos. It has been held since 1983.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at CVPR.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles; the papers dblp lacks
+  (the Findings Track of 2026) come from the records of the publisher.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of CVPR 1983, 1985 and 1986 (no open database has them), and the sessions,
+  session chairs and invited talks.
+talks_note: >-
+  Demonstrations are shown with a label and counted apart from the papers; choose what to see in the list
+  “Show”.
