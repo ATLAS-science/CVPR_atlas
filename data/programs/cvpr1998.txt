@@ -141,9 +141,10 @@ A Methodology for Deriving Probabilistic Correctness Measures from Recognizers |
 Robust Defect Segmentation in Woven Fabrics | Hamed Sari-Sarraf {Hamed Sari-Sarraf Dblpehxfeec}; James S. Goddard Jr. {James S. Goddard Jr. Dblphcxbebj}
 Exhaustive Detection of Manufacturing Flaws as Abnormalities | Van-Duc Nguyen {Van-Duc Nguyen Dblpaixbei}; J. Alison Noble {J. Alison Noble Dblpnxjalisonnoble}; Joseph L. Mundy {Joseph L. Mundy Dblpdcxfcjh}; John Janning {John Janning Dblpifxbgih}; Joseph Ross {Joseph Ross Dblpdexfdej}
 Depth Measurement by the Multi-Focus Camera | Shinsaku Hiura {Shinsaku Hiura Dblpfjxcfec}; Takashi Matsuyama {Takashi Matsuyama Dblphaxddaj}
-@session Demonstrations |
-@demo W4: A Real Time System for Detecting and Tracking People | Ismail Haritaoglu {Ismail Haritaoglu Dblpgixbicj}; David Harwood {David Harwood Dblpfaxbjhj}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
-@demo Rotation Invariant Neural Network-Based Face Detection (demonstration) | Henry A. Rowley {Henry A. Rowley Dblpfjxdbcf}; Shumeet Baluja {Shumeet Baluja Dblphixeeeh}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
-@demo Magic Morphin' Mirror: Person Detection and Tracking | Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}; Gaile G. Gordon {Gaile G. Gordon Dblpgxgaileggordon}; Michael Harville {Michael Harville Dblpdfxfdbj}; John Woodfill {John Woodfill Dblpebxgbfd}
-@demo VADIS: A Video Analysis, Display and Indexing System | Ullas Gargi {Ullas Gargi Dblpdgxedha}; Sameer K. Antani {Sameer K. Antani Dblpabxbgad}; Rangachar Kasturi {Rangachar Kasturi Dblpkxrangacharkasturi}
-@demo Remote Reality Demonstration | Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+@track demo Demonstrations
+W4: A Real Time System for Detecting and Tracking People | Ismail Haritaoglu {Ismail Haritaoglu Dblpgixbicj}; David Harwood {David Harwood Dblpfaxbjhj}; Larry S. Davis {Larry S. Davis Dblpdxlarrysdavis}
+Rotation Invariant Neural Network-Based Face Detection (demonstration) | Henry A. Rowley {Henry A. Rowley Dblpfjxdbcf}; Shumeet Baluja {Shumeet Baluja Dblphixeeeh}; Takeo Kanade {Takeo Kanade Dblpkxtakeokanade}
+Magic Morphin' Mirror: Person Detection and Tracking | Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}; Gaile G. Gordon {Gaile G. Gordon Dblpgxgaileggordon}; Michael Harville {Michael Harville Dblpdfxfdbj}; John Woodfill {John Woodfill Dblpebxgbfd}
+VADIS: A Video Analysis, Display and Indexing System | Ullas Gargi {Ullas Gargi Dblpdgxedha}; Sameer K. Antani {Sameer K. Antani Dblpabxbgad}; Rangachar Kasturi {Rangachar Kasturi Dblpkxrangacharkasturi}
+Remote Reality Demonstration | Terrance E. Boult {Terrance E. Boult Dblpaixgefi}
+@track

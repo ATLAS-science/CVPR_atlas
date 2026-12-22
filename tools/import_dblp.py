@@ -175,9 +175,9 @@ def main():
             parts["demo" if demo else "findings" if f[7].endswith("f") else ""].append(f"{title} | {'; '.join(people)}")
         body = list(parts[""])
         if parts["demo"]:
-            body += [f"@session {DEMO_NAME[year]} |"] + ["@demo " + x for x in parts["demo"]]
+            body += [f"@track demo {DEMO_NAME[year]}"] + parts["demo"] + ["@track"]
         if findings:
-            body += ["@track paper Findings Track", "@session Findings Track |"] + parts["findings"] + ["@track"]
+            body += ["@track paper Findings Track"] + parts["findings"] + ["@track"]
         (PROGRAMS / f"{CONF}{year}.txt").write_text("\n".join(head + left + body) + "\n", encoding="utf-8")
         print(f"{CONF}{year}.txt: {len(parts[''])} papers, {len(parts['demo'])} demonstrations,"
               f" {len(parts['findings'])} findings, {len(left)} left out")
