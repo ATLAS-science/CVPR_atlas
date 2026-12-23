@@ -25,7 +25,7 @@ The papers of every CVPR from 1988 to 2026. The exact numbers of the current bui
   counted apart from the papers.
 - **Programmes** of 2016-2019 and 2023-2026: the oral sessions with their chairs (2017-2019) or without (2024-2026),
   keynotes, panels and tutorials with their organizers. Papers shown only as posters stay without a session.
-- **Workshops**: 198 workshops that were held only together with CVPR (2003-2026) are atlases of their own, because
+- **Workshops**: 197 workshops that were held only together with CVPR (2003-2026) are atlases of their own, because
   they have their own organizers and programme committees. Each has a folder here with its data and a page of its
   own: see the list in [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as CVPR papers.
   Workshops that were also held with other conferences are in

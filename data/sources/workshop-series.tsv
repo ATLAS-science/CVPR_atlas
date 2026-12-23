@@ -137,7 +137,6 @@ wfm	WFM	Workshop on Foundation Models	very large neural networks that serve many
 mv3d	3DMV	Workshop for Learning 3D with Multi-View Supervision	3D learned from several views of one thing
 edgegen	EDGE	Workshop on Efficient and On-Device Generation	making pictures quickly, also on a phone
 inrv	INRV	Workshop on Implicit Neural Representation for Vision	a neural network that keeps a picture or a scene inside itself
-mat	MAT	Workshop on Test-Time Adaptation: Model, Adapt Thyself!	neural networks that adjust themselves while they work
 fgvc	FGVC	Workshop on Fine-Grained Visual Categorization	telling very similar things apart, for example kinds of birds
 pvision	Prompting in Vision	Workshop on Prompting in Vision	telling a large neural network what to do by hints
 humogen	HuMoGen	Workshop on Human Motion Generation	computers that make human movements
