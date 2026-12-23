@@ -1,7 +1,0 @@
-# VBSD 2018, held with CVPR 2018
-# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
-# source: https://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W42 (which papers belong to the workshop; read 2026-12-22)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
-Markov Chain Neural Networks | Maren Awiszus {Maren Awiszus Dblpccaxchgc}; Bodo Rosenhahn {Bodo Rosenhahn Dblpajxcjhd}
-A Generative Model for Zero Shot Learning Using Conditional Variational Autoencoders | Ashish Mishra {Ashish Mishra Dblpcdxcdjyb}; M. Shiva Krishna Reddy {M. Shiva Krishna Reddy Dblpdjfxbjjg}; Anurag Mittal {Anurag Mittal Dblpfjxggbe}; Hema A. Murthy {Hema A. Murthy Dblpdixffac}
-Endoscope Navigation and 3D Reconstruction of Oral Cavity by Visual SLAM With Mitigated Data Scarcity | Liang Qiu {Liang Qiu Dblpabxbbjiyc}; Hongliang Ren {Hongliang Ren Dblpeexdded}
