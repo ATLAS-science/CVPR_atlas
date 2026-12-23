@@ -1,9 +1,0 @@
-# MAT 2024, held with CVPR 2024
-# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
-# source: https://openaccess.thecvf.com/CVPR2024_workshops/MAT (which papers belong to the workshop; read 2026-12-22)
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
-MixStyle-Based Contrastive Test-Time Adaptation: Pathway to Domain Generalization | Kota Yamashita {Kota Yamashita Dblpbhfxgehb}; Kazuhiro Hotta {Kazuhiro Hotta Dblpfexhei}
-Fully Test-time Adaptation for Object Detection | Xiaoqian Ruan {Xiaoqian Ruan Dblpciixbcce}; Wei Tang {Wei Tang Dblpfixbiheybg}
-Test-time Specialization of Dynamic Neural Networks | Sam Leroux {Sam Leroux Dblpbgjxaide}; Dewant Katare {Dewant Katare Dblpcehxigcb}; Aaron Yi Ding {Aaron Yi Ding Dblpbchxciad}; Pieter Simoens {Pieter Simoens Dblpbaxdgfe}
-ST2ST: Self-Supervised Test-time Adaptation for Video Action Recognition | Masud An Nur Islam Fahim {Masud An Nur Islam Fahim Dblpcadxdjci}; Mohammed Innat {Mohammed Innat Dblpdigxjfcj}; Jani Boutellier {Jani Boutellier Dblphixgcba}
-Unknown Sample Discovery for Source Free Open Set Domain Adaptation | Chowdhury Sadman Jahan {Chowdhury Sadman Jahan Dblpciixaibg}; Andreas E. Savakis {Andreas E. Savakis Dblpgexebgj}

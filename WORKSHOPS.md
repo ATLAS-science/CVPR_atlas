@@ -115,7 +115,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [LoViF](https://atlas-science.github.io/CVPR_atlas/lovif/) | Workshop on Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems | 2026 | 25 |
 | [LTDT](https://atlas-science.github.io/CVPR_atlas/ltdt/) | Workshop on Long-Term Detection and Tracking | 2014 | 5 |
 | [MAI](https://atlas-science.github.io/CVPR_atlas/mai/) | Mobile AI Workshop and Challenges | 2021-2026 | 66 |
-| [MAT](https://atlas-science.github.io/CVPR_atlas/mat/) | Workshop on Test-Time Adaptation: Model, Adapt Thyself! | 2024 | 5 |
 | [Med-Reasoner](https://atlas-science.github.io/CVPR_atlas/medreasoner/) | Workshop on Medical Reasoning with Vision Language Foundation Models | 2026 | 12 |
 | [MedSAM on Laptop](https://atlas-science.github.io/CVPR_atlas/medsam/) | Workshop and Challenge on Segment Anything in Medical Images (on Laptop 2024, Foundation Models for Interactive 3D Biomedical Image Segmentation 2025) | 2024-2025 | 29 |
 | [MEIS](https://atlas-science.github.io/CVPR_atlas/meis/) | Workshop on Multi-Agent Embodied Intelligent Systems | 2025-2026 | 14 |
