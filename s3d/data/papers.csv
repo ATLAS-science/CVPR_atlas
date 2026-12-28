@@ -1,9 +1,0 @@
-edition,year,kind,title,people,session,track,programme
-1,2008,paper,Multi-scale interest regions from unorganized point clouds,Ranjith Unnikrishnan; Martial Hebert,,,s3d2008.txt
-1,2008,paper,Three-dimensional point cloud recognition via distributions of geometric distances,Mona Mahmoudi; Guillermo Sapiro,,,s3d2008.txt
-1,2008,paper,3D shape matching by geodesic eccentricity,Adrian Ion; Nicole M. Artner; Gabriel Peyré; Salvador B. López Mármol; Walter G. Kropatsch; Laurent D. Cohen,,,s3d2008.txt
-1,2008,paper,A probabilistic representation of LiDAR range data for efficient 3D object detection,Theodore C. Yapo; Charles V. Stewart; Richard J. Radke,,,s3d2008.txt
-1,2008,paper,3D priors for scene learning from a single view,Diego Rother; Kedar A. Patwardhan; Iman Aganj; Guillermo Sapiro,,,s3d2008.txt
-1,2008,paper,Exploiting local and global scene constraints in modeling large-scale dynamic 3D scenes from aerial video,Hao Tang; Zhigang Zhu,,,s3d2008.txt
-1,2008,paper,Fusion of local appearance with stereo depth for object tracking,Feng Tang; Michael Harville; Hai Tao; Ian N. Robinson,,,s3d2008.txt
-1,2008,paper,3D model search and pose estimation from single images using VIP features,Changchang Wu; Friedrich Fraundorfer; Jan-Michael Frahm; Marc Pollefeys,,,s3d2008.txt

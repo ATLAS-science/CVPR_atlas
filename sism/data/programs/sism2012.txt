@@ -1,9 +1,0 @@
-# SISM 2012, held with CVPR 2012
-# source: https://dblp.org/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
-# The book of the workshops does not say which paper belongs to which workshop: the papers are told apart by their order, pages and topics (data/sources/workshop-papers.tsv).
-# GAP: no sessions, session chairs or invited talks yet (programme not read).
-Violent flows: Real-time detection of violent crowd behavior | Tal Hassner {Tal Hassner Dblpgcxg}; Yossi Itcher {Yossi Itcher Dblpbbhxicid}; Orit Kliper-Gross {Orit Kliper-Gross Dblpjixbacii}
-Parameterizing interpersonal behaviour with Laban movement analysis - A Bayesian approach | Kamrad Khoshhal Roudposhti {Kamrad Khoshhal Roudposhti Dblpcgxibce}; Luís Santos {Luís Santos Dblpcdxfdbeyb}; Hadi Aliakbarpour {Hadi Aliakbarpour Dblpcjxibce}; Jorge Dias {Jorge Dias Dblpbfjxibaf}
-A dynamic curvature based approach for facial activity analysis in 3D space | Shaun J. Canavan {Shaun J. Canavan Dblpjcxibbg}; Yi Sun {Yi Sun Dblpgfxchaj}; Xing Zhang {Xing Zhang Dblpfcxfcgeybc}; Lijun Yin {Lijun Yin Dblpyxlijunyin}
-Understanding dyadic interactions applying proxemic theory on videosurveillance trajectories | Simone Calderara {Simone Calderara Dblpbdxecc}; Rita Cucchiara {Rita Cucchiara Dblpcxritacucchiara}
-Urban tribes: Analyzing group photos from a social perspective | Ana C. Murillo {Ana C. Murillo Dblpfixejhh}; Iljung S. Kwak {Iljung S. Kwak Dblpbbhxicde}; Lubomir D. Bourdev {Lubomir D. Bourdev Dblpfcxfeg}; David J. Kriegman {David J. Kriegman Dblpkxdavidjkriegman}; Serge J. Belongie {Serge J. Belongie Dblpbxsjbelongie}

@@ -27,7 +27,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [AUVi](https://atlas-science.github.io/CVPR_atlas/auvi/) | Workshop on Affective Understanding in Video | 2021 | 3 |
 | [BCMCVAI](https://atlas-science.github.io/CVPR_atlas/bcmcvai/) | Workshop on Blockchain Meets Computer Vision and Artificial Intelligence | 2019 | 9 |
 | [BDCV](https://atlas-science.github.io/CVPR_atlas/bigdatacv/) | Workshop on Big Data Computer Vision | 2013 | 10 |
-| [BEAM](https://atlas-science.github.io/CVPR_atlas/beam/) | Workshop on Expanding Horizons in AI Benchmarking: Multimodal Approaches | 2025 | 9 |
 | [Behavior Analysis in Games](https://atlas-science.github.io/CVPR_atlas/bags/) | Workshop on Behavior Analysis in Games and Modern Sensing Devices | 2013 | 5 |
 | [Beyond Multiview Geometry](https://atlas-science.github.io/CVPR_atlas/beyondmvg/) | Workshop Beyond Multiview Geometry: Robust Estimation and Organization of Shapes from Multiple Cues | 2007 | 10 |
 | [Beyond Patches](https://atlas-science.github.io/CVPR_atlas/beyondpatches/) | Beyond Patches Workshop | 2006-2007 | 26 |
@@ -41,7 +40,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Component Analysis](https://atlas-science.github.io/CVPR_atlas/compana/) | IEEE Workshop on Component Analysis Methods for Classification, Clustering, Modeling and Estimation Problems in Computer Vision | 2007 | 11 |
 | [Compositionality](https://atlas-science.github.io/CVPR_atlas/cicv/) | Workshop on Compositionality in Computer Vision | 2020 | 3 |
 | [CV for the Nano-Scale](https://atlas-science.github.io/CVPR_atlas/cvnano/) | IEEE Workshop on Computer Vision for the Nano-Scale | 2003 | 4 |
-| [CV-COPS](https://atlas-science.github.io/CVPR_atlas/cvcops/) | Workshop on the Bright and Dark Sides of Computer Vision: Challenges and Opportunities for Privacy and Security | 2017-2019 | 35 |
 | [CV4AEC](https://atlas-science.github.io/CVPR_atlas/cv4aec/) | Workshop on Computer Vision for the Built World (Architecture, Engineering and Construction) | 2026 | 4 |
 | [CV4CHL](https://atlas-science.github.io/CVPR_atlas/cv4chl/) | Workshop on Computer Vision for Children | 2026 | 10 |
 | [CV4Clinic](https://atlas-science.github.io/CVPR_atlas/cv4clinic/) | Workshop on Bridging AI and Medical Reality: Computer Vision for Real-World Clinical Translation | 2026 | 30 |
@@ -50,13 +48,11 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [CV4MR](https://atlas-science.github.io/CVPR_atlas/cv4mr/) | Workshop on Computer Vision for Mixed Reality | 2023-2024 | 11 |
 | [CVCG](https://atlas-science.github.io/CVPR_atlas/cvcg/) | IEEE International Workshop on Computer Vision for Computer Games | 2010-2012 | 19 |
 | [CVDD](https://atlas-science.github.io/CVPR_atlas/cvdd/) | Workshop on Computer Vision for Drug Discovery | 2025 | 9 |
-| [CVGPU](https://atlas-science.github.io/CVPR_atlas/cvgpu/) | Workshop on Computer Vision on GPU | 2008 | 15 |
 | [CVHRI](https://atlas-science.github.io/CVPR_atlas/cvhri/) | Workshop on Computer Vision for Human-Robot Interaction | 2010 | 5 |
 | [CVMB](https://atlas-science.github.io/CVPR_atlas/cvmb/) | IEEE Workshop on Computer Vision Methods for Bioinformatics | 2005 | 12 |
 | [CVMI](https://atlas-science.github.io/CVPR_atlas/cvmi/) | IEEE Workshop on Computer Vision for Microscopy Image Analysis | 2016-2026 | 123 |
 | [CVPR4HB](https://atlas-science.github.io/CVPR_atlas/cvpr4hb/) | IEEE Workshop on CVPR for Human Communicative Behavior Analysis | 2008-2011 | 52 |
 | [DataMFM](https://atlas-science.github.io/CVPR_atlas/datamfm/) | Workshop on Emerging Directions in Data for Multimodal Foundation Models | 2026 | 10 |
-| [DCAMI](https://atlas-science.github.io/CVPR_atlas/dcami/) | Workshop on Data Curation and Augmentation in Enhancing Medical Imaging Applications | 2024 | 17 |
 | [DD-CV](https://atlas-science.github.io/CVPR_atlas/ddcv/) | Workshop on Dataset Distillation for Computer Vision | 2024 | 11 |
 | [DDADS](https://atlas-science.github.io/CVPR_atlas/ddads/) | Workshop on Data-Driven Autonomous Driving Simulation | 2025 | 2 |
 | [Deep Learning for Robotic Vision](https://atlas-science.github.io/CVPR_atlas/dlrv/) | Workshop on Deep Learning for Robotic Vision (Real World Challenges and New Benchmarks 2018) | 2017-2018 | 23 |
@@ -64,7 +60,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [DG-EBF](https://atlas-science.github.io/CVPR_atlas/dgebf/) | Workshop on Domain Generalization: Evolution, Breakthroughs, and Future Horizons | 2025-2026 | 27 |
 | [DIAR](https://atlas-science.github.io/CVPR_atlas/diar/) | IEEE Workshop on Document Image Analysis and Retrieval | 2003 | 12 |
 | [Diff-CVML](https://atlas-science.github.io/CVPR_atlas/diffcvml/) | International Workshop on Differential Geometry in Computer Vision and Machine Learning | 2016-2018, 2020-2021 | 61 |
-| [DIRA](https://atlas-science.github.io/CVPR_atlas/dira/) | Workshop on Diagram Image Retrieval and Analysis: Representation, Learning, and Similarity Metrics | 2020 | 7 |
 | [DL-UIA](https://atlas-science.github.io/CVPR_atlas/dluia/) | Workshop on Deep Learning in Ultrasound Image Analysis | 2023 | 5 |
 | [DOAI](https://atlas-science.github.io/CVPR_atlas/doai/) | Workshop on Detecting Objects in Aerial Images | 2019 | 7 |
 | [DynaVis](https://atlas-science.github.io/CVPR_atlas/dynavis/) | International Workshop on Dynamic Scene Reconstruction | 2019-2021, 2023 | 13 |
@@ -74,7 +69,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [EDGE](https://atlas-science.github.io/CVPR_atlas/edgegen/) | Workshop on Efficient and On-Device Generation | 2024-2026 | 17 |
 | [eLVM](https://atlas-science.github.io/CVPR_atlas/elvm/) | Workshop on Efficient Large Vision Models | 2024-2025 | 34 |
 | [Embodied AI in Life](https://atlas-science.github.io/CVPR_atlas/embodiedlife/) | Workshop From Lab Demos to Daily Tasks: Embodied Intelligence in the Wild | 2026 | 2 |
-| [Event Mining](https://atlas-science.github.io/CVPR_atlas/eventvideo/) | IEEE Workshop on Event Mining: Detection and Recognition of Events in Video | 2003-2004 | 21 |
 | [EvGenFM](https://atlas-science.github.io/CVPR_atlas/evgenfm/) | Workshop on the Evaluation of Generative Foundation Models | 2024, 2026 | 8 |
 | [Explainable AI](https://atlas-science.github.io/CVPR_atlas/xai/) | Explainable AI Workshop | 2019 | 30 |
 | [Fashion and Subjective Search](https://atlas-science.github.io/CVPR_atlas/cfs/) | Workshop on Fashion and Subjective Search | 2019 | 7 |
@@ -111,8 +105,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Large Scale 3D Data](https://atlas-science.github.io/CVPR_atlas/ls3d/) | Workshop on Large Scale 3D Data: Acquisition, Modelling and Analysis | 2016 | 4 |
 | [LCVPR](https://atlas-science.github.io/CVPR_atlas/lcvpr/) | Workshop on Learning in Computer Vision and Pattern Recognition | 2003-2005 | 36 |
 | [Learning 3D Generative Models](https://atlas-science.github.io/CVPR_atlas/l3dgm/) | Workshop on Learning 3D Generative Models | 2020 | 6 |
-| [LFNAT (Light Fields)](https://atlas-science.github.io/CVPR_atlas/lfnat/) | Workshop on Light Fields for Computer Vision | 2017, 2023 | 18 |
-| [LoViF](https://atlas-science.github.io/CVPR_atlas/lovif/) | Workshop on Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems | 2026 | 25 |
 | [LTDT](https://atlas-science.github.io/CVPR_atlas/ltdt/) | Workshop on Long-Term Detection and Tracking | 2014 | 5 |
 | [MAI](https://atlas-science.github.io/CVPR_atlas/mai/) | Mobile AI Workshop and Challenges | 2021-2026 | 66 |
 | [Med-Reasoner](https://atlas-science.github.io/CVPR_atlas/medreasoner/) | Workshop on Medical Reasoning with Vision Language Foundation Models | 2026 | 12 |
@@ -151,18 +143,15 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [RHOBIN](https://atlas-science.github.io/CVPR_atlas/rhobin/) | Rhobin Workshop and Challenge on Reconstruction of Human-Object Interaction | 2023-2025 | 10 |
 | [Robust Features](https://atlas-science.github.io/CVPR_atlas/robustfeatures/) | Workshop on Robust Features for Computer Vision | 2016 | 15 |
 | [RoSe](https://atlas-science.github.io/CVPR_atlas/rose/) | Workshop on Robustness in Sequential Data | 2022 | 5 |
-| [S3D](https://atlas-science.github.io/CVPR_atlas/s3d/) | IEEE Workshop on Search in 3D | 2008 | 8 |
 | [SACV](https://atlas-science.github.io/CVPR_atlas/sacv/) | IEEE Workshop on Statistical Analysis in Computer Vision | 2003 | 9 |
 | [SAFE](https://atlas-science.github.io/CVPR_atlas/safeforensics/) | Workshop on Synthetic and Adversarial Forensics | 2026 | 11 |
 | [ScaleBot](https://atlas-science.github.io/CVPR_atlas/scalebot/) | Workshop on Scalable Robot Learning Systems | 2026 | 1 |
 | [Sense of Space](https://atlas-science.github.io/CVPR_atlas/senseofspace/) | Workshop on Sense of Space: Multi-Sensory Modeling for Embodied Intelligence | 2026 | 5 |
 | [Sight and Sound](https://atlas-science.github.io/CVPR_atlas/sightsound/) | Sight and Sound Workshop | 2018-2019 | 22 |
 | [SINT4CH](https://atlas-science.github.io/CVPR_atlas/sint4ch/) | Workshop on Spatial Intelligence for Cultural Heritage | 2026 | 2 |
-| [SISM](https://atlas-science.github.io/CVPR_atlas/sism/) | IEEE International Workshop on Socially Intelligent Surveillance and Monitoring | 2010, 2012-2013 | 19 |
 | [SketchDL](https://atlas-science.github.io/CVPR_atlas/sketchdl/) | Workshop on Sketch-Oriented Deep Learning | 2021-2022 | 10 |
 | [SLAM (multimedia)](https://atlas-science.github.io/CVPR_atlas/slam/) | International Workshop on Semantic Learning Applications in Multimedia | 2006-2009 | 39 |
 | [SMiCV](https://atlas-science.github.io/CVPR_atlas/smicv/) | Workshop on Structured Models in Computer Vision | 2010 | 4 |
-| [Stochastic Image Grammars](https://atlas-science.github.io/CVPR_atlas/sig/) | IEEE Workshop on Stochastic Image Grammars | 2009 | 11 |
 | [Structured Prediction](https://atlas-science.github.io/CVPR_atlas/splui/) | Workshop on Structured Prediction: Tractability, Learning and Inference | 2013 | 3 |
 | [Subjective Attributes](https://atlas-science.github.io/CVPR_atlas/vusad/) | Workshop on Visual Understanding of Subjective Attributes of Data (Fashion and Subjective Search FFSS-USAD 2019) | 2018-2019 | 16 |
 | [SUMO](https://atlas-science.github.io/CVPR_atlas/sumo/) | Scene Understanding and Modeling Workshop and Challenge | 2019 | 6 |
@@ -181,14 +170,12 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [V4AS](https://atlas-science.github.io/CVPR_atlas/v4as/) | Workshop on Vision for All Seasons: Adverse Weather and Lighting Conditions | 2019-2020, 2022 | 22 |
 | [VAND](https://atlas-science.github.io/CVPR_atlas/vand/) | Workshop on Visual Anomaly and Novelty Detection | 2023-2026 | 52 |
 | [VAR](https://atlas-science.github.io/CVPR_atlas/vara/) | Workshop on Vision-Based Assistants in the Real World | 2026 | 1 |
-| [VBSD](https://atlas-science.github.io/CVPR_atlas/vbsd/) | International Workshop on Vision with Biased or Scarce Data | 2018 | 3 |
 | [VCL-ViSU](https://atlas-science.github.io/CVPR_atlas/vclvisu/) | Joint Workshop on Visual and Contextual Learning from Annotated Images and Videos, and Visual Scene Understanding | 2009 | 15 |
 | [VGBE](https://atlas-science.github.io/CVPR_atlas/vgbe/) | Workshop on Video Generative Models: Benchmarks and Evaluation | 2026 | 7 |
 | [Video World Models](https://atlas-science.github.io/CVPR_atlas/videoworld/) | Workshop on Video World Models: Interaction, Memory, and Efficiency | 2026 | 2 |
 | [ViSCALE](https://atlas-science.github.io/CVPR_atlas/viscale/) | Workshop on Test-Time Scaling for Computer Vision | 2025-2026 | 13 |
 | [Vision Meets Cognition](https://atlas-science.github.io/CVPR_atlas/vmc/) | Vision Meets Cognition Workshop: Functionality, Physics, Intentionality and Causality | 2014-2015, 2017, 2019 | 23 |
 | [Visual Analysis beyond Semantics](https://atlas-science.github.io/CVPR_atlas/vabs/) | Workshop on Visual Analysis beyond Semantics | 2013 | 3 |
-| [VL3 (LLID)](https://atlas-science.github.io/CVPR_atlas/vlll/) | Workshop on Visual Learning with Limited Labels (Learning from Limited or Imperfect Data 2021) | 2020-2021 | 48 |
 | [VLMP](https://atlas-science.github.io/CVPR_atlas/vlmp/) | IEEE Workshop on Visual Localization for Mobile Platforms | 2008 | 14 |
 | [VOCVALC](https://atlas-science.github.io/CVPR_atlas/vocvalc/) | International Workshop on Visual Odometry and Computer Vision Applications Based on Location Clues | 2017-2019, 2021-2026 | 39 |
 | [VUHCS (Look Into Person)](https://atlas-science.github.io/CVPR_atlas/vuhcs/) | Workshop on Visual Understanding of Humans in Crowd Scene and Look Into Person Challenge (Towards Human-Centric Image/Video Synthesis 2020) | 2017-2020 | 23 |
